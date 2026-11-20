@@ -1,0 +1,9 @@
+# Match the versions used by the current local runtime. No model weights.
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+rdkit==2026.9.1
+networkx==3.6.1
+gemmi==0.7.5
+requests==2.34.2
+openai-codex==0.168.0

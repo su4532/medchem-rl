@@ -1,0 +1,12 @@
+# Versions verified in pilot/.venv on macOS arm64, Python 3.11.8.
+# Direct scientific dependencies and their installed runtime dependencies.
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+rdkit==2026.9.1
+networkx==3.6.1
+joblib==1.6.0
+threadpoolctl==3.7.0
+narwhals==2.27.1
+cloudpickle==3.1.2
+pillow==13.0.0
