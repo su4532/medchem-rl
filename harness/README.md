@@ -1,5 +1,13 @@
 # Controlled-menu campaign harness
 
+## Current elite-recovery decisions (November 26)
+
+See [the protocol decision record](../PROTOCOL_DECISIONS.md) for the saved-sentence
+multiturn contract, exact 1–3-step actions, conservative >3× best-versus-P95
+environment filter, and 5% measurement budget. It distinguishes the newer
+GAP95/elite experiments from the historical conditions documented below and
+records the implementation gaps in this Git snapshot.
+
 ## Cacheable rationale-only transport for the next run (November 16)
 
 Use `cache_layout_codex.call` for newly prepared v9 experiments. Its call signature
