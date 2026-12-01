@@ -1,0 +1,21 @@
+{
+  "environment_id": "bindingdb_patents_65258b647b3bcf35__2d8e000617f5",
+  "target": "Tyrosine-protein kinase JAK1",
+  "seed": 20361426,
+  "sampling_lane": 0,
+  "behavior_version": 3,
+  "reward": 0,
+  "success": false,
+  "first_hit_measurement": null,
+  "measured_node_ids": [
+    "mol_2022aad527770c92ece9",
+    "mol_52c9024d8ad9157056b6",
+    "mol_18fa715cabda1ad2bd70",
+    "mol_5747fbee0725241b6203"
+  ],
+  "measurements": 4,
+  "total_budget": 4,
+  "termination": "budget_exhausted",
+  "turns": 6,
+  "output_tokens": 6346
+}

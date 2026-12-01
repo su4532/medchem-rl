@@ -1,0 +1,182 @@
+{
+  "status": "PASS",
+  "upstream_cache_collision_reproduced": true,
+  "official_optimizer_without_cache_evaluates_real_validation": true,
+  "original_completed_episodes_replayed_identically": 50,
+  "live_model_calls": 0,
+  "mismatched_cache_entries": [
+    {
+      "candidate_index": 0,
+      "validation_index": 1,
+      "expected_item": {
+        "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+        "seed": 171000001,
+        "sample": 1,
+        "assay_budget_percent": 5
+      },
+      "cached_item": {
+        "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+        "seed": 161000001,
+        "sample": 1,
+        "assay_budget_percent": 10
+      },
+      "cached_score": 1.4522976709946303
+    },
+    {
+      "candidate_index": 0,
+      "validation_index": 2,
+      "expected_item": {
+        "environment_id": "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+        "seed": 171001000,
+        "sample": 0,
+        "assay_budget_percent": 5
+      },
+      "cached_item": {
+        "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+        "seed": 161000002,
+        "sample": 2,
+        "assay_budget_percent": 10
+      },
+      "cached_score": 2.151267675330649
+    },
+    {
+      "candidate_index": 0,
+      "validation_index": 4,
+      "expected_item": {
+        "environment_id": "bindingdb_patents_4fadf2b515d89119__5b11a0512f29",
+        "seed": 171002000,
+        "sample": 0,
+        "assay_budget_percent": 5
+      },
+      "cached_item": {
+        "environment_id": "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+        "seed": 161001000,
+        "sample": 0,
+        "assay_budget_percent": 10
+      },
+      "cached_score": 2.05307844348342
+    },
+    {
+      "candidate_index": 0,
+      "validation_index": 6,
+      "expected_item": {
+        "environment_id": "bindingdb_patents_65258b647b3bcf35__2d8e000617f5",
+        "seed": 171003000,
+        "sample": 0,
+        "assay_budget_percent": 5
+      },
+      "cached_item": {
+        "environment_id": "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+        "seed": 161001002,
+        "sample": 2,
+        "assay_budget_percent": 10
+      },
+      "cached_score": 2.537867139155619
+    },
+    {
+      "candidate_index": 0,
+      "validation_index": 7,
+      "expected_item": {
+        "environment_id": "bindingdb_patents_65258b647b3bcf35__2d8e000617f5",
+        "seed": 171003001,
+        "sample": 1,
+        "assay_budget_percent": 5
+      },
+      "cached_item": {
+        "environment_id": "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+        "seed": 161001003,
+        "sample": 3,
+        "assay_budget_percent": 5
+      },
+      "cached_score": 2.05307844348342
+    },
+    {
+      "candidate_index": 0,
+      "validation_index": 9,
+      "expected_item": {
+        "environment_id": "bindingdb_patents_4c5af70a46a893a8__da3c9d1d8b9f",
+        "seed": 171004001,
+        "sample": 1,
+        "assay_budget_percent": 5
+      },
+      "cached_item": {
+        "environment_id": "bindingdb_patents_4fadf2b515d89119__5b11a0512f29",
+        "seed": 161002001,
+        "sample": 1,
+        "assay_budget_percent": 10
+      },
+      "cached_score": 7.605664115596787
+    },
+    {
+      "candidate_index": 1,
+      "validation_index": 2,
+      "expected_item": {
+        "environment_id": "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+        "seed": 171001000,
+        "sample": 0,
+        "assay_budget_percent": 5
+      },
+      "cached_item": {
+        "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+        "seed": 161000002,
+        "sample": 2,
+        "assay_budget_percent": 10
+      },
+      "cached_score": 2.084320885700036
+    },
+    {
+      "candidate_index": 1,
+      "validation_index": 4,
+      "expected_item": {
+        "environment_id": "bindingdb_patents_4fadf2b515d89119__5b11a0512f29",
+        "seed": 171002000,
+        "sample": 0,
+        "assay_budget_percent": 5
+      },
+      "cached_item": {
+        "environment_id": "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+        "seed": 161001000,
+        "sample": 0,
+        "assay_budget_percent": 10
+      },
+      "cached_score": 2.537867139155619
+    },
+    {
+      "candidate_index": 2,
+      "validation_index": 1,
+      "expected_item": {
+        "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+        "seed": 171000001,
+        "sample": 1,
+        "assay_budget_percent": 5
+      },
+      "cached_item": {
+        "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+        "seed": 161000001,
+        "sample": 1,
+        "assay_budget_percent": 10
+      },
+      "cached_score": 1.4522976709946303
+    },
+    {
+      "candidate_index": 2,
+      "validation_index": 7,
+      "expected_item": {
+        "environment_id": "bindingdb_patents_65258b647b3bcf35__2d8e000617f5",
+        "seed": 171003001,
+        "sample": 1,
+        "assay_budget_percent": 5
+      },
+      "cached_item": {
+        "environment_id": "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+        "seed": 161001003,
+        "sample": 3,
+        "assay_budget_percent": 5
+      },
+      "cached_score": 2.05307844348342
+    }
+  ],
+  "original_validation_rankings_invalid": true,
+  "fourth_proposal_training_gate_verified": true,
+  "frozen_protocol_unchanged": true
+}

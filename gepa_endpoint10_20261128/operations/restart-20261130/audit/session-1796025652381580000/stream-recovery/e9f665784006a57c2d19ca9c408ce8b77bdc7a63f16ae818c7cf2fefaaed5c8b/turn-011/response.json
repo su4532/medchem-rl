@@ -1,0 +1,19 @@
+{
+  "text": "{\"action\": \"assay\", \"compound_id\": 21, \"rationale\": \"Test an endpoint.\"}",
+  "reasoning": "PRIVATE_REASONING_SENTINEL",
+  "usage": {
+    "prompt_tokens": 100,
+    "completion_tokens": 40,
+    "total_tokens": 140
+  },
+  "elapsed_seconds": 12.403661084361374,
+  "provider_seconds": 0.02813058253377676,
+  "evidence_hashes": {
+    "request.json": "c1d9149f19774563f3818fb700c6271c92055767db592296096e3f8fa01d36b8",
+    "events.jsonl": "168885ebf7066e291ef5090ea93b1cf16551d094cef2259769a4fe578b85b115",
+    "bridge/request-0000/upstream-wire.json": "a84b6aa97e88df6f76e80495eb8cfda8cfa5029e9a66fb0f8d86dbcd6b0a200c",
+    "bridge/request-0000/upstream.sse": "93d11c6818bc7c1db07b9e964dc322fdb9afc03b7a89371ab8ee4e7b362959dd",
+    "bridge/request-0000/upstream-response.json": "e99f4024ae0844b4d34bc0a099d809e8f1dfd99386955de34d71d3edc701569a",
+    "bridge/request-0000/receipt.json": "2206afc85038d964ef54f6a7fd2928316b9a375720739859a70a30f6e1e78713"
+  }
+}

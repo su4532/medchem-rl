@@ -1,0 +1,22 @@
+{
+  "CommandId": "2cede305-f95c-48e2-b53e-af77f28c257c",
+  "InstanceId": "i-065d72cc7c718e703",
+  "Comment": "",
+  "DocumentName": "AWS-RunShellScript",
+  "DocumentVersion": "$DEFAULT",
+  "PluginName": "aws:runShellScript",
+  "ResponseCode": 0,
+  "ExecutionStartDateTime": "2026-11-30T08:16:27.813Z",
+  "ExecutionElapsedTime": "PT0.699S",
+  "ExecutionEndDateTime": "2026-11-30T08:16:27.813Z",
+  "Status": "Success",
+  "StatusDetails": "Success",
+  "StandardOutputContent": "active\n",
+  "StandardOutputUrl": "",
+  "StandardErrorContent": "Running as unit: medchem-fp16-after-fp32.service\n",
+  "StandardErrorUrl": "",
+  "CloudWatchOutputConfig": {
+    "CloudWatchLogGroupName": "",
+    "CloudWatchOutputEnabled": false
+  }
+}

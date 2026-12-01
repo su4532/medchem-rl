@@ -1,0 +1,32 @@
+{
+  "group": 8,
+  "target": "Tyrosine-protein kinase JAK1",
+  "rewards": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "advantages": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "mixed": false,
+  "optimizer_step": false,
+  "gradient_norm": 0.0,
+  "parameter_delta_l2": 0.0,
+  "adapter_before": "4d1ff9ff705857055bdf9e4fde037d447c1e65e35729139718bb13ff0f07aa1c",
+  "adapter_after": "4d1ff9ff705857055bdf9e4fde037d447c1e65e35729139718bb13ff0f07aa1c",
+  "loss": 0,
+  "likelihood_discrepancy": []
+}

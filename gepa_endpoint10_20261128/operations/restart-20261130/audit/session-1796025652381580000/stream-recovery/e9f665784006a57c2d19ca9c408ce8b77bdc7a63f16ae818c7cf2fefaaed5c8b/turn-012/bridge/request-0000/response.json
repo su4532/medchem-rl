@@ -1,0 +1,26 @@
+{
+  "id": "resp_6b80145bec08d6c09707231a",
+  "object": "response",
+  "status": "completed",
+  "model": "internal/Qwen3.6-35B-A3B",
+  "output": [
+    {
+      "type": "message",
+      "id": "msg_6b80145bec08d6c09707231a",
+      "role": "assistant",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "text": "{\"action\": \"branch\", \"branch_compound_id\": 72, \"exact_jumps\": 1, \"rationale\": \"Test a valid branch.\"}",
+          "annotations": []
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 100,
+    "output_tokens": 40,
+    "total_tokens": 140
+  }
+}

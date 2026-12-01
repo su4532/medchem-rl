@@ -1,0 +1,36 @@
+{
+  "verification": {
+    "status": "passed",
+    "verified_at": "2026-11-27T01:06:02.646026+00:00",
+    "replay_audited_episodes": 400,
+    "source_files_verified": 26,
+    "adapter_file_sha256": "e4559bc12339fa2a44076680a6770b5172d9b15ebd5ac069716010378b38826a",
+    "adapter_state_sha256": "b204863d30562d8e4756623179a8425341016279ead941ebae30b13c977942f4",
+    "checkpoint_matches_final_adapter": true,
+    "optimizer_updates": 5,
+    "zero_advantage_groups": 20,
+    "precision_retries": 6,
+    "trained_turns": 226,
+    "starting_pass_rate": 0.02,
+    "final_pass_rate": 0.04,
+    "delta": 0.019999999999999997
+  },
+  "snapshots": [
+    {
+      "label": "final-v3",
+      "s3_uri": "s3://claude-gpu-jobs-262325793786-us-east-1/jobs/medchem-elite3x-8b-20261126-v3/artifacts/medchem-final-v3-snapshot.tar.gz",
+      "sha256": "0b39c26a6bef12ab1310cb44d216806f2f33b062aa5f363a8021b2b2b1123f60",
+      "bytes": 1177379912,
+      "files": 2771,
+      "s3_full_readback_verified": true
+    },
+    {
+      "label": "preserved-v2",
+      "s3_uri": "s3://claude-gpu-jobs-262325793786-us-east-1/jobs/medchem-elite3x-8b-20261126-v2/artifacts/medchem-preserved-v2-snapshot.tar.gz",
+      "sha256": "c91c86d9798f1e14b6dbb1b7da6ab1ef97c7336589e7c9748a984ac0473986f9",
+      "bytes": 989494826,
+      "files": 1382,
+      "s3_full_readback_verified": true
+    }
+  ]
+}

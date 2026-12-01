@@ -1,0 +1,8 @@
+{
+  "status": "verified",
+  "s3_uri": "s3://claude-gpu-jobs-262325793786-us-east-1/jobs/medchem-gepa-strategy-20261127-v2/artifacts/snapshot.tar.gz",
+  "sha256": "697c71ea020a091ec20422052f9dbd70cf3e4783b9c36489d8211f9f5863903b",
+  "bytes": 45372551,
+  "files": 90,
+  "full_s3_readback_verified": true
+}

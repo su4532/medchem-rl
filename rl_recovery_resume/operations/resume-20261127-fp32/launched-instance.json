@@ -1,0 +1,11 @@
+{
+  "instance_id": "i-0d988ac6c9084ae53",
+  "name": "medchem-fp32-continue-20261127",
+  "hours": 27,
+  "instance_type": "g7e.2xlarge",
+  "spot": true,
+  "quoted_hourly_usd": 2.4954,
+  "status": "launching",
+  "s3_prefix": "s3://claude-gpu-jobs-262325793786-us-east-1/jobs/medchem-rl-resume-20261127-v3",
+  "operational_bundle_sha256": "8f406cc9351df4450eb3540f17a078c9b49773345b090e9ba197687871e5ddc5"
+}

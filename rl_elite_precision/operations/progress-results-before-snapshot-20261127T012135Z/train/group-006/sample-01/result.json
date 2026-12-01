@@ -1,0 +1,21 @@
+{
+  "environment_id": "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+  "target": "Rho-associated protein kinase 2",
+  "seed": 20361726,
+  "sampling_lane": 1,
+  "behavior_version": 6,
+  "reward": 0,
+  "success": false,
+  "first_hit_measurement": null,
+  "measured_node_ids": [
+    "mol_b4805b7245df68bffa51",
+    "mol_d016e85cda9acf90220f",
+    "mol_bb7d27c5730d7d65522c",
+    "mol_c9b913129f259afe7571"
+  ],
+  "measurements": 4,
+  "total_budget": 4,
+  "termination": "budget_exhausted",
+  "turns": 6,
+  "output_tokens": 5582
+}

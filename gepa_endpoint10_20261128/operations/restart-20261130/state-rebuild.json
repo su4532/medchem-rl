@@ -1,0 +1,13 @@
+{
+  "completed_unix": 1796026768.359926,
+  "proposals_already_generated": 4,
+  "metric_calls_accounted": 64,
+  "candidates": 4,
+  "cache_enabled": false,
+  "validation_means": [
+    1.7325711422339132,
+    1.3913039125314666,
+    1.2568786311572089,
+    1.860868133096566
+  ]
+}

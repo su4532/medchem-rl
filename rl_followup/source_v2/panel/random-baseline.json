@@ -1,0 +1,41 @@
+{
+  "policy": "Uniform legal (branch,distance) pair then uniform endpoint; always spend budget.",
+  "per_target": [
+    {
+      "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+      "target": "Nuclear receptor ROR-gamma",
+      "trials": 1000,
+      "successes": 2,
+      "pass_rate": 0.002
+    },
+    {
+      "environment_id": "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+      "target": "Rho-associated protein kinase 2",
+      "trials": 1000,
+      "successes": 136,
+      "pass_rate": 0.136
+    },
+    {
+      "environment_id": "bindingdb_patents_4fadf2b515d89119__5b11a0512f29",
+      "target": "WD repeat-containing protein 5",
+      "trials": 1000,
+      "successes": 130,
+      "pass_rate": 0.13
+    },
+    {
+      "environment_id": "bindingdb_patents_65258b647b3bcf35__2d8e000617f5",
+      "target": "Tyrosine-protein kinase JAK1",
+      "trials": 1000,
+      "successes": 52,
+      "pass_rate": 0.052
+    },
+    {
+      "environment_id": "bindingdb_patents_4c5af70a46a893a8__da3c9d1d8b9f",
+      "target": "Orexin/Hypocretin receptor type 1",
+      "trials": 1000,
+      "successes": 4,
+      "pass_rate": 0.004
+    }
+  ],
+  "macro_pass_rate": 0.0648
+}

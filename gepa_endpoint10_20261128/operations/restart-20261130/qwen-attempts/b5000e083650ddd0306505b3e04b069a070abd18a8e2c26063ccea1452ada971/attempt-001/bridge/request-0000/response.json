@@ -1,0 +1,32 @@
+{
+  "id": "resp_0457be0d24baa2d4ddd078b7",
+  "object": "response",
+  "status": "completed",
+  "model": "internal/Qwen3.6-35B-A3B",
+  "output": [
+    {
+      "type": "message",
+      "id": "msg_0457be0d24baa2d4ddd078b7",
+      "role": "assistant",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "text": "{\"action\":\"branch\",\"branch_compound_id\":62,\"exact_jumps\":2,\"rationale\":\"Branching two steps from the starting amide will expose diverse structural edits at the aryl and ether sites; this exploration aims to identify higher potency analogs.\"}",
+          "annotations": []
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 2772,
+    "output_tokens": 1824,
+    "total_tokens": 4596,
+    "input_tokens_details": {
+      "cached_tokens": 1703
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 1691
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "environment_id": "bindingdb_patents_4c5af70a46a893a8__da3c9d1d8b9f",
+  "target": "Orexin/Hypocretin receptor type 1",
+  "seed": 22265134,
+  "sampling_lane": 2,
+  "behavior_version": 0,
+  "reward": 0,
+  "success": false,
+  "first_hit_measurement": null,
+  "measured_node_ids": [
+    "mol_bcb57199c8056cd14b79",
+    "mol_7c2b76ac8435e9762981",
+    "mol_ac2c15571adc41cc76ec",
+    "mol_04dda2783c41f36161c1"
+  ],
+  "measurements": 4,
+  "total_budget": 4,
+  "termination": "budget_exhausted",
+  "turns": 6,
+  "output_tokens": 3823
+}

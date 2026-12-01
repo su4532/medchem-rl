@@ -1,0 +1,19 @@
+{
+  "text": "{\"action\": \"branch\", \"branch_compound_id\": 72, \"exact_jumps\": 1, \"rationale\": \"Test a valid branch.\"}",
+  "reasoning": "PRIVATE_REASONING_SENTINEL",
+  "usage": {
+    "prompt_tokens": 100,
+    "completion_tokens": 40,
+    "total_tokens": 140
+  },
+  "elapsed_seconds": 3.120122875086963,
+  "provider_seconds": 0.002534957602620125,
+  "evidence_hashes": {
+    "request.json": "406fa460a33b48bc5545871e59e455902eb37f393ff1dbd32082f34c87034c35",
+    "events.jsonl": "6e951685176137068a8090ef7b5ec7522a0f3a82edd481b11a2fa564f8e80433",
+    "bridge/request-0000/upstream-wire.json": "992a00a05635b120b386aa69a329423942360967e80abbaea6acbff93c04fba4",
+    "bridge/request-0000/upstream.sse": "f1800750377e966e0b8291a7be9de4efac446833721c3718f497dd0870ee58c3",
+    "bridge/request-0000/upstream-response.json": "f878e56f861720b33931b4f82bc182ccaf185937b6af112babd40a13f4542b6f",
+    "bridge/request-0000/receipt.json": "1a17399b4505eeae2b2275474b041dd20fc298bf9e36bd50b930eabf81f6b435"
+  }
+}

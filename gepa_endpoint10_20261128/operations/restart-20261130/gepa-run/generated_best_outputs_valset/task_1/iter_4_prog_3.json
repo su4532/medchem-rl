@@ -1,0 +1,25 @@
+{
+    "item": {
+        "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+        "seed": 171000001,
+        "sample": 1,
+        "assay_budget_percent": 5
+    },
+    "adapter": "off",
+    "contract": "shaped",
+    "reward": 0,
+    "success": false,
+    "first_hit_measurement": null,
+    "measured_node_ids": [
+        "mol_007f8ac8d648248ed96d",
+        "mol_3b87416301fc0c22880c",
+        "mol_7c22b4affb430c78dff4",
+        "mol_320a24ab7698a2bdca4c"
+    ],
+    "measurements": 4,
+    "total_budget": 4,
+    "termination": "budget_exhausted",
+    "binary_reward": 0,
+    "pactivity_gain": 1.4522976709946303,
+    "training_reward": 1.4522976709946303
+}

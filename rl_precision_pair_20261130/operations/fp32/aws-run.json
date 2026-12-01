@@ -1,0 +1,21 @@
+{
+  "name": "medchem-pair-fp32-20261130",
+  "precision": "fp32",
+  "s3_prefix": "s3://claude-gpu-jobs-262325793786-us-east-1/jobs/medchem-precision-pair-20261130-v1/fp32",
+  "pair_s3_prefix": "s3://claude-gpu-jobs-262325793786-us-east-1/jobs/medchem-precision-pair-20261130-v1",
+  "instance_type": "g7e.2xlarge",
+  "hours": 36,
+  "status": "training",
+  "instance_id": "i-065d72cc7c718e703",
+  "root_volume_id": "vol-0f8fbe5461041fc54",
+  "launch_time": "2026-11-30T08:08:53+00:00",
+  "availability_zone": "us-east-1d",
+  "shutdown_timer": {
+    "usec": 1796155792602728,
+    "shutdown_utc": "2026-12-01T20:09:52.602728+00:00"
+  },
+  "command_id": "c2723eeb-b6e9-4976-8fdd-f93ee67ff884",
+  "shared_instance": true,
+  "cleanup_owner": "operations/finalize_pair.py",
+  "replaced_finalizer_pid": 23206
+}

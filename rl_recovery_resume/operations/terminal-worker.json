@@ -1,0 +1,12 @@
+{
+  "status": "Failed",
+  "code": 124,
+  "receipt": {
+    "status": "verified",
+    "s3_uri": "s3://claude-gpu-jobs-262325793786-us-east-1/jobs/medchem-rl-resume-20261127-v3/artifacts/snapshot.tar.gz",
+    "sha256": "f6b39321573400ea4782015d8a78d02cfca74e9c8bd0d1911138bd8f94ad10bc",
+    "bytes": 2051112958,
+    "files": 7978,
+    "full_s3_readback_verified": true
+  }
+}

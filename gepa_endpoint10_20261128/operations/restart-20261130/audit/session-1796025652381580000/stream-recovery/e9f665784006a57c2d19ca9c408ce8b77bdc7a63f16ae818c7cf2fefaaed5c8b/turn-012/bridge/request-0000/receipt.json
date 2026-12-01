@@ -1,0 +1,14 @@
+{
+  "http_status": 200,
+  "request_id": null,
+  "elapsed_seconds": 0.0033044172450900078,
+  "automatic_retries": 0,
+  "hashes": {
+    "sdk-wire.json": "07689c5d8dc0f9ec6a8d27cd8b89e8d5d27e177399af102182ec498afe0e77c3",
+    "upstream.sse": "f1800750377e966e0b8291a7be9de4efac446833721c3718f497dd0870ee58c3",
+    "upstream-wire.json": "4863ceacb66d149a68afa0c9d022d5982de74bdf316c2fe4bb4b49064010d1b2",
+    "upstream-response.json": "f878e56f861720b33931b4f82bc182ccaf185937b6af112babd40a13f4542b6f",
+    "started.json": "9adbc5e0f64f31f01b4ac19e2350752920e46407a8712e0a42b3adc6b9db70fb",
+    "response.json": "042b872afe842f5dbd69adf91eb213adfcd8429024dbedb6e4a33c6b026fff1b"
+  }
+}

@@ -1,0 +1,26 @@
+[
+    {
+        "Id": "subnet-03856db20a3b157a1",
+        "Zone": "us-east-1a"
+    },
+    {
+        "Id": "subnet-001a0aa52b841fc90",
+        "Zone": "us-east-1f"
+    },
+    {
+        "Id": "subnet-0fff77aa25a54fa06",
+        "Zone": "us-east-1d"
+    },
+    {
+        "Id": "subnet-0041b310cf1ac5213",
+        "Zone": "us-east-1c"
+    },
+    {
+        "Id": "subnet-085bc135d8a507f49",
+        "Zone": "us-east-1e"
+    },
+    {
+        "Id": "subnet-032db7a2f06a87dd8",
+        "Zone": "us-east-1b"
+    }
+]

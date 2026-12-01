@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "original_experiment_sources_unchanged": true,
+  "task_environment_byte_identical": true,
+  "reward_and_replay_byte_identical": true,
+  "new_worker_inference_only": true,
+  "new_worker_adapter_disabled": true
+}

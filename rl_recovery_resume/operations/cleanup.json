@@ -1,0 +1,8 @@
+{
+  "instance_id": "i-01143683f6fe66f07",
+  "state": "terminated",
+  "root_volume_id": "vol-04502aee64e76d533",
+  "root_volume_deleted": true,
+  "spot_request_closed": true,
+  "verified_at": "2026-11-29T04:44:52.245335+00:00"
+}

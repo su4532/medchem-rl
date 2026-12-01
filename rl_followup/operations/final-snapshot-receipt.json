@@ -1,0 +1,8 @@
+{
+  "status": "verified",
+  "s3_uri": "s3://claude-gpu-jobs-262325793786-us-east-1/jobs/medchem-elite-followup-20261126-v1/artifacts/snapshot-v2.tar.gz",
+  "sha256": "9990aaff7ad01e150a19d2312145e2032766e22b69c96a1091593569d6d553bb",
+  "bytes": 648810741,
+  "files": 144,
+  "full_s3_readback_verified": true
+}

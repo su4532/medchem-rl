@@ -1,0 +1,5 @@
+{
+  "type": "RuntimeError",
+  "error": "upload failed: rl_recovery_resume/reviewer-calls/e0085bcc8a35f0d6ab435a994a0be880ea6e0c644b06fc25897184bd8e6ff9c8/events.jsonl to s3://claude-gpu-jobs-262325793786-us-east-1/jobs/medchem-rl-resume-20261127-v3/local-artifacts/reviewer-calls/e0085bcc8a35f0d6ab435a994a0be880ea6e0c644b06fc25897184bd8e6ff9c8/events.jsonl AWS_IO_SOCKET_CLOSED: socket is closed.",
+  "at": 1795838764.746777
+}

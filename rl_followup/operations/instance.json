@@ -1,0 +1,20 @@
+{
+    "id": "i-05b83bcb30de32c2d",
+    "state": "running",
+    "type": "g7e.2xlarge",
+    "zone": "us-east-1d",
+    "launch": "2026-11-27T06:10:32+00:00",
+    "disks": [
+        {
+            "DeviceName": "/dev/sda1",
+            "Ebs": {
+                "AttachTime": "2026-11-27T06:10:33+00:00",
+                "DeleteOnTermination": true,
+                "Status": "attached",
+                "VolumeId": "vol-072f89ceb8f8859c4",
+                "EbsCardIndex": 0
+            }
+        }
+    ],
+    "market": null
+}

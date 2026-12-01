@@ -1,0 +1,21 @@
+{
+  "environment_id": "bindingdb_patents_4fadf2b515d89119__5b11a0512f29",
+  "target": "WD repeat-containing protein 5",
+  "seed": 23263126,
+  "sampling_lane": 7,
+  "behavior_version": 25,
+  "reward": 0,
+  "success": false,
+  "first_hit_measurement": null,
+  "measured_node_ids": [
+    "mol_68b288a82b5ecfab2255",
+    "mol_b1cb531637d5d40c2f2e",
+    "mol_4c8d35691384dce4612d",
+    "mol_c24b767e66d7d585dc57"
+  ],
+  "measurements": 4,
+  "total_budget": 4,
+  "termination": "budget_exhausted",
+  "turns": 6,
+  "output_tokens": 7917
+}

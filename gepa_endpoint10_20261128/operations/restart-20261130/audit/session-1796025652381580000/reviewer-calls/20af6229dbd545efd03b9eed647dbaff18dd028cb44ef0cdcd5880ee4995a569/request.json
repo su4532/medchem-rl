@@ -1,0 +1,6 @@
+{
+  "model": "gpt-6.2-astra",
+  "effort": "low",
+  "prompt": "OFFLINE_RECOVERY_AUDIT",
+  "input_text": "OFFLINE_RECOVERY_AUDIT"
+}

@@ -88,8 +88,11 @@ def main():
         if final.exists() and not a.skip_group:
             data = json.loads(final.read_text())
             desired = {x['name']: x for g in data['groups'] for x in g['assets']}
-            for name in ['bundle-index.json', 'inventory-summary.json']:
+            for name in ['bundle-index.json', 'inventory-summary.json', 'snapshot-summary.json',
+                         'inventory-full.jsonl.gz', 'gzip-screening.json', 'archive-recovery.json']:
                 path = out / name
+                if not path.exists():
+                    continue
                 desired[name] = {'name': name, 'bytes': path.stat().st_size, 'sha256': sha(path)}
             sums = out / 'SHA256SUMS'
             sums.write_text(''.join(f"{x['sha256']}  {x['name']}\n" for x in sorted(desired.values(), key=lambda x:x['name'])))

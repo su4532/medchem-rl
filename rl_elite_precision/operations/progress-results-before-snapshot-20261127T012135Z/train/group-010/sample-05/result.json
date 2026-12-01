@@ -1,0 +1,21 @@
+{
+  "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+  "target": "Nuclear receptor ROR-gamma",
+  "seed": 20362126,
+  "sampling_lane": 5,
+  "behavior_version": 10,
+  "reward": 0,
+  "success": false,
+  "first_hit_measurement": null,
+  "measured_node_ids": [
+    "mol_007f8ac8d648248ed96d",
+    "mol_87746ac4c143b3052dd9",
+    "mol_ccbd0304c8a4bf124495",
+    "mol_bf7f3b7f9f8d970d3e90"
+  ],
+  "measurements": 4,
+  "total_budget": 4,
+  "termination": "budget_exhausted",
+  "turns": 6,
+  "output_tokens": 5400
+}

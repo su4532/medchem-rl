@@ -1,0 +1,158 @@
+{
+  "status": "complete",
+  "interpretation": "Same five training environments and starts; in-sample learning check, not held-out generalization.",
+  "audited_episodes": 400,
+  "groups": 25,
+  "optimizer_updates": 5,
+  "zero_advantage_groups": 20,
+  "per_target": [
+    {
+      "target": "Nuclear receptor ROR-gamma",
+      "nodes": 80,
+      "budget": 4,
+      "random_pass_rate": 0.002,
+      "baseline": {
+        "completed": 20,
+        "expected": 20,
+        "hits": 0,
+        "pass_rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "protocol_failures": 0
+      },
+      "final": {
+        "completed": 20,
+        "expected": 20,
+        "hits": 0,
+        "pass_rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "protocol_failures": 0
+      },
+      "delta": 0.0
+    },
+    {
+      "target": "Rho-associated protein kinase 2",
+      "nodes": 80,
+      "budget": 4,
+      "random_pass_rate": 0.136,
+      "baseline": {
+        "completed": 20,
+        "expected": 20,
+        "hits": 2,
+        "pass_rate": 0.1,
+        "wilson95": [
+          0.027866481213768224,
+          0.3010336452284873
+        ],
+        "protocol_failures": 0
+      },
+      "final": {
+        "completed": 20,
+        "expected": 20,
+        "hits": 3,
+        "pass_rate": 0.15,
+        "wilson95": [
+          0.052368745896216595,
+          0.36041886474075696
+        ],
+        "protocol_failures": 0
+      },
+      "delta": 0.04999999999999999
+    },
+    {
+      "target": "WD repeat-containing protein 5",
+      "nodes": 83,
+      "budget": 4,
+      "random_pass_rate": 0.13,
+      "baseline": {
+        "completed": 20,
+        "expected": 20,
+        "hits": 0,
+        "pass_rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "protocol_failures": 0
+      },
+      "final": {
+        "completed": 20,
+        "expected": 20,
+        "hits": 0,
+        "pass_rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "protocol_failures": 0
+      },
+      "delta": 0.0
+    },
+    {
+      "target": "Tyrosine-protein kinase JAK1",
+      "nodes": 83,
+      "budget": 4,
+      "random_pass_rate": 0.052,
+      "baseline": {
+        "completed": 20,
+        "expected": 20,
+        "hits": 0,
+        "pass_rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "protocol_failures": 0
+      },
+      "final": {
+        "completed": 20,
+        "expected": 20,
+        "hits": 1,
+        "pass_rate": 0.05,
+        "wilson95": [
+          0.008881448800795402,
+          0.23613119344674205
+        ],
+        "protocol_failures": 0
+      },
+      "delta": 0.05
+    },
+    {
+      "target": "Orexin/Hypocretin receptor type 1",
+      "nodes": 90,
+      "budget": 4,
+      "random_pass_rate": 0.004,
+      "baseline": {
+        "completed": 20,
+        "expected": 20,
+        "hits": 0,
+        "pass_rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "protocol_failures": 1
+      },
+      "final": {
+        "completed": 20,
+        "expected": 20,
+        "hits": 0,
+        "pass_rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "protocol_failures": 0
+      },
+      "delta": 0.0
+    }
+  ],
+  "starting_pass_rate": 0.02,
+  "final_pass_rate": 0.04,
+  "delta": 0.019999999999999997
+}

@@ -1,0 +1,22 @@
+{
+  "CommandId": "853bfe96-73d2-456c-a6a5-81e2bfe72687",
+  "InstanceId": "i-082f8259f68ba33d4",
+  "Comment": "",
+  "DocumentName": "AWS-RunShellScript",
+  "DocumentVersion": "$DEFAULT",
+  "PluginName": "aws:runShellScript",
+  "ResponseCode": 1,
+  "ExecutionStartDateTime": "2026-11-28T04:35:34.775Z",
+  "ExecutionElapsedTime": "PT0.023S",
+  "ExecutionEndDateTime": "2026-11-28T04:35:34.775Z",
+  "Status": "Failed",
+  "StatusDetails": "Failed",
+  "StandardOutputContent": "NVIDIA L40S, 46068 MiB, 0 MiB\n",
+  "StandardOutputUrl": "",
+  "StandardErrorContent": "cat: /run/systemd/shutdown/scheduled: No such file or directory\nfailed to run commands: exit status 1",
+  "StandardErrorUrl": "",
+  "CloudWatchOutputConfig": {
+    "CloudWatchLogGroupName": "",
+    "CloudWatchOutputEnabled": false
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "input_tokens": 2195,
+  "output_tokens": 1458,
+  "ended_with_eos": true,
+  "gradient_norm": 2.100855588912964,
+  "likelihood_mean_abs": 0.015337076969444752,
+  "likelihood_max_abs": 0.3276529312133789,
+  "peak_memory_bytes": 20361979392,
+  "weights_unchanged": true
+}

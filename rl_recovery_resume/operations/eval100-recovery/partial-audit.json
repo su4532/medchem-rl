@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "episodes": 8,
+  "summary": {
+    "n": 8,
+    "hits": 0,
+    "pass_rate": 0.0,
+    "mean_start_pactivity": 7.468521082957745,
+    "mean_final_pactivity": 9.160672063063757,
+    "mean_gain": 1.6921509801060126,
+    "mean_reward": 1.6921509801060126,
+    "mean_measurements": 4.0,
+    "terminations": {
+      "budget_exhausted": 8
+    },
+    "jump_counts": {
+      "1": 24
+    },
+    "mean_reasoning_words_per_turn": 419.6041666666667
+  },
+  "partial_only": true
+}

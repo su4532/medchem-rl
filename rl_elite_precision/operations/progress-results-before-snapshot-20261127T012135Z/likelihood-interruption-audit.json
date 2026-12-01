@@ -1,0 +1,999 @@
+{
+  "status": "diagnosed",
+  "checkpoint": {
+    "completed_groups": 11,
+    "adapter_sha256": "4d1ff9ff705857055bdf9e4fde037d447c1e65e35729139718bb13ff0f07aa1c"
+  },
+  "records": [
+    {
+      "path": "results/train/group-011/sample-00/turn-000.json",
+      "input_tokens": 911,
+      "output_tokens": 1441,
+      "mean": 0.01607397384941578,
+      "maximum": 0.34659528732299805,
+      "quantiles": [
+        0.00018124404596164823,
+        0.09791404008865356,
+        0.20742036402225494,
+        0.3051276206970215
+      ],
+      "over_point_two": 16,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 1331,
+      "max_token_id": 12128,
+      "old_logp": -5.191935062408447,
+      "new_logp": -5.538530349731445
+    },
+    {
+      "path": "results/train/group-011/sample-00/turn-001.json",
+      "input_tokens": 1350,
+      "output_tokens": 856,
+      "mean": 0.015007606707513332,
+      "maximum": 0.219058096408844,
+      "quantiles": [
+        0.0004419088363647461,
+        0.08787739276885986,
+        0.1610245555639267,
+        0.20603062212467194
+      ],
+      "over_point_two": 2,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 136,
+      "max_token_id": 315,
+      "old_logp": -0.6931847333908081,
+      "new_logp": -0.4741266369819641
+    },
+    {
+      "path": "results/train/group-011/sample-00/turn-002.json",
+      "input_tokens": 1123,
+      "output_tokens": 418,
+      "mean": 0.017145821824669838,
+      "maximum": 0.49770355224609375,
+      "quantiles": [
+        2.3837475282562082e-07,
+        0.11093273013830185,
+        0.3465503454208374,
+        0.48868387937545776
+      ],
+      "over_point_two": 8,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 159,
+      "max_token_id": 17188,
+      "old_logp": -5.7613115310668945,
+      "new_logp": -5.263607978820801
+    },
+    {
+      "path": "results/train/group-011/sample-00/turn-003.json",
+      "input_tokens": 1456,
+      "output_tokens": 1847,
+      "mean": 0.01383096631616354,
+      "maximum": 0.4135444164276123,
+      "quantiles": [
+        0.00016867846716195345,
+        0.08498015999794006,
+        0.15812881290912628,
+        0.3011786937713623
+      ],
+      "over_point_two": 12,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 311,
+      "max_token_id": 702,
+      "old_logp": -0.9529157876968384,
+      "new_logp": -1.3664602041244507
+    },
+    {
+      "path": "results/train/group-011/sample-00/turn-004.json",
+      "input_tokens": 1335,
+      "output_tokens": 989,
+      "mean": 0.013276753015816212,
+      "maximum": 0.3109316825866699,
+      "quantiles": [
+        3.693997859954834e-05,
+        0.08689487725496292,
+        0.1608291119337082,
+        0.2675902545452118
+      ],
+      "over_point_two": 6,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 22,
+      "max_token_id": 320,
+      "old_logp": -1.136871337890625,
+      "new_logp": -0.8259396553039551
+    },
+    {
+      "path": "results/train/group-011/sample-00/turn-005.json",
+      "input_tokens": 2011,
+      "output_tokens": 1897,
+      "mean": 0.010386818088591099,
+      "maximum": 0.30526530742645264,
+      "quantiles": [
+        2.3841130314394832e-07,
+        0.0742148607969284,
+        0.16206549108028412,
+        0.22598233819007874
+      ],
+      "over_point_two": 5,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 1651,
+      "max_token_id": 311,
+      "old_logp": -1.59454345703125,
+      "new_logp": -1.8998087644577026
+    },
+    {
+      "path": "results/train/group-011/sample-01/turn-000.json",
+      "input_tokens": 911,
+      "output_tokens": 807,
+      "mean": 0.015639126300811768,
+      "maximum": 0.47673726081848145,
+      "quantiles": [
+        3.504259802866727e-05,
+        0.10119155794382095,
+        0.20912998914718628,
+        0.44869622588157654
+      ],
+      "over_point_two": 11,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 64,
+      "max_token_id": 1156,
+      "old_logp": -2.9140985012054443,
+      "new_logp": -3.390835762023926
+    },
+    {
+      "path": "results/train/group-011/sample-01/turn-001.json",
+      "input_tokens": 1350,
+      "output_tokens": 1276,
+      "mean": 0.015950245782732964,
+      "maximum": 0.5061740875244141,
+      "quantiles": [
+        0.00016644940478727221,
+        0.09224863350391388,
+        0.19542987644672394,
+        0.30210161209106445
+      ],
+      "over_point_two": 11,
+      "over_point_five": 1,
+      "over_one": 0,
+      "max_token_index": 99,
+      "max_token_id": 220,
+      "old_logp": -2.684318780899048,
+      "new_logp": -3.190492868423462
+    },
+    {
+      "path": "results/train/group-011/sample-01/turn-002.json",
+      "input_tokens": 1127,
+      "output_tokens": 513,
+      "mean": 0.016247151419520378,
+      "maximum": 0.36503827571868896,
+      "quantiles": [
+        7.152557373046875e-07,
+        0.13054735958576202,
+        0.23884473741054535,
+        0.34500446915626526
+      ],
+      "over_point_two": 10,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 44,
+      "max_token_id": 785,
+      "old_logp": -1.1369452476501465,
+      "new_logp": -1.5019835233688354
+    },
+    {
+      "path": "results/train/group-011/sample-01/turn-003.json",
+      "input_tokens": 1522,
+      "output_tokens": 1545,
+      "mean": 0.012682929635047913,
+      "maximum": 0.21666574478149414,
+      "quantiles": [
+        0.00010025501251220703,
+        0.07810346782207489,
+        0.11971698701381683,
+        0.2009316086769104
+      ],
+      "over_point_two": 2,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 574,
+      "max_token_id": 264,
+      "old_logp": -2.1273193359375,
+      "new_logp": -1.9106535911560059
+    },
+    {
+      "path": "results/train/group-011/sample-01/turn-004.json",
+      "input_tokens": 1359,
+      "output_tokens": 955,
+      "mean": 0.014258046634495258,
+      "maximum": 0.35327863693237305,
+      "quantiles": [
+        1.656898166402243e-05,
+        0.09910684823989868,
+        0.17679552733898163,
+        0.24720421433448792
+      ],
+      "over_point_two": 8,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 303,
+      "max_token_id": 1988,
+      "old_logp": -1.2539992332458496,
+      "new_logp": -1.6072778701782227
+    },
+    {
+      "path": "results/train/group-011/sample-01/turn-005.json",
+      "input_tokens": 1691,
+      "output_tokens": 644,
+      "mean": 0.012829046696424484,
+      "maximum": 0.25261855125427246,
+      "quantiles": [
+        3.6954361348762177e-06,
+        0.08737961947917938,
+        0.2014559805393219,
+        0.23945383727550507
+      ],
+      "over_point_two": 7,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 371,
+      "max_token_id": 892,
+      "old_logp": -0.916595458984375,
+      "new_logp": -1.1692140102386475
+    },
+    {
+      "path": "results/train/group-011/sample-02/turn-000.json",
+      "input_tokens": 911,
+      "output_tokens": 928,
+      "mean": 0.017149483785033226,
+      "maximum": 0.3881642818450928,
+      "quantiles": [
+        0.0001569143496453762,
+        0.10066340863704681,
+        0.20629438757896423,
+        0.36282849311828613
+      ],
+      "over_point_two": 11,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 423,
+      "max_token_id": 19,
+      "old_logp": -1.7016013860702515,
+      "new_logp": -1.3134371042251587
+    },
+    {
+      "path": "results/train/group-011/sample-02/turn-001.json",
+      "input_tokens": 1351,
+      "output_tokens": 729,
+      "mean": 0.015044069848954678,
+      "maximum": 0.39813756942749023,
+      "quantiles": [
+        1.2038959539495409e-05,
+        0.10245904326438904,
+        0.22100745141506195,
+        0.3125011622905731
+      ],
+      "over_point_two": 12,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 142,
+      "max_token_id": 4052,
+      "old_logp": -0.9740771055221558,
+      "new_logp": -0.5759395360946655
+    },
+    {
+      "path": "results/train/group-011/sample-02/turn-002.json",
+      "input_tokens": 1127,
+      "output_tokens": 860,
+      "mean": 0.016564542427659035,
+      "maximum": 0.4082731008529663,
+      "quantiles": [
+        3.914789704140276e-05,
+        0.10186590999364853,
+        0.20082694292068481,
+        0.3913494646549225
+      ],
+      "over_point_two": 9,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 540,
+      "max_token_id": 5374,
+      "old_logp": -1.9105526208877563,
+      "new_logp": -1.50227952003479
+    },
+    {
+      "path": "results/train/group-011/sample-02/turn-003.json",
+      "input_tokens": 1502,
+      "output_tokens": 1162,
+      "mean": 0.014767766930162907,
+      "maximum": 0.5413922071456909,
+      "quantiles": [
+        8.904188871383667e-05,
+        0.09137806296348572,
+        0.16724860668182373,
+        0.2584729790687561
+      ],
+      "over_point_two": 7,
+      "over_point_five": 1,
+      "over_one": 0,
+      "max_token_index": 52,
+      "max_token_id": 773,
+      "old_logp": -1.228989601135254,
+      "new_logp": -1.7703818082809448
+    },
+    {
+      "path": "results/train/group-011/sample-02/turn-004.json",
+      "input_tokens": 1337,
+      "output_tokens": 1817,
+      "mean": 0.012281030416488647,
+      "maximum": 0.2855067253112793,
+      "quantiles": [
+        1.1561845894902945e-05,
+        0.08200415223836899,
+        0.1763799637556076,
+        0.23345378041267395
+      ],
+      "over_point_two": 10,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 263,
+      "max_token_id": 315,
+      "old_logp": -1.6404681205749512,
+      "new_logp": -1.9259748458862305
+    },
+    {
+      "path": "results/train/group-011/sample-02/turn-005.json",
+      "input_tokens": 1655,
+      "output_tokens": 2186,
+      "mean": 0.014834395609796047,
+      "maximum": 0.37389564514160156,
+      "quantiles": [
+        0.0001798570156097412,
+        0.09091315418481827,
+        0.1671617031097412,
+        0.25030434131622314
+      ],
+      "over_point_two": 10,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 1075,
+      "max_token_id": 13716,
+      "old_logp": -4.771270275115967,
+      "new_logp": -5.145165920257568
+    },
+    {
+      "path": "results/train/group-011/sample-03/turn-000.json",
+      "input_tokens": 911,
+      "output_tokens": 595,
+      "mean": 0.01861760765314102,
+      "maximum": 0.3650580644607544,
+      "quantiles": [
+        6.410479545593262e-05,
+        0.10186461359262466,
+        0.22912773489952087,
+        0.33116960525512695
+      ],
+      "over_point_two": 11,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 38,
+      "max_token_id": 320,
+      "old_logp": -1.5019290447235107,
+      "new_logp": -1.1368709802627563
+    },
+    {
+      "path": "results/train/group-011/sample-03/turn-001.json",
+      "input_tokens": 1359,
+      "output_tokens": 460,
+      "mean": 0.01693386398255825,
+      "maximum": 0.4995499849319458,
+      "quantiles": [
+        2.030906398431398e-05,
+        0.09428336471319199,
+        0.2139594405889511,
+        0.490926593542099
+      ],
+      "over_point_two": 6,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 446,
+      "max_token_id": 20337,
+      "old_logp": -1.7538260221481323,
+      "new_logp": -2.253376007080078
+    },
+    {
+      "path": "results/train/group-011/sample-03/turn-002.json",
+      "input_tokens": 1124,
+      "output_tokens": 779,
+      "mean": 0.014446155168116093,
+      "maximum": 0.3191685676574707,
+      "quantiles": [
+        2.5033705242094584e-06,
+        0.10194962471723557,
+        0.20268577337265015,
+        0.2618507742881775
+      ],
+      "over_point_two": 9,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 557,
+      "max_token_id": 1790,
+      "old_logp": -1.5580360889434814,
+      "new_logp": -1.2388675212860107
+    },
+    {
+      "path": "results/train/group-011/sample-03/turn-003.json",
+      "input_tokens": 1509,
+      "output_tokens": 806,
+      "mean": 0.017380153760313988,
+      "maximum": 0.4556729793548584,
+      "quantiles": [
+        2.6164947485085577e-05,
+        0.11497129499912262,
+        0.2347661852836609,
+        0.3910880386829376
+      ],
+      "over_point_two": 17,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 44,
+      "max_token_id": 773,
+      "old_logp": -2.6521146297454834,
+      "new_logp": -3.107787609100342
+    },
+    {
+      "path": "results/train/group-011/sample-03/turn-004.json",
+      "input_tokens": 1342,
+      "output_tokens": 538,
+      "mean": 0.020905259996652603,
+      "maximum": 0.47728967666625977,
+      "quantiles": [
+        5.960448561381781e-07,
+        0.13344554603099823,
+        0.2883591651916504,
+        0.46894150972366333
+      ],
+      "over_point_two": 16,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 533,
+      "max_token_id": 1482,
+      "old_logp": -2.8739097118377686,
+      "new_logp": -2.396620035171509
+    },
+    {
+      "path": "results/train/group-011/sample-03/turn-005.json",
+      "input_tokens": 1668,
+      "output_tokens": 2027,
+      "mean": 0.014257100410759449,
+      "maximum": 0.36509454250335693,
+      "quantiles": [
+        0.00014727935194969177,
+        0.08708694577217102,
+        0.17653658986091614,
+        0.24978402256965637
+      ],
+      "over_point_two": 9,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 120,
+      "max_token_id": 4977,
+      "old_logp": -1.5036866664886475,
+      "new_logp": -1.1385921239852905
+    },
+    {
+      "path": "results/train/group-011/sample-04/turn-000.json",
+      "input_tokens": 911,
+      "output_tokens": 1037,
+      "mean": 0.018648352473974228,
+      "maximum": 0.6850361824035645,
+      "quantiles": [
+        0.00028014183044433594,
+        0.10190794616937637,
+        0.21541370451450348,
+        0.29656943678855896
+      ],
+      "over_point_two": 14,
+      "over_point_five": 1,
+      "over_one": 0,
+      "max_token_index": 48,
+      "max_token_id": 320,
+      "old_logp": -2.8119752407073975,
+      "new_logp": -2.126939058303833
+    },
+    {
+      "path": "results/train/group-011/sample-04/turn-001.json",
+      "input_tokens": 1350,
+      "output_tokens": 2235,
+      "mean": 0.01541101187467575,
+      "maximum": 0.4178810119628906,
+      "quantiles": [
+        0.0005249381065368652,
+        0.08840163797140121,
+        0.15689246356487274,
+        0.25118207931518555
+      ],
+      "over_point_two": 11,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 56,
+      "max_token_id": 20685,
+      "old_logp": -2.315652370452881,
+      "new_logp": -1.8977713584899902
+    },
+    {
+      "path": "results/train/group-011/sample-04/turn-002.json",
+      "input_tokens": 1123,
+      "output_tokens": 409,
+      "mean": 0.013823614455759525,
+      "maximum": 0.29198598861694336,
+      "quantiles": [
+        3.5762730021815514e-07,
+        0.08522096276283264,
+        0.21735720336437225,
+        0.27984485030174255
+      ],
+      "over_point_two": 5,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 312,
+      "max_token_id": 23628,
+      "old_logp": -1.4925631284713745,
+      "new_logp": -1.2005771398544312
+    },
+    {
+      "path": "results/train/group-011/sample-04/turn-003.json",
+      "input_tokens": 1864,
+      "output_tokens": 1475,
+      "mean": 0.01490935031324625,
+      "maximum": 0.3570594787597656,
+      "quantiles": [
+        4.7147274017333984e-05,
+        0.09184987843036652,
+        0.20036080479621887,
+        0.3319443166255951
+      ],
+      "over_point_two": 15,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 289,
+      "max_token_id": 1482,
+      "old_logp": -1.2078971862792969,
+      "new_logp": -1.5649566650390625
+    },
+    {
+      "path": "results/train/group-011/sample-04/turn-004.json",
+      "input_tokens": 1350,
+      "output_tokens": 1054,
+      "mean": 0.014484350569546223,
+      "maximum": 0.49298572540283203,
+      "quantiles": [
+        6.418630619009491e-06,
+        0.1041005551815033,
+        0.2013324499130249,
+        0.4904094636440277
+      ],
+      "over_point_two": 11,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 32,
+      "max_token_id": 281,
+      "old_logp": -4.043876647949219,
+      "new_logp": -4.536862373352051
+    },
+    {
+      "path": "results/train/group-011/sample-04/turn-005.json",
+      "input_tokens": 2019,
+      "output_tokens": 701,
+      "mean": 0.01507965661585331,
+      "maximum": 1.1254743337631226,
+      "quantiles": [
+        2.5033859856193885e-06,
+        0.10123145580291748,
+        0.2093265950679779,
+        0.605866014957428
+      ],
+      "over_point_two": 10,
+      "over_point_five": 1,
+      "over_one": 1,
+      "max_token_index": 421,
+      "max_token_id": 3706,
+      "old_logp": -0.575942873954773,
+      "new_logp": -1.7014172077178955
+    },
+    {
+      "path": "results/train/group-011/sample-05/turn-000.json",
+      "input_tokens": 911,
+      "output_tokens": 1480,
+      "mean": 0.016726773232221603,
+      "maximum": 0.35220956802368164,
+      "quantiles": [
+        0.0004056096076965332,
+        0.09515202045440674,
+        0.16825273633003235,
+        0.26460811495780945
+      ],
+      "over_point_two": 9,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 325,
+      "max_token_id": 1487,
+      "old_logp": -3.315772294998169,
+      "new_logp": -2.9635627269744873
+    },
+    {
+      "path": "results/train/group-011/sample-05/turn-001.json",
+      "input_tokens": 1358,
+      "output_tokens": 802,
+      "mean": 0.020335329696536064,
+      "maximum": 0.410017728805542,
+      "quantiles": [
+        7.839390309527516e-05,
+        0.13601285219192505,
+        0.2336212694644928,
+        0.387531042098999
+      ],
+      "over_point_two": 16,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 66,
+      "max_token_id": 220,
+      "old_logp": -1.520046353340149,
+      "new_logp": -1.930064082145691
+    },
+    {
+      "path": "results/train/group-011/sample-05/turn-002.json",
+      "input_tokens": 1138,
+      "output_tokens": 1404,
+      "mean": 0.016131523996591568,
+      "maximum": 0.4677703380584717,
+      "quantiles": [
+        4.455074667930603e-05,
+        0.10187852382659912,
+        0.18854452669620514,
+        0.2933054566383362
+      ],
+      "over_point_two": 13,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 47,
+      "max_token_id": 5542,
+      "old_logp": -3.640514612197876,
+      "new_logp": -4.108284950256348
+    },
+    {
+      "path": "results/train/group-011/sample-05/turn-003.json",
+      "input_tokens": 1885,
+      "output_tokens": 1014,
+      "mean": 0.015803009271621704,
+      "maximum": 0.7091414928436279,
+      "quantiles": [
+        3.2222073059529066e-05,
+        0.09090196341276169,
+        0.23107066750526428,
+        0.44011858105659485
+      ],
+      "over_point_two": 13,
+      "over_point_five": 1,
+      "over_one": 0,
+      "max_token_index": 32,
+      "max_token_id": 1588,
+      "old_logp": -2.5789010524749756,
+      "new_logp": -3.2880425453186035
+    },
+    {
+      "path": "results/train/group-011/sample-05/turn-004.json",
+      "input_tokens": 1374,
+      "output_tokens": 512,
+      "mean": 0.01538863219320774,
+      "maximum": 1.023055076599121,
+      "quantiles": [
+        2.3731263354420662e-07,
+        0.08843140304088593,
+        0.24810558557510376,
+        0.8387880325317383
+      ],
+      "over_point_two": 10,
+      "over_point_five": 2,
+      "over_one": 1,
+      "max_token_index": 155,
+      "max_token_id": 21595,
+      "old_logp": -1.6483702659606934,
+      "new_logp": -2.6714253425598145
+    },
+    {
+      "path": "results/train/group-011/sample-05/turn-005.json",
+      "input_tokens": 2058,
+      "output_tokens": 1541,
+      "mean": 0.01204493548721075,
+      "maximum": 0.249298095703125,
+      "quantiles": [
+        3.021303564310074e-05,
+        0.08071613311767578,
+        0.16145531833171844,
+        0.23147553205490112
+      ],
+      "over_point_two": 7,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 557,
+      "max_token_id": 22,
+      "old_logp": -6.002476215362549,
+      "new_logp": -5.753178119659424
+    },
+    {
+      "path": "results/train/group-011/sample-06/turn-000.json",
+      "input_tokens": 911,
+      "output_tokens": 755,
+      "mean": 0.017671937122941017,
+      "maximum": 0.4617598056793213,
+      "quantiles": [
+        2.1096435375511646e-05,
+        0.10388466715812683,
+        0.2445366084575653,
+        0.43944135308265686
+      ],
+      "over_point_two": 11,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 749,
+      "max_token_id": 2326,
+      "old_logp": -2.350209951400757,
+      "new_logp": -2.811969757080078
+    },
+    {
+      "path": "results/train/group-011/sample-06/turn-001.json",
+      "input_tokens": 1345,
+      "output_tokens": 818,
+      "mean": 0.014139246195554733,
+      "maximum": 0.326434850692749,
+      "quantiles": [
+        2.0332634449005127e-05,
+        0.09906473755836487,
+        0.15696848928928375,
+        0.28218531608581543
+      ],
+      "over_point_two": 7,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 338,
+      "max_token_id": 13,
+      "old_logp": -2.7131121158599854,
+      "new_logp": -2.3866772651672363
+    },
+    {
+      "path": "results/train/group-011/sample-06/turn-002.json",
+      "input_tokens": 1124,
+      "output_tokens": 775,
+      "mean": 0.017419027164578438,
+      "maximum": 0.4593672752380371,
+      "quantiles": [
+        2.1755695343017578e-05,
+        0.12605345249176025,
+        0.23851723968982697,
+        0.4063011705875397
+      ],
+      "over_point_two": 16,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 60,
+      "max_token_id": 5795,
+      "old_logp": -2.2923905849456787,
+      "new_logp": -2.751757860183716
+    },
+    {
+      "path": "results/train/group-011/sample-06/turn-003.json",
+      "input_tokens": 1507,
+      "output_tokens": 2574,
+      "mean": 0.01505832839757204,
+      "maximum": 1.1611132621765137,
+      "quantiles": [
+        0.0003313582856208086,
+        0.0855678990483284,
+        0.15115006268024445,
+        0.2603325843811035
+      ],
+      "over_point_two": 11,
+      "over_point_five": 2,
+      "over_one": 1,
+      "max_token_index": 102,
+      "max_token_id": 21,
+      "old_logp": -3.288041353225708,
+      "new_logp": -2.1269280910491943
+    },
+    {
+      "path": "results/train/group-011/sample-06/turn-004.json",
+      "input_tokens": 1339,
+      "output_tokens": 2008,
+      "mean": 0.013114205561578274,
+      "maximum": 0.3356137275695801,
+      "quantiles": [
+        0.00012334738858044147,
+        0.07827919721603394,
+        0.14581169188022614,
+        0.24908459186553955
+      ],
+      "over_point_two": 5,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 282,
+      "max_token_id": 30,
+      "old_logp": -1.146420955657959,
+      "new_logp": -1.482034683227539
+    },
+    {
+      "path": "results/train/group-011/sample-06/turn-005.json",
+      "input_tokens": 1673,
+      "output_tokens": 530,
+      "mean": 0.012203962542116642,
+      "maximum": 0.4523344039916992,
+      "quantiles": [
+        9.238699476554757e-07,
+        0.09183643013238907,
+        0.16109423339366913,
+        0.34463804960250854
+      ],
+      "over_point_two": 4,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 21,
+      "max_token_id": 76129,
+      "old_logp": -2.134554624557495,
+      "new_logp": -2.5868890285491943
+    },
+    {
+      "path": "results/train/group-011/sample-07/turn-000.json",
+      "input_tokens": 911,
+      "output_tokens": 464,
+      "mean": 0.016260521486401558,
+      "maximum": 0.33055925369262695,
+      "quantiles": [
+        7.271582035173196e-06,
+        0.10773979872465134,
+        0.23152194917201996,
+        0.2927268445491791
+      ],
+      "over_point_two": 8,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 236,
+      "max_token_id": 12171,
+      "old_logp": -1.411919116973877,
+      "new_logp": -1.08135986328125
+    },
+    {
+      "path": "results/train/group-011/sample-07/turn-001.json",
+      "input_tokens": 1354,
+      "output_tokens": 809,
+      "mean": 0.016816318035125732,
+      "maximum": 0.6223664283752441,
+      "quantiles": [
+        0.00014027080032974482,
+        0.09748656302690506,
+        0.20268236100673676,
+        0.5822682976722717
+      ],
+      "over_point_two": 9,
+      "over_point_five": 2,
+      "over_one": 0,
+      "max_token_index": 792,
+      "max_token_id": 25262,
+      "old_logp": -6.5111212730407715,
+      "new_logp": -7.133487701416016
+    },
+    {
+      "path": "results/train/group-011/sample-07/turn-002.json",
+      "input_tokens": 1136,
+      "output_tokens": 654,
+      "mean": 0.019029011949896812,
+      "maximum": 0.5271650552749634,
+      "quantiles": [
+        0.0001220746780745685,
+        0.11793048679828644,
+        0.22494354844093323,
+        0.4254720211029053
+      ],
+      "over_point_two": 10,
+      "over_point_five": 1,
+      "over_one": 0,
+      "max_token_index": 54,
+      "max_token_id": 576,
+      "old_logp": -0.9763939380645752,
+      "new_logp": -1.5035589933395386
+    },
+    {
+      "path": "results/train/group-011/sample-07/turn-003.json",
+      "input_tokens": 1480,
+      "output_tokens": 1526,
+      "mean": 0.015987271443009377,
+      "maximum": 0.42415857315063477,
+      "quantiles": [
+        0.000259332824498415,
+        0.08793199062347412,
+        0.19718512892723083,
+        0.3652551472187042
+      ],
+      "over_point_two": 14,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 40,
+      "max_token_id": 1588,
+      "old_logp": -1.7053358554840088,
+      "new_logp": -2.1294944286346436
+    },
+    {
+      "path": "results/train/group-011/sample-07/turn-004.json",
+      "input_tokens": 1367,
+      "output_tokens": 747,
+      "mean": 0.014626420103013515,
+      "maximum": 0.32518482208251953,
+      "quantiles": [
+        1.3100216165184975e-06,
+        0.109629325568676,
+        0.21791045367717743,
+        0.3198936879634857
+      ],
+      "over_point_two": 14,
+      "over_point_five": 0,
+      "over_one": 0,
+      "max_token_index": 575,
+      "max_token_id": 13295,
+      "old_logp": -2.700742721557617,
+      "new_logp": -2.3755578994750977
+    },
+    {
+      "path": "results/train/group-011/sample-07/turn-005.json",
+      "input_tokens": 1638,
+      "output_tokens": 1703,
+      "mean": 0.015978243201971054,
+      "maximum": 0.5602970123291016,
+      "quantiles": [
+        0.0003123283386230469,
+        0.09000016003847122,
+        0.1614011973142624,
+        0.35373568534851074
+      ],
+      "over_point_two": 10,
+      "over_point_five": 1,
+      "over_one": 0,
+      "max_token_index": 16,
+      "max_token_id": 16878,
+      "old_logp": -1.1515097618103027,
+      "new_logp": -1.7118067741394043
+    }
+  ],
+  "total_generated_tokens": 53102,
+  "tokens_over_one": 3,
+  "failed_turns": [
+    "results/train/group-011/sample-04/turn-005.json",
+    "results/train/group-011/sample-05/turn-004.json",
+    "results/train/group-011/sample-06/turn-003.json"
+  ],
+  "worst_record": {
+    "path": "results/train/group-011/sample-06/turn-003.json",
+    "input_tokens": 1507,
+    "output_tokens": 2574,
+    "mean": 0.01505832839757204,
+    "maximum": 1.1611132621765137,
+    "quantiles": [
+      0.0003313582856208086,
+      0.0855678990483284,
+      0.15115006268024445,
+      0.2603325843811035
+    ],
+    "over_point_two": 11,
+    "over_point_five": 2,
+    "over_one": 1,
+    "max_token_index": 102,
+    "max_token_id": 21,
+    "old_logp": -3.288041353225708,
+    "new_logp": -2.1269280910491943
+  },
+  "prefix_eval_logp": -2.578889846801758,
+  "full_eval_logp": -2.1269280910491943,
+  "weights_unchanged": true
+}

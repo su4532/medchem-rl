@@ -9,7 +9,7 @@ from __future__ import annotations
 import argparse
 import fcntl
 from collections import Counter
-from concurrent.futures import ThreadPoolExecutor
+import multiprocessing
 import hashlib
 import gzip
 import json
@@ -84,6 +84,23 @@ def known_secrets(root):
     return values
 
 
+def private_archive_path(parts):
+    """Keep original source archives with harmless cache/resource-fork entries.
+
+    Credential files and embedded installed/private runtimes still exclude an
+    archive. A .DS_Store entry alone does not justify losing a source dataset.
+    """
+    for i, name in enumerate(parts):
+        low = name.lower()
+        if (name in SECRET_NAMES or name.endswith(('.pem', '.key'))
+                or (low.startswith('.env.') and not low.endswith(('.example', '.sample')))):
+            return True
+        if i < len(parts) - 1 and (name in {'node_modules', '.codex'} or 'venv' in low
+                or ('codex' in low and any(x in low for x in ('state', 'home')))):
+            return True
+    return False
+
+
 def scan_stream(f, secrets):
     tail = b''
     for block in iter(lambda: f.read(2 * 1024 * 1024), b''):
@@ -120,7 +137,7 @@ def scan(path, secrets, nested=True):
                 with zipfile.ZipFile(path) as z:
                     for item in z.infolist():
                         parts = Path(item.filename).parts
-                        if any(excluded_name(x, True) for x in parts[:-1]) or excluded_name(parts[-1]):
+                        if private_archive_path(parts):
                             return 'archive_contains_excluded_path'
                         if not item.is_dir():
                             with z.open(item) as f:
@@ -132,7 +149,7 @@ def scan(path, secrets, nested=True):
                         parts = Path(item.name).parts
                         if not parts:
                             continue
-                        if any(excluded_name(x, True) for x in parts[:-1]) or excluded_name(parts[-1], item.isdir()):
+                        if private_archive_path(parts):
                             return 'archive_contains_excluded_path'
                         if item.isfile():
                             with t.extractfile(item) as f:
@@ -307,8 +324,38 @@ def pack(root, repo, out, group_filter):
         write_json(receipt, value)
         print(json.dumps({'finished_group': name, 'assets': len(assets), 'omitted': len(omitted)}), flush=True)
         return value
-    with ThreadPoolExecutor(max_workers=2) as pool:
-        values = list(pool.map(lambda kv: one_group(*kv), sorted(groups.items())))
+    if len(groups) == 1:
+        values = [one_group(*next(iter(groups.items())))]
+    else:
+        # Independent archive writers use processes: tiny gzip writes release
+        # the GIL and otherwise make two Python tar writers stall one another.
+        # This CLI is POSIX-only (fcntl above) and forks before starting threads.
+        context = multiprocessing.get_context('fork')
+        pending = iter(sorted(groups.items()))
+        active = []
+        exhausted = False
+        try:
+            while active or not exhausted:
+                while len(active) < min(4, max(1, (os.cpu_count() or 2)//2)) and not exhausted:
+                    try:
+                        args = next(pending)
+                    except StopIteration:
+                        exhausted = True; break
+                    worker = context.Process(target=one_group, args=args)
+                    worker.start(); active.append(worker)
+                for worker in list(active):
+                    if not worker.is_alive():
+                        worker.join(); active.remove(worker)
+                        if worker.exitcode:
+                            raise RuntimeError('Snapshot group worker failed; completed receipts are retained.')
+                if active:
+                    time.sleep(.1)
+        finally:
+            for worker in active:
+                worker.terminate()
+            for worker in active:
+                worker.join()
+        values = [json.loads(p.read_text()) for p in sorted(out.glob('*.receipt.json'))]
     write_json(out / 'bundle-index.json', {'groups': values, 'source_root': str(root), 'created_at_unix': time.time()})
 
 

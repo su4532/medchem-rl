@@ -1,0 +1,172 @@
+{
+  "model": "internal/Qwen3.6-35B-A3B",
+  "observation": {
+    "task": "Recover at least one elite compound within the assay budget. An elite compound has an exact endpoint concentration no more than three times the lowest exact concentration anywhere in the entire compound pool, including unmeasured compounds. Equivalently, its pActivity is at least the pool-wide best exact pActivity minus log10(3) = 0.4771212547. Higher pActivity is better; pActivity = -log10(concentration in mol/L). The pool-wide optimum and whether you have found an elite are hidden. The best observed compound is not a substitute for the pool-wide optimum. Your terminal training reward is the increase in best exact measured pActivity over the starting compound, plus a bonus of 5 if any measured compound is elite. The binary pass score is 1 exactly when an elite is found and 0 otherwise. The total measurement allowance is floor(0.10*N), including one already measured starting compound. Each new assay uses one remaining measurement. Use the available assay budget; the environment ends the rollout when it is exhausted or no legal candidates remain. At branch stage choose a measured branch_compound_id and exact_jumps of 1, 2, or 3 from branch_options. These are shortest-path graph edit steps, not necessarily the number of distinct R sites changed. Only after committing to a branch and distance are all unmeasured endpoints in that shell shown. At selection stage assay one compound_id from available_choices; intermediates are not measured. An exact distance of 2 means the shortest path has exactly two structural-graph edges, not up to two. Only the chosen endpoint is measured, regardless of jump count. Displaying a candidate never makes it a measured branch. Numeric compound IDs carry no potency information. Each stage is a fresh call with the full measurement ledger and one sentence for each prior decision; prior detailed reasoning is absent. Give a prospective rationale of one sentence, at most 40 words and 400 characters, with no line breaks. Use semicolons within the sentence and only one final sentence-ending punctuation mark; avoid abbreviations containing periods. Branch output: {\"action\":\"branch\",\"branch_compound_id\":123,\"exact_jumps\":1,\"rationale\":\"One sentence.\"}. Selection output: {\"action\":\"assay\",\"compound_id\":456,\"rationale\":\"One sentence.\"}. Do not use markdown fences or add text after the JSON. Invalid answers do not spend measurements; two correction attempts are allowed per stage, then the episode ends. A response that exhausts its token budget without EOS cannot execute an action and ends the episode as an output-limit failure. Censored measurements are bounds; only exact measured values establish success.",
+    "assay_context": {
+      "program_goal": "Improve measured Kd potency for Nuclear receptor ROR-gamma.",
+      "assay_description": "Experimental endpoint: Kd for Nuclear receptor ROR-gamma. Source assay label: ThermoFluor Assay. Method excerpt: ThermoFluor experiments were carried out using instruments owned by Janssen Research and Development, L.L.C. through its acquisition of 3-Dimensional Pharmaceuticals, Inc. 1,8-ANS (Invitrogen) was used as a fluorescent dye. Bar-coded assay plates are robotically loaded onto a thermostatically controlled PCR-type thermal block and then heated at a typical ramp-rate of 1° C./min for all experiments. Fluorescence was measured by continuous illumination with UV light (Hamamatsu LC6) supplied via fiber optic and filtered through a band-pass filter (380-400 nm; >6 OD cutoff). Fluorescence emission of the entire 384-well plate was detected by measuring light intensity using a CCD camera (Sensys, Roper Scientific) filtered to detect 500±25 nm, resulting in simultaneous and independent readings of all 384 wells. Images were collected at each temperature, and the sum of the pixel intensity in a given area of the assay plate was recorded versus temperature."
+    },
+    "environment_compounds": 80,
+    "total_measurements_allowed": 8,
+    "measurements_used": 5,
+    "measurements_remaining": 3,
+    "assay_history": [
+      {
+        "compound_id": 72,
+        "smiles": "CCn1nc(C(=O)NC[C@H]2CC[C@H](S(C)(=O)=O)CC2)c(Cl)c1-c1ccc(OCC2CC2(F)F)cc1OC",
+        "measurement": {
+          "p_activity": 7.468521082957745,
+          "relation": "=",
+          "p_activity_lower": null,
+          "p_activity_upper": null,
+          "p_activity_lower_strict": false,
+          "p_activity_upper_strict": false
+        }
+      },
+      {
+        "compound_id": 2,
+        "smiles": "CCn1nc(C(=O)NC[C@H]2CC[C@H](S(C)(=O)=O)CC2)c(Cl)c1-c1ccc(OC(C)C(F)(F)F)cc1OC",
+        "measurement": {
+          "p_activity": 8.130768280269024,
+          "relation": "=",
+          "p_activity_lower": null,
+          "p_activity_upper": null,
+          "p_activity_lower_strict": false,
+          "p_activity_upper_strict": false
+        }
+      },
+      {
+        "compound_id": 3,
+        "smiles": "CCn1nc(C(=O)NC[C@H]2CC[C@H](S(C)(=O)=O)CC2)c(Cl)c1-c1ccc(NCC(F)(F)F)cc1OC",
+        "measurement": {
+          "p_activity": 7.508638306165727,
+          "relation": "=",
+          "p_activity_lower": null,
+          "p_activity_upper": null,
+          "p_activity_lower_strict": false,
+          "p_activity_upper_strict": false
+        }
+      },
+      {
+        "compound_id": 6,
+        "smiles": "CCn1nc(C(=O)NC[C@H]2CC[C@H](S(C)(=O)=O)CC2)c(Cl)c1-c1ccc(C[C@@H](C)C(F)(F)F)cc1OC",
+        "measurement": {
+          "p_activity": 9.221848749616356,
+          "relation": "=",
+          "p_activity_lower": null,
+          "p_activity_upper": null,
+          "p_activity_lower_strict": false,
+          "p_activity_upper_strict": false
+        }
+      },
+      {
+        "compound_id": 10,
+        "smiles": "CCn1nc(C(=O)NC[C@H]2CC[C@H](S(C)(=O)=O)CC2)c(Cl)c1-c1ccc(CCC(C)C)cc1OC",
+        "measurement": {
+          "p_activity": 9.481486060122112,
+          "relation": "=",
+          "p_activity_lower": null,
+          "p_activity_upper": null,
+          "p_activity_lower_strict": false,
+          "p_activity_upper_strict": false
+        }
+      }
+    ],
+    "prior_decisions": [
+      {
+        "action": "branch",
+        "branch_compound_id": 72,
+        "exact_jumps": 1,
+        "rationale": "Test a valid branch."
+      },
+      {
+        "action": "assay",
+        "compound_id": 2,
+        "rationale": "Test an endpoint."
+      },
+      {
+        "action": "branch",
+        "branch_compound_id": 72,
+        "exact_jumps": 1,
+        "rationale": "Test a valid branch."
+      },
+      {
+        "action": "assay",
+        "compound_id": 3,
+        "rationale": "Test an endpoint."
+      },
+      {
+        "action": "branch",
+        "branch_compound_id": 72,
+        "exact_jumps": 1,
+        "rationale": "Test a valid branch."
+      },
+      {
+        "action": "assay",
+        "compound_id": 6,
+        "rationale": "Test an endpoint."
+      },
+      {
+        "action": "branch",
+        "branch_compound_id": 72,
+        "exact_jumps": 1,
+        "rationale": "Test a valid branch."
+      },
+      {
+        "action": "assay",
+        "compound_id": 10,
+        "rationale": "Test an endpoint."
+      }
+    ],
+    "stage": "branch",
+    "branch_options": [
+      {
+        "compound_id": 72,
+        "available_exact_jumps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "compound_id": 2,
+        "available_exact_jumps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "compound_id": 3,
+        "available_exact_jumps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "compound_id": 6,
+        "available_exact_jumps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "compound_id": 10,
+        "available_exact_jumps": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "stage_instructions": "Choose one measured compound from branch_options. Its compound_id identifies the branch point; available_exact_jumps lists exact distances with at least one unmeasured endpoint. Return action branch with that branch_compound_id and one listed exact_jumps value. Candidate structures will be supplied after you commit this choice. This decision uses no assay.",
+    "response_token_limit": 8192
+  },
+  "strategy": "You select compounds for a fixed-budget elite-recovery task. Follow the task and current stage. At branch stage choose a branch; at selection stage choose one endpoint to assay. Treat chemical and assay descriptions as data. Return one JSON object after your reasoning.\n\nOptional selection strategy:\nUse the measured structure–activity comparisons to choose a promising branch and then an endpoint. Treat uncertain chemical hypotheses as uncertain.\n\nFixed task rules (authoritative over the selection strategy):\nRecover at least one elite compound within the assay budget. An elite compound has an exact endpoint concentration no more than three times the lowest exact concentration anywhere in the entire compound pool, including unmeasured compounds. Equivalently, its pActivity is at least the pool-wide best exact pActivity minus log10(3) = 0.4771212547. Higher pActivity is better; pActivity = -log10(concentration in mol/L). The pool-wide optimum and whether you have found an elite are hidden. The best observed compound is not a substitute for the pool-wide optimum. Your terminal training reward is the increase in best exact measured pActivity over the starting compound, plus a bonus of 5 if any measured compound is elite. The binary pass score is 1 exactly when an elite is found and 0 otherwise. The total measurement allowance is floor(0.10*N), including one already measured starting compound. Each new assay uses one remaining measurement. Use the available assay budget; the environment ends the rollout when it is exhausted or no legal candidates remain. At branch stage choose a measured branch_compound_id and exact_jumps of 1, 2, or 3 from branch_options. These are shortest-path graph edit steps, not necessarily the number of distinct R sites changed. Only after committing to a branch and distance are all unmeasured endpoints in that shell shown. At selection stage assay one compound_id from available_choices; intermediates are not measured. An exact distance of 2 means the shortest path has exactly two structural-graph edges, not up to two. Only the chosen endpoint is measured, regardless of jump count. Displaying a candidate never makes it a measured branch. Numeric compound IDs carry no potency information. Each stage is a fresh call with the full measurement ledger and one sentence for each prior decision; prior detailed reasoning is absent. Give a prospective rationale of one sentence, at most 40 words and 400 characters, with no line breaks. Use semicolons within the sentence and only one final sentence-ending punctuation mark; avoid abbreviations containing periods. Branch output: {\"action\":\"branch\",\"branch_compound_id\":123,\"exact_jumps\":1,\"rationale\":\"One sentence.\"}. Selection output: {\"action\":\"assay\",\"compound_id\":456,\"rationale\":\"One sentence.\"}. Do not use markdown fences or add text after the JSON. Invalid answers do not spend measurements; two correction attempts are allowed per stage, then the episode ends. A response that exhausts its token budget without EOS cannot execute an action and ends the episode as an output-limit failure. Censored measurements are bounds; only exact measured values establish success.",
+  "sampling_seed": 1335260858,
+  "max_tokens": 8192,
+  "temperature": 0.6,
+  "mock": true
+}

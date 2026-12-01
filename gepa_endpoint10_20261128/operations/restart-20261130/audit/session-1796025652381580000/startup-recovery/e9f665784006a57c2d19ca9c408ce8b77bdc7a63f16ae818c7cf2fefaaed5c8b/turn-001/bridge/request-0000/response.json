@@ -1,0 +1,26 @@
+{
+  "id": "resp_201f03b4022cdfbf0e251ed2",
+  "object": "response",
+  "status": "completed",
+  "model": "internal/Qwen3.6-35B-A3B",
+  "output": [
+    {
+      "type": "message",
+      "id": "msg_201f03b4022cdfbf0e251ed2",
+      "role": "assistant",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "text": "{\"action\": \"assay\", \"compound_id\": 2, \"rationale\": \"Test an endpoint.\"}",
+          "annotations": []
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 100,
+    "output_tokens": 40,
+    "total_tokens": 140
+  }
+}

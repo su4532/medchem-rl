@@ -1,0 +1,8 @@
+{
+  "status": "verified",
+  "s3_uri": "s3://claude-gpu-jobs-262325793786-us-east-1/jobs/medchem-rl-resume-20261127-v3/artifacts/snapshot.tar.gz",
+  "sha256": "cebc654dd2274c0255fcc69513f4a073a6dd9e772169b31fe59c29d1ba7834b7",
+  "bytes": 1458855583,
+  "files": 263,
+  "full_s3_readback_verified": true
+}

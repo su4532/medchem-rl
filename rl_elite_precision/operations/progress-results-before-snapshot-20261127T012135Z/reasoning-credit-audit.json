@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "reasoning_tokens_with_loss": 1406,
+  "total_generated_tokens": 1458,
+  "reasoning_logprob_gradient_nonzero": true,
+  "action_logprob_gradient_nonzero": true,
+  "exact_public_input_token_records_checked": 24,
+  "prior_decisions_contain_only_actions_and_one_sentence": true
+}

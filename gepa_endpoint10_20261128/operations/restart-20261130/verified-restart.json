@@ -1,0 +1,26 @@
+{
+  "checked_unix": 1796026056.79459,
+  "pid": 22174,
+  "stage": "Repairing 5% validation",
+  "live_streams": [
+    {
+      "path": "qwen-attempts/71dd3c1cfde32218dc66836c8b7013a517c9ff356ff92060b9c71e27814376c6/attempt-001/bridge/request-0000/upstream-wire.json",
+      "stream_bytes": 395350,
+      "completed": false,
+      "error": null
+    },
+    {
+      "path": "qwen-attempts/c7d7014ad337138f96e78f05c80f18c981039d7c5da765ccff8c025515213524/attempt-001/bridge/request-0000/upstream-wire.json",
+      "stream_bytes": 545300,
+      "completed": false,
+      "error": null
+    },
+    {
+      "path": "qwen-attempts/4be99f0595d96d9961ed2a20eeab2fa12832c92be0fc6d9782630286a9650f69/attempt-001/bridge/request-0000/upstream-wire.json",
+      "stream_bytes": 396098,
+      "completed": false,
+      "error": null
+    }
+  ],
+  "audit_status": "PASS"
+}

@@ -1,0 +1,39 @@
+{
+  "instance_id": "i-08d0721ee9322c332",
+  "root_volume_id": "vol-000f7dfbe40fcc800",
+  "name": "medchem-gepa-strategy-20261127",
+  "instance_type": "g6e.2xlarge",
+  "availability_zone": "us-east-1d",
+  "launch_time": "2026-11-28T02:47:13+00:00",
+  "s3_prefix": "s3://claude-gpu-jobs-262325793786-us-east-1/jobs/medchem-gepa-strategy-20261127-v2",
+  "spot": false,
+  "hours": 8,
+  "shutdown_timer": {
+    "verified": true,
+    "shutdown_utc": "2026-11-28T10:48:07.064170+00:00",
+    "usec": 1795862887064170
+  },
+  "status": "interrupted_and_cleaned",
+  "price_quote_usd_per_hour": 2.24208,
+  "command_id": "9035d1b8-e60b-45ac-9968-1e1c45b6b8c4",
+  "finalizer_pid": 7328,
+  "controller_pid": 7329,
+  "controller_command": [
+    "/usr/bin/caffeinate",
+    "-i",
+    "/Users/linair23/Desktop/projects/medchem-llm/pilot/.venv/bin/python",
+    "/Users/linair23/Desktop/projects/medchem-llm/harness/isolated_codex.py",
+    "--state-dir",
+    "/Users/linair23/Desktop/projects/medchem-llm/.benchmark-codex-state/gepa-strategy-20261127",
+    "--exclude-instructions",
+    "--",
+    "/Users/linair23/Desktop/projects/medchem-llm/pilot/.venv/bin/python",
+    "/Users/linair23/Desktop/projects/medchem-llm/gepa_strategy_20261127/operations/controller_resilient.py"
+  ],
+  "cleanup": {
+    "instance_id": "i-08d0721ee9322c332",
+    "state": "terminated",
+    "root_volume_deleted": true,
+    "verified_at": 1795837547.678978
+  }
+}

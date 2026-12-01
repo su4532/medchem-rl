@@ -1,0 +1,33 @@
+{
+  "group": 62,
+  "target": "WD repeat-containing protein 5",
+  "rewards": [
+    0.39659613607242594,
+    0.39659613607242594,
+    0.39659613607242594,
+    0.39659613607242594,
+    0.39659613607242594,
+    0.39659613607242594,
+    0.39659613607242594,
+    0.39659613607242594
+  ],
+  "advantages": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "mixed": false,
+  "optimizer_step": false,
+  "gradient_norm": 0.0,
+  "parameter_delta_l2": 0.0,
+  "adapter_before": "95dadf27aa32e578b7429cd6c89eefc23d2e8a6ac48eb2f7d73b3df930960709",
+  "adapter_after": "95dadf27aa32e578b7429cd6c89eefc23d2e8a6ac48eb2f7d73b3df930960709",
+  "loss": 0,
+  "likelihood_discrepancy": [],
+  "precision_retries": 0
+}

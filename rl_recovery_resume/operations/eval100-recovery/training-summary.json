@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "target_updates": 100,
+  "additional_optimizer_updates": 100,
+  "total_optimizer_updates": 105,
+  "completed_groups": 136,
+  "additional_groups": 111,
+  "initial_adapter_state": "b8195ef4b0ceb97391c7d027475ae6c370cfbeb94735aca5b4c33ae3710cc252",
+  "final_adapter_state": "8d4c412c8dc8edd1446fd9126bb9cc1d8de78813a9b384ad1237e8c126344aab",
+  "final_adapter_file_sha256": "ef40c0cbfebba891a7ed403bc40c9c4bf65aafab57d7a9542022bb7eb0e2c53e",
+  "reward": "best exact measured pActivity - exact starting pActivity + 5 * elite hit"
+}

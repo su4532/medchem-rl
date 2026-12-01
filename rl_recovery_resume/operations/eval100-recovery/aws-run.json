@@ -1,0 +1,30 @@
+{
+  "instance_id": "i-00273705f2e187c6f",
+  "name": "medchem-eval100-recovery-20261128",
+  "instance_type": "g7e.2xlarge",
+  "spot": false,
+  "status": "complete",
+  "hours": 2,
+  "s3_prefix": "s3://claude-gpu-jobs-262325793786-us-east-1/jobs/medchem-rl-resume-20261127-v3/eval100-recovery-20261128",
+  "parent_s3_prefix": "s3://claude-gpu-jobs-262325793786-us-east-1/jobs/medchem-rl-resume-20261127-v3",
+  "root_volume_id": "vol-0ee1f6259b97224bb",
+  "launch_time": "2026-11-29T05:09:18+00:00",
+  "availability_zone": "us-east-1d",
+  "shutdown_timer": {
+    "verified": true,
+    "usec": 1795936212291645,
+    "shutdown_utc": "2026-11-29T07:10:12.291645+00:00"
+  },
+  "command_id": "cc6a4e4e-d0fe-4eaf-8da8-170977f5ac17",
+  "finalizer_pid": 64939,
+  "previous_finalizer_pids": [
+    52880
+  ],
+  "cleanup": {
+    "instance_id": "i-00273705f2e187c6f",
+    "state": "terminated",
+    "root_volume_deleted": true,
+    "spot_request_closed": false,
+    "verified_at": "2026-11-29T05:56:49.718099+00:00"
+  }
+}

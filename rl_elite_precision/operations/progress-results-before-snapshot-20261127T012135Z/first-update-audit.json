@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "group": 1,
+  "completed_groups": 2,
+  "trained_turns": 47,
+  "trained_generated_tokens": 57289,
+  "rewards": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+  ],
+  "gradient_norm": 0.7961981296539307,
+  "parameter_delta_l2": 0.04707471970177688,
+  "max_turn_mean_logp_difference": 0.019760003313422203,
+  "max_token_logp_difference": 0.7667076587677002,
+  "checkpoint_hash_matches": true
+}

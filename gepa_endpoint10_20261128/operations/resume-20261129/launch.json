@@ -1,0 +1,20 @@
+{
+  "pid": 4965,
+  "started_unix": 1795963206.547914,
+  "command": [
+    "/usr/bin/caffeinate",
+    "-i",
+    "/Users/linair23/Desktop/projects/medchem-llm/pilot/.venv/bin/python",
+    "/Users/linair23/Desktop/projects/medchem-llm/harness/isolated_codex.py",
+    "--state-dir",
+    "/Users/linair23/Desktop/projects/medchem-llm/.benchmark-codex-state/gepa-endpoint10-20261128",
+    "--exclude-instructions",
+    "--",
+    "/Users/linair23/Desktop/projects/medchem-llm/pilot/.venv/bin/python",
+    "/Users/linair23/Desktop/projects/medchem-llm/gepa_endpoint10_20261128/operations/resume-20261129/resume.py"
+  ],
+  "resume_source_sha256": "8d3f79ffa0744d4518820c135ac5120b77d6e1afcb924e38c950e0053bea4857",
+  "aws_instances_launched": 0,
+  "original_sdk_state_reused": true,
+  "remaining_active_hours": 10.360108090175522
+}

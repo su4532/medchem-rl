@@ -1,0 +1,14 @@
+[
+    {
+        "Zone": "us-east-1d",
+        "Price": "2.487100"
+    },
+    {
+        "Zone": "us-east-1b",
+        "Price": "2.529800"
+    },
+    {
+        "Zone": "us-east-1c",
+        "Price": "2.722900"
+    }
+]

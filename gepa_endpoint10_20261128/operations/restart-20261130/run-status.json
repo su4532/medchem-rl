@@ -1,0 +1,24 @@
+{
+  "controller_pid": 22174,
+  "controller_running": false,
+  "stage": "interrupted",
+  "active_decisions": {},
+  "last_failure": {
+    "event": "attempts_exhausted",
+    "unix": 1796060384.861442,
+    "logical_turn": "/Users/linair23/Desktop/projects/medchem-llm/gepa_endpoint10_20261128/episodes/0b724f55ce0aa56d297237de2bc324e6491747ee4a0c2205bc7996205352cb66/turn-005",
+    "attempts": 3
+  },
+  "candidate_index": 3,
+  "candidates": 4,
+  "last_event": {
+    "event": "attempts_exhausted",
+    "unix": 1796060384.861442,
+    "logical_turn": "/Users/linair23/Desktop/projects/medchem-llm/gepa_endpoint10_20261128/episodes/0b724f55ce0aa56d297237de2bc324e6491747ee4a0c2205bc7996205352cb66/turn-005",
+    "attempts": 3
+  },
+  "episodes_requested": 40,
+  "error_type": "RuntimeError",
+  "checked_unix": 1796060384.964567,
+  "corrected_continuation": "/Users/linair23/Desktop/projects/medchem-llm/gepa_endpoint10_20261128/operations/restart-20261130"
+}

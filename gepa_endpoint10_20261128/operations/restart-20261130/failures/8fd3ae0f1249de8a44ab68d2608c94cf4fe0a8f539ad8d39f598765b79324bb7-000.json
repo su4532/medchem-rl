@@ -1,0 +1,20 @@
+{
+  "logical_turn": "/Users/linair23/Desktop/projects/medchem-llm/gepa_endpoint10_20261128/operations/restart-20261130/audit/session-1796025652381580000/stream-recovery/e9f665784006a57c2d19ca9c408ce8b77bdc7a63f16ae818c7cf2fefaaed5c8b/turn-000",
+  "attempt_path": "/Users/linair23/Desktop/projects/medchem-llm/gepa_endpoint10_20261128/operations/restart-20261130/audit/session-1796025652381580000/stream-recovery/e9f665784006a57c2d19ca9c408ce8b77bdc7a63f16ae818c7cf2fefaaed5c8b/turn-000",
+  "classification": "replacement_after_uncertain_dispatch",
+  "attempt_index": 0,
+  "assay_executed": false,
+  "unix": 1796025659.9018948,
+  "evidence_sha256": {
+    "request.json": "91fa9764a74a78b2e72901b601e627c284877bc3cf2cd723795611366917004e",
+    "thread.json": "0dceacb99eaecf89806a27ef54f181bcdf6f641b19b80d6ad5bb0f2df347ede7",
+    "started.json": "bccb9a93f3d71a7048f9d75155f28e2adbec005301497037d5efc96ce7b434c1",
+    "events.jsonl": "4f67fc65c1939eef18a9764ebfc594f3c66a4f8c0c6b8d2c269c483aed3812dd",
+    "turn.json": "86320ffe19578907a3614a56bf1582c5dd19ff14aece1d69b5243cff0b08a2b1",
+    "bridge/request-0000/error.json": "e9378c91007f636e2d6cc7560069c4119a09e2b0f0b834e44b65ee6dc869b8b3",
+    "bridge/request-0000/sdk-wire.json": "d2bba25d410d5d268ca772a3734cada29b817dbb2f3b90af2adba18b55476f4f",
+    "bridge/request-0000/upstream.sse": "19f28cb8a87b59b0ec812d0869737c258e3d1ec5fc719a718fd1ab2922aeb163",
+    "bridge/request-0000/upstream-wire.json": "db45f159639e75f4d91955bb6015d296a13c416690f12660078473c76e2e9bb7",
+    "bridge/request-0000/started.json": "a96d08ce0e7d68d7af8cca9d4055ed8f9333d7bf756dfe758aed4327d06028bb"
+  }
+}

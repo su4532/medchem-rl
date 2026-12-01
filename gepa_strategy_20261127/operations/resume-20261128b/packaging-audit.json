@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "all_non_source_manifest_entries_staged": [
+    "run_aws.sh",
+    "secure_results.py",
+    "protocol.json",
+    "lineage.json"
+  ],
+  "source_files_unchanged": true,
+  "snapshot_sha256": "697c71ea020a091ec20422052f9dbd70cf3e4783b9c36489d8211f9f5863903b"
+}

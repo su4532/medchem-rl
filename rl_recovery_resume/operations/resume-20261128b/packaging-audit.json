@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "all_non_source_manifest_entries_staged": [
+    "run_aws.sh",
+    "secure_results.py",
+    "diagnose_gpu.py",
+    "operations/status_remote.py"
+  ],
+  "source_files_unchanged": true,
+  "snapshot_sha256": "c41ef07839ae84652477102da953be34548970edf1ce0c384583f7efb5818e5c"
+}

@@ -1,0 +1,17 @@
+{
+  "at": "2026-11-29T04:12:23.226488+00:00",
+  "instance_id": "i-01143683f6fe66f07",
+  "reason": "Finish the already authorized 100-update run and final 50-episode evaluation; 99 updates complete when checked. No scientific settings changed. Existing finalizer terminates after archival.",
+  "old_shutdown_timer": {
+    "verified": true,
+    "usec": 1795927803678947,
+    "shutdown_utc": "2026-11-29T04:50:03.678947+00:00"
+  },
+  "new_shutdown_timer": {
+    "verified": true,
+    "usec": 1795932713351487,
+    "shutdown_utc": "2026-11-29T06:11:53.351487+00:00"
+  },
+  "extension_command_id": "00d33262-7321-4c8d-a493-5b88c79e1c3d",
+  "command_status": "Success"
+}

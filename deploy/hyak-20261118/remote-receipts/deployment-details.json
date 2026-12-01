@@ -1,0 +1,14 @@
+{
+  "backups_verified": 8,
+  "previous_start_here": "handoff/hyak-20261106/START_HERE.txt",
+  "current_start_here": "deploy/hyak-20261118/README.txt",
+  "supplemental_script": "deploy/hyak-20261118/prepare-and-check.slurm",
+  "supplemental_script_sha256": "d4dbb2ac3ca56f8f928f696217b7eee61df63b711cec4852f55ba8b35ea61dcc",
+  "supplemental_files": {
+    "install_archive.py": "7e13d6f40b96197390318886248bcf8de350312842ea31f7d3424e23d3fd386e",
+    "prepare-and-check.slurm": "d4dbb2ac3ca56f8f928f696217b7eee61df63b711cec4852f55ba8b35ea61dcc"
+  },
+  "validation_job_state": "COMPLETED",
+  "validation_exit_code": "0:0",
+  "linux_python_alias": "/mmfs1/gscratch/scrubbed/dlin26/medchem-rl/.venv-hyak"
+}

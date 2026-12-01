@@ -1,0 +1,9 @@
+{
+  "group": 35,
+  "completed": true,
+  "seconds": 806.9733108360015,
+  "peak_cuda_allocated_bytes": 54762914816,
+  "peak_cuda_reserved_bytes": 67956113408,
+  "total_cuda_bytes": 101975851008,
+  "base_dtype": "torch.float32"
+}

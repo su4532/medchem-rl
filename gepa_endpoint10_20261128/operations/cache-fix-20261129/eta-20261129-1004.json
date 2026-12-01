@@ -1,0 +1,69 @@
+{
+  "checked_unix": 1795971876.213415,
+  "observed_episode_timings": {
+    "baseline-10": {
+      "n": 7,
+      "mean_episode_minutes": 13.855366723312596,
+      "median_episode_minutes": 13.62404089309275,
+      "forty_rollouts_at_concurrency_three_hours": 3.078970382958355
+    },
+    "baseline-5": {
+      "n": 12,
+      "mean_episode_minutes": 5.754540961806197,
+      "median_episode_minutes": 5.739630947921736,
+      "forty_rollouts_at_concurrency_three_hours": 1.2787868804013771
+    },
+    "proposed-10": {
+      "n": 11,
+      "mean_episode_minutes": 20.510060731942456,
+      "median_episode_minutes": 20.306714877020568,
+      "forty_rollouts_at_concurrency_three_hours": 4.557791273764989
+    },
+    "proposed-5": {
+      "n": 19,
+      "mean_episode_minutes": 8.086096339587842,
+      "median_episode_minutes": 8.030539701382319,
+      "forty_rollouts_at_concurrency_three_hours": 1.7969102976861866
+    }
+  },
+  "validation_remaining": [
+    {
+      "candidate_index": 0,
+      "remaining_episodes": 0,
+      "partial_decision_counts": []
+    },
+    {
+      "candidate_index": 1,
+      "remaining_episodes": 1,
+      "partial_decision_counts": [
+        4
+      ]
+    },
+    {
+      "candidate_index": 2,
+      "remaining_episodes": 2,
+      "partial_decision_counts": [
+        0,
+        0
+      ]
+    },
+    {
+      "candidate_index": 3,
+      "remaining_episodes": 10,
+      "partial_decision_counts": [
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "three_concurrent_episodes": true,
+  "deadline": 1796000502.9336917
+}

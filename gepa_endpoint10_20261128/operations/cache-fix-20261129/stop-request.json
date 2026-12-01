@@ -1,0 +1,7 @@
+{
+  "unix": 1795970924.011723,
+  "pid": 4965,
+  "mechanism": "Operational endpoint deadline; no in-flight model call is cancelled or resubmitted.",
+  "original_deadline": 1796000502.9336917,
+  "frozen_sources_modified": false
+}

@@ -1,0 +1,111 @@
+{
+  "remaining_validation_episodes": [
+    {
+      "item": {
+        "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+        "seed": 171000000,
+        "sample": 0,
+        "assay_budget_percent": 5
+      },
+      "unresolved_decisions": [
+        {
+          "logical_turn": "/Users/linair23/Desktop/projects/medchem-llm/gepa_endpoint10_20261128/episodes/26bd8c310c37e294265165a00689eff4a9bb527da915f6485c1d585cf333d19b/turn-003",
+          "classification": "replacement_after_uncertain_dispatch",
+          "original_request_sha256": "af3746517d8ce8dcb98d4ac9a45b4d138b7860d41df2aec0c1c720d121d0065c"
+        }
+      ]
+    },
+    {
+      "item": {
+        "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+        "seed": 171000001,
+        "sample": 1,
+        "assay_budget_percent": 5
+      },
+      "unresolved_decisions": [
+        {
+          "logical_turn": "/Users/linair23/Desktop/projects/medchem-llm/gepa_endpoint10_20261128/episodes/90e909db8675cd598b9e0f67baabc3f63097ea57741c543c206958a6b2d56ca5/turn-004",
+          "classification": "replacement_after_uncertain_dispatch",
+          "original_request_sha256": "51d77ecc466afc98a543d93228796305d38a5c3df6ec40ea8173b674772329f1"
+        }
+      ]
+    },
+    {
+      "item": {
+        "environment_id": "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+        "seed": 171001000,
+        "sample": 0,
+        "assay_budget_percent": 5
+      },
+      "unresolved_decisions": [
+        {
+          "logical_turn": "/Users/linair23/Desktop/projects/medchem-llm/gepa_endpoint10_20261128/episodes/b722fd697c71d03728007d37cdda516ad1cfd9e32a0a0a5b4c37ecd6d3b66b8c/turn-004",
+          "classification": "replacement_after_uncertain_dispatch",
+          "original_request_sha256": "baddf7dc77c62e7d678e78cfb53432491006a730cd5805325eb867347011f057"
+        }
+      ]
+    },
+    {
+      "item": {
+        "environment_id": "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+        "seed": 171001001,
+        "sample": 1,
+        "assay_budget_percent": 5
+      },
+      "unresolved_decisions": [
+        {
+          "logical_turn": "/Users/linair23/Desktop/projects/medchem-llm/gepa_endpoint10_20261128/episodes/ca3e0ca0ff9dc94bc692cb8b25be178a34b5b104b0b4d8e752803fc22890c770/turn-000",
+          "classification": "retry_before_provider_dispatch",
+          "original_request_sha256": "0a21261c90fd0d17fbdc7b5b5ac90b7adb29693508444cafe499fbd10944e6e4"
+        }
+      ]
+    },
+    {
+      "item": {
+        "environment_id": "bindingdb_patents_4fadf2b515d89119__5b11a0512f29",
+        "seed": 171002000,
+        "sample": 0,
+        "assay_budget_percent": 5
+      },
+      "unresolved_decisions": [
+        {
+          "logical_turn": "/Users/linair23/Desktop/projects/medchem-llm/gepa_endpoint10_20261128/episodes/7c02abd354f4d7c180e42132e685d6c52933e26cd1ccff9cd57163a93d9f6fcc/turn-000",
+          "classification": "retry_before_provider_dispatch",
+          "original_request_sha256": "f3f4ed3c1a4a2192f091878395e0b07197e8a92dd1f8968ce50178354f294e88"
+        }
+      ]
+    },
+    {
+      "item": {
+        "environment_id": "bindingdb_patents_4fadf2b515d89119__5b11a0512f29",
+        "seed": 171002001,
+        "sample": 1,
+        "assay_budget_percent": 5
+      },
+      "unresolved_decisions": [
+        {
+          "logical_turn": "/Users/linair23/Desktop/projects/medchem-llm/gepa_endpoint10_20261128/episodes/725ba9391f1f4ce91e0ad296dcb09f200523953b7ae3be30259c1744576952cb/turn-000",
+          "classification": "retry_before_provider_dispatch",
+          "original_request_sha256": "5980729311f437ee34a76579768839b37d51ce6d8671e01f00a940d2b7ee8e28"
+        }
+      ]
+    }
+  ],
+  "maximum_attempts_per_decision": 3,
+  "backoff_seconds": [
+    15,
+    60
+  ],
+  "replacement_semantics": "Explicitly authorized new generations with identical public input and requested seed; not a provider stream resume. First completed result is used regardless of score.",
+  "output_limit_policy": "Completed length-limit outcomes terminate the task without retry.",
+  "authentication": "Original auth symlink and private session home retained; no credential copies.",
+  "execution_host": "Existing local Mac controller; no new remote compute.",
+  "model": "internal/Qwen3.6-35B-A3B",
+  "reviewer": "gpt-6.2-astra",
+  "reviewer_effort": "low",
+  "reward": "pActivity gain + 5 * elite hit",
+  "max_total_proposals": 5,
+  "fresh_runtime_cap_hours": 14,
+  "final_evaluation_budget_hours_reserved": 11,
+  "test_conditions": "Original matched baseline/selected-prompt rollouts at 5% and 10%; recovery provenance retained separately."
+}

@@ -1,0 +1,23 @@
+{
+  "purpose": "Complete interrupted frozen 100-update evaluation only",
+  "training_updates": 100,
+  "request_id": "2c05c05ce3269e10514cd46917984b3b4d5b28c7235ec6542baaf57629e0eabb",
+  "reuse_complete_batch_offsets": [
+    0
+  ],
+  "evaluate_batch_offsets": [
+    8,
+    16,
+    24,
+    32,
+    40,
+    48
+  ],
+  "completed_episodes": 8,
+  "remaining_episodes": 42,
+  "frozen_source_hashes_verified": true,
+  "original_snapshot_sha256": "f6b39321573400ea4782015d8a78d02cfca74e9c8bd0d1911138bd8f94ad10bc",
+  "original_failure": "Launch-time timeout expired despite an extended instance shutdown timer",
+  "runtime_guard": "Live instance shutdown deadline, checked before each evaluation batch",
+  "training_repeated": false
+}
