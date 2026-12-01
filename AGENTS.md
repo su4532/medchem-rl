@@ -1,3 +1,14 @@
+# Start here for agents and teammates
+
+Read [docs/ONBOARDING.md](docs/ONBOARDING.md) for the repository map and local
+offline entry points, [docs/DESIGN_RATIONALE.md](docs/DESIGN_RATIONALE.md) for
+decision summaries and open research questions, and
+[docs/TRAINING.md](docs/TRAINING.md) for trainer families and frozen lineage.
+Use a run's actual configuration/source/receipts as the authority for that run.
+Preserve frozen experiments and keep researcher/evaluator data outside the
+evaluated agent's observation and filesystem. Documentation is not authorization
+to launch or resume a workload.
+
 # Benchmark and model-call implementations
 
 Douglas requested on November 12, 2026 that future benchmarks and Codex model

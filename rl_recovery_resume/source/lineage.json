@@ -1,0 +1,9 @@
+{
+  "parent_s3_prefix": "s3://claude-gpu-jobs-262325793786-us-east-1/jobs/medchem-elite-recovery-rl-gepa-20261126-v2",
+  "parent_adapter_sha256": "b8195ef4b0ceb97391c7d027475ae6c370cfbeb94735aca5b4c33ae3710cc252",
+  "inherited_completed_groups": 29,
+  "inherited_optimizer_updates": 8,
+  "change": "Numerical repair: matched FP32 sampling and teacher forcing with TF32 disabled. Prompt, reward, panel, isolated reasoning, optimizer and original audit thresholds preserved. Resume the last committed checkpoint. The failed BF16 group is preserved for diagnosis and regenerated under the repaired precision.",
+  "inherited_shaped_updates": 3,
+  "original_binary_updates": 5
+}

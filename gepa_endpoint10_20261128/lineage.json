@@ -1,0 +1,18 @@
+{
+  "parent_condition": "/Users/linair23/Desktop/projects/medchem-llm/gepa_endpoint_20261128",
+  "new_condition": "10%-dominant GEPA training; select on 5% validation; evaluate both budgets",
+  "frozen_previous_sources_edited": false,
+  "training_items": {
+    "10_percent": 15,
+    "5_percent": 5
+  },
+  "reviewer": "gpt-6.2-astra",
+  "reviewer_effort": "low",
+  "task_model": "internal/Qwen3.6-35B-A3B",
+  "reward_authorization": "User explicitly selected Keep gain + 5\u00d7elite, then requested 10% GEPA.",
+  "old_protocol_sha256": "f5fa6fdd537d9ad31e513650d52f40ccadfe461a15999d223e69ca4f2742bbb4",
+  "old_best_sha256": "83a8e6ca0f1e4d813c996905ac422cf2f6ad382d6bf33dcacd2a5d39ee4f5d13",
+  "old_control_status": "5% optimization finished; baseline final 40 episodes complete; optimized final arm interrupted by provider connection timeout.",
+  "transport_change": "Connection/read timeout 90 to 300 seconds; no automatic retries or model fallback.",
+  "compute": "Hosted Qwen endpoint and local official GEPA; no new AWS instances."
+}

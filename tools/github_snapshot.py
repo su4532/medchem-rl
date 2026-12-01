@@ -7,10 +7,11 @@ Git internals, private Codex homes and scratch build copies are excluded.
 from __future__ import annotations
 
 import argparse
+import fcntl
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 import hashlib
-import io
+import gzip
 import json
 import os
 from pathlib import Path
@@ -29,6 +30,7 @@ SECRET_NAMES = {'auth.json', 'credentials.json', 'credential.json', 'llmproxy-ke
 EXT = {'.py', '.sh', '.bash', '.js', '.mjs', '.ts', '.tsx', '.jsx', '.css', '.html',
        '.toml', '.yaml', '.yml', '.slurm', '.jinja', '.j2', '.ipynb'}
 CODE_DIRS = {'src', 'tests', 'scripts', 'tools', 'medchem_env', 'vendor',
+             'source', 'panel',
              'pocket_explorer', 'environment_viewer', 'bindingdb_audit_viewer',
              'exact_jump_viewer', 'mimo_viewer'}
 PATTERNS = [
@@ -38,6 +40,13 @@ PATTERNS = [
     ('aws_access_key', re.compile(rb'\b(?:AKIA|ASIA)[A-Z0-9]{16}\b')),
     ('bearer_token', re.compile(rb'(?i)\bBearer[ \t]+[A-Za-z0-9_.-]{40,}')),
 ]
+MARKERS = {
+    'private_key': (b'-----BEGIN ',),
+    'github_token': (b'ghp_', b'gho_', b'ghu_', b'ghs_', b'ghr_', b'github_pat_'),
+    'openai_token': (b'sk-',),
+    'aws_access_key': (b'AKIA', b'ASIA'),
+    'bearer_token': (b'bearer',),
+}
 
 
 def write_json(path, value):
@@ -82,8 +91,13 @@ def scan_stream(f, secrets):
         if any(s in data for s in secrets):
             return 'known_credential'
         for label, pattern in PATTERNS:
-            if pattern.search(data):
-                return label
+            search_data = data.lower() if label == 'bearer_token' else data
+            for marker in MARKERS[label]:
+                position = search_data.find(marker)
+                while position >= 0:
+                    if pattern.search(data, max(0, position - 1), position + 1024):
+                        return label
+                    position = search_data.find(marker, position + len(marker))
         tail = data[-512:]
     return None
 
@@ -93,6 +107,12 @@ def scan(path, secrets, nested=True):
         reason = scan_stream(f, secrets)
     if reason or not nested:
         return reason
+    if path.name.endswith('.gz') and not path.name.endswith('.tar.gz'):
+        try:
+            with gzip.open(path, 'rb') as f:
+                return scan_stream(f, secrets)
+        except (OSError, EOFError):
+            return 'unreadable_prebuilt_archive'
     # Prebuilt archives are inspected without extracting files or following links.
     if path.name.endswith(('.zip', '.tar.gz', '.tgz', '.tar')):
         try:
@@ -144,11 +164,13 @@ def stage(root, repo, out):
         if not d.is_dir() or d.name in {'medchem-rl', 'output', 'research', 'handoff', 'tmp'} or d.name.startswith('.'):
             continue
         for p in d.iterdir():
-            if p.is_file() and (p.suffix in EXT or p.name.startswith(('README', 'requirements'))):
+            if p.is_file() and (p.suffix in EXT or p.name.startswith(('README', 'requirements'))
+                    or p.name in {'configuration.json', 'experiment.json', 'lineage.json', 'model.json'}):
                 candidates[p.relative_to(root)] = p
             elif p.is_dir() and p.name in CODE_DIRS:
                 for q in walk(p, set()):
-                    if q.suffix in EXT or q.name.startswith(('README', 'requirements')):
+                    if (q.suffix in EXT or q.name.startswith(('README', 'requirements'))
+                            or (p.name in {'source', 'panel'} and q.suffix == '.json')):
                         candidates[q.relative_to(root)] = q
     # This implementation lives in the repository; do not replace it from root.
     candidates.pop(Path('tools/github_snapshot.py'), None)
@@ -299,7 +321,10 @@ def main():
     p.add_argument('--group', action='append', default=[])
     a = p.parse_args(); a.out.mkdir(parents=True, exist_ok=True)
     if a.mode == 'pack':
-        pack(a.root.resolve(), a.repo.resolve(), a.out.resolve(), a.group)
+        with (a.out / 'packing.lock').open('w') as lock:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            lock.write(str(os.getpid())); lock.flush()
+            pack(a.root.resolve(), a.repo.resolve(), a.out.resolve(), a.group)
     else:
         globals()[a.mode](a.root.resolve(), a.repo.resolve(), a.out.resolve())
 

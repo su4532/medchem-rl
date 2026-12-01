@@ -1,0 +1,37 @@
+{
+  "task": "Find any compound whose exact measured potency is within threefold of the best compound in this finite environment. Higher pActivity is better; pActivity = -log10(concentration in mol/L). Elite means pActivity >= optimum - log10(3). The optimum and success status are hidden until the episode ends. Final score is exactly 1 if any measured compound is elite, otherwise 0. There is no assay-cost penalty or additional reward for greater potency. You may measure at most floor(0.05*N) distinct compounds including the supplied starting compound. At branch stage choose a measured branch_compound_id and exact_jumps of 1, 2, or 3 from branch_options. These are shortest-path graph edit steps, not necessarily the number of distinct R sites changed. Only after committing to a branch and distance are all unmeasured endpoints in that shell shown. At selection stage assay one compound_id from available_choices; intermediates are not measured. The endpoint costs one measurement regardless of jump count. Displaying a candidate never makes it a measured branch. Each stage is a fresh call with the full measurement ledger and one sentence for each prior decision; prior detailed reasoning is absent. Give a prospective rationale of one sentence, at most 40 words and 400 characters, with no line breaks. Use semicolons within the sentence and only one final sentence-ending punctuation mark; avoid abbreviations containing periods. Branch output: {\"action\":\"branch\",\"branch_compound_id\":123,\"exact_jumps\":1,\"rationale\":\"One sentence.\"}. Selection output: {\"action\":\"assay\",\"compound_id\":456,\"rationale\":\"One sentence.\"}. At branch stage you may instead output {\"action\":\"stop\",\"rationale\":\"One sentence.\"}. Do not use markdown fences or add text after the JSON. Invalid answers do not spend measurements; two correction attempts are allowed per stage, then the episode ends. A response that exhausts its token budget without EOS cannot execute an action and ends the episode as an output-limit failure. Censored measurements are bounds; only exact measured values establish success.",
+  "assay_context": {
+    "program_goal": "Improve measured IC50 potency for Orexin/Hypocretin receptor type 1.",
+    "assay_description": "Experimental endpoint: IC50 for Orexin/Hypocretin receptor type 1. Source assay label: In Vitro Assay: Intracellular Calcium Measurements. Method excerpt: In Vitro Assay: Intracellular Calcium Measurements:Chinese hamster ovary (CHO) cells expressing the human orexin-1 receptor and the human orexin-2 receptor, respectively, are grown in culture medium (Ham F-12 with L-Glutamine) containing 300 g/ml G418, 100 U/ml penicillin, 100 g/ml streptomycin and 10% heat inactivated fetal calf serum (FCS). The cells are seeded at 20,000 cells/well into 384-well black clear bottom sterile plates (Greiner). The seeded plates are incubated overnight at 37° C. in 5% CO2. Human orexin-A as an agonist is prepared as 1 mM stock solution in MeOH:water (1:1), diluted in HBSS containing 0.1% bovine serum albumin (BSA), NaHCO3: 0.375 g/l and 20 mM HEPES for use in the assay at a final concentration of 3 nM.Antagonists are prepared as 10 mM stock solution in DMSO, then diluted in 384-well plates using DMSO followed by a transfer of the dilutions into in HBSS containing 0.1% bovine serum albumin (BSA), NaHCO3: 0.375 g/l and 20 mM HEPES. On the day of the assay, 50 μl of staining buffer (HBSS containing 1% FCS, 20 mM HEPES, NaHCO3: 0.375 g/l, 5 mM probenecid (Sigma) and 3 M of the fluorescent calcium indicator fluo-4 AM (1 mM stock solution in DMSO, containing 10% pluronic) is added to each well. The 384-well cell-plates are incubated for 50 min at 37° C. in 5% CO2 followed by equilibration at RT for 30 min before measurement."
+  },
+  "environment_compounds": 90,
+  "total_measurements_allowed": 4,
+  "measurements_used": 1,
+  "measurements_remaining": 3,
+  "assay_history": [
+    {
+      "compound_id": 1,
+      "smiles": "Cc1ccc(F)c(C2CCCC(=O)N2Cc2ccc(OC(F)(F)F)cc2)c1F",
+      "measurement": {
+        "p_activity": 5.285335007137463,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    }
+  ],
+  "prior_decisions": [],
+  "stage": "branch",
+  "branch_options": [
+    {
+      "compound_id": 1,
+      "available_exact_jumps": [
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

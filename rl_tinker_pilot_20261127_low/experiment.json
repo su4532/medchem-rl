@@ -1,0 +1,28 @@
+{
+  "configuration_sha256": "7a10eef1e619498a06b391181dd051e905170ae230d2374fbd3d7155c15b72f6",
+  "sources": {
+    "source/run.py": "3d39d4e638b128ddc3a90ec7818da34a1c08380f00dd49bec2635f5bf6c74d5c",
+    "source/common.py": "ef4a53c520d2fdb4eba9f30980c0dee41172b8bd89db26578e809083db1908e2",
+    "source/environment.py": "9aa92b731b5572e1e91024b48928bc5d2db70deb860e8bfe1f7abb93ca26824d",
+    "source/test_tinker.py": "8a9f55157b3683bed875765160f9d85c64a4e85ff263fe9ed38b420ce0f7654f",
+    "source/test_environment.py": "4a95eaa985c549ee797213f51fdbc35073d4a41bd678c026253d04503d0cd08b",
+    "source/panel/random-baseline.json": "1583171f80d218f0e269f6fbf2b6bcd964453ea8254fb3068249ace72bd988bd",
+    "source/panel/manifest.json": "d4658273bf923ed48f705264288ec65b1a443c5255ed9b0bc4c22e4ec1f952f9",
+    "source/panel/selection-audit.private.json": "bc121b17c4bbf14177781bf682ab6f6b8c65dd3bcdaffaa7b04a3eefba66a5db",
+    "source/panel/environments/bindingdb_patents_4c5af70a46a893a8__da3c9d1d8b9f.json": "8c1ac6bd3f49c605db97cee87f69315aff8ad2c1271aa92b2567089bd0eb9da8",
+    "source/panel/environments/bindingdb_patents_4ec9e9075377e23c__dc935098d811.json": "7eee3f8550f5d50ba4564dda0cc78553745d347af9f68a3177d8224e45ce3d4b",
+    "source/panel/environments/bindingdb_patents_2be92c1081f010a9__e81757f544af.json": "784b1e05ef757eeac9b6a247fe9a40bfba89d7e16124b6302b93f9372729e7bf",
+    "source/panel/environments/bindingdb_patents_65258b647b3bcf35__2d8e000617f5.json": "4f39186d7d1adcaca7aa33165b763afc043d3db5a51bdffd0cc0e0fa2d2c72f0",
+    "source/panel/environments/bindingdb_patents_4fadf2b515d89119__5b11a0512f29.json": "ea07a30acec3970d91812b0051ed8ed9189eb247f747cb785f07a44f61edaf30",
+    "source/panel/previews/bindingdb_patents_4c5af70a46a893a8__da3c9d1d8b9f.json": "a09d5864d9eca0457f942995685503d68d5db0c40ee17bb56b89de18b728a99f",
+    "source/panel/previews/bindingdb_patents_4ec9e9075377e23c__dc935098d811.json": "3d9b877a5ab3023d784776934d63f6aa00de69dc7cba352cb41c5bea454a2ccb",
+    "source/panel/previews/bindingdb_patents_2be92c1081f010a9__e81757f544af.json": "4d6395feecc4987a60b605f77f510e61d1d8153e87625b0351b3db040c1f7c27",
+    "source/panel/previews/bindingdb_patents_65258b647b3bcf35__2d8e000617f5.json": "73a4b98d2b153e2634e2db6ead4248a32d48588e09b38d00c6452a5ce84848f4",
+    "source/panel/previews/bindingdb_patents_4fadf2b515d89119__5b11a0512f29.json": "b99fcf07f485f455bc85e12484e505312200b1798d9412d5298e8db58b8ae31a"
+  },
+  "packages": {
+    "tinker": "0.40.1",
+    "tml-renderers": "0.5.0",
+    "torch": "2.15.0"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+  "target": "Nuclear receptor ROR-gamma",
+  "selection": "first environment in parent manifest, selected before Inkling sampling",
+  "parent": "rl_recovery_resume/source",
+  "group_size": 8,
+  "target_updates": 0,
+  "max_groups": 0,
+  "eval_repeats": 64,
+  "seed": 20261127,
+  "learning_rate": 1e-05,
+  "adam_beta1": 0.9,
+  "adam_beta2": 0.999,
+  "adam_eps": 1e-08,
+  "weight_decay": 0.0,
+  "grad_clip_norm": 1.0,
+  "rank": 16,
+  "train_mlp": true,
+  "train_attn": true,
+  "train_unembed": false,
+  "max_new_tokens": 4096,
+  "max_sequence_tokens": 65536,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": -1,
+  "effort": 0.2,
+  "clip": 0.2,
+  "loss_divisor": 2048,
+  "wall_hours": 6,
+  "contract": "shaped",
+  "reward": "best exact measured pActivity gain over start + 5 * elite hit; no assay penalty",
+  "history": "ledger plus one-sentence prior rationales; original thinking retained in private records and all completion tokens trained",
+  "evaluation": "64 paired seeds at 10 and 3 new assays from one frozen checkpoint",
+  "optimizer_lineage": "Resume initial pilot step5 checkpoint with optimizer; unchanged loss, LR, reward, sampler and renderer",
+  "differences": [
+    "Inkling base, tokenizer, renderer and provider-managed arithmetic replace Qwen",
+    "Inkling effort0.2 after high-effort compatibility run hit4096 output limit; prior Qwen enable_thinking=True",
+    "Tinker chooses supported adapter projection layout and LoRA scaling; no direct lora_alpha control",
+    "Tinker sample seeds are per episode/turn, unlike parent batched torch RNG"
+  ],
+  "milestones": [
+    20,
+    50,
+    100
+  ],
+  "checkpoint_keep_latest": 2,
+  "parent_run": "/Users/linair23/Desktop/projects/medchem-llm/rl_tinker_continue_20261128",
+  "probe_new_assays": [
+    10,
+    3
+  ],
+  "experiment_type": "Budget-only paired evaluation; no optimizer steps",
+  "planned_curriculum": [
+    10,
+    7,
+    5,
+    3
+  ]
+}

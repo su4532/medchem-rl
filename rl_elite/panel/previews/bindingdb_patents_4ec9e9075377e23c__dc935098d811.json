@@ -1,0 +1,37 @@
+{
+  "task": "Find any compound whose exact measured potency is within threefold of the best compound in this finite environment. Higher pActivity is better; pActivity = -log10(concentration in mol/L). Elite means pActivity >= optimum - log10(3). The optimum and success status are hidden until the episode ends. Final score is exactly 1 if any measured compound is elite, otherwise 0. There is no assay-cost penalty or additional reward for greater potency. You may measure at most floor(0.05*N) distinct compounds including the supplied starting compound. At branch stage choose a measured branch_compound_id and exact_jumps of 1, 2, or 3 from branch_options. These are shortest-path graph edit steps, not necessarily the number of distinct R sites changed. Only after committing to a branch and distance are all unmeasured endpoints in that shell shown. At selection stage assay one compound_id from available_choices; intermediates are not measured. The endpoint costs one measurement regardless of jump count. Displaying a candidate never makes it a measured branch. Each stage is a fresh call with the full measurement ledger and one sentence for each prior decision; prior detailed reasoning is absent. Give a prospective rationale of one sentence, at most 40 words and 400 characters, with no line breaks. Use semicolons within the sentence and only one final sentence-ending punctuation mark; avoid abbreviations containing periods. Branch output: {\"action\":\"branch\",\"branch_compound_id\":123,\"exact_jumps\":1,\"rationale\":\"One sentence.\"}. Selection output: {\"action\":\"assay\",\"compound_id\":456,\"rationale\":\"One sentence.\"}. At branch stage you may instead output {\"action\":\"stop\",\"rationale\":\"One sentence.\"}. Do not use markdown fences or add text after the JSON. Invalid answers do not spend measurements; two correction attempts are allowed per stage, then the episode ends. A response that exhausts its token budget without EOS cannot execute an action and ends the episode as an output-limit failure. Censored measurements are bounds; only exact measured values establish success.",
+  "assay_context": {
+    "program_goal": "Improve measured IC50 potency for Rho-associated protein kinase 2.",
+    "assay_description": "Experimental endpoint: IC50 for Rho-associated protein kinase 2. Source assay label: In Vitro Assay. Method excerpt: The effectiveness of compounds of the present invention as ROCK inhibitors can be determined in a 30 μL assay containing 20 mM HEPES, pH 7.5, 20 mM MgCl2, 0.015% Brij-35, 4 mM DTT, 5 μM ATP and 1.5 μM peptide substrate (FITC-AHA-AKRRRLSSLRA-OH). Compounds were dissolved in DMSO so that the final concentration of DMSO was <2%, and the reaction was initiated with Rho kinase variants. After incubation, the reaction was terminated by the addition of EDTA and the phosphorylated and non-phosphorylated peptides separated using a LABCHIP 3000 Reader (Caliper Life Sciences). Controls consisted of assays that did not contain compound, and backgrounds consisted of assays that contained enzyme and substrate but had EDTA from the beginning of the reaction to inhibit kinase activity."
+  },
+  "environment_compounds": 80,
+  "total_measurements_allowed": 4,
+  "measurements_used": 1,
+  "measurements_remaining": 3,
+  "assay_history": [
+    {
+      "compound_id": 62,
+      "smiles": "C[C@@H](NC(=O)c1ccc(-c2cn[nH]c2)c(OCC(C)(C)O)c1)c1ccccc1",
+      "measurement": {
+        "p_activity": 6.3448615651886175,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    }
+  ],
+  "prior_decisions": [],
+  "stage": "branch",
+  "branch_options": [
+    {
+      "compound_id": 62,
+      "available_exact_jumps": [
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

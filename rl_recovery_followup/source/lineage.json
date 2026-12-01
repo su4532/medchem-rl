@@ -1,0 +1,7 @@
+{
+  "parent_s3_prefix": "s3://claude-gpu-jobs-262325793786-us-east-1/jobs/medchem-elite3x-8b-20261126-v3",
+  "parent_adapter_sha256": "b204863d30562d8e4756623179a8425341016279ead941ebae30b13c977942f4",
+  "inherited_completed_groups": 25,
+  "inherited_optimizer_updates": 5,
+  "change": "New training reward = best exact assayed pActivity minus starting pActivity plus 5 times original binary elite hit. New public shaped-reward contract. Preserve parent evidence. Explicit stage and field semantics from recovery_v2_protocol; fixed-budget branch/assay actions without voluntary STOP; no assay cost, loss, penalty or early-stopping incentive."
+}

@@ -1,0 +1,10 @@
+{
+  "parent_s3_prefix": "s3://claude-gpu-jobs-262325793786-us-east-1/jobs/medchem-elite3x-8b-20261126-v2",
+  "parent_bundle_sha256": "eb2c5ea2369759e10711e7d95ad6ded153e59da17699129e9e0dfe0d69a0fce0",
+  "parent_experiment_sha256": "86691b7c49a767906fa86e073534f2dc080926788033a7086090dd2e568579f2",
+  "inherited_completed_groups": 11,
+  "inherited_baseline_episodes": 100,
+  "inherited_pending_rollout_group": 11,
+  "parent_adapter_sha256": "4d1ff9ff705857055bdf9e4fde037d447c1e65e35729139718bb13ff0f07aa1c",
+  "change": "Retry a BF16 teacher-forcing audit failure with FP32 frozen base parameters through backward. Preserve the original mean .05 and max 1 nat thresholds, all task definitions, hyperparameters, rollout contexts, and sampling policy. The interrupted group has no optimizer update."
+}

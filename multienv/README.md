@@ -6,6 +6,13 @@ outside that panel's provenance groups. Each has one declared secondary scoring
 objective; other accepted secondary endpoints remain available for purchase.
 The runtime also supports requiring multiple named secondary objectives.
 
+The shared-budget contract below describes the generic engine. The recorded
+10% and 50% pilots use separately versioned caps and stopping rules in
+`multienv_rollout/`; see [the design rationale](../docs/DESIGN_RATIONALE.md).
+For commands from this GitHub checkout's root, begin with
+[onboarding](../docs/ONBOARDING.md). The build examples below retain the original
+outer-workspace layout used to prepare the frozen panel.
+
 ## Action contract
 
 Every episode begins with one free potency measurement. The shared allowance is
