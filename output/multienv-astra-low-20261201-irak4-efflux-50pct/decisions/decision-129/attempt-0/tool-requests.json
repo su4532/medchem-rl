@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a230a0-9709-7cc1-ae84-76596553cd75",
+      "turnId": "01a230a0-a530-70d2-8249-78e582f4558b",
+      "callId": "call_fd40bb0ea2954de99ad075ba74694cbc",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "potency",
+        "rationale": "I will continue searching for higher-potency analogues with low-efflux potential, since compound 5 is less potent than the leading measured candidates."
+      }
+    }
+  }
+]

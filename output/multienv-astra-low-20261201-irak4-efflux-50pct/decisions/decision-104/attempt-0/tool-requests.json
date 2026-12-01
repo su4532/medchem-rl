@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a2309c-7981-7c70-9bf6-c00f833ea0a0",
+      "turnId": "01a2309c-977d-7d42-bf4f-edb96853e70b",
+      "callId": "call_c2cfe259cc2446f8a0c2b37911d6dde2",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 50,
+        "exact_jumps": 1,
+        "rationale": "I will explore immediate neighbors of compound 50 to seek further potency gains while probing nonpolar substituent changes that may retain favorable efflux."
+      }
+    }
+  }
+]

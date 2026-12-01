@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a22f3f-fe6c-7b01-85e3-8d0ff22331e9",
+      "turnId": "01a22f40-2c92-7113-b464-b28fcfc2191f",
+      "callId": "call_47db9e073a8c43c98241575ed4ddef02",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 110,
+        "exact_jumps": 1,
+        "rationale": "I will examine remaining immediate analogues of compound 110 to seek a final candidate retaining strong menin binding without the unfavorable carbamate N-ethyl modification."
+      }
+    }
+  }
+]

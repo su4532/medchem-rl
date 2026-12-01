@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a230a6-b56f-7f53-8e50-961ae889482c",
+      "turnId": "01a230a6-baec-7263-abc3-e99e1cfa2860",
+      "callId": "call_77c8107b403048c18e903358e11b436b",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 28,
+        "exact_jumps": 2,
+        "rationale": "I will explore remaining two-step neighbors of compound 28 to select a final potency candidate that may improve on its relatively favorable potency–efflux balance."
+      }
+    }
+  }
+]

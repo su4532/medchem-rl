@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore analogues of the improved compound 29 to seek stronger menin potency before prioritizing cellular endpoint measurements.\"}",
+      "call_id": "call_52667ef5f9f24a8cb039e822376e2c08"
+    }
+  ],
+  "thread_id": "01a22f39-1f21-7ae0-abff-998c9660d965",
+  "turn_id": "01a22f39-274e-7d12-969e-97eb7ec46c45",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 2370,
+      "outputTokens": 48,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 2418
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 2370,
+      "outputTokens": 48,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 2418
+    }
+  },
+  "elapsed_seconds": 4.6453125001862645,
+  "application_retries": 0,
+  "rollout_sha256": "e4a8acbb62f3ec0001e10e1c5ea543ad3e4f2e52aeabd39f92f65b29855d3f3c",
+  "events_sha256": "c2e8a39f45a379cd0da319ec21649cae1eca9da8ec6d0404a64c45fe26258f97"
+}

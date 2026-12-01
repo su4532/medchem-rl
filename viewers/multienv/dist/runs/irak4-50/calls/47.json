@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional analogues for strong IRAK4 potency and lower efflux, since the latest potent candidate showed increased MDR1-mediated efflux.\"}",
+      "call_id": "call_30a8d7354f6e412d9833a41b8698861b"
+    }
+  ],
+  "thread_id": "01a23095-3362-7d82-8cd0-dd996f902b57",
+  "turn_id": "01a23095-3f56-7b81-8b05-610e37e95bec",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 7170,
+      "outputTokens": 54,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 7224
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 7170,
+      "outputTokens": 54,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 7224
+    }
+  },
+  "elapsed_seconds": 5.609416416846216,
+  "application_retries": 0,
+  "rollout_sha256": "e316f1dee32a31a88d829a0f8f770357c9ace9952150cd1d63564a7604a84699",
+  "events_sha256": "b7c60761a999e10dbfebcb1f24fdd5bc1d959a7da85206bd1d3895f098556a1d"
+}

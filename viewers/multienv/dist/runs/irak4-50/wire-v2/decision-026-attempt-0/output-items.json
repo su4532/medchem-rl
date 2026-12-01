@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0d78c7c42de1643a016b0e7b87adc087d0a79482aa7d3e407e",
+    "metadata": {
+      "turn_id": "01a23092-82cd-7c73-96ac-2e24f3f5bbd3"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111239.7810977,
+      "turn_id": "01a23092-82cd-7c73-96ac-2e24f3f5bbd3"
+    },
+    "call_id": "call_ed5f932b89674731a5e180882fa1e424",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will expand the potency search toward additional analogues that may combine strong IRAK4 inhibition with the lower efflux observed for the dimethylcyclopropyl substitution.\"}",
+    "status": "completed"
+  }
+]

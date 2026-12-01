@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0173dfe2f115b9e6016b0e7ceacc8487d0beafa1f85efd82a1",
+    "metadata": {
+      "turn_id": "01a23097-eef9-7750-bb99-29f2cb150dce"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111594.8069682,
+      "turn_id": "01a23097-eef9-7750-bb99-29f2cb150dce"
+    },
+    "call_id": "call_1e1e59387ed44884b87767bb17a0a659",
+    "namespace": "medchem",
+    "name": "assay_potency",
+    "arguments": "{\"compound_id\":56,\"rationale\":\"I will test the opposite tetrahydropyranyl stereoisomer to seek retained high IRAK4 potency while probing whether stereochemistry can lower efflux relative to compound 8.\"}",
+    "status": "completed"
+  }
+]

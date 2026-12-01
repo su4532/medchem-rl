@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will measure efflux for the newly identified highly potent analogue to assess its potential joint qualification before allocating the remaining potency assays.\"}",
+      "call_id": "call_523a29bd25d24f62b99cd1c7394f45f5"
+    }
+  ],
+  "thread_id": "01a22faa-583e-79e2-92fe-6adfbbd5a88c",
+  "turn_id": "01a22faa-5a62-7072-a742-05dc8ec68efd",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 4425,
+      "outputTokens": 48,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 4473
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 4425,
+      "outputTokens": 48,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 4473
+    }
+  },
+  "elapsed_seconds": 3.0856737913563848,
+  "application_retries": 0,
+  "rollout_sha256": "0168a1c49b0f81ea52ad64278b84f0ca61d3a976ee4b815d8c90d24115297612",
+  "events_sha256": "f2fae1155af40c8177df27c1ed644aa26d60215705d229c38c81c4563dee0e70"
+}

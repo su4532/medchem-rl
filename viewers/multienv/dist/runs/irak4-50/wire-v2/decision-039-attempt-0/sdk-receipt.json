@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":49,\"rationale\":\"I will test the ethyl-substituted bicyclic ether analogue to seek retained potency around compound 11’s scaffold while probing a nonpolar modification that may reduce efflux.\"}",
+      "call_id": "call_8bfa08670fcc43678216c502ce5610f8"
+    }
+  ],
+  "thread_id": "01a23094-3f86-76a0-805d-f15eeea55f21",
+  "turn_id": "01a23094-4e95-7503-9ebb-b3be106026b1",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 7279,
+      "outputTokens": 62,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 7341
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 7279,
+      "outputTokens": 62,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 7341
+    }
+  },
+  "elapsed_seconds": 6.420867417007685,
+  "application_retries": 0,
+  "rollout_sha256": "a7581f665c66ae0af1b231fcda60123a9d56b670349abbc5fb78b95da843bb04",
+  "events_sha256": "6e354ab1aedd8bf7ee5464362ef7e346958151e90b26b3306cc15c598e4b6f3a"
+}

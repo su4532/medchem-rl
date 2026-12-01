@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "runs": [
+    {
+      "id": "irak4-50",
+      "decisions": 212,
+      "compounds": 87,
+      "transitions_replayed": true,
+      "source_hashes_verified": true,
+      "final_score_matches": true,
+      "graph": {
+        "status": "PASS",
+        "nodes": 87,
+        "edges": 352,
+        "source_edges_exact": true,
+        "layout_uses_outcomes": false
+      },
+      "max_input_bytes": 100897,
+      "data_bytes": 2454939,
+      "credentials_exported": false,
+      "hidden_model_reasoning_exported": false
+    },
+    {
+      "id": "irak4-10",
+      "decisions": 34,
+      "compounds": 87,
+      "transitions_replayed": true,
+      "source_hashes_verified": true,
+      "final_score_matches": true,
+      "graph": {
+        "status": "PASS",
+        "nodes": 87,
+        "edges": 352,
+        "source_edges_exact": true,
+        "layout_uses_outcomes": false
+      },
+      "max_input_bytes": 20935,
+      "data_bytes": 181440,
+      "credentials_exported": false,
+      "hidden_model_reasoning_exported": false
+    },
+    {
+      "id": "menin-10",
+      "decisions": 47,
+      "compounds": 119,
+      "transitions_replayed": true,
+      "source_hashes_verified": true,
+      "final_score_matches": true,
+      "graph": {
+        "status": "PASS",
+        "nodes": 119,
+        "edges": 733,
+        "source_edges_exact": true,
+        "layout_uses_outcomes": false
+      },
+      "max_input_bytes": 27659,
+      "data_bytes": 257039,
+      "credentials_exported": false,
+      "hidden_model_reasoning_exported": false
+    }
+  ],
+  "exporter_sha256": "76602bce9b6fa7f3a6605d23a36736254cd0cb3343ccdf90812bcf5232170d7b"
+}

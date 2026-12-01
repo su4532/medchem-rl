@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a23092-ac5d-7b50-96d5-4749d478fcc2",
+      "turnId": "01a23092-b337-7cc0-b97b-cc77dfd6ec7c",
+      "callId": "call_4dc860dd9787445db4def61eb5a43451",
+      "namespace": "medchem",
+      "tool": "assay_potency",
+      "arguments": {
+        "compound_id": 63,
+        "rationale": "I will test the opposite dimethylcyclopropyl stereoisomer to seek improved potency while retaining the substitution associated with the lowest measured efflux."
+      }
+    }
+  }
+]

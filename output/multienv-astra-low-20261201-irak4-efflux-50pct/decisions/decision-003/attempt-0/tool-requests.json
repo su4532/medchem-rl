@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a2308f-455b-7ff0-aca0-c476db0275d0",
+      "turnId": "01a2308f-51ad-7102-8c35-4a9bc4fa4dd6",
+      "callId": "call_839f633759aa43b4a3dbfaf8af3e113d",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 42,
+        "exact_jumps": 1,
+        "rationale": "I will explore immediate neighbors of the potent starting compound to seek analogues that retain IRAK4 activity while offering opportunities for reduced efflux."
+      }
+    }
+  }
+]

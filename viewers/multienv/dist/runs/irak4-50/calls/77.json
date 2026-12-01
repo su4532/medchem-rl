@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_endpoint",
+      "arguments": "{\"compound_id\":26,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 26’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is accompanied by low efflux in the methylene-linked tetrahydrofuran series.\"}",
+      "call_id": "call_a959b893ba8441eba248443c4d6f6847"
+    }
+  ],
+  "thread_id": "01a23098-a960-74f1-8e7a-98465ffdf94d",
+  "turn_id": "01a23098-aa45-77b2-b558-5a8bd1717284",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 10674,
+      "outputTokens": 72,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 10746
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 10674,
+      "outputTokens": 72,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 10746
+    }
+  },
+  "elapsed_seconds": 3.556043374352157,
+  "application_retries": 0,
+  "rollout_sha256": "f1afbdab9c1c4a381a6cb37d3e0169091595d16b88409806f192ce96ecfdfaee",
+  "events_sha256": "00ca7d68bb54828a1b404b88f14734ffb3cd4a873e9eaf31d7f4fe4b607bb39f"
+}

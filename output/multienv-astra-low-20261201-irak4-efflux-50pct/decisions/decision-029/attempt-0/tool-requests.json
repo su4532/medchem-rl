@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a23092-e693-7651-8332-33086aba760e",
+      "turnId": "01a23092-f4f5-7fc1-aa53-05bb4866fa8f",
+      "callId": "call_e1fecd4b2686457e8eb096d0f9fe9555",
+      "namespace": "medchem",
+      "tool": "assay_endpoint",
+      "arguments": {
+        "compound_id": 63,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 63’s efflux to determine whether its strong potency accompanies the low efflux observed for its dimethylcyclopropyl stereoisomer."
+      }
+    }
+  }
+]

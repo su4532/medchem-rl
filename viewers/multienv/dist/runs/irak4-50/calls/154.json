@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_endpoint",
+      "arguments": "{\"compound_id\":22,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 22’s MDR1-MDCK efflux ratio to test whether its high IRAK4 potency is accompanied by lower efflux than the other measured fluorocyclopropyl analogues.\"}",
+      "call_id": "call_358f13845f2b4e3da456db2cc2095cb1"
+    }
+  ],
+  "thread_id": "01a230a3-6346-7962-b379-5426c2bb9a71",
+  "turn_id": "01a230a3-8ca7-7771-9ac4-f4c8508d7381",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 19704,
+      "outputTokens": 74,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 19778
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 19704,
+      "outputTokens": 74,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 19778
+    }
+  },
+  "elapsed_seconds": 14.16432754136622,
+  "application_retries": 0,
+  "rollout_sha256": "814e5535679a557da358868d6e214aa9769a7fe50c643216fc854382f7ef76c3",
+  "events_sha256": "5c74ff701c1ee77c0f475735599bcbdcdaccc84308b66842e45ed568eef08783"
+}

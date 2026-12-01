@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_00be259964148118016b0e7cc783e887d097b71dd2ba3f0496",
+    "metadata": {
+      "turn_id": "01a23097-63b5-77e1-a8ae-7995c26f6954"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111559.5247757,
+      "turn_id": "01a23097-63b5-77e1-a8ae-7995c26f6954"
+    },
+    "call_id": "call_8b2c5373736341f48abbf4865978bdf3",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will seek an efflux measurement for compound 8 to test whether its joint-highest observed IRAK4 potency is accompanied by low MDR1-mediated efflux.\"}",
+    "status": "completed"
+  }
+]

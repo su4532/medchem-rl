@@ -1,0 +1,24 @@
+[
+  {
+    "type": "reasoning",
+    "id": "rs_059fec14286a29bc016b0e408108e087d0aa37a6409680c9e6",
+    "omitted": true,
+    "note": "Internal reasoning payload omitted; visible model output is preserved."
+  },
+  {
+    "type": "function_call",
+    "id": "fc_059fec14286a29bc016b0e40812a3887d09ead969e33bcea10",
+    "metadata": {
+      "turn_id": "01a22fab-eaf3-7680-84e7-2702ecd0177e"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796096129.2379556,
+      "turn_id": "01a22fab-eaf3-7680-84e7-2702ecd0177e"
+    },
+    "call_id": "call_bdb89fca8ac24132a49504069478da85",
+    "namespace": "medchem",
+    "name": "stop",
+    "arguments": "{\"rationale\":\"I will stop because the potency allowance is exhausted and all supported measurements for the required efflux objective have been purchased, so unrelated endpoint assays cannot increase joint recovery.\"}",
+    "status": "completed"
+  }
+]

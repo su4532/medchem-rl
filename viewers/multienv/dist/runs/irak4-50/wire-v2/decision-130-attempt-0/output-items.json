@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_065b21ddf69b576e016b0e7f26067c87d0b2dc926693ea1433",
+    "metadata": {
+      "turn_id": "01a230a0-a530-70d2-8249-78e582f4558b"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796112166.033089,
+      "turn_id": "01a230a0-a530-70d2-8249-78e582f4558b"
+    },
+    "call_id": "call_fd40bb0ea2954de99ad075ba74694cbc",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will continue searching for higher-potency analogues with low-efflux potential, since compound 5 is less potent than the leading measured candidates.\"}",
+    "status": "completed"
+  }
+]

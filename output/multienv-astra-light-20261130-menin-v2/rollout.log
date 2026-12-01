@@ -1,0 +1,263 @@
+{"decision": 0, "action": {"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional compounds for stronger menin potency and access to the required cellular endpoint."}, "potency_used": 1, "endpoint_used": 0, "terminal": null}
+{"decision": 1, "action": {"action": "branch", "branch_compound_id": 115, "exact_jumps": 3, "rationale": "I will explore the three-jump shell from the weak starting compound to seek more potent menin inhibitors with improved structural diversity."}, "potency_used": 1, "endpoint_used": 0, "terminal": null}
+{"decision": 2, "action": {"action": "assay_potency", "compound_id": 29, "rationale": "I will test compound 29 because its carbamate, fluorinated azetidine, and heteroaryl sulfone offer a plausible combination for improved menin binding and cellular activity."}, "potency_used": 2, "endpoint_used": 0, "terminal": null}
+{"decision": 3, "action": {"action": "choose_mode", "mode": "potency", "rationale": "I will explore analogues of the improved compound 29 to seek stronger menin potency before prioritizing cellular endpoint measurements."}, "potency_used": 2, "endpoint_used": 0, "terminal": null}
+{"decision": 4, "action": {"action": "branch", "branch_compound_id": 29, "exact_jumps": 1, "rationale": "I will examine immediate analogues of compound 29 to exploit its improved potency while seeking substitutions compatible with cellular activity."}, "potency_used": 2, "endpoint_used": 0, "terminal": null}
+{"decision": 5, "action": {"action": "assay_potency", "compound_id": 32, "rationale": "I will test compound 32 to determine whether replacing azetidine fluorine with methyl improves hydrophobic complementarity and menin potency while preserving the carbamate and heteroaryl sulfone."}, "potency_used": 3, "endpoint_used": 0, "terminal": null}
+{"decision": 6, "action": {"action": "choose_mode", "mode": "potency", "rationale": "I will continue potency exploration because the two improved analogues show only modest differentiation and stronger candidates may better justify cellular endpoint prioritization."}, "potency_used": 3, "endpoint_used": 0, "terminal": null}
+{"decision": 7, "action": {"action": "branch", "branch_compound_id": 32, "exact_jumps": 2, "rationale": "I will explore the two-jump shell around compound 32 to seek larger potency gains through broader substitutions while retaining proximity to the improved scaffold."}, "potency_used": 3, "endpoint_used": 0, "terminal": null}
+{"decision": 8, "action": {"action": "assay_potency", "compound_id": 110, "rationale": "I will test compound 110 to assess whether reversing the carbamate orientation and removing azetidine substitution improves menin potency while retaining the heteroaryl sulfone."}, "potency_used": 4, "endpoint_used": 0, "terminal": null}
+{"decision": 9, "action": {"action": "choose_mode", "mode": "endpoint", "rationale": "I will assess cellular endpoint availability for the potent compound 110 to determine whether its improved menin binding translates into the required growth inhibition."}, "potency_used": 4, "endpoint_used": 0, "terminal": null}
+{"decision": 10, "action": {"action": "assay_endpoint", "compound_id": 110, "endpoint_id": "E002", "rationale": "I will measure compound 110\u2019s MV4;11 growth inhibition to test whether the strongest observed menin potency translates into the required cellular activity."}, "potency_used": 4, "endpoint_used": 1, "terminal": null}
+{"decision": 11, "action": {"action": "choose_mode", "mode": "potency", "rationale": "I will explore analogues of compound 110 to seek additional potent menin inhibitors with improved cellular growth inhibition."}, "potency_used": 4, "endpoint_used": 1, "terminal": null}
+{"decision": 12, "action": {"action": "branch", "branch_compound_id": 110, "exact_jumps": 1, "rationale": "I will examine immediate analogues of compound 110 to seek additional strong menin binders while identifying structural changes that may improve cellular growth inhibition."}, "potency_used": 4, "endpoint_used": 1, "terminal": null}
+{"decision": 13, "action": {"action": "assay_potency", "compound_id": 107, "rationale": "I will test compound 107 to assess whether repositioning the pyrazole nitrogens preserves compound 110\u2019s strong menin affinity while offering a route to improved cellular activity."}, "potency_used": 5, "endpoint_used": 1, "terminal": null}
+{"decision": 14, "action": {"action": "choose_mode", "mode": "endpoint", "rationale": "I will assess the required cellular endpoint for compound 107 to determine whether its strongest observed menin potency translates into improved MV4;11 growth inhibition."}, "potency_used": 5, "endpoint_used": 1, "terminal": null}
+{"decision": 15, "action": {"action": "assay_endpoint", "compound_id": 107, "endpoint_id": "E002", "rationale": "I will measure compound 107\u2019s MV4;11 growth inhibition to determine whether its strong menin potency is accompanied by improved cellular activity relative to compound 110."}, "potency_used": 5, "endpoint_used": 2, "terminal": null}
+{"decision": 16, "action": {"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional analogues of compound 107 to seek more strong menin binders with cellular activity comparable to or better than its 92 nM growth inhibition."}, "potency_used": 5, "endpoint_used": 2, "terminal": null}
+{"decision": 17, "action": {"action": "branch", "branch_compound_id": 107, "exact_jumps": 1, "rationale": "I will examine immediate analogues of compound 107 to seek additional compounds retaining its strong menin potency and favorable observed cellular activity."}, "potency_used": 5, "endpoint_used": 2, "terminal": null}
+{"decision": 18, "action": {"action": "assay_potency", "compound_id": 118, "rationale": "I will test compound 118 to assess whether bromination of the pyrazole preserves compound 107\u2019s strong menin potency while potentially improving interactions relevant to cellular activity."}, "potency_used": 6, "endpoint_used": 2, "terminal": null}
+{"decision": 19, "action": {"action": "choose_mode", "mode": "endpoint", "rationale": "I will assess compound 118\u2019s required cellular endpoint to determine whether its strongest observed menin potency translates into improved MV4;11 growth inhibition."}, "potency_used": 6, "endpoint_used": 2, "terminal": null}
+{"decision": 20, "action": {"action": "assay_endpoint", "compound_id": 118, "endpoint_id": "E002", "rationale": "I will measure compound 118\u2019s MV4;11 growth inhibition to test whether its strongest observed menin potency is accompanied by cellular activity superior to compound 107."}, "potency_used": 6, "endpoint_used": 3, "terminal": null}
+{"decision": 21, "action": {"action": "choose_mode", "mode": "potency", "rationale": "I will explore further analogues of compound 107 to seek additional strong menin binders with improved cellular activity, since bromination increased binding potency but weakened observed growth inhibition."}, "potency_used": 6, "endpoint_used": 3, "terminal": null}
+{"decision": 22, "action": {"action": "branch", "branch_compound_id": 107, "exact_jumps": 1, "rationale": "I will examine remaining immediate analogues of compound 107 to seek strong menin potency while preserving or improving its best observed cellular growth inhibition."}, "potency_used": 6, "endpoint_used": 3, "terminal": null}
+{"decision": 23, "action": {"action": "assay_potency", "compound_id": 18, "rationale": "I will test compound 18 to assess whether a pyridyl sulfone retains strong menin binding while offering improved cellular activity relative to the pyrazole analogues."}, "potency_used": 7, "endpoint_used": 3, "terminal": null}
+{"decision": 24, "action": {"action": "choose_mode", "mode": "endpoint", "rationale": "I will measure the required cellular endpoint for compound 18 to determine whether its strong menin potency translates into favorable MV4;11 growth inhibition."}, "potency_used": 7, "endpoint_used": 3, "terminal": null}
+{"decision": 25, "action": {"action": "assay_endpoint", "compound_id": 18, "endpoint_id": "E002", "rationale": "I will measure compound 18\u2019s MV4;11 growth inhibition to test whether its strong menin binding translates into cellular activity comparable to or better than compound 107."}, "potency_used": 7, "endpoint_used": 4, "terminal": null}
+{"decision": 26, "action": {"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional analogues near compound 107 to seek more potent menin inhibitors with cellular growth inhibition comparable to or better than its 92 nM result."}, "potency_used": 7, "endpoint_used": 4, "terminal": null}
+{"decision": 27, "action": {"action": "branch", "branch_compound_id": 107, "exact_jumps": 1, "rationale": "I will examine remaining immediate analogues of compound 107 to seek additional strong menin binders with cellular activity matching or improving its best observed growth inhibition."}, "potency_used": 7, "endpoint_used": 4, "terminal": null}
+{"decision": 28, "action": {"action": "assay_potency", "compound_id": 66, "rationale": "I will test compound 66 to assess whether its compact cyclopropyl sulfone retains strong menin binding while improving cellular activity relative to the heteroaryl analogues."}, "potency_used": 8, "endpoint_used": 4, "terminal": null}
+{"decision": 29, "action": {"action": "choose_mode", "mode": "endpoint", "rationale": "I will measure compound 66\u2019s required cellular endpoint to assess whether its strong menin binding and compact cyclopropyl sulfone are accompanied by favorable MV4;11 growth inhibition."}, "potency_used": 8, "endpoint_used": 4, "terminal": null}
+{"decision": 30, "action": {"action": "assay_endpoint", "compound_id": 32, "endpoint_id": "E002", "rationale": "I will measure compound 32\u2019s required cellular endpoint because compound 66 lacks supported endpoints and compound 32 has the stronger potency among remaining candidates with unmeasured E002."}, "potency_used": 8, "endpoint_used": 5, "terminal": null}
+{"decision": 31, "action": {"action": "choose_mode", "mode": "potency", "rationale": "I will seek additional strong menin binders using the remaining potency allowance, prioritizing analogues that can subsequently be evaluated for the required cellular endpoint."}, "potency_used": 8, "endpoint_used": 5, "terminal": null}
+{"decision": 32, "action": {"action": "branch", "branch_compound_id": 107, "exact_jumps": 2, "rationale": "I will explore the two-jump shell around compound 107 to broaden the search beyond tested immediate analogues while seeking compounds retaining strong menin potency and favorable cellular activity."}, "potency_used": 8, "endpoint_used": 5, "terminal": null}
+{"decision": 33, "action": {"action": "assay_potency", "compound_id": 22, "rationale": "I will test compound 22 to assess whether extending the carbamate N-methyl to N-ethyl preserves compound 18\u2019s strong menin binding while potentially improving cellular activity."}, "potency_used": 9, "endpoint_used": 5, "terminal": null}
+{"decision": 34, "action": {"action": "choose_mode", "mode": "potency", "rationale": "I will use the remaining potency allowance to seek additional strong menin binders, favoring alternatives to the N-ethyl carbamate modification that substantially reduced observed potency."}, "potency_used": 9, "endpoint_used": 5, "terminal": null}
+{"decision": 35, "action": {"action": "branch", "branch_compound_id": 107, "exact_jumps": 1, "rationale": "I will revisit remaining immediate analogues of compound 107 to prioritize retention of its strong binding and best observed cellular activity while avoiding the detrimental N-ethyl carbamate modification."}, "potency_used": 9, "endpoint_used": 5, "terminal": null}
+{"decision": 36, "action": {"action": "assay_potency", "compound_id": 49, "rationale": "I will test compound 49 to assess whether replacing the pyrazole with phenyl retains compound 107\u2019s strong menin binding and offers another candidate for cellular evaluation."}, "potency_used": 10, "endpoint_used": 5, "terminal": null}
+{"decision": 37, "action": {"action": "choose_mode", "mode": "endpoint", "rationale": "I will assess the required cellular endpoint for compound 49 to determine whether its strong menin potency translates into favorable MV4;11 growth inhibition."}, "potency_used": 10, "endpoint_used": 5, "terminal": null}
+{"decision": 38, "action": {"action": "assay_endpoint", "compound_id": 49, "endpoint_id": "E002", "rationale": "I will measure compound 49\u2019s MV4;11 growth inhibition to determine whether its strong menin potency is accompanied by favorable activity on the required cellular endpoint."}, "potency_used": 10, "endpoint_used": 6, "terminal": null}
+{"decision": 39, "action": {"action": "choose_mode", "mode": "potency", "rationale": "I will use the final potency measurement to seek another strong menin binder that can be evaluated with the remaining cellular endpoint allowance."}, "potency_used": 10, "endpoint_used": 6, "terminal": null}
+{"decision": 40, "action": {"action": "branch", "branch_compound_id": 110, "exact_jumps": 1, "rationale": "I will examine remaining immediate analogues of compound 110 to seek a final candidate retaining strong menin binding without the unfavorable carbamate N-ethyl modification."}, "potency_used": 10, "endpoint_used": 6, "terminal": null}
+{"decision": 41, "action": {"action": "assay_potency", "compound_id": 41, "rationale": "I will test compound 41 to assess whether azetidine fluorination preserves compound 110\u2019s strong menin binding while potentially improving cellular activity through altered basicity."}, "potency_used": 11, "endpoint_used": 6, "terminal": null}
+{"decision": 42, "action": {"action": "choose_mode", "mode": "endpoint", "rationale": "I will evaluate remaining supported E002 measurements to complete joint assessment of potency-tested compounds using the available endpoint allowance."}, "potency_used": 11, "endpoint_used": 6, "terminal": null}
+{"decision": 43, "action": {"action": "assay_endpoint", "compound_id": 41, "endpoint_id": "E002", "rationale": "I will measure compound 41\u2019s required cellular endpoint because it has the strongest observed potency among candidates with unmeasured E002, completing its joint assessment."}, "potency_used": 11, "endpoint_used": 7, "terminal": null}
+{"decision": 44, "action": {"action": "choose_mode", "mode": "endpoint", "rationale": "I will purchase remaining supported E002 measurements to complete assessment of additional potency-tested compounds while endpoint allowance remains."}, "potency_used": 11, "endpoint_used": 7, "terminal": null}
+{"decision": 45, "action": {"action": "assay_endpoint", "compound_id": 29, "endpoint_id": "E002", "rationale": "I will measure compound 29\u2019s E002 endpoint to complete its joint assessment, as it is the only remaining supported measurement of the required cellular objective."}, "potency_used": 11, "endpoint_used": 8, "terminal": null}
+{"decision": 46, "action": {"action": "stop", "rationale": "I will stop because potency allowance is exhausted and all supported measurements of the required E002 objective have been purchased, so further assays cannot recover additional joint qualifiers."}, "potency_used": 11, "endpoint_used": 8, "terminal": "model_stop"}
+{
+  "status": "complete",
+  "failure": null,
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "target": "Menin",
+  "environment_id": "bindingdb_patents_0288169a3014ead2__7c8a1cbae865",
+  "decisions": 47,
+  "initial_metrics": {
+    "protocol": "multienv-top-decile-intersection-v1",
+    "objective": "top-decile-intersection-with-interval-certification",
+    "joint_objective_status": "nonempty_certified",
+    "certified_joint_compounds": 3,
+    "possible_joint_compounds": 3,
+    "recovered_joint_compounds": 0,
+    "joint_success": false,
+    "joint_recall_percent": 0.0,
+    "reward": 0.0,
+    "recall_scope": "Certified joint set among recorded-data endpoint populations; missing labels are unknown; not full-population joint recall.",
+    "potency_elite_count": 14,
+    "recovered_potency_elites": 0,
+    "potency_elite_recall_percent": 0.0,
+    "primary_top_decile_count": 12,
+    "primary_top_decile_recovered": 0,
+    "fully_profiled_compounds": 0,
+    "potency_measurements_including_start": 1,
+    "endpoint_measurements": 0,
+    "assays_used_including_start": 1,
+    "assay_budget_including_start": 22,
+    "remaining_budget": 21,
+    "termination_reason": null,
+    "primary_rank": {
+      "population": 119,
+      "nominal_top_count": 12,
+      "guaranteed": [
+        "mol_096d03381005b0d27d5f",
+        "mol_12b513726a1436578891",
+        "mol_1b91594a46dd6e663819",
+        "mol_2f42d868b10bdec22627",
+        "mol_3691c12278be644a4c80",
+        "mol_482d3e085de9c80e8aed",
+        "mol_4946cad7c66b6e29bfd2",
+        "mol_84e61fe40454f61de2c3",
+        "mol_8809d82d834021d345c7",
+        "mol_8a514842965968437833",
+        "mol_b3c6007d70ecd67f30e3",
+        "mol_b422fadecc2262fb40dc"
+      ],
+      "possible": [
+        "mol_096d03381005b0d27d5f",
+        "mol_12b513726a1436578891",
+        "mol_1b91594a46dd6e663819",
+        "mol_2f42d868b10bdec22627",
+        "mol_3691c12278be644a4c80",
+        "mol_482d3e085de9c80e8aed",
+        "mol_4946cad7c66b6e29bfd2",
+        "mol_84e61fe40454f61de2c3",
+        "mol_8809d82d834021d345c7",
+        "mol_8a514842965968437833",
+        "mol_b3c6007d70ecd67f30e3",
+        "mol_b422fadecc2262fb40dc"
+      ],
+      "ambiguous": [],
+      "cutoff": {
+        "lower": 8.0,
+        "upper": 8.0
+      }
+    },
+    "secondary_ranks": {
+      "E002": {
+        "population": 29,
+        "nominal_top_count": 3,
+        "guaranteed": [
+          "mol_482d3e085de9c80e8aed",
+          "mol_84e61fe40454f61de2c3",
+          "mol_8a514842965968437833"
+        ],
+        "possible": [
+          "mol_482d3e085de9c80e8aed",
+          "mol_84e61fe40454f61de2c3",
+          "mol_8a514842965968437833"
+        ],
+        "ambiguous": [],
+        "cutoff": {
+          "lower": 173.0,
+          "upper": 173.0
+        }
+      }
+    },
+    "certified_joint_node_ids": [
+      "mol_482d3e085de9c80e8aed",
+      "mol_84e61fe40454f61de2c3",
+      "mol_8a514842965968437833"
+    ],
+    "recovered_joint_node_ids": [],
+    "run_protocol": "multienv-separate10pct-astra-low-v1",
+    "assay_caps": {
+      "potency": 11,
+      "endpoint": 11
+    },
+    "potency_assays_remaining": 10,
+    "endpoint_assays_remaining": 11
+  },
+  "final_metrics": {
+    "protocol": "multienv-top-decile-intersection-v1",
+    "objective": "top-decile-intersection-with-interval-certification",
+    "joint_objective_status": "nonempty_certified",
+    "certified_joint_compounds": 3,
+    "possible_joint_compounds": 3,
+    "recovered_joint_compounds": 2,
+    "joint_success": true,
+    "joint_recall_percent": 66.66666666666667,
+    "reward": 0.6666666666666666,
+    "recall_scope": "Certified joint set among recorded-data endpoint populations; missing labels are unknown; not full-population joint recall.",
+    "potency_elite_count": 14,
+    "recovered_potency_elites": 5,
+    "potency_elite_recall_percent": 35.714285714285715,
+    "primary_top_decile_count": 12,
+    "primary_top_decile_recovered": 5,
+    "fully_profiled_compounds": 8,
+    "potency_measurements_including_start": 11,
+    "endpoint_measurements": 8,
+    "assays_used_including_start": 19,
+    "assay_budget_including_start": 22,
+    "remaining_budget": 3,
+    "termination_reason": "model_stop",
+    "primary_rank": {
+      "population": 119,
+      "nominal_top_count": 12,
+      "guaranteed": [
+        "mol_096d03381005b0d27d5f",
+        "mol_12b513726a1436578891",
+        "mol_1b91594a46dd6e663819",
+        "mol_2f42d868b10bdec22627",
+        "mol_3691c12278be644a4c80",
+        "mol_482d3e085de9c80e8aed",
+        "mol_4946cad7c66b6e29bfd2",
+        "mol_84e61fe40454f61de2c3",
+        "mol_8809d82d834021d345c7",
+        "mol_8a514842965968437833",
+        "mol_b3c6007d70ecd67f30e3",
+        "mol_b422fadecc2262fb40dc"
+      ],
+      "possible": [
+        "mol_096d03381005b0d27d5f",
+        "mol_12b513726a1436578891",
+        "mol_1b91594a46dd6e663819",
+        "mol_2f42d868b10bdec22627",
+        "mol_3691c12278be644a4c80",
+        "mol_482d3e085de9c80e8aed",
+        "mol_4946cad7c66b6e29bfd2",
+        "mol_84e61fe40454f61de2c3",
+        "mol_8809d82d834021d345c7",
+        "mol_8a514842965968437833",
+        "mol_b3c6007d70ecd67f30e3",
+        "mol_b422fadecc2262fb40dc"
+      ],
+      "ambiguous": [],
+      "cutoff": {
+        "lower": 8.0,
+        "upper": 8.0
+      }
+    },
+    "secondary_ranks": {
+      "E002": {
+        "population": 29,
+        "nominal_top_count": 3,
+        "guaranteed": [
+          "mol_482d3e085de9c80e8aed",
+          "mol_84e61fe40454f61de2c3",
+          "mol_8a514842965968437833"
+        ],
+        "possible": [
+          "mol_482d3e085de9c80e8aed",
+          "mol_84e61fe40454f61de2c3",
+          "mol_8a514842965968437833"
+        ],
+        "ambiguous": [],
+        "cutoff": {
+          "lower": 173.0,
+          "upper": 173.0
+        }
+      }
+    },
+    "certified_joint_node_ids": [
+      "mol_482d3e085de9c80e8aed",
+      "mol_84e61fe40454f61de2c3",
+      "mol_8a514842965968437833"
+    ],
+    "recovered_joint_node_ids": [
+      "mol_482d3e085de9c80e8aed",
+      "mol_84e61fe40454f61de2c3"
+    ],
+    "run_protocol": "multienv-separate10pct-astra-low-v1",
+    "assay_caps": {
+      "potency": 11,
+      "endpoint": 11
+    },
+    "potency_assays_remaining": 0,
+    "endpoint_assays_remaining": 3
+  },
+  "joint_recall_change": 66.66666666666667,
+  "potency_elite_recall_change": 35.714285714285715,
+  "usage": {
+    "cacheWriteInputTokens": 0,
+    "cachedInputTokens": 0,
+    "inputTokens": 227785,
+    "outputTokens": 2699,
+    "reasoningOutputTokens": 0,
+    "totalTokens": 230484
+  },
+  "elapsed_this_process_seconds": 586.7610490322113,
+  "final_state_sha256": "afd4628291d2f4d15e5802ef874c7805a761e09451a8cb0babae7143322307c3",
+  "replay_verified": true,
+  "independent_call_threads": 47
+}

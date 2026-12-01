@@ -1,0 +1,222 @@
+{
+  "input_transformations": [],
+  "id": "resp_07546c519e591be7016b0e3fa63c6087d089bf9e9187e6521a",
+  "object": "response",
+  "created_at": 1796095910,
+  "completed_at": 1796095911,
+  "status": "completed",
+  "background": false,
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "moderation": null,
+  "model": "gpt-6-astra",
+  "access_programs": {
+    "cyber": "standard"
+  },
+  "previous_response_id": null,
+  "instructions": null,
+  "output": [
+    {
+      "type": "function_call",
+      "id": "fc_07546c519e591be7016b0e3fa6ec3887d085b2cef08048281a",
+      "metadata": {
+        "turn_id": "01a22fa8-9c57-7973-b411-8f0f5a0870a9"
+      },
+      "internal_chat_message_metadata_passthrough": {
+        "create_time": 1796095910.9909215,
+        "turn_id": "01a22fa8-9c57-7973-b411-8f0f5a0870a9"
+      },
+      "call_id": "call_2d67e25d4cac44fe94a1ad7109c42e61",
+      "namespace": "medchem",
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":27,\"exact_jumps\":1,\"rationale\":\"I will explore immediate neighbors of compound 27 to seek analogues retaining its improved IRAK4 potency while offering opportunities for lower MDR1 efflux.\"}",
+      "status": "completed"
+    }
+  ],
+  "error": null,
+  "incomplete_details": null,
+  "tools": [
+    {
+      "type": "namespace",
+      "name": "medchem",
+      "description": "Measured medicinal chemistry environment.",
+      "tools": [
+        {
+          "type": "function",
+          "strict": false,
+          "name": "branch",
+          "description": "Commit a potency-measured branch and exact shortest-path distance.",
+          "output_schema": null,
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "branch_compound_id": {
+                "type": "integer"
+              },
+              "exact_jumps": {
+                "type": "integer",
+                "enum": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              "rationale": {
+                "type": "string",
+                "description": "One prospective sentence, at most 40 words and 400 characters."
+              }
+            },
+            "required": [
+              "branch_compound_id",
+              "exact_jumps",
+              "rationale"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    }
+  ],
+  "tool_choice": "auto",
+  "parallel_tool_calls": false,
+  "prompt_cache_key": "67de52bf-21b2-5141-9650-53df2189a64d",
+  "prompt_cache_retention": "24h",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "low"
+  },
+  "top_p": 0.98,
+  "top_logprobs": 0,
+  "temperature": 1.0,
+  "reasoning": {
+    "effort": "low",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "user": null,
+  "usage": {
+    "input_tokens": 3005,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 61,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 3066,
+    "attribution": {
+      "items": {
+        "at_07546c519e591be7016b0e3fa6400c87d0b5739ac223004637": {
+          "input_tokens": 168,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        },
+        "cnfu_07546c519e591be7016b0e3fa6400c87d09955208e6e8239b2": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        },
+        "fc_07546c519e591be7016b0e3fa6ec3887d085b2cef08048281a": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 61
+        },
+        "msg_07546c519e591be7016b0e3fa6400c87d0869c54705f75abd7": {
+          "input_tokens": 994,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 994,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_07546c519e591be7016b0e3fa6400c87d0a0de1927e64152c9": {
+          "input_tokens": 1605,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 1605,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_07546c519e591be7016b0e3fa6400c87d0a11df332bfcf1fff": {
+          "input_tokens": 184,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 184,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_07546c519e591be7016b0e3fa6400c87d0aed730554c48d770": {
+          "input_tokens": 52,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 52,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "input_tokens_details": {
+        "text_tokens": 0,
+        "image_tokens": 0
+      },
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "safety_identifier": "user-b7mMFWBpmzbZVfZEAME0kLTR",
+  "store": false,
+  "metadata": {},
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "service_tier": "default",
+  "truncation": "disabled",
+  "image": {
+    "context_compression": "disabled"
+  }
+}

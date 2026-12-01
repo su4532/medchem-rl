@@ -1,0 +1,213 @@
+{
+  "input_transformations": [],
+  "id": "resp_025089a235053b0c016b0e7bc0818487d0841aadde6ea1145a",
+  "object": "response",
+  "created_at": 1796111296,
+  "completed_at": 1796111298,
+  "status": "completed",
+  "background": false,
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "moderation": null,
+  "model": "gpt-6-astra",
+  "access_programs": {
+    "cyber": "standard"
+  },
+  "previous_response_id": null,
+  "instructions": null,
+  "output": [
+    {
+      "type": "function_call",
+      "id": "fc_025089a235053b0c016b0e7bc1b75887d0b61015bdf6dd14cf",
+      "metadata": {
+        "turn_id": "01a23093-641d-7120-9898-1bb3d2d3480b"
+      },
+      "internal_chat_message_metadata_passthrough": {
+        "create_time": 1796111297.7264798,
+        "turn_id": "01a23093-641d-7120-9898-1bb3d2d3480b"
+      },
+      "call_id": "call_e5c9c4e7cfcc49cb9f78a96feb5c2853",
+      "namespace": "medchem",
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":68,\"rationale\":\"I will test compound 68 to explore whether cyclobutoxy substitution preserves strong IRAK4 potency while offering an alternative route to lower efflux in the methylcyclopropyl series.\"}",
+      "status": "completed"
+    }
+  ],
+  "error": null,
+  "incomplete_details": null,
+  "tools": [
+    {
+      "type": "namespace",
+      "name": "medchem",
+      "description": "Measured medicinal chemistry environment.",
+      "tools": [
+        {
+          "type": "function",
+          "strict": false,
+          "name": "assay_potency",
+          "description": "Purchase the archived potency of one listed unmeasured compound.",
+          "output_schema": null,
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "compound_id": {
+                "type": "integer"
+              },
+              "rationale": {
+                "type": "string",
+                "description": "One prospective sentence, at most 40 words and 400 characters."
+              }
+            },
+            "required": [
+              "compound_id",
+              "rationale"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    }
+  ],
+  "tool_choice": "auto",
+  "parallel_tool_calls": false,
+  "prompt_cache_key": "92057e23-8942-5c5b-8bf5-b0918b48d086",
+  "prompt_cache_retention": "24h",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "low"
+  },
+  "top_p": 0.98,
+  "top_logprobs": 0,
+  "temperature": 1.0,
+  "reasoning": {
+    "effort": "low",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "user": null,
+  "usage": {
+    "input_tokens": 6777,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 65,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6842,
+    "attribution": {
+      "items": {
+        "at_025089a235053b0c016b0e7bc0840887d09624f941a71f7efe": {
+          "input_tokens": 156,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        },
+        "cnfu_025089a235053b0c016b0e7bc0840887d086584c27cbee255a": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        },
+        "fc_025089a235053b0c016b0e7bc1b75887d0b61015bdf6dd14cf": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 65
+        },
+        "msg_025089a235053b0c016b0e7bc0840887d08b436692f8fc35f8": {
+          "input_tokens": 1348,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 1348,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_025089a235053b0c016b0e7bc0840887d0a401d08f345284e3": {
+          "input_tokens": 52,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 52,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_025089a235053b0c016b0e7bc0840887d0ab75812698167d2b": {
+          "input_tokens": 3588,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 3588,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_025089a235053b0c016b0e7bc0840887d0adc0189ff0c8a08b": {
+          "input_tokens": 1631,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 1631,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "input_tokens_details": {
+        "text_tokens": 0,
+        "image_tokens": 0
+      },
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "safety_identifier": "user-b7mMFWBpmzbZVfZEAME0kLTR",
+  "store": false,
+  "metadata": {},
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "service_tier": "default",
+  "truncation": "disabled",
+  "image": {
+    "context_compression": "disabled"
+  }
+}

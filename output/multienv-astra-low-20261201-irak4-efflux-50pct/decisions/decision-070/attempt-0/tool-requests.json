@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a23098-0204-7322-9ae6-cd207236473f",
+      "turnId": "01a23098-090a-74c2-b527-74a372c35912",
+      "callId": "call_1ed5b42259004faaa9633cfca7d06e83",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 56 to determine whether the strongest observed IRAK4 potency is accompanied by low MDR1-mediated efflux."
+      }
+    }
+  }
+]

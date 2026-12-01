@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":49,\"rationale\":\"I will test compound 49 to assess whether replacing the pyrazole with phenyl retains compound 107’s strong menin binding and offers another candidate for cellular evaluation.\"}",
+      "call_id": "call_c1464bc7de3447868f153b2db1ba3c40"
+    }
+  ],
+  "thread_id": "01a22f3f-1f47-70e2-a10e-94d8654481e1",
+  "turn_id": "01a22f3f-26fb-7181-8971-2566f0b5a732",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 6158,
+      "outputTokens": 61,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 6219
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 6158,
+      "outputTokens": 61,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 6219
+    }
+  },
+  "elapsed_seconds": 5.066663458943367,
+  "application_retries": 0,
+  "rollout_sha256": "402535326f24a647218a663a6dd588ac2c7a5a68598c5049978dea3cec5621d3",
+  "events_sha256": "72b67c5d706c451b2bc616a4f9b2acd0f937b5fac4a8e25ff92d8ac3c97aecb2"
+}

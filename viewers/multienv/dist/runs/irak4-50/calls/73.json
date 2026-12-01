@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional analogues to seek lower efflux while retaining strong IRAK4 potency, since the most potent measured compound has an unfavorable efflux ratio relative to other tested candidates.\"}",
+      "call_id": "call_e970ac9c1f0d4bafb9958ff5b77d8bc7"
+    }
+  ],
+  "thread_id": "01a23098-325c-78d1-add6-ac8a2ea86615",
+  "turn_id": "01a23098-498f-7352-a089-5be82462648a",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 10012,
+      "outputTokens": 61,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 10073
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 10012,
+      "outputTokens": 61,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 10073
+    }
+  },
+  "elapsed_seconds": 8.66264774929732,
+  "application_retries": 0,
+  "rollout_sha256": "22424b6a8a62a3189b0a742cc6fb5653e23432df604ef9b10bb88a5f957a7a13",
+  "events_sha256": "53fe83731a282489a3b8286baad9a60663330fb45b595a5429a29e39e960e0bf"
+}

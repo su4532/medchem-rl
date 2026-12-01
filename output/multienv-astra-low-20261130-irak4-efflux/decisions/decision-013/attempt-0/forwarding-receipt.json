@@ -1,0 +1,13 @@
+{
+  "version": "multienv-separate10pct-astra-low-v1",
+  "upstream": "https://chatgpt.com/backend-api/codex/responses",
+  "sdk_session_id": "01a22fa9-41f2-73a0-a4eb-660904b0b1f9",
+  "session_id": "67de52bf-21b2-5141-9650-53df2189a64d",
+  "thread_id": "01a22fa9-41f2-73a0-a4eb-660904b0b1f9",
+  "authentication_present": true,
+  "sdk_prompt_cache_key": "01a22fa9-41f2-73a0-a4eb-660904b0b1f9",
+  "prompt_cache_key": "67de52bf-21b2-5141-9650-53df2189a64d",
+  "credentials_persisted": false,
+  "sdk_request_sha256": "192150d5e96cbacaac91da04bf3f7a2369edcf9b4417d370e2bc6a519726a83a",
+  "upstream_request_sha256": "e47fa1a30c00b3f07cfcb82696a873a31eef7908d33b468bbff4323240fda5c7"
+}

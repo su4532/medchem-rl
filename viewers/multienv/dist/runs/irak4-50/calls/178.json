@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_endpoint",
+      "arguments": "{\"compound_id\":10,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 10’s efflux to assess the required secondary objective for one of the most potent remaining candidates with a supported efflux assay.\"}",
+      "call_id": "call_55fd92873ca644fe8132f8a58449ad1a"
+    }
+  ],
+  "thread_id": "01a230a7-5475-7243-9cb6-d9cedeecc94c",
+  "turn_id": "01a230a7-7547-7931-9e3b-a77902441d59",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 22478,
+      "outputTokens": 61,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 22539
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 22478,
+      "outputTokens": 61,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 22539
+    }
+  },
+  "elapsed_seconds": 11.401584666222334,
+  "application_retries": 0,
+  "rollout_sha256": "33e6e065a433dab9c194b87dcda4f30b904d974aa300aaaa17b301e904321069",
+  "events_sha256": "d726cc28e5e96d6bd76be51595d43fb25ceaadaca2f13cfc5e82d64e9a975eeb"
+}

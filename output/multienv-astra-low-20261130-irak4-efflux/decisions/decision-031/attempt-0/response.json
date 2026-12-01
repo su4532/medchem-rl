@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will check remaining supported efflux assays to complete required secondary measurements for additional potency-tested candidates where possible.\"}",
+      "call_id": "call_8e34efb478cd4e8390cb0ea75f9ab229"
+    }
+  ],
+  "thread_id": "01a22fab-a88c-7372-bfac-72c8271e9657",
+  "turn_id": "01a22fab-a8f8-7d71-8d11-bfdf690eb001",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 5523,
+      "outputTokens": 44,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 5567
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 5523,
+      "outputTokens": 44,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 5567
+    }
+  },
+  "elapsed_seconds": 3.251992916688323,
+  "application_retries": 0,
+  "rollout_sha256": "b501fd165a1b7b301c736f31f2b1480e2d3d4e6378dd71d1fc44a37658d8cf12",
+  "events_sha256": "aa327c4ca43a46db3ce7d439c5f89a8347c835217f4d486d428cb981b3111fe9"
+}

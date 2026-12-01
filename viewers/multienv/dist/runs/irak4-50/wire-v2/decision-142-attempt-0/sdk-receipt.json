@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":56,\"exact_jumps\":2,\"rationale\":\"I will explore remaining two-step neighbors of the most potent measured compound to seek analogues that preserve strong IRAK4 inhibition while offering lower efflux.\"}",
+      "call_id": "call_c4fc7b1b1bf8470a989fe3d1971acc2d"
+    }
+  ],
+  "thread_id": "01a230a2-0ed8-79e1-bf9c-acd134d86f33",
+  "turn_id": "01a230a2-201b-79d0-8d02-0e3d12074020",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 18769,
+      "outputTokens": 61,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 18830
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 18769,
+      "outputTokens": 61,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 18830
+    }
+  },
+  "elapsed_seconds": 7.3997841672971845,
+  "application_retries": 0,
+  "rollout_sha256": "2d0aebdd9810dbc47c2532604d6ae75570b67b327583a8b83a07ecc2b34cbaa9",
+  "events_sha256": "83f6ee494bb89b20a43f9e49b40b14fc84cd70a32009527118fda85e65517e84"
+}

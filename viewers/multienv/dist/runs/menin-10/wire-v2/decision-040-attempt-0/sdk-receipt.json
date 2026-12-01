@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will use the final potency measurement to seek another strong menin binder that can be evaluated with the remaining cellular endpoint allowance.\"}",
+      "call_id": "call_f56c477dc59645ddb6119413b5572e5b"
+    }
+  ],
+  "thread_id": "01a22f3f-9128-7c91-b1e3-9b58f96f65b1",
+  "turn_id": "01a22f3f-eadb-7c23-a317-b630f2df4d67",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 6572,
+      "outputTokens": 49,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 6621
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 6572,
+      "outputTokens": 49,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 6621
+    }
+  },
+  "elapsed_seconds": 25.43806470837444,
+  "application_retries": 0,
+  "rollout_sha256": "9d0e28c65313a4a9304ae2f9153b0354ac6c1eaa93f728c3548148aa039b91f0",
+  "events_sha256": "023e46a3ddee0004139f8db04002667cf50ba8bffb44294d03b2d7afdeb6b7a9"
+}

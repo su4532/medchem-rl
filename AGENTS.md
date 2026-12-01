@@ -61,3 +61,27 @@ prediction's F1 alongside the model's final F1 and the signed change
 (final minus starting). Include this comparison in each condition's results row
 for both contact F1 and distance-tolerant F1; a separate baseline row alone is
 not sufficient.
+
+# Primary benchmark metric: elite recall
+
+Douglas decided on November 30, 2026 that **% elite recovery** is the primary
+benchmark metric, and clarified that this means **elite recall**: the percentage
+of all elite compounds in an environment that are recovered, rather than the
+percentage of rollouts finding at least one elite.
+
+For each rollout, report `100 * |measured compounds intersect elite set| /
+|elite set|`, counting distinct compounds. Define the elite set over the full
+environment pool: exact pActivity within `log10(3)` of the best exact pActivity,
+inclusive with the existing numerical tolerance. Censored values are not exact
+elite labels. Displayed or proposed compounds do not count as recovered. State
+the assay budget alongside the score and retain per-environment counts and
+aggregation details. Pass@8, any-elite hit rate, potency gain, and assay use are
+supporting metrics; existing binary `elite_recovery_rate` fields must not be
+silently relabeled as elite recall.
+
+New benchmark prompts should ask for as many distinct elite compounds as
+possible within the fixed assay allowance, and should not stop at the first
+elite hit. Keep hidden labels evaluator-owned. This decision supersedes the
+earlier headline emphasis on binary recovery/pass@8. Preserve frozen experiment
+prompts, training rewards, sources, evidence, and resume state; any retrospective
+recall analysis belongs in a separately labeled report.

@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":84,\"rationale\":\"I will test compound 84 because it combines compound 44’s potent methylcyclopropyl configuration with the bridged ether scaffold associated with lower measured efflux in compound 27.\"}",
+      "call_id": "call_c55b836539a148ca94c3bdcc8b4bacbe"
+    }
+  ],
+  "thread_id": "01a22fab-8728-77b2-a65c-c83015d99a85",
+  "turn_id": "01a22fab-9351-7fb3-b1b8-99cc6015c709",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 5946,
+      "outputTokens": 64,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 6010
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 5946,
+      "outputTokens": 64,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 6010
+    }
+  },
+  "elapsed_seconds": 6.026716833002865,
+  "application_retries": 0,
+  "rollout_sha256": "f0029f4744603452400742199aa6165bbd422c1fd18155769d7885c044d18f96",
+  "events_sha256": "70237e581a99a89c781e2d085fcf7e365dbc2b751b51b13bba12ac48ff4d259d"
+}

@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":36,\"rationale\":\"I will test the remaining cis-methylcyclopropyl stereoisomer to seek the high potency observed in related analogues while probing a stereochemical change that may alter efflux.\"}",
+      "call_id": "call_345eb4bad13048c5819bd9a51a37e069"
+    }
+  ],
+  "thread_id": "01a230a6-cc35-7de3-9c6d-01704d5df957",
+  "turn_id": "01a230a6-df51-78b0-9b13-12a5247909e4",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 22450,
+      "outputTokens": 64,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 22514
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 22450,
+      "outputTokens": 64,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 22514
+    }
+  },
+  "elapsed_seconds": 7.899145540781319,
+  "application_retries": 0,
+  "rollout_sha256": "d3630a4636e9a2bf5b87c671b638279861d63528d85b77cf648037f72d491038",
+  "events_sha256": "c5fd97e0ee9549cbb5b9a27ed33d6cd78d8d27384510ebcff3cba41adc54efe7"
+}

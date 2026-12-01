@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a22fa7-4fc4-7c92-b10e-fe05cedde2d8",
+      "turnId": "01a22fa7-60c1-72a2-ae05-5ec4aaa29db9",
+      "callId": "call_dc9ff5e6c2ec4edfa7644b635b9481d5",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "endpoint",
+        "rationale": "I will measure the starting compound’s MDR1-MDCK efflux ratio to assess its secondary profile alongside its strong measured IRAK4 potency."
+      }
+    }
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_023596259b6f2042016b0e7f6ad29c87d0a35288da0cf6c97a",
+    "metadata": {
+      "turn_id": "01a230a1-b139-7b91-8fad-e6f76d07c43d"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796112234.828695,
+      "turn_id": "01a230a1-b139-7b91-8fad-e6f76d07c43d"
+    },
+    "call_id": "call_41a053bb372445daa997685271992cf5",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional analogues for stronger IRAK4 potency with low-efflux potential, since the latest spirocyclopropyl stereoisomer remains less potent than the leading measured candidates.\"}",
+    "status": "completed"
+  }
+]

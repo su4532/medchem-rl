@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0b327fd8c601f990016b0e81f88a3c87d0a4646426de12c936",
+    "metadata": {
+      "turn_id": "01a230ab-a87f-7963-91d0-21ed095ae9ef"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796112888.5468812,
+      "turn_id": "01a230ab-a87f-7963-91d0-21ed095ae9ef"
+    },
+    "call_id": "call_a4bdcfb3e08c4a3ba5d6afb56a93934b",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will acquire remaining supported endpoint measurements because the potency allowance is exhausted and endpoint assays remain available.\"}",
+    "status": "completed"
+  }
+]

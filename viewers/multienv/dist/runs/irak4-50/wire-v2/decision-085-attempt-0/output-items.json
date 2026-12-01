@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0a74ec4ff14825fb016b0e7d5da7e487d0886342d9f79e0de6",
+    "metadata": {
+      "turn_id": "01a23099-ae57-7320-ae15-814efd94de13"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111709.66865,
+      "turn_id": "01a23099-ae57-7320-ae15-814efd94de13"
+    },
+    "call_id": "call_cae60ee9bbdf408f9f45cd7c7b73ec92",
+    "namespace": "medchem",
+    "name": "assay_potency",
+    "arguments": "{\"compound_id\":1,\"rationale\":\"I will test the opposite spirocyclopropyl stereoisomer of compound 83 to seek improved IRAK4 potency while retaining the substitution associated with the lowest observed efflux.\"}",
+    "status": "completed"
+  }
+]

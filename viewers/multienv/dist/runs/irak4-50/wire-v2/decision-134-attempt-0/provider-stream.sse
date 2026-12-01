@@ -1,0 +1,183 @@
+event: response.created
+data: {"type":"response.created","sequence_number":0,"safety_buffering":false,"response":{"input_transformations":[],"id":"resp_043175585114c428016b0e7f457ec087d0b80027569eac2e07","object":"response","created_at":1796112197,"completed_at":null,"status":"in_progress","background":false,"frequency_penalty":0.0,"presence_penalty":0.0,"moderation":null,"model":"gpt-6-astra","access_programs":{"cyber":"standard"},"previous_response_id":null,"instructions":null,"output":[],"error":null,"incomplete_details":null,"tools":[{"type":"namespace","name":"medchem","description":"Measured medicinal chemistry environment.","tools":[{"type":"function","strict":false,"name":"assay_endpoint","description":"Purchase one listed endpoint of a potency-measured compound.","output_schema":null,"parameters":{"type":"object","properties":{"compound_id":{"type":"integer"},"endpoint_id":{"type":"string"},"rationale":{"type":"string","description":"One prospective sentence, at most 40 words and 400 characters."}},"required":["compound_id","endpoint_id","rationale"],"additionalProperties":false}}]}],"tool_choice":"auto","parallel_tool_calls":false,"prompt_cache_key":"92057e23-8942-5c5b-8bf5-b0918b48d086","prompt_cache_retention":"24h","text":{"format":{"type":"text"},"verbosity":"low"},"top_p":0.98,"top_logprobs":0,"temperature":1.0,"reasoning":{"effort":"low","context":"all_turns","summary":null,"mode":"standard"},"user":null,"usage":null,"tool_usage":{"image_gen":{"input_tokens":0,"output_tokens":0,"total_tokens":0,"input_tokens_details":{"text_tokens":0,"image_tokens":0},"output_tokens_details":{"image_tokens":0,"text_tokens":0}},"web_search":{"num_requests":0}},"safety_identifier":"user-b7mMFWBpmzbZVfZEAME0kLTR","store":false,"metadata":{},"max_output_tokens":null,"max_tool_calls":null,"service_tier":"auto","truncation":"disabled","image":{"context_compression":"disabled"}}}
+
+event: response.in_progress
+data: {"type":"response.in_progress","sequence_number":1,"safety_buffering":false,"response":{"input_transformations":[],"id":"resp_043175585114c428016b0e7f457ec087d0b80027569eac2e07","object":"response","created_at":1796112197,"completed_at":null,"status":"in_progress","background":false,"frequency_penalty":0.0,"presence_penalty":0.0,"moderation":null,"model":"gpt-6-astra","access_programs":{"cyber":"standard"},"previous_response_id":null,"instructions":null,"output":[],"error":null,"incomplete_details":null,"tools":[{"type":"namespace","name":"medchem","description":"Measured medicinal chemistry environment.","tools":[{"type":"function","strict":false,"name":"assay_endpoint","description":"Purchase one listed endpoint of a potency-measured compound.","output_schema":null,"parameters":{"type":"object","properties":{"compound_id":{"type":"integer"},"endpoint_id":{"type":"string"},"rationale":{"type":"string","description":"One prospective sentence, at most 40 words and 400 characters."}},"required":["compound_id","endpoint_id","rationale"],"additionalProperties":false}}]}],"tool_choice":"auto","parallel_tool_calls":false,"prompt_cache_key":"92057e23-8942-5c5b-8bf5-b0918b48d086","prompt_cache_retention":"24h","text":{"format":{"type":"text"},"verbosity":"low"},"top_p":0.98,"top_logprobs":0,"temperature":1.0,"reasoning":{"effort":"low","context":"all_turns","summary":null,"mode":"standard"},"user":null,"usage":null,"tool_usage":{"image_gen":{"input_tokens":0,"output_tokens":0,"total_tokens":0,"input_tokens_details":{"text_tokens":0,"image_tokens":0},"output_tokens_details":{"image_tokens":0,"text_tokens":0}},"web_search":{"num_requests":0}},"safety_identifier":"user-b7mMFWBpmzbZVfZEAME0kLTR","store":false,"metadata":{},"max_output_tokens":null,"max_tool_calls":null,"service_tier":"auto","truncation":"disabled","image":{"context_compression":"disabled"}}}
+
+event: response.output_item.added
+data: {"type":"response.output_item.added","sequence_number":2,"output_index":0,"item":{"type":"function_call","id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","metadata":{"turn_id":"01a230a1-2254-7a23-b266-993c0557a1ba"},"internal_chat_message_metadata_passthrough":{"turn_id":"01a230a1-2254-7a23-b266-993c0557a1ba"},"call_id":"call_99efb9140e8c436396f99e219f526698","namespace":"medchem","name":"assay_endpoint","arguments":"","status":"in_progress"}}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":3,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"{\"","obfuscation":"s9HHZM3EZi2yBX"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":4,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"compound","obfuscation":"eooz4CRe"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":5,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"_id","obfuscation":"YUFzZj4UrQYDh"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":6,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"\":","obfuscation":"xnxfp1wrul6sJ5"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":7,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"17","obfuscation":"FB0fq8miKfHPtQ"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":8,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":",\"","obfuscation":"A78AwG0dDr7vQW"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":9,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"endpoint","obfuscation":"wdYseSrM"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":10,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"_id","obfuscation":"cAxNqoPraTC3D"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":11,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"\":\"","obfuscation":"x9ZHpVnAKD0Q8"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":12,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"E","obfuscation":"r9ow6QRH7JwoCcM"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":13,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"003","obfuscation":"B6tvQp7n6EkIC"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":14,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"\",\"","obfuscation":"SK8j1SrDgHPrw"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":15,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"r","obfuscation":"TrZgdjPs2ZHcT7W"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":16,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"ationale","obfuscation":"ihQKiII5"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":17,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"\":\"","obfuscation":"BoGUj7cZd9gEu"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":18,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"I","obfuscation":"8Yx1p4tAo9vjQqc"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":19,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" will","obfuscation":"nst7ApQ3c31"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":20,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" measure","obfuscation":"HTCQLpH1"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":21,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" compound","obfuscation":"51wWgLr"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":22,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" ","obfuscation":"iECIe6yl8k7K0St"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":23,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"17","obfuscation":"TT1kzuYCD2Onuv"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":24,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"’s","obfuscation":"S9GEeolU5U6X3S"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":25,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" MDR","obfuscation":"j0kt9Hu5XVfH"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":26,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"1","obfuscation":"w9vrs37aC9FS1Sj"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":27,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"-M","obfuscation":"bjunJNiI8fT8Nw"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":28,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"D","obfuscation":"I368quRr7lQd8Zv"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":29,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"CK","obfuscation":"MwhRCZWlrnEbic"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":30,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" eff","obfuscation":"qMORqMTGbNzh"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":31,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"lux","obfuscation":"6o8Z9DcWaMiha"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":32,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" ratio","obfuscation":"nYojotzxgq"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":33,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" to","obfuscation":"oJfptPCzgllZp"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":34,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" test","obfuscation":"5gvNfFA6Teq"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":35,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" whether","obfuscation":"9ju3ouh2"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":36,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" its","obfuscation":"WEQifSwB1eLm"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":37,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" exceptionally","obfuscation":"Yn"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":38,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" strong","obfuscation":"5hwQbIYhq"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":39,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" IRA","obfuscation":"hMoNVQhbiDMj"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":40,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"K","obfuscation":"bJ6plgsHIrXAXaR"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":41,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"4","obfuscation":"jLBMWKdCfBSBwL3"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":42,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" potency","obfuscation":"5uh4jmBa"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":43,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" accompanies","obfuscation":"N9KY"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":44,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" lower","obfuscation":"PR5s5EB8Dd"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":45,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" eff","obfuscation":"F3vP17zJ2zYW"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":46,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"lux","obfuscation":"X38CZnzeoxcPB"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":47,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" than","obfuscation":"1YcU7do3cQc"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":48,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" its","obfuscation":"QflAafNYs8mW"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":49,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" bicy","obfuscation":"SZQKxhaPp1h"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":50,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"clic","obfuscation":"ThvFQ370R1aE"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":51,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" ether","obfuscation":"KFhDdKD2D7"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":52,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":" stere","obfuscation":"Us8wJWg4jt"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":53,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"ois","obfuscation":"9lXcfTQuIajjR"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":54,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"omer","obfuscation":"3Yw8nQvn340U"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":55,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":".\"","obfuscation":"OigpyBj5ZW2Ow8"}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","sequence_number":56,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"delta":"}","obfuscation":"ksdVRPFXPoSBDM5"}
+
+event: response.function_call_arguments.done
+data: {"type":"response.function_call_arguments.done","sequence_number":57,"item_id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","output_index":0,"arguments":"{\"compound_id\":17,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 17’s MDR1-MDCK efflux ratio to test whether its exceptionally strong IRAK4 potency accompanies lower efflux than its bicyclic ether stereoisomer.\"}"}
+
+event: response.output_item.done
+data: {"type":"response.output_item.done","sequence_number":58,"output_index":0,"item":{"type":"function_call","id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","metadata":{"turn_id":"01a230a1-2254-7a23-b266-993c0557a1ba"},"internal_chat_message_metadata_passthrough":{"create_time":1796112198.3005328,"turn_id":"01a230a1-2254-7a23-b266-993c0557a1ba"},"call_id":"call_99efb9140e8c436396f99e219f526698","namespace":"medchem","name":"assay_endpoint","arguments":"{\"compound_id\":17,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 17’s MDR1-MDCK efflux ratio to test whether its exceptionally strong IRAK4 potency accompanies lower efflux than its bicyclic ether stereoisomer.\"}","status":"completed"}}
+
+event: response.metadata
+data: {"type":"response.metadata","sequence_number":59,"response_id":"resp_043175585114c428016b0e7f457ec087d0b80027569eac2e07","metadata":{"openai_chatgpt_moderation_metadata":{"prompt":{},"generation":{},"tool_call":{},"tool_response":{}}}}
+
+event: response.completed
+data: {"type":"response.completed","sequence_number":60,"safety_buffering":false,"response":{"input_transformations":[],"id":"resp_043175585114c428016b0e7f457ec087d0b80027569eac2e07","object":"response","created_at":1796112197,"completed_at":1796112199,"status":"completed","background":false,"frequency_penalty":0.0,"presence_penalty":0.0,"moderation":null,"model":"gpt-6-astra","access_programs":{"cyber":"standard"},"previous_response_id":null,"instructions":null,"output":[{"type":"function_call","id":"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992","metadata":{"turn_id":"01a230a1-2254-7a23-b266-993c0557a1ba"},"internal_chat_message_metadata_passthrough":{"create_time":1796112198.3005328,"turn_id":"01a230a1-2254-7a23-b266-993c0557a1ba"},"call_id":"call_99efb9140e8c436396f99e219f526698","namespace":"medchem","name":"assay_endpoint","arguments":"{\"compound_id\":17,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 17’s MDR1-MDCK efflux ratio to test whether its exceptionally strong IRAK4 potency accompanies lower efflux than its bicyclic ether stereoisomer.\"}","status":"completed"}],"error":null,"incomplete_details":null,"tools":[{"type":"namespace","name":"medchem","description":"Measured medicinal chemistry environment.","tools":[{"type":"function","strict":false,"name":"assay_endpoint","description":"Purchase one listed endpoint of a potency-measured compound.","output_schema":null,"parameters":{"type":"object","properties":{"compound_id":{"type":"integer"},"endpoint_id":{"type":"string"},"rationale":{"type":"string","description":"One prospective sentence, at most 40 words and 400 characters."}},"required":["compound_id","endpoint_id","rationale"],"additionalProperties":false}}]}],"tool_choice":"auto","parallel_tool_calls":false,"prompt_cache_key":"92057e23-8942-5c5b-8bf5-b0918b48d086","prompt_cache_retention":"24h","text":{"format":{"type":"text"},"verbosity":"low"},"top_p":0.98,"top_logprobs":0,"temperature":1.0,"reasoning":{"effort":"low","context":"all_turns","summary":null,"mode":"standard"},"user":null,"usage":{"input_tokens":17383,"input_tokens_details":{"cached_tokens":0,"cache_write_tokens":0,"cache_write_tokens_details":{"ttl_30m_tokens":0,"ttl_12h_tokens":0}},"output_tokens":69,"output_tokens_details":{"reasoning_tokens":0},"total_tokens":17452,"attribution":{"items":{"at_043175585114c428016b0e7f45811487d09951472a572fa36f":{"input_tokens":158,"cached_tokens":0,"cache_write_tokens":0,"output_tokens":0},"cnfu_043175585114c428016b0e7f45811487d0a523e42e543476b4":{"input_tokens":0,"cached_tokens":0,"cache_write_tokens":0,"output_tokens":0},"fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992":{"input_tokens":2,"cached_tokens":0,"cache_write_tokens":0,"output_tokens":69},"msg_043175585114c428016b0e7f45811487d089781733e53b5cb5":{"input_tokens":747,"cached_tokens":0,"cache_write_tokens":0,"output_tokens":0,"content":[{"input_tokens":747,"cached_tokens":0,"cache_write_tokens":0,"output_tokens":0}]},"msg_043175585114c428016b0e7f45811487d09055c0b76e9b37c9":{"input_tokens":1631,"cached_tokens":0,"cache_write_tokens":0,"output_tokens":0,"content":[{"input_tokens":1631,"cached_tokens":0,"cache_write_tokens":0,"output_tokens":0}]},"msg_043175585114c428016b0e7f45811487d0ad15870add975136":{"input_tokens":52,"cached_tokens":0,"cache_write_tokens":0,"output_tokens":0,"content":[{"input_tokens":52,"cached_tokens":0,"cache_write_tokens":0,"output_tokens":0}]},"msg_043175585114c428016b0e7f45811487d0bdac40711401c2a1":{"input_tokens":14793,"cached_tokens":0,"cache_write_tokens":0,"output_tokens":0,"content":[{"input_tokens":14793,"cached_tokens":0,"cache_write_tokens":0,"output_tokens":0}]}}}},"tool_usage":{"image_gen":{"input_tokens":0,"output_tokens":0,"total_tokens":0,"input_tokens_details":{"text_tokens":0,"image_tokens":0},"output_tokens_details":{"image_tokens":0,"text_tokens":0}},"web_search":{"num_requests":0}},"safety_identifier":"user-b7mMFWBpmzbZVfZEAME0kLTR","store":false,"metadata":{},"max_output_tokens":null,"max_tool_calls":null,"service_tier":"default","truncation":"disabled","image":{"context_compression":"disabled"}}}
+

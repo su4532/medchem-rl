@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":107,\"exact_jumps\":2,\"rationale\":\"I will explore the two-jump shell around compound 107 to broaden the search beyond tested immediate analogues while seeking compounds retaining strong menin potency and favorable cellular activity.\"}",
+      "call_id": "call_ab070bea0b194d49b024174a6375c45d"
+    }
+  ],
+  "thread_id": "01a22f3e-5081-7e93-b196-90efead60c87",
+  "turn_id": "01a22f3e-6d56-79b1-8c8a-84d1a126055e",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 5929,
+      "outputTokens": 65,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 5994
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 5929,
+      "outputTokens": 65,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 5994
+    }
+  },
+  "elapsed_seconds": 10.732803417369723,
+  "application_retries": 0,
+  "rollout_sha256": "d11b857ca067845cb1101a5c5a5d5d5319aceac34831958712e93fc8714ac7ce",
+  "events_sha256": "3479c2e252f110590cf33672ee730b0555b4b9827743891256a7f52a4062428f"
+}

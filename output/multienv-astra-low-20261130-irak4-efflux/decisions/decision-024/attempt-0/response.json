@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":37,\"exact_jumps\":1,\"rationale\":\"I will explore immediate neighbors of potent compound 37 to seek analogues retaining IRAK4 activity with supported MDR1-MDCK measurements for potential joint recovery.\"}",
+      "call_id": "call_efe004639bdd4e34a4f7eba83d59c538"
+    }
+  ],
+  "thread_id": "01a22faa-ab6c-7430-91ec-80cdc83ea271",
+  "turn_id": "01a22faa-b113-7011-ae00-6940b6d6048a",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 4865,
+      "outputTokens": 63,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 4928
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 4865,
+      "outputTokens": 63,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 4928
+    }
+  },
+  "elapsed_seconds": 4.019420916214585,
+  "application_retries": 0,
+  "rollout_sha256": "54e1a3eea42ca74c0d786878477d811d02c10db0325ad6ae8fc54c4cc10d31af",
+  "events_sha256": "9f1557bc326b4168a2d5a1fa1c56b13878b9371111e76764d2dee664039e68ac"
+}

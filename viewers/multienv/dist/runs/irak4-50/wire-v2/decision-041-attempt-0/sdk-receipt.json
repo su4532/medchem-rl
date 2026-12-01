@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_endpoint",
+      "arguments": "{\"compound_id\":49,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 49’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is accompanied by reduced efflux after the bicyclic ether modification.\"}",
+      "call_id": "call_ab5afbe0a3ab4b9db9265bab2b453496"
+    }
+  ],
+  "thread_id": "01a23094-783d-7aa0-bcfd-4273a0bf0fe7",
+  "turn_id": "01a23094-83c1-7010-a927-024b8c0e2547",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 6596,
+      "outputTokens": 68,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 6664
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 6596,
+      "outputTokens": 68,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 6664
+    }
+  },
+  "elapsed_seconds": 5.8628165405243635,
+  "application_retries": 0,
+  "rollout_sha256": "8533c8bd4978212e9eb82d159290c85ea3ae4840ebc827be28099eca93290686",
+  "events_sha256": "1d89a8a9de5cbf61db622df175a029c260b8d0a0fdb7251e21f95ce9848aa3d0"
+}

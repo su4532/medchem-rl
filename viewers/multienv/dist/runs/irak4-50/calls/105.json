@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":50,\"exact_jumps\":1,\"rationale\":\"I will explore immediate neighbors of compound 50 to seek further potency gains while probing nonpolar substituent changes that may retain favorable efflux.\"}",
+      "call_id": "call_c2cfe259cc2446f8a0c2b37911d6dde2"
+    }
+  ],
+  "thread_id": "01a2309c-7981-7c70-9bf6-c00f833ea0a0",
+  "turn_id": "01a2309c-977d-7d42-bf4f-edb96853e70b",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 14324,
+      "outputTokens": 59,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 14383
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 14324,
+      "outputTokens": 59,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 14383
+    }
+  },
+  "elapsed_seconds": 10.307748584076762,
+  "application_retries": 0,
+  "rollout_sha256": "fe10ec831706b90d8ed0dc0f8e60716391c166905cb32788b8042f00c5679cfd",
+  "events_sha256": "daa5a277070f42a94ea67f5725ff15cac1d79ff7f7b33b5e99cbb7b1878b88f7"
+}

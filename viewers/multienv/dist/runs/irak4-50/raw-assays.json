@@ -1,0 +1,5080 @@
+{
+  "status": "complete",
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "environment_id": "bindingdb_patents_10429f287cee4226__db29073f905b",
+  "assay_caps": {
+    "potency": 43,
+    "endpoint": 43
+  },
+  "interpretation": "Acquired measurements only. Original source values are included alongside exact environment-delivered records. Missing efflux in this report means not acquired. No hidden model reasoning is exported.",
+  "compound_summary": [
+    {
+      "compound_id": 42,
+      "supplied_start": true,
+      "source_compound_id": "BDBM665836",
+      "potency_raw_value": 6.3,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 8.200659450546418,
+      "efflux_raw_values": [
+        "3.8"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 27,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665855",
+      "potency_raw_value": 1.0,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.0,
+      "efflux_raw_values": [
+        "3.2"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 77,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665780",
+      "potency_raw_value": 0.5,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.301029995663981,
+      "efflux_raw_values": [
+        "6.9"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 58,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665776",
+      "potency_raw_value": 11.0,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 7.958607314841775,
+      "efflux_raw_values": [
+        "2.1"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 11,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665711",
+      "potency_raw_value": 0.3,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.522878745280337,
+      "efflux_raw_values": [
+        "3.8"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 37,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665840",
+      "potency_raw_value": 1.2,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 8.920818753952375,
+      "efflux_raw_values": [],
+      "secondary_acquisitions": 0
+    },
+    {
+      "compound_id": 63,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665777",
+      "potency_raw_value": 0.7,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.154901959985743,
+      "efflux_raw_values": [
+        "2.9"
+      ],
+      "secondary_acquisitions": 2
+    },
+    {
+      "compound_id": 68,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665887",
+      "potency_raw_value": 34.6,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 7.460923901207224,
+      "efflux_raw_values": [
+        "3.4"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 65,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665841",
+      "potency_raw_value": 6.1,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 8.214670164989233,
+      "efflux_raw_values": [],
+      "secondary_acquisitions": 0
+    },
+    {
+      "compound_id": 49,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665742",
+      "potency_raw_value": 0.6,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.221848749616356,
+      "efflux_raw_values": [
+        "2.8"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 18,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665730",
+      "potency_raw_value": 0.5,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.301029995663981,
+      "efflux_raw_values": [
+        "5.4"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 28,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665729",
+      "potency_raw_value": 0.3,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.522878745280337,
+      "efflux_raw_values": [
+        "2.7"
+      ],
+      "secondary_acquisitions": 2
+    },
+    {
+      "compound_id": 34,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665710",
+      "potency_raw_value": 0.3,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.522878745280337,
+      "efflux_raw_values": [
+        "4.3"
+      ],
+      "secondary_acquisitions": 2
+    },
+    {
+      "compound_id": 2,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665749",
+      "potency_raw_value": 1.8,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 8.744727494896694,
+      "efflux_raw_values": [
+        "3.1"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 86,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665909",
+      "potency_raw_value": 2.5,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 8.602059991327963,
+      "efflux_raw_values": [],
+      "secondary_acquisitions": 0
+    },
+    {
+      "compound_id": 8,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665805",
+      "potency_raw_value": 0.3,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.522878745280337,
+      "efflux_raw_values": [
+        "3.0"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 56,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665806",
+      "potency_raw_value": 0.1,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 10.0,
+      "efflux_raw_values": [
+        "4.0"
+      ],
+      "secondary_acquisitions": 2
+    },
+    {
+      "compound_id": 26,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665807",
+      "potency_raw_value": 0.5,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.301029995663981,
+      "efflux_raw_values": [
+        "7.1"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 83,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665850",
+      "potency_raw_value": 0.8,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.096910013008056,
+      "efflux_raw_values": [
+        "1.4"
+      ],
+      "secondary_acquisitions": 2
+    },
+    {
+      "compound_id": 1,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665851",
+      "potency_raw_value": 1.7,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 8.769551078621726,
+      "efflux_raw_values": [
+        "1.5"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 84,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665834",
+      "potency_raw_value": 4.0,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 8.397940008672037,
+      "efflux_raw_values": [
+        "5.2"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 21,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665743",
+      "potency_raw_value": 0.2,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.698970004336019,
+      "efflux_raw_values": [
+        "5.5"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 82,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665752",
+      "potency_raw_value": 0.5,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.301029995663981,
+      "efflux_raw_values": [
+        "18.1"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 50,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665839",
+      "potency_raw_value": 0.4,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.397940008672037,
+      "efflux_raw_values": [],
+      "secondary_acquisitions": 0
+    },
+    {
+      "compound_id": 44,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665884",
+      "potency_raw_value": 0.2,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.698970004336019,
+      "efflux_raw_values": [
+        "10.8"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 32,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665810",
+      "potency_raw_value": 0.3,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.522878745280337,
+      "efflux_raw_values": [
+        "9.0"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 80,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665762",
+      "potency_raw_value": 0.5,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.301029995663981,
+      "efflux_raw_values": [
+        "5.0"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 72,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665876",
+      "potency_raw_value": 0.5,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.301029995663981,
+      "efflux_raw_values": [
+        "6.4"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 14,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665848",
+      "potency_raw_value": 2.7,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 8.568636235841012,
+      "efflux_raw_values": [
+        "1.0"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 5,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665708",
+      "potency_raw_value": 0.8,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.096910013008056,
+      "efflux_raw_values": [
+        "9.4"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 17,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665885",
+      "potency_raw_value": 0.2,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.698970004336019,
+      "efflux_raw_values": [
+        "10.9"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 20,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665849",
+      "potency_raw_value": 1.1,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 8.958607314841775,
+      "efflux_raw_values": [
+        "1.2"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 40,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665754",
+      "potency_raw_value": 0.6,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.221848749616356,
+      "efflux_raw_values": [
+        "4.1"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 12,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665910",
+      "potency_raw_value": 0.5,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.301029995663981,
+      "efflux_raw_values": [],
+      "secondary_acquisitions": 0
+    },
+    {
+      "compound_id": 13,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665808",
+      "potency_raw_value": 0.5,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.301029995663981,
+      "efflux_raw_values": [
+        "7.0"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 54,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665847",
+      "potency_raw_value": 0.4,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.397940008672037,
+      "efflux_raw_values": [
+        "2.8"
+      ],
+      "secondary_acquisitions": 2
+    },
+    {
+      "compound_id": 22,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665874",
+      "potency_raw_value": 0.3,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.522878745280337,
+      "efflux_raw_values": [
+        "8.1"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 29,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665761",
+      "potency_raw_value": 0.8,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.096910013008056,
+      "efflux_raw_values": [
+        "5.5"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 81,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665833",
+      "potency_raw_value": 4.2,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 8.3767507096021,
+      "efflux_raw_values": [
+        "5.3"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 74,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665906",
+      "potency_raw_value": 1.7,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 8.769551078621726,
+      "efflux_raw_values": [],
+      "secondary_acquisitions": 0
+    },
+    {
+      "compound_id": 10,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665748",
+      "potency_raw_value": 0.5,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.301029995663981,
+      "efflux_raw_values": [
+        "2.9"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 66,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665745",
+      "potency_raw_value": 0.2,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 9.698970004336019,
+      "efflux_raw_values": [
+        "5.1"
+      ],
+      "secondary_acquisitions": 1
+    },
+    {
+      "compound_id": 36,
+      "supplied_start": false,
+      "source_compound_id": "BDBM665846",
+      "potency_raw_value": 1.2,
+      "potency_raw_relation": "=",
+      "potency_raw_unit": "nM",
+      "p_activity": 8.920818753952375,
+      "efflux_raw_values": [
+        "2.6"
+      ],
+      "secondary_acquisitions": 1
+    }
+  ],
+  "assays": [
+    {
+      "decision": 0,
+      "supplied_start": true,
+      "compound_id": 42,
+      "node_id": "mol_00ead30c6c6c9613a7bf",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 6.3,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "6.30"
+      ],
+      "source_compound_id": "BDBM665836",
+      "source_measurement": {
+        "p_activity": 8.200659450546418,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 6.3,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665836",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400735:1125956:IC50 (nM)",
+            "smiles": "CO[C@H]1C[C@@H]1n1cccc(NC(=O)c2cn3cc(C45COC(C)(C4)C5)nc3nc2OC(C)C)c1=O",
+            "source_compound_id": "BDBM665836",
+            "provided_inchikey": "PPGZBZKYVPBYKX-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400735",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125956,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 6.3,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 8.200659450546418,
+            "original_value_text": "6.30"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 8.200659450546418,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 2,
+      "supplied_start": false,
+      "compound_id": 42,
+      "node_id": "mol_00ead30c6c6c9613a7bf",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "3.8",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_fdade5c5bb61b42baa428085",
+        "raw_value": "3.8",
+        "numeric_value": "3.8",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "140",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CO[C@H]1C[C@@H]1n1cccc(NC(=O)c2cn3cc(C45COC(C)(C4)C5)nc3nc2OC(C)C)c1=O",
+        "canonical_numeric": {
+          "value": 3.8,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "3.8",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 3.8,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 5,
+      "supplied_start": false,
+      "compound_id": 27,
+      "node_id": "mol_4043063cf48a8cafbbce",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 1.0,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "1.000"
+      ],
+      "source_compound_id": "BDBM665855",
+      "source_measurement": {
+        "p_activity": 9.0,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 1.0,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665855",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400754:1125975:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn([C@H]2C[C@@H]2C)c1=O",
+            "source_compound_id": "BDBM665855",
+            "provided_inchikey": "PWTPYKWGULDCHU-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400754",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125975,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 1.0,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.0,
+            "original_value_text": "1.000"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.0,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 7,
+      "supplied_start": false,
+      "compound_id": 27,
+      "node_id": "mol_4043063cf48a8cafbbce",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "3.2",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_07f415493dd3cc152755f850",
+        "raw_value": "3.2",
+        "numeric_value": "3.2",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "159",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn([C@H]2C[C@@H]2C)c1=O",
+        "canonical_numeric": {
+          "value": 3.2,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "3.2",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 3.2,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 10,
+      "supplied_start": false,
+      "compound_id": 77,
+      "node_id": "mol_a401bbc01d9fc0a9a664",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.5,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.500"
+      ],
+      "source_compound_id": "BDBM665780",
+      "source_measurement": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.5,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665780",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400679:1125900:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn([C@H]2C[C@@H]2F)c1=O",
+            "source_compound_id": "BDBM665780",
+            "provided_inchikey": "JBQIBYYUFQBHIQ-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400679",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125900,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.5,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.301029995663981,
+            "original_value_text": "0.500"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 12,
+      "supplied_start": false,
+      "compound_id": 77,
+      "node_id": "mol_a401bbc01d9fc0a9a664",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "6.9",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_567006df8e16d6747bb174c7",
+        "raw_value": "6.9",
+        "numeric_value": "6.9",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "84",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn([C@H]2C[C@@H]2F)c1=O",
+        "canonical_numeric": {
+          "value": 6.9,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "6.9",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 6.9,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 15,
+      "supplied_start": false,
+      "compound_id": 58,
+      "node_id": "mol_3f10cefe6580e9726bac",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 11.0,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "11.0"
+      ],
+      "source_compound_id": "BDBM665776",
+      "source_measurement": {
+        "p_activity": 7.958607314841775,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 11.0,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665776",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400675:1125896:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn([C@H]2CC2(C)C)c1=O",
+            "source_compound_id": "BDBM665776",
+            "provided_inchikey": "SOGQPQKDHNWTAW-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400675",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125896,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 11.0,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 7.958607314841775,
+            "original_value_text": "11.0"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 7.958607314841775,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 18,
+      "supplied_start": false,
+      "compound_id": 11,
+      "node_id": "mol_ac90d63f4be7e0c62042",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.3,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.300"
+      ],
+      "source_compound_id": "BDBM665711",
+      "source_measurement": {
+        "p_activity": 9.522878745280337,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.3,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665711",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400610:1125831:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn(C2CC2)c1=O)[C@]12CC[C@](C)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665711",
+            "provided_inchikey": "ZXPFUNMGHAHWSJ-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400610",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125831,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.3,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.522878745280337,
+            "original_value_text": "0.300"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.522878745280337,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 20,
+      "supplied_start": false,
+      "compound_id": 11,
+      "node_id": "mol_ac90d63f4be7e0c62042",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "3.8",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_f983bdcbd16116069d2cbf2d",
+        "raw_value": "3.8",
+        "numeric_value": "3.8",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "15",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@]34CC[C@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+        "canonical_numeric": {
+          "value": 3.8,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "3.8",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 3.8,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 23,
+      "supplied_start": false,
+      "compound_id": 37,
+      "node_id": "mol_072bfff533969798921b",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 1.2,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "1.20"
+      ],
+      "source_compound_id": "BDBM665840",
+      "source_measurement": {
+        "p_activity": 8.920818753952375,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 1.2,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665840",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400739:1125960:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn([C@H]2C[C@@H]2C)c1=O)[C@]12CC[C@](C)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665840",
+            "provided_inchikey": "DCUBQNAIDKZDRL-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400739",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125960,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 1.2,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 8.920818753952375,
+            "original_value_text": "1.20"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 8.920818753952375,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 25,
+      "supplied_start": false,
+      "compound_id": 58,
+      "node_id": "mol_3f10cefe6580e9726bac",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "2.1",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_14942e9f4c51bf0633ded34b",
+        "raw_value": "2.1",
+        "numeric_value": "2.1",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "80",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn([C@H]2CC2(C)C)c1=O",
+        "canonical_numeric": {
+          "value": 2.1,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "2.1",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 2.1,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 28,
+      "supplied_start": false,
+      "compound_id": 63,
+      "node_id": "mol_a7c80223d57429fd3f31",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.7,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.700"
+      ],
+      "source_compound_id": "BDBM665777",
+      "source_measurement": {
+        "p_activity": 9.154901959985743,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.7,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665777",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400676:1125897:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn([C@@H]2CC2(C)C)c1=O",
+            "source_compound_id": "BDBM665777",
+            "provided_inchikey": "SOGQPQKDHNWTAW-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400676",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125897,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.7,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.154901959985743,
+            "original_value_text": "0.700"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.154901959985743,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 30,
+      "supplied_start": false,
+      "compound_id": 63,
+      "node_id": "mol_a7c80223d57429fd3f31",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "2.9",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_8c955f044fe8b05051c7efe0",
+        "raw_value": "2.9",
+        "numeric_value": "2.9",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "81",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn([C@@H]2CC2(C)C)c1=O",
+        "canonical_numeric": {
+          "value": 2.9,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "2.9",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 2.9,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 33,
+      "supplied_start": false,
+      "compound_id": 68,
+      "node_id": "mol_5010410a2c9287e3bd21",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 34.6,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "34.6"
+      ],
+      "source_compound_id": "BDBM665887",
+      "source_measurement": {
+        "p_activity": 7.460923901207224,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 34.6,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665887",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400786:1126007:IC50 (nM)",
+            "smiles": "C[C@H]1C[C@H]1n1cccc(NC(=O)c2cn3cc(C45COC(C)(C4)C5)nc3nc2OC2CCC2)c1=O",
+            "source_compound_id": "BDBM665887",
+            "provided_inchikey": "RGAILSSFMOXNFY-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400786",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1126007,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 34.6,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 7.460923901207224,
+            "original_value_text": "34.6"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 7.460923901207224,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 36,
+      "supplied_start": false,
+      "compound_id": 65,
+      "node_id": "mol_26bef01a827dd61a98d5",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 6.1,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "6.10"
+      ],
+      "source_compound_id": "BDBM665841",
+      "source_measurement": {
+        "p_activity": 8.214670164989233,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 6.1,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665841",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400740:1125961:IC50 (nM)",
+            "smiles": "CC[C@@H]1C[C@H]1n1cccc(NC(=O)c2cn3cc(C45COC(C)(C4)C5)nc3nc2OC(C)C)c1=O",
+            "source_compound_id": "BDBM665841",
+            "provided_inchikey": "GFJYOAVHYDVILK-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400740",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125961,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 6.1,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 8.214670164989233,
+            "original_value_text": "6.10"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 8.214670164989233,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 39,
+      "supplied_start": false,
+      "compound_id": 49,
+      "node_id": "mol_6a236a6588aa03e2d6e4",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.6,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.600"
+      ],
+      "source_compound_id": "BDBM665742",
+      "source_measurement": {
+        "p_activity": 9.221848749616356,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.6,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665742",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400641:1125862:IC50 (nM)",
+            "smiles": "CCC12CCC(CO1)(C2)c1cn2cc(C(=O)Nc3cccn(C4CC4)c3=O)c(OC(C)C)nc2n1",
+            "source_compound_id": "BDBM665742",
+            "provided_inchikey": "GKTOXZFZNSDLEX-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400641",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125862,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.6,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.221848749616356,
+            "original_value_text": "0.600"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.221848749616356,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 41,
+      "supplied_start": false,
+      "compound_id": 49,
+      "node_id": "mol_6a236a6588aa03e2d6e4",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "2.8",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_ea65669724bf983cf92fa3ae",
+        "raw_value": "2.8",
+        "numeric_value": "2.8",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "46",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CCC12CCC(c3cn4cc(C(=O)Nc5cccn(C6CC6)c5=O)c(OC(C)C)nc4n3)(CO1)C2",
+        "canonical_numeric": {
+          "value": 2.8,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "2.8",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 2.8,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 44,
+      "supplied_start": false,
+      "compound_id": 18,
+      "node_id": "mol_738112fafd15b389af1a",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.5,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.500"
+      ],
+      "source_compound_id": "BDBM665730",
+      "source_measurement": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.5,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665730",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400629:1125850:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn(C2CC2)c1=O)C12CCC(C1)OC2",
+            "source_compound_id": "BDBM665730",
+            "provided_inchikey": "DZGYNJYFMUCDKH-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400629",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125850,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.5,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.301029995663981,
+            "original_value_text": "0.500"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 46,
+      "supplied_start": false,
+      "compound_id": 18,
+      "node_id": "mol_738112fafd15b389af1a",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "5.4",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_0dfabc0baabf5de3929c6d1f",
+        "raw_value": "5.4",
+        "numeric_value": "5.4",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "34",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc(C34CCC(C3)OC4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+        "canonical_numeric": {
+          "value": 5.4,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "5.4",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 5.4,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 49,
+      "supplied_start": false,
+      "compound_id": 28,
+      "node_id": "mol_0c36989db90378927e8f",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.3,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.300"
+      ],
+      "source_compound_id": "BDBM665729",
+      "source_measurement": {
+        "p_activity": 9.522878745280337,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.3,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665729",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400628:1125849:IC50 (nM)",
+            "smiles": "CCC12CC(c3cn4cc(C(=O)Nc5cccn(C6CC6)c5=O)c(OC(C)C)nc4n3)(CO1)C2",
+            "source_compound_id": "BDBM665729",
+            "provided_inchikey": "DLPHVYPZHJDQSY-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400628",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125849,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.3,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.522878745280337,
+            "original_value_text": "0.300"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.522878745280337,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 51,
+      "supplied_start": false,
+      "compound_id": 28,
+      "node_id": "mol_0c36989db90378927e8f",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "2.7",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_8803b3e18ea68e6b6ae68105",
+        "raw_value": "2.7",
+        "numeric_value": "2.7",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "33",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CCC12CC(c3cn4cc(C(=O)Nc5cccn(C6CC6)c5=O)c(OC(C)C)nc4n3)(CO1)C2",
+        "canonical_numeric": {
+          "value": 2.7,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "2.7",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 2.7,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 54,
+      "supplied_start": false,
+      "compound_id": 34,
+      "node_id": "mol_21336fc794af9fdc00d0",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.3,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.300"
+      ],
+      "source_compound_id": "BDBM665710",
+      "source_measurement": {
+        "p_activity": 9.522878745280337,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.3,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665710",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400609:1125830:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn(C2CC2)c1=O)[C@@]12CC[C@@](C)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665710",
+            "provided_inchikey": "ZXPFUNMGHAHWSJ-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400609",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125830,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.3,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.522878745280337,
+            "original_value_text": "0.300"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.522878745280337,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 56,
+      "supplied_start": false,
+      "compound_id": 34,
+      "node_id": "mol_21336fc794af9fdc00d0",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "4.3",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_601deb709e80dca0c3646b86",
+        "raw_value": "4.3",
+        "numeric_value": "4.3",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "14",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@@]34CC[C@@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+        "canonical_numeric": {
+          "value": 4.3,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "4.3",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 4.3,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 59,
+      "supplied_start": false,
+      "compound_id": 2,
+      "node_id": "mol_49b5dbbef29abfaec6c0",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 1.8,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "1.80"
+      ],
+      "source_compound_id": "BDBM665749",
+      "source_measurement": {
+        "p_activity": 8.744727494896694,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 1.8,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665749",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400648:1125869:IC50 (nM)",
+            "smiles": "CC[C@@H](C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn(C2CC2)c1=O)[C@]12CC[C@](C)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665749",
+            "provided_inchikey": "SQAXKQZXRMHHCP-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400648",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125869,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 1.8,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 8.744727494896694,
+            "original_value_text": "1.80"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 8.744727494896694,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 62,
+      "supplied_start": false,
+      "compound_id": 86,
+      "node_id": "mol_ede0076dd778eeba8149",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 2.5,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "2.50"
+      ],
+      "source_compound_id": "BDBM665909",
+      "source_measurement": {
+        "p_activity": 8.602059991327963,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 2.5,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665909",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400808:1126029:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1ccn(C)n1)[C@@]12CC[C@@](C)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665909",
+            "provided_inchikey": "LMOPMJZTYOECQQ-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400808",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1126029,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 2.5,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 8.602059991327963,
+            "original_value_text": "2.50"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 8.602059991327963,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 65,
+      "supplied_start": false,
+      "compound_id": 8,
+      "node_id": "mol_9dcbc1a8e64e19097978",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.3,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.300"
+      ],
+      "source_compound_id": "BDBM665805",
+      "source_measurement": {
+        "p_activity": 9.522878745280337,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.3,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665805",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400704:1125925:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn(C2CC2)c1=O)[C@H]1CCCOC1 |r|",
+            "source_compound_id": "BDBM665805",
+            "provided_inchikey": "XFFOKDBNUVJEHK-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400704",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125925,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.3,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.522878745280337,
+            "original_value_text": "0.300"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.522878745280337,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 67,
+      "supplied_start": false,
+      "compound_id": 8,
+      "node_id": "mol_9dcbc1a8e64e19097978",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "3.0",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_03b729b214573b58efc54022",
+        "raw_value": "3.0",
+        "numeric_value": "3.0",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "109",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@H]3CCCOC3)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+        "canonical_numeric": {
+          "value": 3.0,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "3.0",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 3.0,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 70,
+      "supplied_start": false,
+      "compound_id": 56,
+      "node_id": "mol_245293f0248dbfefd79c",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.1,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.100"
+      ],
+      "source_compound_id": "BDBM665806",
+      "source_measurement": {
+        "p_activity": 10.0,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.1,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665806",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400705:1125926:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn(C2CC2)c1=O)[C@@H]1CCCOC1 |r|",
+            "source_compound_id": "BDBM665806",
+            "provided_inchikey": "XFFOKDBNUVJEHK-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400705",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125926,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.1,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 10.0,
+            "original_value_text": "0.100"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 10.0,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 72,
+      "supplied_start": false,
+      "compound_id": 56,
+      "node_id": "mol_245293f0248dbfefd79c",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "4.0",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_c7f18c660ec53075d9aecb1e",
+        "raw_value": "4.0",
+        "numeric_value": "4.0",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "110",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@@H]3CCCOC3)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+        "canonical_numeric": {
+          "value": 4.0,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "4.0",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 4.0,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 75,
+      "supplied_start": false,
+      "compound_id": 26,
+      "node_id": "mol_109ae1b6df48b1c82273",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.5,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.500"
+      ],
+      "source_compound_id": "BDBM665807",
+      "source_measurement": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.5,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665807",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400706:1125927:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(C[C@@H]3CCOC3)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O |r|",
+            "source_compound_id": "BDBM665807",
+            "provided_inchikey": "JPKXCYTUHTZFCJ-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400706",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125927,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.5,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.301029995663981,
+            "original_value_text": "0.500"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 77,
+      "supplied_start": false,
+      "compound_id": 26,
+      "node_id": "mol_109ae1b6df48b1c82273",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "7.1",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_9ac6543b554f57ed8fe61e27",
+        "raw_value": "7.1",
+        "numeric_value": "7.1",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "111",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc(C[C@@H]3CCOC3)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+        "canonical_numeric": {
+          "value": 7.1,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "7.1",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 7.1,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 80,
+      "supplied_start": false,
+      "compound_id": 83,
+      "node_id": "mol_0b709d12b46252869b9b",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.8,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.800"
+      ],
+      "source_compound_id": "BDBM665850",
+      "source_measurement": {
+        "p_activity": 9.096910013008056,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.8,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665850",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400749:1125970:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn([C@H]2CC22CC2)c1=O)[C@]12CC[C@](C)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665850",
+            "provided_inchikey": "TVVFDVAVTFRUIJ-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400749",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125970,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.8,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.096910013008056,
+            "original_value_text": "0.800"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.096910013008056,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 82,
+      "supplied_start": false,
+      "compound_id": 83,
+      "node_id": "mol_0b709d12b46252869b9b",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "1.4",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_3270c81f05382025fc6037f6",
+        "raw_value": "1.4",
+        "numeric_value": "1.4",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "154",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@]34CC[C@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn([C@H]2CC23CC3)c1=O",
+        "canonical_numeric": {
+          "value": 1.4,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "1.4",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 1.4,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 85,
+      "supplied_start": false,
+      "compound_id": 1,
+      "node_id": "mol_218c24cbbca7c36ce38b",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 1.7,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "1.70"
+      ],
+      "source_compound_id": "BDBM665851",
+      "source_measurement": {
+        "p_activity": 8.769551078621726,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 1.7,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665851",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400750:1125971:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn([C@@H]2CC22CC2)c1=O)[C@]12CC[C@](C)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665851",
+            "provided_inchikey": "TVVFDVAVTFRUIJ-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400750",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125971,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 1.7,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 8.769551078621726,
+            "original_value_text": "1.70"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 8.769551078621726,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 88,
+      "supplied_start": false,
+      "compound_id": 84,
+      "node_id": "mol_e34aa90f178b96c2fdc8",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 4.0,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "4.00"
+      ],
+      "source_compound_id": "BDBM665834",
+      "source_measurement": {
+        "p_activity": 8.397940008672037,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 4.0,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665834",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400733:1125954:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn([C@H]2C[C@H]2C)c1=O",
+            "source_compound_id": "BDBM665834",
+            "provided_inchikey": "PWTPYKWGULDCHU-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400733",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125954,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 4.0,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 8.397940008672037,
+            "original_value_text": "4.00"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 8.397940008672037,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 91,
+      "supplied_start": false,
+      "compound_id": 21,
+      "node_id": "mol_ccd10d2eff3713dfb454",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.2,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.200"
+      ],
+      "source_compound_id": "BDBM665743",
+      "source_measurement": {
+        "p_activity": 9.698970004336019,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.2,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665743",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400642:1125863:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn(C2CC2)c1=O)C12CCC(CF)(C1)OC2",
+            "source_compound_id": "BDBM665743",
+            "provided_inchikey": "VSHPJHJXADWNDG-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400642",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125863,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.2,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.698970004336019,
+            "original_value_text": "0.200"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.698970004336019,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 93,
+      "supplied_start": false,
+      "compound_id": 21,
+      "node_id": "mol_ccd10d2eff3713dfb454",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "5.5",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_f4e2fc859335497f0cdbb46a",
+        "raw_value": "5.5",
+        "numeric_value": "5.5",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "47",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc(C34CCC(CF)(C3)OC4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+        "canonical_numeric": {
+          "value": 5.5,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "5.5",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 5.5,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 96,
+      "supplied_start": false,
+      "compound_id": 82,
+      "node_id": "mol_931f6663abf230c8fe27",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.5,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.500"
+      ],
+      "source_compound_id": "BDBM665752",
+      "source_measurement": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.5,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665752",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400651:1125872:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(C34COC(C3)C4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+            "source_compound_id": "BDBM665752",
+            "provided_inchikey": "CDFCADVGWZPISS-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400651",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125872,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.5,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.301029995663981,
+            "original_value_text": "0.500"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 98,
+      "supplied_start": false,
+      "compound_id": 82,
+      "node_id": "mol_931f6663abf230c8fe27",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "18.1",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_49cccf8c365b7ac1aca0a13c",
+        "raw_value": "18.1",
+        "numeric_value": "18.1",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "56",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc(C34COC(C3)C4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+        "canonical_numeric": {
+          "value": 18.1,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "18.1",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 18.1,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 101,
+      "supplied_start": false,
+      "compound_id": 50,
+      "node_id": "mol_8d8c9d62fc7910f9b5f0",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.4,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.400"
+      ],
+      "source_compound_id": "BDBM665839",
+      "source_measurement": {
+        "p_activity": 9.397940008672037,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.4,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665839",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400738:1125959:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn([C@@H]2C[C@H]2C)c1=O)[C@]12CC[C@](C)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665839",
+            "provided_inchikey": "DCUBQNAIDKZDRL-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400738",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125959,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.4,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.397940008672037,
+            "original_value_text": "0.400"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.397940008672037,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 103,
+      "supplied_start": false,
+      "compound_id": 1,
+      "node_id": "mol_218c24cbbca7c36ce38b",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "1.5",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_9df6617a2c6ccf555282e004",
+        "raw_value": "1.5",
+        "numeric_value": "1.5",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "155",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@]34CC[C@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn([C@@H]2CC23CC3)c1=O",
+        "canonical_numeric": {
+          "value": 1.5,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "1.5",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 1.5,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 106,
+      "supplied_start": false,
+      "compound_id": 44,
+      "node_id": "mol_4e99555450461d96c5f8",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.2,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.200"
+      ],
+      "source_compound_id": "BDBM665884",
+      "source_measurement": {
+        "p_activity": 9.698970004336019,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.2,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665884",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400783:1126004:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn([C@H]2C[C@H]2C)c1=O)[C@]12CC[C@](C)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665884",
+            "provided_inchikey": "DCUBQNAIDKZDRL-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400783",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1126004,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.2,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.698970004336019,
+            "original_value_text": "0.200"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.698970004336019,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 108,
+      "supplied_start": false,
+      "compound_id": 44,
+      "node_id": "mol_4e99555450461d96c5f8",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "10.8",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_37c80f9383711d1875a3039d",
+        "raw_value": "10.8",
+        "numeric_value": "10.8",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "188",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@]34CC[C@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn([C@H]2C[C@H]2C)c1=O",
+        "canonical_numeric": {
+          "value": 10.8,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "10.8",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 10.8,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 111,
+      "supplied_start": false,
+      "compound_id": 32,
+      "node_id": "mol_60115c66dd8cfec03157",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.3,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.300"
+      ],
+      "source_compound_id": "BDBM665810",
+      "source_measurement": {
+        "p_activity": 9.522878745280337,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.3,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665810",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400709:1125930:IC50 (nM)",
+            "smiles": "COC[C@]12CC[C@](CO1)(C2)c1cn2cc(C(=O)Nc3cccn(C4CC4)c3=O)c(OC(C)C)nc2n1 |r|",
+            "source_compound_id": "BDBM665810",
+            "provided_inchikey": "FUVJONRFFZVOBU-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400709",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125930,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.3,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.522878745280337,
+            "original_value_text": "0.300"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.522878745280337,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 113,
+      "supplied_start": false,
+      "compound_id": 32,
+      "node_id": "mol_60115c66dd8cfec03157",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "9.0",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_887e86ed7f4ade2d7312f0e8",
+        "raw_value": "9.0",
+        "numeric_value": "9.0",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "114",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "COC[C@]12CC[C@](c3cn4cc(C(=O)Nc5cccn(C6CC6)c5=O)c(OC(C)C)nc4n3)(CO1)C2",
+        "canonical_numeric": {
+          "value": 9.0,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "9.0",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 9.0,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 116,
+      "supplied_start": false,
+      "compound_id": 80,
+      "node_id": "mol_466e1b7230f2ef6774da",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.5,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.500"
+      ],
+      "source_compound_id": "BDBM665762",
+      "source_measurement": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.5,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665762",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400661:1125882:IC50 (nM)",
+            "smiles": "CC[C@H](C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+            "source_compound_id": "BDBM665762",
+            "provided_inchikey": "UFYNUDOQVXFPLC-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400661",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125882,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.5,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.301029995663981,
+            "original_value_text": "0.500"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 118,
+      "supplied_start": false,
+      "compound_id": 80,
+      "node_id": "mol_466e1b7230f2ef6774da",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "5.0",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_02559d984802981baeff23a7",
+        "raw_value": "5.0",
+        "numeric_value": "5.0",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "66",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC[C@H](C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+        "canonical_numeric": {
+          "value": 5.0,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "5.0",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 5.0,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 121,
+      "supplied_start": false,
+      "compound_id": 72,
+      "node_id": "mol_02cf10d61e9ab1fc1850",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.5,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.500"
+      ],
+      "source_compound_id": "BDBM665876",
+      "source_measurement": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.5,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665876",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400775:1125996:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn([C@H]2C[C@H]2F)c1=O)[C@]12CC[C@](C)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665876",
+            "provided_inchikey": "BQWJRRHYDCRKIR-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400775",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125996,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.5,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.301029995663981,
+            "original_value_text": "0.500"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 123,
+      "supplied_start": false,
+      "compound_id": 72,
+      "node_id": "mol_02cf10d61e9ab1fc1850",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "6.4",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_15bbb600c2bcefaec437f068",
+        "raw_value": "6.4",
+        "numeric_value": "6.4",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "180",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@]34CC[C@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn([C@H]2C[C@H]2F)c1=O",
+        "canonical_numeric": {
+          "value": 6.4,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "6.4",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 6.4,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 126,
+      "supplied_start": false,
+      "compound_id": 14,
+      "node_id": "mol_faa68cce189ae2024d18",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 2.7,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "2.70"
+      ],
+      "source_compound_id": "BDBM665848",
+      "source_measurement": {
+        "p_activity": 8.568636235841012,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 2.7,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665848",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400747:1125968:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn([C@H]2CC22CC2)c1=O)[C@@]12CC[C@@](C)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665848",
+            "provided_inchikey": "TVVFDVAVTFRUIJ-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400747",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125968,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 2.7,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 8.568636235841012,
+            "original_value_text": "2.70"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 8.568636235841012,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 129,
+      "supplied_start": false,
+      "compound_id": 5,
+      "node_id": "mol_f08eddfb7bcfa19a210a",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.8,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.800"
+      ],
+      "source_compound_id": "BDBM665708",
+      "source_measurement": {
+        "p_activity": 9.096910013008056,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.8,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665708",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400607:1125828:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(C34COC(CF)(C3)C4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+            "source_compound_id": "BDBM665708",
+            "provided_inchikey": "UZMGYPMSBWYDHD-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400607",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125828,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.8,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.096910013008056,
+            "original_value_text": "0.800"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.096910013008056,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 132,
+      "supplied_start": false,
+      "compound_id": 17,
+      "node_id": "mol_663993d3438f797ea27e",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.2,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.200"
+      ],
+      "source_compound_id": "BDBM665885",
+      "source_measurement": {
+        "p_activity": 9.698970004336019,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.2,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665885",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400784:1126005:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn([C@H]2C[C@H]2C)c1=O)[C@@]12CC[C@@](C)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665885",
+            "provided_inchikey": "DCUBQNAIDKZDRL-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400784",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1126005,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.2,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.698970004336019,
+            "original_value_text": "0.200"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.698970004336019,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 134,
+      "supplied_start": false,
+      "compound_id": 17,
+      "node_id": "mol_663993d3438f797ea27e",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "10.9",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_250a737ffab2354f9bff2dc6",
+        "raw_value": "10.9",
+        "numeric_value": "10.9",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "189",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@@]34CC[C@@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn([C@H]2C[C@H]2C)c1=O",
+        "canonical_numeric": {
+          "value": 10.9,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "10.9",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 10.9,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 137,
+      "supplied_start": false,
+      "compound_id": 20,
+      "node_id": "mol_93605ccbf5db9b0acfe6",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 1.1,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "1.10"
+      ],
+      "source_compound_id": "BDBM665849",
+      "source_measurement": {
+        "p_activity": 8.958607314841775,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 1.1,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665849",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400748:1125969:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn([C@@H]2CC22CC2)c1=O)[C@@]12CC[C@@](C)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665849",
+            "provided_inchikey": "TVVFDVAVTFRUIJ-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400748",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125969,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 1.1,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 8.958607314841775,
+            "original_value_text": "1.10"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 8.958607314841775,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 140,
+      "supplied_start": false,
+      "compound_id": 40,
+      "node_id": "mol_0c99ae0160c697fc3d7d",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.6,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.600"
+      ],
+      "source_compound_id": "BDBM665754",
+      "source_measurement": {
+        "p_activity": 9.221848749616356,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.6,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665754",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400653:1125874:IC50 (nM)",
+            "smiles": "CC[C@H](C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn(C2CC2)c1=O)C12CCC(CF)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665754",
+            "provided_inchikey": "BNSJURSPXFBNEB-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400653",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125874,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.6,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.221848749616356,
+            "original_value_text": "0.600"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.221848749616356,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 143,
+      "supplied_start": false,
+      "compound_id": 12,
+      "node_id": "mol_fc42b1db689fd2febb0e",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.5,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.500"
+      ],
+      "source_compound_id": "BDBM665910",
+      "source_measurement": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.5,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665910",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400809:1126030:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn(C)c1=O)[C@@]12CC[C@@](C)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665910",
+            "provided_inchikey": "UGOTWIOYUGUSBO-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400809",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1126030,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.5,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.301029995663981,
+            "original_value_text": "0.500"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 146,
+      "supplied_start": false,
+      "compound_id": 13,
+      "node_id": "mol_2680be7f948547b37c51",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.5,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.500"
+      ],
+      "source_compound_id": "BDBM665808",
+      "source_measurement": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.5,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665808",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400707:1125928:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(C[C@H]3CCOC3)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O |r|",
+            "source_compound_id": "BDBM665808",
+            "provided_inchikey": "JPKXCYTUHTZFCJ-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400707",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125928,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.5,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.301029995663981,
+            "original_value_text": "0.500"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 149,
+      "supplied_start": false,
+      "compound_id": 54,
+      "node_id": "mol_c82593583dcecfe5854c",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.4,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.400"
+      ],
+      "source_compound_id": "BDBM665847",
+      "source_measurement": {
+        "p_activity": 9.397940008672037,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.4,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665847",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400746:1125967:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn([C@H]2C[C@@H]2C)c1=O)[C@@]12CC[C@@](C)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665847",
+            "provided_inchikey": "DCUBQNAIDKZDRL-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400746",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125967,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.4,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.397940008672037,
+            "original_value_text": "0.400"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.397940008672037,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 152,
+      "supplied_start": false,
+      "compound_id": 22,
+      "node_id": "mol_b68e3870a2c9e886a158",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.3,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.300"
+      ],
+      "source_compound_id": "BDBM665874",
+      "source_measurement": {
+        "p_activity": 9.522878745280337,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.3,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665874",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400773:1125994:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn([C@@H]2C[C@@H]2F)c1=O)[C@]12CC[C@](C)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665874",
+            "provided_inchikey": "BQWJRRHYDCRKIR-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400773",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125994,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.3,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.522878745280337,
+            "original_value_text": "0.300"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.522878745280337,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 154,
+      "supplied_start": false,
+      "compound_id": 22,
+      "node_id": "mol_b68e3870a2c9e886a158",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "8.1",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_9a5ab3691a12657d1fd859a4",
+        "raw_value": "8.1",
+        "numeric_value": "8.1",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "178",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@]34CC[C@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn([C@@H]2C[C@@H]2F)c1=O",
+        "canonical_numeric": {
+          "value": 8.1,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "8.1",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 8.1,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 157,
+      "supplied_start": false,
+      "compound_id": 29,
+      "node_id": "mol_2befedcc2fc619a5d06f",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.8,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.800"
+      ],
+      "source_compound_id": "BDBM665761",
+      "source_measurement": {
+        "p_activity": 9.096910013008056,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.8,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665761",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400660:1125881:IC50 (nM)",
+            "smiles": "CC[C@@H](C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+            "source_compound_id": "BDBM665761",
+            "provided_inchikey": "UFYNUDOQVXFPLC-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400660",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125881,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.8,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.096910013008056,
+            "original_value_text": "0.800"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.096910013008056,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 160,
+      "supplied_start": false,
+      "compound_id": 81,
+      "node_id": "mol_ea0b010141d1d64ef1fc",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 4.2,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "4.20"
+      ],
+      "source_compound_id": "BDBM665833",
+      "source_measurement": {
+        "p_activity": 8.3767507096021,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 4.2,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665833",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400732:1125953:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn([C@@H]2C[C@@H]2C)c1=O",
+            "source_compound_id": "BDBM665833",
+            "provided_inchikey": "PWTPYKWGULDCHU-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400732",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125953,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 4.2,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 8.3767507096021,
+            "original_value_text": "4.20"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 8.3767507096021,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 163,
+      "supplied_start": false,
+      "compound_id": 74,
+      "node_id": "mol_bf18ae01f2cbe03b63d6",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 1.7,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "1.70"
+      ],
+      "source_compound_id": "BDBM665906",
+      "source_measurement": {
+        "p_activity": 8.769551078621726,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 1.7,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665906",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400805:1126026:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn(C)c1=O",
+            "source_compound_id": "BDBM665906",
+            "provided_inchikey": "FKSPJVYMCMFMJB-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400805",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1126026,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 1.7,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 8.769551078621726,
+            "original_value_text": "1.70"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 8.769551078621726,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 166,
+      "supplied_start": false,
+      "compound_id": 10,
+      "node_id": "mol_73c3cc19b63bba5b6ee0",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.5,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.500"
+      ],
+      "source_compound_id": "BDBM665748",
+      "source_measurement": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.5,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665748",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400647:1125868:IC50 (nM)",
+            "smiles": "CC[C@H](C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn(C2CC2)c1=O)[C@]12CC[C@](C)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665748",
+            "provided_inchikey": "SQAXKQZXRMHHCP-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400647",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125868,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.5,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.301029995663981,
+            "original_value_text": "0.500"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 169,
+      "supplied_start": false,
+      "compound_id": 66,
+      "node_id": "mol_fa4054d9e1ed0f4b2f7a",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 0.2,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "0.200"
+      ],
+      "source_compound_id": "BDBM665745",
+      "source_measurement": {
+        "p_activity": 9.698970004336019,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.2,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665745",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400644:1125865:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn(C2CC2)c1=O)[C@]12CC[C@](CF)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665745",
+            "provided_inchikey": "VSHPJHJXADWNDG-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400644",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125865,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.2,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.698970004336019,
+            "original_value_text": "0.200"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 9.698970004336019,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 171,
+      "supplied_start": false,
+      "compound_id": 66,
+      "node_id": "mol_fa4054d9e1ed0f4b2f7a",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "5.1",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_60015b6c4936c23944bc365c",
+        "raw_value": "5.1",
+        "numeric_value": "5.1",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "49",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@]34CC[C@](CF)(C3)OC4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+        "canonical_numeric": {
+          "value": 5.1,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "5.1",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 5.1,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 174,
+      "supplied_start": false,
+      "compound_id": 36,
+      "node_id": "mol_b43abd31d6bc7e218172",
+      "mode": "potency",
+      "endpoint": "IRAK4 IC50",
+      "endpoint_id": "primary",
+      "raw_value": 1.2,
+      "raw_relation": "=",
+      "raw_unit": "nM",
+      "raw_value_texts": [
+        "1.20"
+      ],
+      "source_compound_id": "BDBM665846",
+      "source_measurement": {
+        "p_activity": 8.920818753952375,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 1.2,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665846",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400745:1125966:IC50 (nM)",
+            "smiles": "CC(C)Oc1nc2nc(cn2cc1C(=O)Nc1cccn([C@@H]2C[C@H]2C)c1=O)[C@@]12CC[C@@](C)(C1)OC2 |r|",
+            "source_compound_id": "BDBM665846",
+            "provided_inchikey": "DCUBQNAIDKZDRL-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400745",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125966,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 1.2,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 8.920818753952375,
+            "original_value_text": "1.20"
+          }
+        ]
+      },
+      "delivered_measurement": {
+        "p_activity": 8.920818753952375,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "decision": 176,
+      "supplied_start": false,
+      "compound_id": 54,
+      "node_id": "mol_c82593583dcecfe5854c",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "2.8",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_915f9833f8bd8eb0e4b90020",
+        "raw_value": "2.8",
+        "numeric_value": "2.8",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "151",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@@]34CC[C@@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn([C@H]2C[C@@H]2C)c1=O",
+        "canonical_numeric": {
+          "value": 2.8,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "2.8",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 2.8,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 178,
+      "supplied_start": false,
+      "compound_id": 10,
+      "node_id": "mol_73c3cc19b63bba5b6ee0",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "2.9",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_f35bf5182788894af97ab3fa",
+        "raw_value": "2.9",
+        "numeric_value": "2.9",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "52",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC[C@H](C)Oc1nc2nc([C@]34CC[C@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+        "canonical_numeric": {
+          "value": 2.9,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "2.9",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 2.9,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 180,
+      "supplied_start": false,
+      "compound_id": 13,
+      "node_id": "mol_2680be7f948547b37c51",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "7.0",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_e1080df8b9500151eb5fe2f6",
+        "raw_value": "7.0",
+        "numeric_value": "7.0",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "112",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc(C[C@H]3CCOC3)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+        "canonical_numeric": {
+          "value": 7.0,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "7.0",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 7.0,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 182,
+      "supplied_start": false,
+      "compound_id": 40,
+      "node_id": "mol_0c99ae0160c697fc3d7d",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "4.1",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_88ade3642930517d1c9a2a8b",
+        "raw_value": "4.1",
+        "numeric_value": "4.1",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "58",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC[C@H](C)Oc1nc2nc(C34CCC(CF)(C3)OC4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+        "canonical_numeric": {
+          "value": 4.1,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "4.1",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 4.1,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 184,
+      "supplied_start": false,
+      "compound_id": 29,
+      "node_id": "mol_2befedcc2fc619a5d06f",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "5.5",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_6b898662434bad62b651e6b2",
+        "raw_value": "5.5",
+        "numeric_value": "5.5",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "65",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC[C@@H](C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+        "canonical_numeric": {
+          "value": 5.5,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "5.5",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 5.5,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 186,
+      "supplied_start": false,
+      "compound_id": 5,
+      "node_id": "mol_f08eddfb7bcfa19a210a",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "9.4",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_05f1703d17b9a707a8f43b13",
+        "raw_value": "9.4",
+        "numeric_value": "9.4",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "12",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc(C34COC(CF)(C3)C4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+        "canonical_numeric": {
+          "value": 9.4,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "9.4",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 9.4,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 188,
+      "supplied_start": false,
+      "compound_id": 20,
+      "node_id": "mol_93605ccbf5db9b0acfe6",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "1.2",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_05706d1789421953c8eb498b",
+        "raw_value": "1.2",
+        "numeric_value": "1.2",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "153",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@@]34CC[C@@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn([C@@H]2CC23CC3)c1=O",
+        "canonical_numeric": {
+          "value": 1.2,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "1.2",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 1.2,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 190,
+      "supplied_start": false,
+      "compound_id": 36,
+      "node_id": "mol_b43abd31d6bc7e218172",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "2.6",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_27affeb19ac7a770bb9bb5f9",
+        "raw_value": "2.6",
+        "numeric_value": "2.6",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "150",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@@]34CC[C@@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn([C@@H]2C[C@H]2C)c1=O",
+        "canonical_numeric": {
+          "value": 2.6,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "2.6",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 2.6,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 192,
+      "supplied_start": false,
+      "compound_id": 2,
+      "node_id": "mol_49b5dbbef29abfaec6c0",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "3.1",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_38eaddc3c51a337db06d903d",
+        "raw_value": "3.1",
+        "numeric_value": "3.1",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "53",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC[C@@H](C)Oc1nc2nc([C@]34CC[C@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+        "canonical_numeric": {
+          "value": 3.1,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "3.1",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 3.1,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 194,
+      "supplied_start": false,
+      "compound_id": 14,
+      "node_id": "mol_faa68cce189ae2024d18",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "1.0",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_6c740e41904a2fa9049a59b8",
+        "raw_value": "1.0",
+        "numeric_value": "1.0",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "152",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@@]34CC[C@@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn([C@H]2CC23CC3)c1=O",
+        "canonical_numeric": {
+          "value": 1.0,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "1.0",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 1.0,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 196,
+      "supplied_start": false,
+      "compound_id": 84,
+      "node_id": "mol_e34aa90f178b96c2fdc8",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "5.2",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_dfb1aa491592d8d0d1625704",
+        "raw_value": "5.2",
+        "numeric_value": "5.2",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "138",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn([C@H]2C[C@H]2C)c1=O",
+        "canonical_numeric": {
+          "value": 5.2,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "5.2",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 5.2,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 198,
+      "supplied_start": false,
+      "compound_id": 81,
+      "node_id": "mol_ea0b010141d1d64ef1fc",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "5.3",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_0450df67c42c744b254aaec5",
+        "raw_value": "5.3",
+        "numeric_value": "5.3",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "137",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn([C@@H]2C[C@@H]2C)c1=O",
+        "canonical_numeric": {
+          "value": 5.3,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "5.3",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 5.3,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 200,
+      "supplied_start": false,
+      "compound_id": 68,
+      "node_id": "mol_5010410a2c9287e3bd21",
+      "mode": "secondary",
+      "endpoint": "MDR1-MDCK efflux ratio",
+      "endpoint_id": "E003",
+      "raw_value": "3.4",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_b955216a3ad2e06bde503641",
+        "raw_value": "3.4",
+        "numeric_value": "3.4",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric ratio; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "191",
+        "source_value_column": "2",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "C[C@H]1C[C@H]1n1cccc(NC(=O)c2cn3cc(C45COC(C)(C4)C5)nc3nc2OC2CCC2)c1=O",
+        "canonical_numeric": {
+          "value": 3.4,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "3.4",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 3.4,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric ratio; no bins defined."
+      }
+    },
+    {
+      "decision": 202,
+      "supplied_start": false,
+      "compound_id": 56,
+      "node_id": "mol_245293f0248dbfefd79c",
+      "mode": "secondary",
+      "endpoint": "Unbound brain-to-plasma partition coefficient (Kpu,u)",
+      "endpoint_id": "E002",
+      "raw_value": "0.52",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_073559d7857161ea68a8351c",
+        "raw_value": "0.52",
+        "numeric_value": "0.52",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric partition coefficient; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "110",
+        "source_value_column": "4",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@@H]3CCCOC3)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+        "canonical_numeric": {
+          "value": 0.52,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "0.52",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 0.52,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric partition coefficient; no bins defined."
+      }
+    },
+    {
+      "decision": 204,
+      "supplied_start": false,
+      "compound_id": 28,
+      "node_id": "mol_0c36989db90378927e8f",
+      "mode": "secondary",
+      "endpoint": "Kinetic solubility at pH 6.8",
+      "endpoint_id": "E001",
+      "raw_value": "24.2",
+      "raw_relation": "=",
+      "raw_unit": "μg/mL",
+      "source_measurement": {
+        "observation_id": "obs_8e35888d4a93d31db5b3d435",
+        "raw_value": "24.2",
+        "numeric_value": "24.2",
+        "relation": "=",
+        "unit": "μg/mL",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric concentration; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "33",
+        "source_value_column": "3",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CCC12CC(c3cn4cc(C(=O)Nc5cccn(C6CC6)c5=O)c(OC(C)C)nc4n3)(CO1)C2",
+        "canonical_numeric": {
+          "value": 24.2,
+          "relation": "=",
+          "unit": "ug/mL"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "24.2",
+        "reported_unit": "μg/mL",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 24.2,
+          "relation": "=",
+          "unit": "ug/mL"
+        },
+        "category_definitions": "Numeric concentration; no bins defined."
+      }
+    },
+    {
+      "decision": 206,
+      "supplied_start": false,
+      "compound_id": 83,
+      "node_id": "mol_0b709d12b46252869b9b",
+      "mode": "secondary",
+      "endpoint": "Kinetic solubility at pH 6.8",
+      "endpoint_id": "E001",
+      "raw_value": "24.9",
+      "raw_relation": "=",
+      "raw_unit": "μg/mL",
+      "source_measurement": {
+        "observation_id": "obs_cf31b7bba3c5a515c730c4ae",
+        "raw_value": "24.9",
+        "numeric_value": "24.9",
+        "relation": "=",
+        "unit": "μg/mL",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric concentration; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "154",
+        "source_value_column": "3",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@]34CC[C@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn([C@H]2CC23CC3)c1=O",
+        "canonical_numeric": {
+          "value": 24.9,
+          "relation": "=",
+          "unit": "ug/mL"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "24.9",
+        "reported_unit": "μg/mL",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 24.9,
+          "relation": "=",
+          "unit": "ug/mL"
+        },
+        "category_definitions": "Numeric concentration; no bins defined."
+      }
+    },
+    {
+      "decision": 208,
+      "supplied_start": false,
+      "compound_id": 54,
+      "node_id": "mol_c82593583dcecfe5854c",
+      "mode": "secondary",
+      "endpoint": "Unbound brain-to-plasma partition coefficient (Kpu,u)",
+      "endpoint_id": "E002",
+      "raw_value": "1.34",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_19fe0a13c476498dbccdf583",
+        "raw_value": "1.34",
+        "numeric_value": "1.34",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric partition coefficient; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "151",
+        "source_value_column": "4",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@@]34CC[C@@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn([C@H]2C[C@@H]2C)c1=O",
+        "canonical_numeric": {
+          "value": 1.34,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "1.34",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 1.34,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric partition coefficient; no bins defined."
+      }
+    },
+    {
+      "decision": 210,
+      "supplied_start": false,
+      "compound_id": 63,
+      "node_id": "mol_a7c80223d57429fd3f31",
+      "mode": "secondary",
+      "endpoint": "Unbound brain-to-plasma partition coefficient (Kpu,u)",
+      "endpoint_id": "E002",
+      "raw_value": "0.89",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_9d1cc69d912e509e082b2919",
+        "raw_value": "0.89",
+        "numeric_value": "0.89",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric partition coefficient; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "81",
+        "source_value_column": "4",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn([C@@H]2CC2(C)C)c1=O",
+        "canonical_numeric": {
+          "value": 0.89,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "0.89",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 0.89,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric partition coefficient; no bins defined."
+      }
+    },
+    {
+      "decision": 212,
+      "supplied_start": false,
+      "compound_id": 34,
+      "node_id": "mol_21336fc794af9fdc00d0",
+      "mode": "secondary",
+      "endpoint": "Unbound brain-to-plasma partition coefficient (Kpu,u)",
+      "endpoint_id": "E002",
+      "raw_value": "0.33",
+      "raw_relation": "=",
+      "raw_unit": "dimensionless ratio",
+      "source_measurement": {
+        "observation_id": "obs_2662307f0fd9808a7d5b1705",
+        "raw_value": "0.33",
+        "numeric_value": "0.33",
+        "relation": "=",
+        "unit": "dimensionless ratio",
+        "value_kind": "numeric",
+        "category_definitions": "Numeric partition coefficient; no bins defined.",
+        "source_url": "https://paperclip.gxl.ai/citations/patents/US-2024116922-A1#L1137",
+        "source_table": "41",
+        "source_row": "14",
+        "source_value_column": "4",
+        "source_line_start": "1137",
+        "source_line_end": "",
+        "source_sha256": "bd34a8c414f754bde82c79bb17f7f9c6e84e3e8688e8ce64d22b7ce6ded820cf",
+        "environment_smiles": "CC(C)Oc1nc2nc([C@@]34CC[C@@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+        "canonical_numeric": {
+          "value": 0.33,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        }
+      },
+      "delivered_measurement": {
+        "raw_value": "0.33",
+        "reported_unit": "dimensionless ratio",
+        "relation": "=",
+        "value_kind": "numeric",
+        "numeric": {
+          "value": 0.33,
+          "relation": "=",
+          "unit": "dimensionless ratio"
+        },
+        "category_definitions": "Numeric partition coefficient; no bins defined."
+      }
+    }
+  ],
+  "accepted_decisions": 212,
+  "raw_native_tool_call_attempts": 212,
+  "run_result_path": "/Users/linair23/Desktop/projects/medchem-llm/output/multienv-astra-low-20261201-irak4-efflux-50pct/result.json"
+}

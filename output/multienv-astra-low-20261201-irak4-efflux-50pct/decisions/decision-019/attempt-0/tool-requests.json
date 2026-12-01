@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a23091-8e15-7c72-9f5a-aa4f567356c7",
+      "turnId": "01a23091-9732-77e0-9430-366a8d771e9e",
+      "callId": "call_cf4796a5f444437885a4402bc1f60352",
+      "namespace": "medchem",
+      "tool": "assay_endpoint",
+      "arguments": {
+        "compound_id": 11,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 11’s MDR1-MDCK efflux ratio to determine whether the strongest observed IRAK4 potency is accompanied by low efflux."
+      }
+    }
+  }
+]

@@ -1,0 +1,216 @@
+{
+  "status": "complete",
+  "failure": null,
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "target": "Menin",
+  "environment_id": "bindingdb_patents_0288169a3014ead2__7c8a1cbae865",
+  "decisions": 47,
+  "initial_metrics": {
+    "protocol": "multienv-top-decile-intersection-v1",
+    "objective": "top-decile-intersection-with-interval-certification",
+    "joint_objective_status": "nonempty_certified",
+    "certified_joint_compounds": 3,
+    "possible_joint_compounds": 3,
+    "recovered_joint_compounds": 0,
+    "joint_success": false,
+    "joint_recall_percent": 0.0,
+    "reward": 0.0,
+    "recall_scope": "Certified joint set among recorded-data endpoint populations; missing labels are unknown; not full-population joint recall.",
+    "potency_elite_count": 14,
+    "recovered_potency_elites": 0,
+    "potency_elite_recall_percent": 0.0,
+    "primary_top_decile_count": 12,
+    "primary_top_decile_recovered": 0,
+    "fully_profiled_compounds": 0,
+    "potency_measurements_including_start": 1,
+    "endpoint_measurements": 0,
+    "assays_used_including_start": 1,
+    "assay_budget_including_start": 22,
+    "remaining_budget": 21,
+    "termination_reason": null,
+    "primary_rank": {
+      "population": 119,
+      "nominal_top_count": 12,
+      "guaranteed": [
+        "mol_096d03381005b0d27d5f",
+        "mol_12b513726a1436578891",
+        "mol_1b91594a46dd6e663819",
+        "mol_2f42d868b10bdec22627",
+        "mol_3691c12278be644a4c80",
+        "mol_482d3e085de9c80e8aed",
+        "mol_4946cad7c66b6e29bfd2",
+        "mol_84e61fe40454f61de2c3",
+        "mol_8809d82d834021d345c7",
+        "mol_8a514842965968437833",
+        "mol_b3c6007d70ecd67f30e3",
+        "mol_b422fadecc2262fb40dc"
+      ],
+      "possible": [
+        "mol_096d03381005b0d27d5f",
+        "mol_12b513726a1436578891",
+        "mol_1b91594a46dd6e663819",
+        "mol_2f42d868b10bdec22627",
+        "mol_3691c12278be644a4c80",
+        "mol_482d3e085de9c80e8aed",
+        "mol_4946cad7c66b6e29bfd2",
+        "mol_84e61fe40454f61de2c3",
+        "mol_8809d82d834021d345c7",
+        "mol_8a514842965968437833",
+        "mol_b3c6007d70ecd67f30e3",
+        "mol_b422fadecc2262fb40dc"
+      ],
+      "ambiguous": [],
+      "cutoff": {
+        "lower": 8.0,
+        "upper": 8.0
+      }
+    },
+    "secondary_ranks": {
+      "E002": {
+        "population": 29,
+        "nominal_top_count": 3,
+        "guaranteed": [
+          "mol_482d3e085de9c80e8aed",
+          "mol_84e61fe40454f61de2c3",
+          "mol_8a514842965968437833"
+        ],
+        "possible": [
+          "mol_482d3e085de9c80e8aed",
+          "mol_84e61fe40454f61de2c3",
+          "mol_8a514842965968437833"
+        ],
+        "ambiguous": [],
+        "cutoff": {
+          "lower": 173.0,
+          "upper": 173.0
+        }
+      }
+    },
+    "certified_joint_node_ids": [
+      "mol_482d3e085de9c80e8aed",
+      "mol_84e61fe40454f61de2c3",
+      "mol_8a514842965968437833"
+    ],
+    "recovered_joint_node_ids": [],
+    "run_protocol": "multienv-separate10pct-astra-low-v1",
+    "assay_caps": {
+      "potency": 11,
+      "endpoint": 11
+    },
+    "potency_assays_remaining": 10,
+    "endpoint_assays_remaining": 11
+  },
+  "final_metrics": {
+    "protocol": "multienv-top-decile-intersection-v1",
+    "objective": "top-decile-intersection-with-interval-certification",
+    "joint_objective_status": "nonempty_certified",
+    "certified_joint_compounds": 3,
+    "possible_joint_compounds": 3,
+    "recovered_joint_compounds": 2,
+    "joint_success": true,
+    "joint_recall_percent": 66.66666666666667,
+    "reward": 0.6666666666666666,
+    "recall_scope": "Certified joint set among recorded-data endpoint populations; missing labels are unknown; not full-population joint recall.",
+    "potency_elite_count": 14,
+    "recovered_potency_elites": 5,
+    "potency_elite_recall_percent": 35.714285714285715,
+    "primary_top_decile_count": 12,
+    "primary_top_decile_recovered": 5,
+    "fully_profiled_compounds": 8,
+    "potency_measurements_including_start": 11,
+    "endpoint_measurements": 8,
+    "assays_used_including_start": 19,
+    "assay_budget_including_start": 22,
+    "remaining_budget": 3,
+    "termination_reason": "model_stop",
+    "primary_rank": {
+      "population": 119,
+      "nominal_top_count": 12,
+      "guaranteed": [
+        "mol_096d03381005b0d27d5f",
+        "mol_12b513726a1436578891",
+        "mol_1b91594a46dd6e663819",
+        "mol_2f42d868b10bdec22627",
+        "mol_3691c12278be644a4c80",
+        "mol_482d3e085de9c80e8aed",
+        "mol_4946cad7c66b6e29bfd2",
+        "mol_84e61fe40454f61de2c3",
+        "mol_8809d82d834021d345c7",
+        "mol_8a514842965968437833",
+        "mol_b3c6007d70ecd67f30e3",
+        "mol_b422fadecc2262fb40dc"
+      ],
+      "possible": [
+        "mol_096d03381005b0d27d5f",
+        "mol_12b513726a1436578891",
+        "mol_1b91594a46dd6e663819",
+        "mol_2f42d868b10bdec22627",
+        "mol_3691c12278be644a4c80",
+        "mol_482d3e085de9c80e8aed",
+        "mol_4946cad7c66b6e29bfd2",
+        "mol_84e61fe40454f61de2c3",
+        "mol_8809d82d834021d345c7",
+        "mol_8a514842965968437833",
+        "mol_b3c6007d70ecd67f30e3",
+        "mol_b422fadecc2262fb40dc"
+      ],
+      "ambiguous": [],
+      "cutoff": {
+        "lower": 8.0,
+        "upper": 8.0
+      }
+    },
+    "secondary_ranks": {
+      "E002": {
+        "population": 29,
+        "nominal_top_count": 3,
+        "guaranteed": [
+          "mol_482d3e085de9c80e8aed",
+          "mol_84e61fe40454f61de2c3",
+          "mol_8a514842965968437833"
+        ],
+        "possible": [
+          "mol_482d3e085de9c80e8aed",
+          "mol_84e61fe40454f61de2c3",
+          "mol_8a514842965968437833"
+        ],
+        "ambiguous": [],
+        "cutoff": {
+          "lower": 173.0,
+          "upper": 173.0
+        }
+      }
+    },
+    "certified_joint_node_ids": [
+      "mol_482d3e085de9c80e8aed",
+      "mol_84e61fe40454f61de2c3",
+      "mol_8a514842965968437833"
+    ],
+    "recovered_joint_node_ids": [
+      "mol_482d3e085de9c80e8aed",
+      "mol_84e61fe40454f61de2c3"
+    ],
+    "run_protocol": "multienv-separate10pct-astra-low-v1",
+    "assay_caps": {
+      "potency": 11,
+      "endpoint": 11
+    },
+    "potency_assays_remaining": 0,
+    "endpoint_assays_remaining": 3
+  },
+  "joint_recall_change": 66.66666666666667,
+  "potency_elite_recall_change": 35.714285714285715,
+  "usage": {
+    "cacheWriteInputTokens": 0,
+    "cachedInputTokens": 0,
+    "inputTokens": 227785,
+    "outputTokens": 2699,
+    "reasoningOutputTokens": 0,
+    "totalTokens": 230484
+  },
+  "elapsed_this_process_seconds": 586.7610490322113,
+  "final_state_sha256": "afd4628291d2f4d15e5802ef874c7805a761e09451a8cb0babae7143322307c3",
+  "replay_verified": true,
+  "independent_call_threads": 47
+}

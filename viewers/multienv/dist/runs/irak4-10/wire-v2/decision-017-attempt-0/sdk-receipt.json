@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":27,\"exact_jumps\":2,\"rationale\":\"I will explore two-step neighbors of the most potent measured compound to broaden structural variation beyond cyclopropyl substituents and seek candidates combining strong IRAK4 potency with lower efflux.\"}",
+      "call_id": "call_ee73d4898f094275a57a1dbd8fb3b43d"
+    }
+  ],
+  "thread_id": "01a22fa9-abe0-7a30-8cf1-b506394626c8",
+  "turn_id": "01a22fa9-b062-70f2-b32a-3b724d431180",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3930,
+      "outputTokens": 69,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3999
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3930,
+      "outputTokens": 69,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3999
+    }
+  },
+  "elapsed_seconds": 3.933066625148058,
+  "application_retries": 0,
+  "rollout_sha256": "0034015a9ee1c4162e4629927f30b1966ca55e334405e9a81f1e41bd9bb1358c",
+  "events_sha256": "6a89f104e9565b84f72835a64e8ececeb7d0628d26e8fa9d9549ffc9dbff840b"
+}

@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":22,\"rationale\":\"I will test the alternative cis-fluorocyclopropyl stereoisomer to seek improved IRAK4 potency while probing stereochemical variation that could alter efflux relative to compound 72.\"}",
+      "call_id": "call_b89b91e0bd5447d88c5517a9049a32ca"
+    }
+  ],
+  "thread_id": "01a230a3-2ca2-7f00-9f17-ee808449a8ea",
+  "turn_id": "01a230a3-31ef-7f71-85e7-cdc69b7b245d",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 19541,
+      "outputTokens": 67,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 19608
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 19541,
+      "outputTokens": 67,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 19608
+    }
+  },
+  "elapsed_seconds": 4.259887375868857,
+  "application_retries": 0,
+  "rollout_sha256": "f559cfab0c905117ec35c2bf6971cd21247cad0a035f534be2c6811517b7a644",
+  "events_sha256": "979ba6942497a62cf5775b22ea0adea3f368669737c6f5e22cb792efe2337363"
+}

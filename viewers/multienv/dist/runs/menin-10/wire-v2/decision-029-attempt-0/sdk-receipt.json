@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":66,\"rationale\":\"I will test compound 66 to assess whether its compact cyclopropyl sulfone retains strong menin binding while improving cellular activity relative to the heteroaryl analogues.\"}",
+      "call_id": "call_95c946d84b5e470ba7d2c79083f74789"
+    }
+  ],
+  "thread_id": "01a22f3d-07c9-7d22-a4e3-2e1c6f7aabd6",
+  "turn_id": "01a22f3d-1a42-7ba0-8b93-cb3eed548327",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 5297,
+      "outputTokens": 62,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 5359
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 5297,
+      "outputTokens": 62,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 5359
+    }
+  },
+  "elapsed_seconds": 8.352881540544331,
+  "application_retries": 0,
+  "rollout_sha256": "0fbc58d3c3b6f5fbe5ba617361e25c8d8a2adb1ed8eafc93bfa987cbce430e2d",
+  "events_sha256": "6f52be1da947920a51003e7908192d278cbf5a0d2432ecacebf8cc1a39200af2"
+}

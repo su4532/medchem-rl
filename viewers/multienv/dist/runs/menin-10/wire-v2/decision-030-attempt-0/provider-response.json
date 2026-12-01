@@ -1,0 +1,237 @@
+{
+  "input_transformations": [],
+  "id": "resp_084f7551e8c5fa26016b0e243b33e487d0b85ee87c880bf570",
+  "object": "response",
+  "created_at": 1796088891,
+  "completed_at": 1796088892,
+  "status": "completed",
+  "background": false,
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "moderation": null,
+  "model": "gpt-6-astra",
+  "access_programs": {
+    "cyber": "standard"
+  },
+  "previous_response_id": null,
+  "instructions": null,
+  "output": [
+    {
+      "type": "function_call",
+      "id": "fc_084f7551e8c5fa26016b0e243c02f887d0a0fae5882f7667d2",
+      "metadata": {
+        "turn_id": "01a22f3d-82f1-7ab2-968e-702037928c66"
+      },
+      "internal_chat_message_metadata_passthrough": {
+        "create_time": 1796088892.0187392,
+        "turn_id": "01a22f3d-82f1-7ab2-968e-702037928c66"
+      },
+      "call_id": "call_94db38bedb51417fa421afc37ad8ce02",
+      "namespace": "medchem",
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will measure compound 66’s required cellular endpoint to assess whether its strong menin binding and compact cyclopropyl sulfone are accompanied by favorable MV4;11 growth inhibition.\"}",
+      "status": "completed"
+    }
+  ],
+  "error": null,
+  "incomplete_details": null,
+  "tools": [
+    {
+      "type": "namespace",
+      "name": "medchem",
+      "description": "Measured medicinal chemistry environment.",
+      "tools": [
+        {
+          "type": "function",
+          "strict": false,
+          "name": "choose_mode",
+          "description": "Choose a currently available assay mode without spending an assay.",
+          "output_schema": null,
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "mode": {
+                "type": "string",
+                "enum": [
+                  "potency",
+                  "endpoint"
+                ]
+              },
+              "rationale": {
+                "type": "string",
+                "description": "One prospective sentence, at most 40 words and 400 characters."
+              }
+            },
+            "required": [
+              "mode",
+              "rationale"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "strict": false,
+          "name": "stop",
+          "description": "End the episode; unused assay allowances are not transferred.",
+          "output_schema": null,
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "rationale": {
+                "type": "string",
+                "description": "One prospective sentence, at most 40 words and 400 characters."
+              }
+            },
+            "required": [
+              "rationale"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    }
+  ],
+  "tool_choice": "auto",
+  "parallel_tool_calls": false,
+  "prompt_cache_key": "49b98f69-c28a-5633-aff5-fb3b908c007a",
+  "prompt_cache_retention": "24h",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "low"
+  },
+  "top_p": 0.98,
+  "top_logprobs": 0,
+  "temperature": 1.0,
+  "reasoning": {
+    "effort": "low",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "user": null,
+  "usage": {
+    "input_tokens": 5375,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 60,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5435,
+    "attribution": {
+      "items": {
+        "at_084f7551e8c5fa26016b0e243b38c887d0b6726d11c5e327ae": {
+          "input_tokens": 198,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        },
+        "cnfu_084f7551e8c5fa26016b0e243b38c887d0b4b3b2710e9d684e": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        },
+        "fc_084f7551e8c5fa26016b0e243c02f887d0a0fae5882f7667d2": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 60
+        },
+        "msg_084f7551e8c5fa26016b0e243b38c887d0898b39e7c225055b": {
+          "input_tokens": 1487,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 1487,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_084f7551e8c5fa26016b0e243b38c887d0940f7cc145cb5ba2": {
+          "input_tokens": 3506,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 3506,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_084f7551e8c5fa26016b0e243b38c887d09ca247b209b07042": {
+          "input_tokens": 52,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 52,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_084f7551e8c5fa26016b0e243b38c887d09cadb9000f3cb8d3": {
+          "input_tokens": 130,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 130,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "input_tokens_details": {
+        "text_tokens": 0,
+        "image_tokens": 0
+      },
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "safety_identifier": "user-b7mMFWBpmzbZVfZEAME0kLTR",
+  "store": false,
+  "metadata": {},
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "service_tier": "default",
+  "truncation": "disabled",
+  "image": {
+    "context_compression": "disabled"
+  }
+}

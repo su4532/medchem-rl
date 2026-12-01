@@ -1,0 +1,213 @@
+{
+  "input_transformations": [],
+  "id": "resp_05e8f062c7843c63016b0e248534bc87d09b3ad0351160bbac",
+  "object": "response",
+  "created_at": 1796088965,
+  "completed_at": 1796088966,
+  "status": "completed",
+  "background": false,
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "moderation": null,
+  "model": "gpt-6-astra",
+  "access_programs": {
+    "cyber": "standard"
+  },
+  "previous_response_id": null,
+  "instructions": null,
+  "output": [
+    {
+      "type": "function_call",
+      "id": "fc_05e8f062c7843c63016b0e248605e887d08a1d5ec6591ed466",
+      "metadata": {
+        "turn_id": "01a22f3e-a0dc-76d1-be02-62f5976b89dd"
+      },
+      "internal_chat_message_metadata_passthrough": {
+        "create_time": 1796088966.294859,
+        "turn_id": "01a22f3e-a0dc-76d1-be02-62f5976b89dd"
+      },
+      "call_id": "call_1d08e3778e014da69374a1887280c0ab",
+      "namespace": "medchem",
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":22,\"rationale\":\"I will test compound 22 to assess whether extending the carbamate N-methyl to N-ethyl preserves compound 18’s strong menin binding while potentially improving cellular activity.\"}",
+      "status": "completed"
+    }
+  ],
+  "error": null,
+  "incomplete_details": null,
+  "tools": [
+    {
+      "type": "namespace",
+      "name": "medchem",
+      "description": "Measured medicinal chemistry environment.",
+      "tools": [
+        {
+          "type": "function",
+          "strict": false,
+          "name": "assay_potency",
+          "description": "Purchase the archived potency of one listed unmeasured compound.",
+          "output_schema": null,
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "compound_id": {
+                "type": "integer"
+              },
+              "rationale": {
+                "type": "string",
+                "description": "One prospective sentence, at most 40 words and 400 characters."
+              }
+            },
+            "required": [
+              "compound_id",
+              "rationale"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    }
+  ],
+  "tool_choice": "auto",
+  "parallel_tool_calls": false,
+  "prompt_cache_key": "49b98f69-c28a-5633-aff5-fb3b908c007a",
+  "prompt_cache_retention": "24h",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "low"
+  },
+  "top_p": 0.98,
+  "top_logprobs": 0,
+  "temperature": 1.0,
+  "reasoning": {
+    "effort": "low",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "user": null,
+  "usage": {
+    "input_tokens": 8802,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 62,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 8864,
+    "attribution": {
+      "items": {
+        "at_05e8f062c7843c63016b0e2485381487d08330dd5df71af6ff": {
+          "input_tokens": 156,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        },
+        "cnfu_05e8f062c7843c63016b0e2485381487d08ffd775b4bceb74c": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        },
+        "fc_05e8f062c7843c63016b0e248605e887d08a1d5ec6591ed466": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 62
+        },
+        "msg_05e8f062c7843c63016b0e2485381487d08cbde974144797ce": {
+          "input_tokens": 1487,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 1487,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_05e8f062c7843c63016b0e2485381487d0990dfba6be7ac3d1": {
+          "input_tokens": 52,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 52,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_05e8f062c7843c63016b0e2485381487d09951e4423098efb2": {
+          "input_tokens": 3902,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 3902,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_05e8f062c7843c63016b0e2485381487d0a47b614835f69b94": {
+          "input_tokens": 3203,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 3203,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "input_tokens_details": {
+        "text_tokens": 0,
+        "image_tokens": 0
+      },
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "safety_identifier": "user-b7mMFWBpmzbZVfZEAME0kLTR",
+  "store": false,
+  "metadata": {},
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "service_tier": "default",
+  "truncation": "disabled",
+  "image": {
+    "context_compression": "disabled"
+  }
+}

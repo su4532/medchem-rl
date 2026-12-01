@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will seek an efflux measurement for compound 17 to test whether its exceptionally strong IRAK4 potency is accompanied by lower efflux than its bicyclic ether stereoisomer.\"}",
+      "call_id": "call_77c4d2a2809749a09b6f0f55fa25ed8f"
+    }
+  ],
+  "thread_id": "01a230a0-ef57-7101-b535-6b4c05edc512",
+  "turn_id": "01a230a1-03cd-7191-9b7d-6dbbdd6d900f",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 16705,
+      "outputTokens": 59,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 16764
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 16705,
+      "outputTokens": 59,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 16764
+    }
+  },
+  "elapsed_seconds": 8.713569791056216,
+  "application_retries": 0,
+  "rollout_sha256": "14d8f1d1372c3c710a8cf1ca5028c6465261a4fc6d2c42b241894bd987006a47",
+  "events_sha256": "e857b9cfde76c5e43e43d073f98d08c3b9117989c0bd1d144083d4270963159d"
+}

@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":42,\"exact_jumps\":1,\"rationale\":\"I will explore immediate neighbors of the potent starting compound to seek analogues that retain IRAK4 activity while offering opportunities for reduced efflux.\"}",
+      "call_id": "call_839f633759aa43b4a3dbfaf8af3e113d"
+    }
+  ],
+  "thread_id": "01a2308f-455b-7ff0-aca0-c476db0275d0",
+  "turn_id": "01a2308f-51ad-7102-8c35-4a9bc4fa4dd6",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 2451,
+      "outputTokens": 59,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 2510
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 2451,
+      "outputTokens": 59,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 2510
+    }
+  },
+  "elapsed_seconds": 5.469817332923412,
+  "application_retries": 0,
+  "rollout_sha256": "f7a40166e4f5cf8edbc17fdea5d499e8dd0cfb16aa39bff42f6643451fc9dd43",
+  "events_sha256": "979514bf5349c8cbd90e84f030831b59d882387882cb9303a155f0d1ab922989"
+}

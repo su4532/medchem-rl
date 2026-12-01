@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "decisions": 47,
+  "potency_used": 11,
+  "secondary_used": 8,
+  "potency_cap": 11,
+  "secondary_cap": 11,
+  "termination_reason": "model_stop"
+}

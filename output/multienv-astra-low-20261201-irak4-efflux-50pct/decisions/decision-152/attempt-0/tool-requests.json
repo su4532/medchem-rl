@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a230a3-470e-7723-8e4e-257898010b6a",
+      "turnId": "01a230a3-4e01-7be1-b000-62fc8b800cba",
+      "callId": "call_9f60a30bd20e47c9927d820c4bb65a82",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 22 to test whether its high IRAK4 potency is accompanied by improved transport relative to the other fluorocyclopropyl analogues."
+      }
+    }
+  }
+]

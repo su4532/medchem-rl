@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional potent analogues because the strongest measured candidates have not achieved joint qualification and the only untested efflux candidate has substantially weaker potency.\"}",
+      "call_id": "call_a86a6966b40c47fe97d5655dda5ac338"
+    }
+  ],
+  "thread_id": "01a23091-aae9-7712-a6aa-f97c37a12478",
+  "turn_id": "01a23091-e609-78c0-a090-e760d6d73195",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 4324,
+      "outputTokens": 54,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 4378
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 4324,
+      "outputTokens": 54,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 4378
+    }
+  },
+  "elapsed_seconds": 17.548039042390883,
+  "application_retries": 0,
+  "rollout_sha256": "1597ce073f2b6140daa7f5e8f642e1685a4446ad117d17bb89c98e7e062cc570",
+  "events_sha256": "81396da1e867c36dfdf774245a49aa556356c16f67c0c1380a9682ce1566d363"
+}

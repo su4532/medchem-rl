@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will evaluate remaining supported E002 measurements to complete joint assessment of potency-tested compounds using the available endpoint allowance.\"}",
+      "call_id": "call_65d50a25688b43b5855ae979a09fd042"
+    }
+  ],
+  "thread_id": "01a22f40-b033-7071-a3b6-ceea915d33aa",
+  "turn_id": "01a22f40-bee9-7892-89a7-82891d599559",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 6893,
+      "outputTokens": 45,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 6938
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 6893,
+      "outputTokens": 45,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 6938
+    }
+  },
+  "elapsed_seconds": 6.194484958425164,
+  "application_retries": 0,
+  "rollout_sha256": "f5ed07729b156c8df45c11f64fd423a5351d4a3e10ef4d68dd0fdb03df18bf18",
+  "events_sha256": "489fbd33fa2a21574d9476378b5856fb7630310ab0026e555ba2ee1fe91f2d34"
+}

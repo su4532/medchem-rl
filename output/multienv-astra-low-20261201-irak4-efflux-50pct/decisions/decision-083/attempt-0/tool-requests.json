@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a23099-6fab-7f33-9d86-b878df17cda3",
+      "turnId": "01a23099-8455-71e3-bed8-ff2cd6898dca",
+      "callId": "call_43220e6c3d504a59b185c5def45a2904",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 83,
+        "exact_jumps": 1,
+        "rationale": "I will explore immediate neighbors of compound 83 to seek improved IRAK4 potency while retaining the lowest efflux ratio observed in the measured series."
+      }
+    }
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a2309f-8ed2-7ec1-b3b7-27de4ec17343",
+      "turnId": "01a2309f-b554-7843-81ec-30a9388d8214",
+      "callId": "call_235c4e4ce9914170a486d800822edcf0",
+      "namespace": "medchem",
+      "tool": "assay_endpoint",
+      "arguments": {
+        "compound_id": 72,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 72’s MDR1-MDCK efflux ratio to assess whether its strong IRAK4 potency is accompanied by lower efflux than the previously tested fluorocyclopropyl analogue."
+      }
+    }
+  }
+]

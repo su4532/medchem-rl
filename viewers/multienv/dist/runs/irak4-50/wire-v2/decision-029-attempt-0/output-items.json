@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0df055b1a135ae19016b0e7b9d2e6887d096a18335139af5cd",
+    "metadata": {
+      "turn_id": "01a23092-d73e-7883-935d-f43efb99a448"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111261.2300053,
+      "turn_id": "01a23092-d73e-7883-935d-f43efb99a448"
+    },
+    "call_id": "call_03de534ce9da40adac6a3bf927f8c684",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will assess efflux for compound 63 to test whether its restored potency retains the favorable transport profile observed for the opposite dimethylcyclopropyl stereoisomer.\"}",
+    "status": "completed"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a23098-5b24-7af1-9128-5cc314bd74f7",
+      "turnId": "01a23098-61c4-7ed2-b95f-e137f90c675c",
+      "callId": "call_b211d01046144441b474fc1a98866333",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 56,
+        "exact_jumps": 1,
+        "rationale": "I will explore immediate neighbors of compound 56 to seek modifications that reduce efflux while retaining its exceptionally strong measured IRAK4 potency."
+      }
+    }
+  }
+]

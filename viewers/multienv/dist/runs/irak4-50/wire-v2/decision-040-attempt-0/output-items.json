@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_06bfeaff1542edf0016b0e7c03673c87d0976cf5738853122c",
+    "metadata": {
+      "turn_id": "01a23094-6554-7811-9250-e0e1374dd44e"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111363.4125996,
+      "turn_id": "01a23094-6554-7811-9250-e0e1374dd44e"
+    },
+    "call_id": "call_44180a56cf72454097409111264f95be",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will seek an efflux measurement for compound 49 to test whether its strong IRAK4 potency is paired with improved transport following the bicyclic ether modification.\"}",
+    "status": "completed"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0083e3b4e3d05390016b0e24d99a6487d0a72b52036e483a40",
+    "metadata": {
+      "turn_id": "01a22f3f-eadb-7c23-a317-b630f2df4d67"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796089049.6103847,
+      "turn_id": "01a22f3f-eadb-7c23-a317-b630f2df4d67"
+    },
+    "call_id": "call_f56c477dc59645ddb6119413b5572e5b",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will use the final potency measurement to seek another strong menin binder that can be evaluated with the remaining cellular endpoint allowance.\"}",
+    "status": "completed"
+  }
+]

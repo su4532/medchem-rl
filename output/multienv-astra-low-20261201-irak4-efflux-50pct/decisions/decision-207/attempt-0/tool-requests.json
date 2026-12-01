@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a230ab-df1e-7af1-9d23-a6b1a8bf0502",
+      "turnId": "01a230ab-e062-77a2-b298-408bd6fdfc95",
+      "callId": "call_d0114845ff4a4407b1493324e4486dba",
+      "namespace": "medchem",
+      "tool": "assay_endpoint",
+      "arguments": {
+        "compound_id": 54,
+        "endpoint_id": "E002",
+        "rationale": "I will measure compound 54’s brain partitioning for supplementary characterization of a potent, relatively low-efflux analogue, since no supported unpurchased efflux assays remain."
+      }
+    }
+  }
+]

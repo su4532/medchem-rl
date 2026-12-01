@@ -1,0 +1,44 @@
+MULTIENV — TWO-MODE ENVIRONMENT, V1
+
+10 environments: five from the frozen 100-elite panel and five outside its provenance groups.
+Modes: acquire potency via measured-branch/exact-distance-1-to-3 selection; or acquire one secondary endpoint of a potency-measured compound.
+Budget: floor(0.05*N) shared assay units, including the free starting potency result.
+Joint objective: intersection of marginal top deciles, inclusive ties, with individually declared directions.
+Primary ranking includes all graph compounds. Secondary ranking includes recorded nonconflicting numeric results and bounds for the specified assay and condition.
+Censored measurements are intervals. Certified membership must hold for every consistent value; possible membership need only hold for one.
+
+INTERSECTION CHECK
+6 environments have certified joint qualifiers; all six have a budget-feasible oracle recovery.
+1 environment has a definitely empty intersection among recorded data: JAK2 potency / JAK1 selectivity.
+3 are unresolved by censoring: KCNK3/hERG, TYK2/intestinal-fluid solubility, and viral polyprotein/Vero-cell CC50.
+Empty and unresolved cases return null recall/reward, not policy-failure zero. Missing secondary data can conceal additional true joint qualifiers.
+
+COVERAGE AND DECLARED DIRECTIONS
+Any-secondary coverage is a union across accepted endpoints. Goal coverage refers to the scored endpoint alone.
+stratum | primary target | any-secondary % | goal % | secondary goal | preferred numeric direction | certified/possible joint count
+elite100 | Potassium channel subfamily K member 3 | 1.14 | 1.14 | IC50 for inhibition of hERG tail current (Human cardiac hERG potassium channel) | higher | 0/1
+elite100 | Glycogen synthase kinase-3 beta | 21.92 | 21.92 | Ki (CDK2/cyclin E1) | higher | 3/3
+elite100 | 5'-nucleotidase | 61.36 | 61.36 | MDA-MB-231 cell-based CD73 activity EC50, DMEM (CD73 in MDA-MB-231-GFP cells) | lower | 11/11
+elite100 | Casein kinase I isoform delta | 74.26 | 74.26 | CK1ε kinase inhibition IC50 (Casein kinase 1 epsilon (CK1ε)) | higher | 1/1
+elite100 | Non-receptor tyrosine-protein kinase TYK2 [580-1182,C936A,C1142A] | 92.26 | 5.95 | Solubility in simulated intestinal fluid (Fasted-state SIF) | higher | 0/3
+other | P2X purinoceptor 3 | 1.00 | 0.12 | Oral bioavailability (Systemic plasma exposure) | higher | 1/1
+other | Menin | 24.37 | 24.37 | Cell growth inhibition IC50 (MV4; 11) | lower | 3/3
+other | Cyclin-dependent kinase 4 | 51.66 | 51.66 | Cdk 6 kinase inhibition IC50 (Cyclin-dependent kinase 6 / Cyclin D3) | lower | 7/7
+other | Tyrosine-protein kinase JAK2 | 76.02 | 76.02 | JAK1 enzyme inhibition constant (Ki) (JAK1 kinase domain) | higher | 0/0
+other | Replicase polyprotein 1a | 100.00 | 100.00 | Cytotoxicity CC50 (Vero cells, SARS-CoV-2 assay) | higher | 0/17
+
+VALIDATION
+29 unit tests pass, including independently enumerated rank envelopes, strict bounds, unit conversion, mode eligibility, shared budget, invalid/duplicate actions, concurrent CLI workers, persistent idempotency, disk replay, and outcome blinding.
+All 10 actual environments pass paired-world checks; deliberate leakage controls are detected; purchased outcomes change the observation as expected.
+Oracle recovery passed for all 6 certified nonempty cases (14 executed assay transitions). Source implementation hashes match the prepared panel.
+No model calls, training jobs, or remote compute were run.
+
+LIMITS
+The menu still reflects historical endpoint coverage. These controls do not establish removal of historical selection bias or pretraining contamination.
+Some secondary reference populations are very small. Top-decile success is relative to that recorded population, not an absolute safety, exposure, or efficacy standard.
+Selectivity versus dual-target directions are explicitly chosen benchmark objectives; they are not automatically inferred from endpoint category or asserted as the original campaign intent.
+The full 621-environment census is in ../multienv-census-20261130/. Its lower/higher sensitivity analyses must not be interpreted as globally curated desirability directions.
+
+Source/API documentation: /Users/linair23/Desktop/projects/medchem-llm/medchem-rl/multienv/README.md
+Machine-readable selection and provenance: manifest.private.json; selection.csv; selection-plan.json
+Evidence: validation.json; unit-tests.log; previews/; environments/

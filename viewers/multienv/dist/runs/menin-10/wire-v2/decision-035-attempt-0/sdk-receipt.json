@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will use the remaining potency allowance to seek additional strong menin binders, favoring alternatives to the N-ethyl carbamate modification that substantially reduced observed potency.\"}",
+      "call_id": "call_e5d79cd2d7db45a5834e5f1238ca5f72"
+    }
+  ],
+  "thread_id": "01a22f3e-b811-7361-8f27-66461e51d9f3",
+  "turn_id": "01a22f3e-cc2b-74a1-aaa0-e245454f9e6a",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 5979,
+      "outputTokens": 57,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 6036
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 5979,
+      "outputTokens": 57,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 6036
+    }
+  },
+  "elapsed_seconds": 7.590978791005909,
+  "application_retries": 0,
+  "rollout_sha256": "97d703995ed508fdfec128d6fe60bef30b7de3cfb4f6680ee4c018cdf055a8ac",
+  "events_sha256": "9395dbed1a4cf41351c8cee25b0178b572643024227b1d9f158c72e9d12c724c"
+}

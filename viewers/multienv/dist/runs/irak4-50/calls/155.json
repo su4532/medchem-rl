@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will use the remaining potency allowance to seek additional highly potent analogues with low-efflux potential, since the latest fluorocyclopropyl candidate showed elevated efflux.\"}",
+      "call_id": "call_1446c6fe65b94e5da4f6fb7ac079af34"
+    }
+  ],
+  "thread_id": "01a230a3-9eaa-70c2-9a6a-321bf56efb33",
+  "turn_id": "01a230a3-a5a5-76f2-9ab3-38f048a38b70",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 19138,
+      "outputTokens": 59,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 19197
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 19138,
+      "outputTokens": 59,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 19197
+    }
+  },
+  "elapsed_seconds": 4.9290960831567645,
+  "application_retries": 0,
+  "rollout_sha256": "209951e11ae1fd99d7726a54f9e90189621febbdaef4add4ecd586e5cb3d058b",
+  "events_sha256": "c7595c1ad2f71486e2dc41b80e22ae4de3729fcf63736023e302f18686a97833"
+}

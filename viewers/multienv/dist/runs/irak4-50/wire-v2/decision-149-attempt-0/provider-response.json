@@ -1,0 +1,213 @@
+{
+  "input_transformations": [],
+  "id": "resp_06fecc4303887e66016b0e7fbb35fc87d0acf0c8ff5e62224a",
+  "object": "response",
+  "created_at": 1796112315,
+  "completed_at": 1796112317,
+  "status": "completed",
+  "background": false,
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "moderation": null,
+  "model": "gpt-6-astra",
+  "access_programs": {
+    "cyber": "standard"
+  },
+  "previous_response_id": null,
+  "instructions": null,
+  "output": [
+    {
+      "type": "function_call",
+      "id": "fc_06fecc4303887e66016b0e7fbc29fc87d0810d5fc61de5e368",
+      "metadata": {
+        "turn_id": "01a230a2-ef20-7700-9e48-8630ce1f70ae"
+      },
+      "internal_chat_message_metadata_passthrough": {
+        "create_time": 1796112316.9860551,
+        "turn_id": "01a230a2-ef20-7700-9e48-8630ce1f70ae"
+      },
+      "call_id": "call_965ae1a830fc48169f239b52087febc9",
+      "namespace": "medchem",
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":54,\"rationale\":\"I will test the remaining trans-methylcyclopropyl bicyclic ether stereoisomer to seek high IRAK4 potency while avoiding fluorinated substitutions associated with elevated measured efflux.\"}",
+      "status": "completed"
+    }
+  ],
+  "error": null,
+  "incomplete_details": null,
+  "tools": [
+    {
+      "type": "namespace",
+      "name": "medchem",
+      "description": "Measured medicinal chemistry environment.",
+      "tools": [
+        {
+          "type": "function",
+          "strict": false,
+          "name": "assay_potency",
+          "description": "Purchase the archived potency of one listed unmeasured compound.",
+          "output_schema": null,
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "compound_id": {
+                "type": "integer"
+              },
+              "rationale": {
+                "type": "string",
+                "description": "One prospective sentence, at most 40 words and 400 characters."
+              }
+            },
+            "required": [
+              "compound_id",
+              "rationale"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    }
+  ],
+  "tool_choice": "auto",
+  "parallel_tool_calls": false,
+  "prompt_cache_key": "92057e23-8942-5c5b-8bf5-b0918b48d086",
+  "prompt_cache_retention": "24h",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "low"
+  },
+  "top_p": 0.98,
+  "top_logprobs": 0,
+  "temperature": 1.0,
+  "reasoning": {
+    "effort": "low",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "user": null,
+  "usage": {
+    "input_tokens": 19285,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 64,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 19349,
+    "attribution": {
+      "items": {
+        "at_06fecc4303887e66016b0e7fbb398887d09fd8186f67566dfe": {
+          "input_tokens": 156,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        },
+        "cnfu_06fecc4303887e66016b0e7fbb398887d085cde32360f2b602": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        },
+        "fc_06fecc4303887e66016b0e7fbc29fc87d0810d5fc61de5e368": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 64
+        },
+        "msg_06fecc4303887e66016b0e7fbb398887d09946e1136a8bc5cd": {
+          "input_tokens": 16374,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 16374,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_06fecc4303887e66016b0e7fbb398887d0a13aaa3384a8cfea": {
+          "input_tokens": 1631,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 1631,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_06fecc4303887e66016b0e7fbb398887d0acd443abe1b3934d": {
+          "input_tokens": 1070,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 1070,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_06fecc4303887e66016b0e7fbb398887d0bda460e0f16855cb": {
+          "input_tokens": 52,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 52,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "input_tokens_details": {
+        "text_tokens": 0,
+        "image_tokens": 0
+      },
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "safety_identifier": "user-b7mMFWBpmzbZVfZEAME0kLTR",
+  "store": false,
+  "metadata": {},
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "service_tier": "default",
+  "truncation": "disabled",
+  "image": {
+    "context_compression": "disabled"
+  }
+}

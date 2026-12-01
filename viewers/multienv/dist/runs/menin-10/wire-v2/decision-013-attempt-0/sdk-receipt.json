@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":110,\"exact_jumps\":1,\"rationale\":\"I will examine immediate analogues of compound 110 to seek additional strong menin binders while identifying structural changes that may improve cellular growth inhibition.\"}",
+      "call_id": "call_e545d7a87b5943479663274a0a5fc9f7"
+    }
+  ],
+  "thread_id": "01a22f3a-8d0e-76b3-94bf-487162aac8d1",
+  "turn_id": "01a22f3a-b980-75e0-89c9-dad2fce02622",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3409,
+      "outputTokens": 60,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3469
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3409,
+      "outputTokens": 60,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3469
+    }
+  },
+  "elapsed_seconds": 15.116743999533355,
+  "application_retries": 0,
+  "rollout_sha256": "ec39193f56327fa5685da536f08b027b1b538f5988fcf139c104141db65aa76c",
+  "events_sha256": "2c5812bc49b698b2e3a02c15981dfa06deaa2b923ff360d875370269025e393d"
+}

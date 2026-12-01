@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":5,\"rationale\":\"I will test the compact fluoromethyl bicyclic ether analogue to seek the high potency observed for compound 21 while probing whether ring contraction improves its efflux profile.\"}",
+      "call_id": "call_f588db98825a4e15bf2537ab882a69f9"
+    }
+  ],
+  "thread_id": "01a230a0-792f-7d30-9aa2-9e7bf81c1c6e",
+  "turn_id": "01a230a0-83d1-7e90-8201-0f8305dd17c5",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 16322,
+      "outputTokens": 60,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 16382
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 16322,
+      "outputTokens": 60,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 16382
+    }
+  },
+  "elapsed_seconds": 5.333769999444485,
+  "application_retries": 0,
+  "rollout_sha256": "f59bb5017117c45f47f7658a6673f77577bee877f804aa951dcf28795a81d96c",
+  "events_sha256": "091bf34b747e0566e856de68dd48a138a50dc1d9b8f0c7cab07d922972f67b90"
+}

@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will acquire remaining supported endpoint measurements because the potency allowance is exhausted and endpoint assays remain available.\"}",
+      "call_id": "call_02893c935f5547008505ea058740a039"
+    }
+  ],
+  "thread_id": "01a230ab-cca0-7bc1-bd9c-23171350548c",
+  "turn_id": "01a230ab-ce75-7302-88b8-fdd22c177e1a",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 24964,
+      "outputTokens": 42,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 25006
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 24964,
+      "outputTokens": 42,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 25006
+    }
+  },
+  "elapsed_seconds": 3.465576458722353,
+  "application_retries": 0,
+  "rollout_sha256": "fbed15410dabd7285a847b577a7a3c53e559abb30a55193e8d3b5370f1cfcdc9",
+  "events_sha256": "0c837af65138a3a061253cbdc9315a3a2f2cc107a42b2f9cf0be86998e33731f"
+}

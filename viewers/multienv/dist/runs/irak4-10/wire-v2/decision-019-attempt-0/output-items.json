@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_02b65ce54423cb93016b0e4004d69887d087393b2fb5363cd7",
+    "metadata": {
+      "turn_id": "01a22faa-0850-7a12-b7c2-37fcabdae4f8"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796096004.8456683,
+      "turn_id": "01a22faa-0850-7a12-b7c2-37fcabdae4f8"
+    },
+    "call_id": "call_d16e3f3f72e94bb8941285eebf1d9dd9",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will use remaining potency assays to seek additional highly active analogues before completing supported efflux measurements with the separate endpoint allowance.\"}",
+    "status": "completed"
+  }
+]

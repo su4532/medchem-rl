@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":27,\"rationale\":\"I will test compound 27 because replacing the cyclopropyl methoxy substituent with methyl removes an oxygen acceptor that may reduce efflux while preserving the potent scaffold.\"}",
+      "call_id": "call_418cd6747b46442bba82166c015f7898"
+    }
+  ],
+  "thread_id": "01a22fa7-dfa9-7a72-a8d8-7a6f09062095",
+  "turn_id": "01a22fa7-e8ab-7ab1-aded-a1d3c89697f2",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3421,
+      "outputTokens": 62,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3483
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3421,
+      "outputTokens": 62,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3483
+    }
+  },
+  "elapsed_seconds": 5.043540375307202,
+  "application_retries": 0,
+  "rollout_sha256": "28d0704f7c2e398b2bb171e7c3752040984320f8cbe2b46c543ebf551778ba75",
+  "events_sha256": "2d75481f6effe9e941048ebf5d83a8b39395f0d0b57e4e854a933550a7dcd8c3"
+}

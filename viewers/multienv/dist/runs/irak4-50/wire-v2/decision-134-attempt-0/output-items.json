@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_043175585114c428016b0e7f464ad487d0900e4ecb3a231992",
+    "metadata": {
+      "turn_id": "01a230a1-2254-7a23-b266-993c0557a1ba"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796112198.3005328,
+      "turn_id": "01a230a1-2254-7a23-b266-993c0557a1ba"
+    },
+    "call_id": "call_99efb9140e8c436396f99e219f526698",
+    "namespace": "medchem",
+    "name": "assay_endpoint",
+    "arguments": "{\"compound_id\":17,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 17’s MDR1-MDCK efflux ratio to test whether its exceptionally strong IRAK4 potency accompanies lower efflux than its bicyclic ether stereoisomer.\"}",
+    "status": "completed"
+  }
+]

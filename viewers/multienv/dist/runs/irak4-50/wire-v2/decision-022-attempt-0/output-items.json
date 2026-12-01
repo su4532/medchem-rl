@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_017edf573622ba10016b0e7b6a072887d0b7130094ff3dcc05",
+    "metadata": {
+      "turn_id": "01a23092-0f8a-7161-8ecf-6fe5f5f460a9"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111210.466187,
+      "turn_id": "01a23092-0f8a-7161-8ecf-6fe5f5f460a9"
+    },
+    "call_id": "call_de679625d3a04446abc30816f1bbfffa",
+    "namespace": "medchem",
+    "name": "branch",
+    "arguments": "{\"branch_compound_id\":11,\"exact_jumps\":1,\"rationale\":\"I will explore immediate neighbors of the most potent measured compound to seek analogues that preserve IRAK4 activity while offering lower MDR1-mediated efflux.\"}",
+    "status": "completed"
+  }
+]

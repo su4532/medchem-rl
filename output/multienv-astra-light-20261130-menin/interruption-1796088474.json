@@ -1,0 +1,5 @@
+{
+  "type": "TransportClosedError",
+  "message": "Codex process closed stdout. stderr_tail=Error: invalid transport\nin `mcp_servers.node_repl`\n",
+  "live_incomplete_attempts": "Inspect existing started.json/SDK receipts before resuming; no blind retries."
+}

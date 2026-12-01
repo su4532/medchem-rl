@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a230a3-1a23-7770-8321-742e417aa27b",
+      "turnId": "01a230a3-1da4-7551-aa13-10142c9c21bc",
+      "callId": "call_7d367ee93a8348d7808aba5d35af146c",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 58,
+        "exact_jumps": 2,
+        "rationale": "I will explore two-step neighbors of the low-efflux dimethylcyclopropyl analogue to seek scaffold changes that improve IRAK4 potency while preserving favorable transport."
+      }
+    }
+  }
+]

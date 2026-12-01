@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a23090-ab76-74b0-b826-607c40f861be",
+      "turnId": "01a23090-c0a3-7770-a4d8-1fb0c5bf918a",
+      "callId": "call_9ebd65f314d44fabaf2e6df61ccac0d3",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "potency",
+        "rationale": "I will expand the potency search to identify additional candidates, since all measured compounds already have efflux results and the fluorocyclopropyl substitution increased efflux."
+      }
+    }
+  }
+]

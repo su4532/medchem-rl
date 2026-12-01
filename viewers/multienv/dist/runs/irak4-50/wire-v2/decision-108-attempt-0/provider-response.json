@@ -1,0 +1,217 @@
+{
+  "input_transformations": [],
+  "id": "resp_0587aaa7fc7c1a72016b0e7e353ac487d0a3095b1073ee7bf4",
+  "object": "response",
+  "created_at": 1796111925,
+  "completed_at": 1796111926,
+  "status": "completed",
+  "background": false,
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "moderation": null,
+  "model": "gpt-6-astra",
+  "access_programs": {
+    "cyber": "standard"
+  },
+  "previous_response_id": null,
+  "instructions": null,
+  "output": [
+    {
+      "type": "function_call",
+      "id": "fc_0587aaa7fc7c1a72016b0e7e36350087d0b61c1f28b4f4d865",
+      "metadata": {
+        "turn_id": "01a2309c-fbfa-75d1-9d25-a84e456d4d24"
+      },
+      "internal_chat_message_metadata_passthrough": {
+        "create_time": 1796111926.2302291,
+        "turn_id": "01a2309c-fbfa-75d1-9d25-a84e456d4d24"
+      },
+      "call_id": "call_3a6db7a57c524337a341dea3132b3d58",
+      "namespace": "medchem",
+      "name": "assay_endpoint",
+      "arguments": "{\"compound_id\":44,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 44’s MDR1-MDCK efflux ratio to test whether its exceptionally strong IRAK4 potency is accompanied by low efflux.\"}",
+      "status": "completed"
+    }
+  ],
+  "error": null,
+  "incomplete_details": null,
+  "tools": [
+    {
+      "type": "namespace",
+      "name": "medchem",
+      "description": "Measured medicinal chemistry environment.",
+      "tools": [
+        {
+          "type": "function",
+          "strict": false,
+          "name": "assay_endpoint",
+          "description": "Purchase one listed endpoint of a potency-measured compound.",
+          "output_schema": null,
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "compound_id": {
+                "type": "integer"
+              },
+              "endpoint_id": {
+                "type": "string"
+              },
+              "rationale": {
+                "type": "string",
+                "description": "One prospective sentence, at most 40 words and 400 characters."
+              }
+            },
+            "required": [
+              "compound_id",
+              "endpoint_id",
+              "rationale"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    }
+  ],
+  "tool_choice": "auto",
+  "parallel_tool_calls": false,
+  "prompt_cache_key": "92057e23-8942-5c5b-8bf5-b0918b48d086",
+  "prompt_cache_retention": "24h",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "low"
+  },
+  "top_p": 0.98,
+  "top_logprobs": 0,
+  "temperature": 1.0,
+  "reasoning": {
+    "effort": "low",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "user": null,
+  "usage": {
+    "input_tokens": 14300,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 63,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 14363,
+    "attribution": {
+      "items": {
+        "at_0587aaa7fc7c1a72016b0e7e353dfc87d0b0584797c4a7603b": {
+          "input_tokens": 158,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        },
+        "cnfu_0587aaa7fc7c1a72016b0e7e353dfc87d0a6c21954b4dcffc8": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        },
+        "fc_0587aaa7fc7c1a72016b0e7e36350087d0b61c1f28b4f4d865": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 63
+        },
+        "msg_0587aaa7fc7c1a72016b0e7e353dfc87d0b2d264d3f8c65d74": {
+          "input_tokens": 11860,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 11860,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0587aaa7fc7c1a72016b0e7e353dfc87d0b80f86599a7e155c": {
+          "input_tokens": 597,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 597,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0587aaa7fc7c1a72016b0e7e353dfc87d0b87bbec17c659edf": {
+          "input_tokens": 1631,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 1631,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0587aaa7fc7c1a72016b0e7e353dfc87d0bde2f157aa9ab305": {
+          "input_tokens": 52,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 52,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "input_tokens_details": {
+        "text_tokens": 0,
+        "image_tokens": 0
+      },
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "safety_identifier": "user-b7mMFWBpmzbZVfZEAME0kLTR",
+  "store": false,
+  "metadata": {},
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "service_tier": "default",
+  "truncation": "disabled",
+  "image": {
+    "context_compression": "disabled"
+  }
+}

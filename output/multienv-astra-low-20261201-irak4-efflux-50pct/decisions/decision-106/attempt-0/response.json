@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will seek an efflux measurement for compound 44 to test whether its exceptionally strong IRAK4 potency is accompanied by low MDR1-mediated efflux.\"}",
+      "call_id": "call_e069961b22ed4121ade84945a72d4beb"
+    }
+  ],
+  "thread_id": "01a2309c-c35a-7e52-940b-c48302032e10",
+  "turn_id": "01a2309c-d66a-7bd3-8948-e43b0149d35a",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 13777,
+      "outputTokens": 54,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 13831
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 13777,
+      "outputTokens": 54,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 13831
+    }
+  },
+  "elapsed_seconds": 7.754375125281513,
+  "application_retries": 0,
+  "rollout_sha256": "0732daafc3a648756b6b9eaafa72ad5f1f99dbb30c0770f7d0c3f4960aec3fd8",
+  "events_sha256": "ea5dd667458ba230ac4ccfe17f5daec7b01960ed7aa655153b8f2b6e1e88362a"
+}

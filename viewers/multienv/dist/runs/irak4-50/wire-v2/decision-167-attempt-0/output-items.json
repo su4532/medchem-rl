@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0d2fda3e0584c0c1016b0e806ca65487d0a0c6b77d75d0b6b9",
+    "metadata": {
+      "turn_id": "01a230a5-a032-7850-97d3-e7383800bd95"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796112492.657995,
+      "turn_id": "01a230a5-a032-7850-97d3-e7383800bd95"
+    },
+    "call_id": "call_64e8bdb6aa4240b5a80a7b9c9c72a784",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will use the remaining potency allowance to seek stronger IRAK4 inhibitors with low-efflux potential, since compound 10 does not exceed the leading measured candidates.\"}",
+    "status": "completed"
+  }
+]

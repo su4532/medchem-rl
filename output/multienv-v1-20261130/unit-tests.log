@@ -1,0 +1,34 @@
+test_all_choices_without_cap_and_no_display_unlock (test_environment.EpisodeTests.test_all_choices_without_cap_and_no_display_unlock) ... ok
+test_both_orders_for_start_and_new_compound (test_environment.EpisodeTests.test_both_orders_for_start_and_new_compound) ... ok
+test_budget_and_stop (test_environment.EpisodeTests.test_budget_and_stop) ... ok
+test_censored_joint_can_be_recovered (test_environment.EpisodeTests.test_censored_joint_can_be_recovered) ... ok
+test_concurrent_cli_requests_do_not_lose_updates (test_environment.EpisodeTests.test_concurrent_cli_requests_do_not_lose_updates) ... ok
+test_duplicate_endpoint_not_charged (test_environment.EpisodeTests.test_duplicate_endpoint_not_charged) ... ok
+test_endpoint_requires_prior_potency (test_environment.EpisodeTests.test_endpoint_requires_prior_potency) ... ok
+test_exact_two_jump_path_does_not_measure_intermediate (test_environment.EpisodeTests.test_exact_two_jump_path_does_not_measure_intermediate) ... ok
+test_file_cli_and_persistent_step (test_environment.EpisodeTests.test_file_cli_and_persistent_step) ... ok
+test_idempotency_revision_and_replay (test_environment.EpisodeTests.test_idempotency_revision_and_replay) ... ok
+test_initial_blinding (test_environment.EpisodeTests.test_initial_blinding) ... ok
+test_invalid_bool_extra_fields_and_repeated_potency (test_environment.EpisodeTests.test_invalid_bool_extra_fields_and_repeated_potency) ... ok
+test_invalid_primary_bounds_rejected (test_environment.EpisodeTests.test_invalid_primary_bounds_rejected) ... ok
+test_missing_endpoint_request_is_not_charged (test_environment.EpisodeTests.test_missing_endpoint_request_is_not_charged) ... ok
+test_null_and_ambiguous_reward_are_none (test_environment.EpisodeTests.test_null_and_ambiguous_reward_are_none) ... ok
+test_paired_world_blinding_and_positive_control (test_environment.EpisodeTests.test_paired_world_blinding_and_positive_control) ... ok
+test_parser_rejects_duplicates_nonfinite_and_extra_objects (test_environment.EpisodeTests.test_parser_rejects_duplicates_nonfinite_and_extra_objects) ... ok
+test_restore_rejects_modified_environment (test_environment.EpisodeTests.test_restore_rejects_modified_environment) ... ok
+test_two_modes_share_budget_and_reveal_only_chosen_result (test_environment.EpisodeTests.test_two_modes_share_budget_and_reveal_only_chosen_result) ... ok
+test_bounds_intersect_and_conflicts_quarantined (test_environment.RankTests.test_bounds_intersect_and_conflicts_quarantined) ... ok
+test_censored_ambiguity_is_not_empty (test_environment.RankTests.test_censored_ambiguity_is_not_empty) ... ok
+test_censored_can_certify (test_environment.RankTests.test_censored_can_certify) ... ok
+test_conflicting_values_not_averaged (test_environment.RankTests.test_conflicting_values_not_averaged) ... ok
+test_directions (test_environment.RankTests.test_directions) ... ok
+test_nearest_rank_and_inclusive_ties (test_environment.RankTests.test_nearest_rank_and_inclusive_ties) ... ok
+test_rank_envelopes_against_exhaustive_assignments (test_environment.RankTests.test_rank_envelopes_against_exhaustive_assignments) ... ok
+test_second_rank_against_exhaustive_assignments (test_environment.RankTests.test_second_rank_against_exhaustive_assignments) ... ok
+test_strict_bound_at_tie (test_environment.RankTests.test_strict_bound_at_tie) ... ok
+test_unit_conversion_and_logged_direction (test_environment.RankTests.test_unit_conversion_and_logged_direction) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.328s
+
+OK

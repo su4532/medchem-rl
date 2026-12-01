@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0a8201248fe85655016b0e230638a487d0ba430db4b8256244",
+    "metadata": {
+      "turn_id": "01a22f38-c436-7210-b190-27522e7d7e2d"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796088582.3049042,
+      "turn_id": "01a22f38-c436-7210-b190-27522e7d7e2d"
+    },
+    "call_id": "call_a4a30b8ea13a44578fd66af98415fa42",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional compounds for stronger menin potency and access to the required cellular endpoint.\"}",
+    "status": "completed"
+  }
+]

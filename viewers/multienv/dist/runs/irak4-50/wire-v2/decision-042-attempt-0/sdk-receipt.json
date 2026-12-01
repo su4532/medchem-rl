@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional potent analogues to seek lower efflux than compound 49 while retaining strong IRAK4 inhibition.\"}",
+      "call_id": "call_e450792e662b47a3ab5a5f4ff617ff47"
+    }
+  ],
+  "thread_id": "01a23094-94f6-7710-9360-1c1dbf25ac9d",
+  "turn_id": "01a23094-97d0-7230-99c9-364c1620d1f5",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 6635,
+      "outputTokens": 48,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 6683
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 6635,
+      "outputTokens": 48,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 6683
+    }
+  },
+  "elapsed_seconds": 3.2665699999779463,
+  "application_retries": 0,
+  "rollout_sha256": "5442cf15d8836b75ae239ef5b7d60f44572a522b4f7547d16a1772da0cdd631e",
+  "events_sha256": "ad30dea443a38bdc389f4f89d1283c34671d3b66be5f58775bc5a8ff68968666"
+}

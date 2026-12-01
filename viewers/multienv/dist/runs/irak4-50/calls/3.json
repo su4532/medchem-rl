@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will expand the potency search from the starting compound to identify additional candidates for low-efflux testing.\"}",
+      "call_id": "call_a68310799ec34f5aa47b90ccc04a3047"
+    }
+  ],
+  "thread_id": "01a2308f-27ab-7bc3-b07d-7e60ae33a29b",
+  "turn_id": "01a2308f-344f-7102-ad15-824ef55239f5",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 2371,
+      "outputTokens": 44,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 2415
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 2371,
+      "outputTokens": 44,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 2415
+    }
+  },
+  "elapsed_seconds": 5.386653166264296,
+  "application_retries": 0,
+  "rollout_sha256": "d23e0a2d409c875bb71fdf31ec649cab59dc640b5a9177dc1cd2605d21911cad",
+  "events_sha256": "fae8ce087a3bf7eaf024f7db4da0352967e34e3f2c0d318fc8c53e036206bb44"
+}

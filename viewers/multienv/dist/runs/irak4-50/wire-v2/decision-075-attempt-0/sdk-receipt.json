@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":26,\"rationale\":\"I will test the methylene-linked tetrahydrofuran analogue to seek retained strong IRAK4 potency while exploring a different ether geometry that may improve efflux.\"}",
+      "call_id": "call_7509a8c29215498fa4e2bf33d25b6baf"
+    }
+  ],
+  "thread_id": "01a23098-74ba-73e3-82b4-58a57a1bdaee",
+  "turn_id": "01a23098-7bde-7381-814d-5a5de664bdee",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 10384,
+      "outputTokens": 59,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 10443
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 10384,
+      "outputTokens": 59,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 10443
+    }
+  },
+  "elapsed_seconds": 4.631885540671647,
+  "application_retries": 0,
+  "rollout_sha256": "a30237ca1a1c2a25c7735c03255af1b89b27651335b705a02a35bee75ea4b3b9",
+  "events_sha256": "790ba76165045d5d23af80980b94915db352b321b4ff717f8dcb388f3140f36d"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a23099-2cd6-7470-ba9f-18eba6c19162",
+      "turnId": "01a23099-3b9e-7d83-bff1-afbf955456ab",
+      "callId": "call_d2d42a6d1c0d4b8c9a14923ca4c66702",
+      "namespace": "medchem",
+      "tool": "assay_endpoint",
+      "arguments": {
+        "compound_id": 83,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 83’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is paired with reduced efflux from the spirocyclopropyl substitution."
+      }
+    }
+  }
+]

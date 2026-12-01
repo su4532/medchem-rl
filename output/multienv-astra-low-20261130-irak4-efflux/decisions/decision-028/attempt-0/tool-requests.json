@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a22fab-5345-7641-9824-116bd8c895be",
+      "turnId": "01a22fab-556e-7902-9f14-7845e413247a",
+      "callId": "call_a9749c86940b4efdbc3ac1315d439c81",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "potency",
+        "rationale": "I will use the final potency assay to seek another strong IRAK4 inhibitor with supported efflux testing, since compound 44’s high efflux limits its joint potential."
+      }
+    }
+  }
+]

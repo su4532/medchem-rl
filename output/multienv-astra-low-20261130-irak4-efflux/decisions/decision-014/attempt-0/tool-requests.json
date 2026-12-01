@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a22fa9-6909-7181-8a5b-3ced6ace0ade",
+      "turnId": "01a22fa9-7560-7101-aac8-b1d60caa4ba5",
+      "callId": "call_5c7b07206b754c5abadf57d662ef8d46",
+      "namespace": "medchem",
+      "tool": "assay_endpoint",
+      "arguments": {
+        "compound_id": 58,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 58’s MDR1-MDCK efflux ratio to assess whether its dimethylcyclopropyl substitution improves efflux relative to the measured analogues."
+      }
+    }
+  }
+]

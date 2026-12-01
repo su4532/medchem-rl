@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0106dab48d104e17016b0e7e8692c887d0b70f1393405ca394",
+    "metadata": {
+      "turn_id": "01a2309e-356b-7d82-8860-1c7164d107f8"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796112006.5815992,
+      "turn_id": "01a2309e-356b-7d82-8860-1c7164d107f8"
+    },
+    "call_id": "call_f418b78f2a814fbd91764072ef7b2c30",
+    "namespace": "medchem",
+    "name": "assay_potency",
+    "arguments": "{\"compound_id\":80,\"rationale\":\"I will test the sec-butoxy analogue to seek high IRAK4 potency while exploring a nonpolar modification that may reduce efflux without adding the unfavorable fluorocyclopropyl or methoxymethyl groups.\"}",
+    "status": "completed"
+  }
+]

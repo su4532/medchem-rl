@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_endpoint",
+      "arguments": "{\"compound_id\":21,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 21’s MDR1-MDCK efflux ratio to test whether its exceptionally strong IRAK4 potency is accompanied by low efflux.\"}",
+      "call_id": "call_5325bbf9687747e0902332802f3c8558"
+    }
+  ],
+  "thread_id": "01a2309a-a034-7e32-a4b8-54378a88804c",
+  "turn_id": "01a2309a-bf80-7021-8b72-2336f3d9ae1f",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 12559,
+      "outputTokens": 63,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 12622
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 12559,
+      "outputTokens": 63,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 12622
+    }
+  },
+  "elapsed_seconds": 10.924926791340113,
+  "application_retries": 0,
+  "rollout_sha256": "6b704599d1b5a5f42f3310e2cbeec47e8059120dfdf68f2043b11efa20e543ad",
+  "events_sha256": "503db0946072cf8042049b05fad735a4f5216a4cc2839b2b3de07bad411d1c66"
+}

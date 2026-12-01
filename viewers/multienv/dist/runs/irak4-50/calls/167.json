@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will use the remaining potency allowance to seek stronger IRAK4 inhibitors with low-efflux potential, since compound 10 does not exceed the leading measured candidates.\"}",
+      "call_id": "call_64e8bdb6aa4240b5a80a7b9c9c72a784"
+    }
+  ],
+  "thread_id": "01a230a5-7a87-75f3-8b0e-bc5eb8ec43a6",
+  "turn_id": "01a230a5-a032-7850-97d3-e7383800bd95",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 20448,
+      "outputTokens": 56,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 20504
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 20448,
+      "outputTokens": 56,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 20504
+    }
+  },
+  "elapsed_seconds": 12.353047125041485,
+  "application_retries": 0,
+  "rollout_sha256": "da4906f74081c38e478812e99369457ea3097420abe89e294030f24db0935a01",
+  "events_sha256": "042d025377f4d50abf6de69f34c29b42e55e588c7faf1143126743335293be9b"
+}

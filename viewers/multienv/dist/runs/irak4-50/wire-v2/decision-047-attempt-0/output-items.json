@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_048bae8b96d392f0016b0e7c3ac8fc87d0a2bdf97f6d778b31",
+    "metadata": {
+      "turn_id": "01a23095-3f56-7b81-8b05-610e37e95bec"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111418.805996,
+      "turn_id": "01a23095-3f56-7b81-8b05-610e37e95bec"
+    },
+    "call_id": "call_30a8d7354f6e412d9833a41b8698861b",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional analogues for strong IRAK4 potency and lower efflux, since the latest potent candidate showed increased MDR1-mediated efflux.\"}",
+    "status": "completed"
+  }
+]

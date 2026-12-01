@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0e04842c4ffb8012016b0e8187ce8887d0aa2337840a05dd5f",
+    "metadata": {
+      "turn_id": "01a230a9-f047-7d23-838e-7d5d62ec6e9c"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796112775.8132973,
+      "turn_id": "01a230a9-f047-7d23-838e-7d5d62ec6e9c"
+    },
+    "call_id": "call_d6be15626dc54d8987707573f2ce09f6",
+    "namespace": "medchem",
+    "name": "assay_endpoint",
+    "arguments": "{\"compound_id\":2,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 2’s efflux because it has the highest measured potency among remaining candidates with a supported, unpurchased assay for the required secondary objective.\"}",
+    "status": "completed"
+  }
+]

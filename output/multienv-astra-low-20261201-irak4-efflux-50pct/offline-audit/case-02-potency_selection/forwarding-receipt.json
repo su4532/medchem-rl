@@ -1,0 +1,13 @@
+{
+  "version": "multienv-separate50pct-until-joint-v1",
+  "upstream": "offline mock",
+  "sdk_session_id": "01a2308e-7182-7ee2-821f-81bfc68b5e2e",
+  "session_id": "92057e23-8942-5c5b-8bf5-b0918b48d086",
+  "thread_id": "01a2308e-7182-7ee2-821f-81bfc68b5e2e",
+  "authentication_present": false,
+  "sdk_prompt_cache_key": "01a2308e-7182-7ee2-821f-81bfc68b5e2e",
+  "prompt_cache_key": "92057e23-8942-5c5b-8bf5-b0918b48d086",
+  "credentials_persisted": false,
+  "sdk_request_sha256": "e6028afcdbec4ced7d8bc309d79419c159e923f4403b4b3611683758484eb434",
+  "upstream_request_sha256": "a12758706e120e2e5adfc61a8b2ea74d2a167e9fbf86963e5a25ae226f12a8f0"
+}

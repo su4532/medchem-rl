@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a230a4-ee95-72d1-a39e-fc1dd780a99f",
+      "turnId": "01a230a4-f9fa-72c3-be13-7a07a02f52ee",
+      "callId": "call_1b8f25a0e07a4d3bb907b8716b642adb",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 28,
+        "exact_jumps": 2,
+        "rationale": "I will explore remaining two-step neighbors of compound 28 to seek analogues that retain its high IRAK4 potency while improving its relatively favorable efflux profile."
+      }
+    }
+  }
+]

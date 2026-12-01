@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a230a4-02b3-7001-b101-8e2a3b71d161",
+      "turnId": "01a230a4-0a73-74f2-967c-a1dbbfd9f487",
+      "callId": "call_18011b050f8843c99ff8961417862abd",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "potency",
+        "rationale": "I will use the remaining potency allowance to seek additional highly potent analogues with low-efflux potential, since compound 29 is weaker than the leading measured candidates."
+      }
+    }
+  }
+]

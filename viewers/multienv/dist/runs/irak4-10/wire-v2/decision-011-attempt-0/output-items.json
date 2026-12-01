@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_023ccec2fac40a1b016b0e3fb9b72887d0a257b5e01aaf5fce",
+    "metadata": {
+      "turn_id": "01a22fa8-e5ad-7e33-abc1-82762e2d1f18"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796095929.7326565,
+      "turn_id": "01a22fa8-e5ad-7e33-abc1-82762e2d1f18"
+    },
+    "call_id": "call_af128afee3cd44b2be34b487d4520ae5",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will prioritize further potency exploration around compound 27 to identify additional strong IRAK4 inhibitors before testing their efflux profiles.\"}",
+    "status": "completed"
+  }
+]

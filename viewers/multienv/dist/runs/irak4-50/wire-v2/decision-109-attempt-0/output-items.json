@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_02a0d70d480cefe7016b0e7e3c7e9487d080426bb81d941f95",
+    "metadata": {
+      "turn_id": "01a2309d-1440-7f62-afec-9e22a1f36aca"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111932.5145085,
+      "turn_id": "01a2309d-1440-7f62-afec-9e22a1f36aca"
+    },
+    "call_id": "call_4d1ac9ad22014cf785848327abded765",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional analogues to seek stronger IRAK4 potency alongside the low efflux observed in the spirocyclopropyl series, since compound 44 showed elevated efflux.\"}",
+    "status": "completed"
+  }
+]

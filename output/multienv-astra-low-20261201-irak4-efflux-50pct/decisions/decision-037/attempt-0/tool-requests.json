@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a23094-28e1-7a80-89f1-3da165a751f8",
+      "turnId": "01a23094-3092-7d60-a253-bf53432603d4",
+      "callId": "call_91ca37534b704b479bbf744f4cafcbfe",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 11,
+        "exact_jumps": 2,
+        "rationale": "I will explore two-step neighbors of the most potent measured compound to broaden scaffold variation and seek analogues that retain strong IRAK4 inhibition with lower efflux."
+      }
+    }
+  }
+]

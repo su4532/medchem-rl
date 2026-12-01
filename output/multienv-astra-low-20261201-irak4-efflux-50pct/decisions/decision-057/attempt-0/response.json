@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":28,\"exact_jumps\":2,\"rationale\":\"I will explore two-step neighbors of compound 28 to broaden structural variation around a highly potent, relatively low-efflux scaffold and seek a better balance of both objectives.\"}",
+      "call_id": "call_3fc37338e6e04697be66fbcbc682addd"
+    }
+  ],
+  "thread_id": "01a23096-80b3-7b03-8af9-c494eb0d7462",
+  "turn_id": "01a23096-9af2-7473-92bd-d1037a16ebdc",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 8780,
+      "outputTokens": 64,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 8844
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 8780,
+      "outputTokens": 64,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 8844
+    }
+  },
+  "elapsed_seconds": 9.759629958309233,
+  "application_retries": 0,
+  "rollout_sha256": "bed05ceb3bae97f0a84549f51de88da739d3368b147a557fd7e7b5a34a5ae78d",
+  "events_sha256": "1a40d6925b7375c2b16775ace0d2fea1a247552153a302769d3c84bdf2e57fc4"
+}

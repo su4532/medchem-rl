@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":81,\"rationale\":\"I will test the remaining cis-methylcyclopropyl stereoisomer to seek the high potency observed in related expanded bicyclic ethers while probing a potentially different efflux profile on the compact scaffold.\"}",
+      "call_id": "call_aeaefb30ffd345068e4ac678cc199e68"
+    }
+  ],
+  "thread_id": "01a230a4-42bc-7c12-8f3e-7151b0ce4923",
+  "turn_id": "01a230a4-509d-7da2-82b8-552755d62cf9",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 21034,
+      "outputTokens": 67,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 21101
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 21034,
+      "outputTokens": 67,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 21101
+    }
+  },
+  "elapsed_seconds": 8.218839542008936,
+  "application_retries": 0,
+  "rollout_sha256": "f971d4cbcf83c851b9b7692d130bdd79381550624ac3af452d176ceaf00fc30a",
+  "events_sha256": "0a86e4bd423401db536bd16da9f1da47bc8690e57bd6693ff0ab03c55a077c2c"
+}

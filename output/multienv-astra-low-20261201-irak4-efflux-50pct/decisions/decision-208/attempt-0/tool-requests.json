@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a230ab-f98a-7520-9d22-bac1d4e7d30e",
+      "turnId": "01a230ac-0286-7c43-a6d0-3a9e5e2d82b6",
+      "callId": "call_cd2519c81adf4f808067b8e8cd05588f",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "endpoint",
+        "rationale": "I will acquire remaining supported endpoint measurements because the potency allowance is exhausted and endpoint assays remain available."
+      }
+    }
+  }
+]

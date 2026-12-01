@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0d3467c1e5ea8ef1016b0e247881e887d08f4bbb6fec5f61ee",
+    "metadata": {
+      "turn_id": "01a22f3e-6d56-79b1-8c8a-84d1a126055e"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796088952.5351524,
+      "turn_id": "01a22f3e-6d56-79b1-8c8a-84d1a126055e"
+    },
+    "call_id": "call_ab070bea0b194d49b024174a6375c45d",
+    "namespace": "medchem",
+    "name": "branch",
+    "arguments": "{\"branch_compound_id\":107,\"exact_jumps\":2,\"rationale\":\"I will explore the two-jump shell around compound 107 to broaden the search beyond tested immediate analogues while seeking compounds retaining strong menin potency and favorable cellular activity.\"}",
+    "status": "completed"
+  }
+]

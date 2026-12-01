@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will seek an efflux measurement for compound 80 to test whether its strong IRAK4 potency is accompanied by improved transport following sec-butoxy substitution.\"}",
+      "call_id": "call_e4c94d76b42b4e8280ce4955bc499b12"
+    }
+  ],
+  "thread_id": "01a2309e-4acf-7f01-a3c9-a15ed04b9f4c",
+  "turn_id": "01a2309e-73fc-7e83-ac56-e87c7e15aa93",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 14915,
+      "outputTokens": 54,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 14969
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 14915,
+      "outputTokens": 54,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 14969
+    }
+  },
+  "elapsed_seconds": 12.988294750452042,
+  "application_retries": 0,
+  "rollout_sha256": "a72f6fa0a72bb8f513a62f320a220d63ba7eac5e7bd6468cce825f9cc1e8e5bf",
+  "events_sha256": "a6a66ab91d7eb0d4e467dca59d463d3b0d26ba7622e3b6ac045323df22129d75"
+}

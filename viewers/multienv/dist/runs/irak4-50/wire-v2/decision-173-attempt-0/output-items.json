@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_03b8fa74e139e3f6016b0e80b52e5887d0b1744ce64c4bf077",
+    "metadata": {
+      "turn_id": "01a230a6-baec-7263-abc3-e99e1cfa2860"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796112565.1911807,
+      "turn_id": "01a230a6-baec-7263-abc3-e99e1cfa2860"
+    },
+    "call_id": "call_77c8107b403048c18e903358e11b436b",
+    "namespace": "medchem",
+    "name": "branch",
+    "arguments": "{\"branch_compound_id\":28,\"exact_jumps\":2,\"rationale\":\"I will explore remaining two-step neighbors of compound 28 to select a final potency candidate that may improve on its relatively favorable potency–efflux balance.\"}",
+    "status": "completed"
+  }
+]

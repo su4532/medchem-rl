@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will use the remaining potency allowance to seek stronger IRAK4 inhibitors with low-efflux potential, since the latest tetrahydrofuran stereoisomer did not improve potency over compound 26.\"}",
+      "call_id": "call_bc1d3b6109d34995b516f23f67d7ddc4"
+    }
+  ],
+  "thread_id": "01a230a2-b179-7f83-831b-c91fee19cc6e",
+  "turn_id": "01a230a2-b422-7e33-a95f-6795a378623c",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 18215,
+      "outputTokens": 63,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 18278
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 18215,
+      "outputTokens": 63,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 18278
+    }
+  },
+  "elapsed_seconds": 3.339066334068775,
+  "application_retries": 0,
+  "rollout_sha256": "89cc41900bc9ebe23a9856db618f2cfd13baa9a8eecf5315b9c65ec5633d9b8e",
+  "events_sha256": "ea552aa4fc591a85e324ea1f8fa7515e0ce79ea4419c4ff9454b2bfe59513f18"
+}

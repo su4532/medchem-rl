@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a2308f-d569-77b0-800f-8b01e62b5f4e",
+      "turnId": "01a23090-0c8c-7e02-bcd7-750aeac39fd8",
+      "callId": "call_341bd85909a648eb9c8b46c4ebf47f5c",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "potency",
+        "rationale": "I will explore additional analogues for strong IRAK4 potency and opportunities to improve on the measured efflux ratios."
+      }
+    }
+  }
+]

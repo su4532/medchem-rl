@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":86,\"rationale\":\"I will test the alternative heteroaryl amide to explore whether removing the pyridone carbonyl preserves strong IRAK4 potency while reducing features that may contribute to MDR1 recognition.\"}",
+      "call_id": "call_544c6bc27fcb4f82bc4053411d16a2ee"
+    }
+  ],
+  "thread_id": "01a23096-e4c3-7821-adc6-29f3e7db0be5",
+  "turn_id": "01a23096-e667-7f32-b6c2-a44c71914341",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 9905,
+      "outputTokens": 64,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 9969
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 9905,
+      "outputTokens": 64,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 9969
+    }
+  },
+  "elapsed_seconds": 3.618183208629489,
+  "application_retries": 0,
+  "rollout_sha256": "b22b1e7fe6cd0d5ee22c01ceacc44469290320b4451bf80d3a36f38ec2e1ba12",
+  "events_sha256": "8659e0b8413aa07994b89acb3399f474ae15c0ad8dead4e52e6a4c223b5d733f"
+}

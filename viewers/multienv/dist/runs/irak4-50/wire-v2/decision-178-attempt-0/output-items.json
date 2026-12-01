@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0aac9162a8916e85016b0e80e4f87887d09681363f9b202525",
+    "metadata": {
+      "turn_id": "01a230a7-7547-7931-9e3b-a77902441d59"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796112612.9772036,
+      "turn_id": "01a230a7-7547-7931-9e3b-a77902441d59"
+    },
+    "call_id": "call_55fd92873ca644fe8132f8a58449ad1a",
+    "namespace": "medchem",
+    "name": "assay_endpoint",
+    "arguments": "{\"compound_id\":10,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 10’s efflux to assess the required secondary objective for one of the most potent remaining candidates with a supported efflux assay.\"}",
+    "status": "completed"
+  }
+]

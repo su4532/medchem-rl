@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Multienv · Astra trajectory</title>
+  <meta name="description" content="Replay Astra's Menin and IRAK4 optimization rollouts, with chemical graphs and raw assay results.">
+  <link rel="stylesheet" href="viewer-wire-v2.css">
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="./"><span class="brandmark" aria-hidden="true"><i></i><i></i></span>MULTIENV<span class="divider">/</span><span class="muted">TRAJECTORY</span></a>
+    <div class="run-tags"><span>Astra · low effort</span><span id="run-status" class="status">Loading</span></div>
+  </header>
+  <main>
+    <section class="run-picker"><label for="run-select">Recorded rollout</label><select id="run-select" aria-label="Recorded rollout"></select><p id="run-condition" class="small muted"></p></section>
+    <section class="intro">
+      <div><p class="eyebrow">MEASURED MOLECULAR OPTIMIZATION</p><h1 id="viewer-title">Molecules, decisions, measurements.</h1><p class="subtitle" id="run-description">Loading the recorded rollout…</p></div>
+      <label class="curator-toggle"><input type="checkbox" id="curator"><span>Reveal evaluator labels<small>Curator-only · includes unpurchased results</small></span></label>
+    </section>
+    <section class="metrics" aria-label="Budgets and recovery">
+      <div class="metric"><span class="metric-label"><i class="swatch potency"></i>Potency measurements</span><div class="metric-value" id="potency-used">—</div><div class="meter"><i id="potency-meter"></i></div><small>Includes one supplied starting result</small></div>
+      <div class="metric"><span class="metric-label"><i class="swatch endpoint"></i>Secondary measurements</span><div class="metric-value" id="endpoint-used">—</div><div class="meter endpoint-meter"><i id="endpoint-meter"></i></div><small><span id="endpoint-breakdown">Separate cap · cannot borrow potency allowance</span></small></div>
+      <div class="metric"><span class="metric-label">Joint compounds recovered</span><div class="metric-value" id="joint-score">—</div><small id="joint-context">Labels stay hidden during the rollout</small></div>
+    </section>
+    <section id="run-summary" class="run-summary" aria-live="polite"></section>
+    <section class="transport" aria-label="Trajectory navigation">
+      <div class="playback"><button id="previous" type="button">Previous</button><button id="play" type="button">Play</button><button id="next" type="button">Next</button></div>
+      <label class="scrubber"><span id="step-label">Initial state</span><input id="step-range" type="range" min="0" max="0" value="0" aria-label="Selected decision"></label>
+      <span class="small muted" id="live-note"></span>
+    </section>
+    <nav class="view-switch" aria-label="Viewer mode"><button type="button" id="view-io">Exact model I/O</button><button type="button" id="view-trajectory">Trajectory &amp; assays</button></nav>
+    <div id="error" role="alert" hidden></div>
+    <div class="workspace" id="workspace">
+      <aside class="timeline-panel"><div class="panel-title"><h2>Decision log</h2><span id="decision-count" class="count"></span></div><p class="timeline-hint">Scroll within this panel</p><div id="timeline" class="timeline" aria-label="Recorded decisions" tabindex="0"></div></aside>
+      <div class="main-panel">
+        <section class="graph-panel" aria-labelledby="graph-title">
+          <div class="panel-title"><h2 id="graph-title">Chemical graph</h2><span class="small muted" id="graph-count"></span></div>
+          <div class="graph-toolbar"><label for="graph-compound">Inspect compound</label><select id="graph-compound" aria-label="Inspect a compound in the chemical graph"></select><div class="graph-zoom"><button id="graph-zoom-out" type="button" aria-label="Zoom out chemical graph">−</button><button id="graph-zoom-in" type="button" aria-label="Zoom in chemical graph">+</button><button id="graph-reset" type="button">Fit graph</button><button id="next-offer" type="button">Next offer</button></div></div>
+          <p id="offer-count" class="small muted graph-offer-note"></p><div id="chemical-graph" class="chemical-graph" aria-label="Compound connectivity graph"></div>
+          <div class="legend graph-legend"><span><i class="swatch graph-unmeasured"></i>Unmeasured</span><span><i class="swatch potency"></i>Potency acquired</span><span><i class="swatch endpoint"></i>Both acquired</span><span><i class="path-swatch"></i>Selected branch path</span><span><i class="swatch offered-swatch"></i>Current candidates</span></div>
+          <div class="graph-selection"><img id="graph-structure" alt="Selected compound structure"><div><h3 id="graph-selected-title"></h3><p id="graph-selected-state" class="small muted"></p><p id="graph-path-caption" class="small"></p></div></div>
+          <div id="evaluator-note" class="evaluator-note" hidden></div><p class="graph-note">Each node is a compound; each line is one edge in the environment’s chemical graph. Click a node to inspect its structure. Drag to pan; use + / − to zoom. Layout distance is visual; graph distance counts edges. Only acquired assay values appear unless evaluator labels are revealed.</p>
+        </section>
+        <section class="decision-panel" aria-live="polite">
+          <div class="section-heading"><span class="eyebrow" id="decision-stage">INITIAL STATE</span><span id="decision-badge" class="badge">Supplied result</span></div>
+          <h2 id="decision-title">Starting compound</h2>
+          <p id="rationale" class="rationale"></p>
+          <div id="result-box" class="result-box" hidden><span class="small" id="result-label">Revealed by this assay</span><strong id="result-value"></strong></div>
+          <div id="choice-summary" class="choice-summary"></div>
+          <div id="choices" class="choices" aria-label="Options available to Astra"></div>
+        </section>
+        <section class="ledger-panel"><div class="panel-title"><h2>Acquired measurement ledger</h2><span class="small muted">State after the selected decision</span></div><div class="table-wrap"><table><thead><tr><th>Compound</th><th id="ledger-primary-title">Potency</th><th id="ledger-secondary-title">Secondary assay</th><th>Measurements</th></tr></thead><tbody id="ledger"></tbody></table></div></section>
+        <section class="plot-panel"><div class="panel-title"><h2 id="plot-title">Potency × secondary endpoint</h2><span class="small muted">Purchased exact pairs; bounds remain in the ledger</span></div><div id="plot" class="plot" role="img" aria-label="Joint potency and cellular activity measurement plot"></div><div class="legend"><span><i class="swatch endpoint"></i>Both endpoints acquired</span><span id="curator-legend" hidden><i class="swatch unmeasured"></i>Evaluator-only results</span></div></section>
+        <details class="raw-panel" id="raw-panel" open><summary>Raw acquired assay results <span id="raw-count" class="count"></span></summary><p class="small muted">Original reported values · state after the selected decision. Auxiliary assays are labeled separately. Downloads contain the complete rollout.</p><div class="table-wrap raw-table"><table><thead><tr><th>Decision</th><th>Compound</th><th>Assay</th><th>Raw value</th></tr></thead><tbody id="raw-ledger"></tbody></table></div><div id="raw-downloads" class="downloads"></div></details>
+        <section id="wire-panel" class="wire-panel" aria-labelledby="wire-heading">
+          <div class="panel-title"><h2 id="wire-heading">Exact model I/O</h2><label id="wire-attempt-label">Call attempt <select id="wire-attempt" aria-label="Call attempt"></select></label></div>
+          <p id="wire-meta" class="wire-meta"></p>
+          <p class="wire-explainer">Recorded provider request, with every harness-supplied instruction, message role, prompt and native tool schema. This harness uses tool calls: the function arguments, including the rationale, are the model’s visible output.</p>
+          <div class="wire-tabs" role="group" aria-label="Model I/O panel">
+            <button type="button" data-wire-tab="messages">Messages &amp; tools</button><button type="button" data-wire-tab="request">Sent request JSON</button><button type="button" data-wire-tab="output">Model output</button><button type="button" data-wire-tab="response">Provider response JSON</button><button type="button" data-wire-tab="stream">Response stream</button>
+          </div>
+          <p id="wire-caption" class="small muted"></p><div id="wire-content" class="wire-content" tabindex="0" aria-label="Recorded model input or output"></div>
+          <p id="wire-note" class="wire-note" hidden></p>
+          <div class="wire-actions"><button type="button" id="wire-copy">Copy current panel</button><a id="wire-download-request" download>Request JSON</a><a id="wire-download-response" download>Response JSON</a><a id="wire-download-stream" download>Response stream</a><a id="wire-download-run" download>All prompts and outputs ZIP</a></div>
+          <details class="wire-hashes"><summary>Evidence hashes and recording details</summary><pre id="wire-hashes"></pre></details>
+        </section>
+        <details class="input-panel" id="corrections-panel" hidden><summary id="correction-summary">Rejected attempts</summary><pre id="corrections"></pre></details>
+      </div>
+      <aside class="compound-panel">
+        <div class="panel-title"><h2>Compound inspector</h2><span id="compound-tag" class="count"></span></div>
+        <img id="compound-image" alt="Selected compound structure">
+        <div class="compound-values"><div><span>Potency</span><strong id="compound-potency">—</strong></div><div><span>Scored secondary assay</span><strong id="compound-secondary">—</strong></div></div>
+        <p id="compound-visibility" class="visibility-note"></p>
+        <div id="compound-other" class="compound-other"></div><div id="branch-inspector" hidden><h3>Branch compound</h3><img id="branch-image" alt="Previously measured branch compound"><p id="branch-label" class="small muted"></p></div>
+        <details><summary>SMILES</summary><p id="compound-smiles" class="smiles"></p></details>
+        <div class="assay-note"><h3>Joint objective</h3><p id="objective-description"></p><p id="objective-direction"></p><small>Ties are included. Censored values remain intervals. Missing archival values are unknown.</small></div>
+      </aside>
+    </div>
+    <footer><span>Actual recorded native-tool decisions · fresh call at each stage · brief rationales only</span><span id="footer-status"></span><a id="trajectory-download" href="runs/irak4-50/data.json" download>Download trajectory data</a></footer>
+  </main>
+  <script src="viewer-wire-v2.js"></script>
+</body>
+</html>

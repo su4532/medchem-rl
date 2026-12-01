@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "runs": [
+    {
+      "run": "irak4-50",
+      "calls": 212,
+      "original_request_bodies_verified": true,
+      "original_streams_verified": 212,
+      "reasoning_redacted_streams": 0,
+      "all_visible_output_preserved": true,
+      "archive_bytes": 5137610,
+      "new_model_calls": 0
+    },
+    {
+      "run": "irak4-10",
+      "calls": 34,
+      "original_request_bodies_verified": true,
+      "original_streams_verified": 33,
+      "reasoning_redacted_streams": 1,
+      "all_visible_output_preserved": true,
+      "archive_bytes": 599362,
+      "new_model_calls": 0
+    },
+    {
+      "run": "menin-10",
+      "calls": 47,
+      "original_request_bodies_verified": true,
+      "original_streams_verified": 47,
+      "reasoning_redacted_streams": 0,
+      "all_visible_output_preserved": true,
+      "archive_bytes": 841184,
+      "new_model_calls": 0
+    }
+  ],
+  "exporter_sha256": "4f6de3690e56a731541a7e328d89a2d23314b5bbe0c6a2c9d693f3180816e42d"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a230a0-5eb0-7a91-82bf-36690ada26bc",
+      "turnId": "01a230a0-640b-7e82-8c2d-d58b4894094d",
+      "callId": "call_0393b6a39b194ff49e4423eed7c2dd83",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 28,
+        "exact_jumps": 1,
+        "rationale": "I will explore remaining immediate neighbors of compound 28 to seek potency-preserving modifications that improve on its relatively low measured efflux."
+      }
+    }
+  }
+]

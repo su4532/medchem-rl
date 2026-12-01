@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":28,\"exact_jumps\":1,\"rationale\":\"I will explore remaining immediate neighbors of compound 28 to seek reduced efflux while preserving its high potency and relatively favorable measured transport profile.\"}",
+      "call_id": "call_33581adefb32431785c79de0fbd53d1b"
+    }
+  ],
+  "thread_id": "01a2309a-f277-74e2-b009-acf760c35d2b",
+  "turn_id": "01a2309b-0341-7a20-9730-912bcb52f889",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 13138,
+      "outputTokens": 58,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 13196
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 13138,
+      "outputTokens": 58,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 13196
+    }
+  },
+  "elapsed_seconds": 6.924838333390653,
+  "application_retries": 0,
+  "rollout_sha256": "23e1141f4566118519ecba8374c92009c2e63cf4c775e957195c490af19b5920",
+  "events_sha256": "b7c799d6cec45e4c544c55c594ce624ff12a47d5c1c339ab3ec14e842afb33e4"
+}

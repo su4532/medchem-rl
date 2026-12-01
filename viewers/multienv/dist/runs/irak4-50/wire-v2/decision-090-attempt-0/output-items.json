@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0aa3c809663f5b52016b0e7d87cb5487d0942853e8c5fee6d6",
+    "metadata": {
+      "turn_id": "01a2309a-525d-7380-9701-ae575b9ce75f"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111751.852536,
+      "turn_id": "01a2309a-525d-7380-9701-ae575b9ce75f"
+    },
+    "call_id": "call_0e960bfdbe1f4f0ca2f558b9fe202f56",
+    "namespace": "medchem",
+    "name": "branch",
+    "arguments": "{\"branch_compound_id\":83,\"exact_jumps\":3,\"rationale\":\"I will explore three-step neighbors of compound 83 to broaden the search for potency-enhancing changes around the lowest-efflux measured analogue.\"}",
+    "status": "completed"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0ea09615e8f4be10016b0e7c6910d087d09a748c98040a63de",
+    "metadata": {
+      "turn_id": "01a23095-f34f-7962-8b37-4a8e254567d9"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111465.0733707,
+      "turn_id": "01a23095-f34f-7962-8b37-4a8e254567d9"
+    },
+    "call_id": "call_d5121c2387b64d1aab13fa83b6fe0ba6",
+    "namespace": "medchem",
+    "name": "branch",
+    "arguments": "{\"branch_compound_id\":28,\"exact_jumps\":1,\"rationale\":\"I will explore immediate neighbors of compound 28 to seek lower efflux while retaining its joint-highest observed IRAK4 potency.\"}",
+    "status": "completed"
+  }
+]

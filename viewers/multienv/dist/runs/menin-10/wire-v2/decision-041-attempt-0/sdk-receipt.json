@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":110,\"exact_jumps\":1,\"rationale\":\"I will examine remaining immediate analogues of compound 110 to seek a final candidate retaining strong menin binding without the unfavorable carbamate N-ethyl modification.\"}",
+      "call_id": "call_47db9e073a8c43c98241575ed4ddef02"
+    }
+  ],
+  "thread_id": "01a22f3f-fe6c-7b01-85e3-8d0ff22331e9",
+  "turn_id": "01a22f40-2c92-7113-b464-b28fcfc2191f",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 6911,
+      "outputTokens": 62,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 6973
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 6911,
+      "outputTokens": 62,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 6973
+    }
+  },
+  "elapsed_seconds": 15.064880291931331,
+  "application_retries": 0,
+  "rollout_sha256": "effebb89fb7d5515100316912b256af1b64e2b548210f96483c9f8ade419ca8a",
+  "events_sha256": "6aa1900e96befddc6048b14c95f05a2d58b575e868807c9e02a0ccf429deb5e7"
+}

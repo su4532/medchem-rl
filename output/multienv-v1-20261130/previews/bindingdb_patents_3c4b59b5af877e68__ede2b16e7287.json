@@ -1,0 +1,68 @@
+{
+  "protocol": "multienv-top-decile-intersection-v1",
+  "task": "Recover as many distinct jointly qualifying compounds as possible within the fixed assay allowance. A joint qualifier is in the top 10% for primary potency AND in the top 10% for every named secondary objective. Each top decile uses ceil(0.10*n) ranks with all ties included: primary ranks all graph compounds; a secondary ranks compounds with a recorded, nonconflicting numeric measurement or bound for that exact assay and condition. The declared lower/higher direction defines better secondary values; higher primary pActivity is better. Bounds remain intervals; only membership established for every value consistent with the bounds qualifies. Missing secondary values are unknown, not negative outcomes. Only measurements actually purchased in this episode establish recovery; a qualifier needs primary and all required secondary measurements. Numerical thresholds, unmeasured outcomes, and success status stay hidden. Continue after the first hit to recover more compounds. There is one free starting potency result. The shared allowance floor(0.05*N) includes that result; each new potency or compound-endpoint assay costs one unit, a benchmark accounting convention rather than a price estimate. At mode stage choose potency or endpoint, or stop. Potency mode chooses an already potency-measured branch and an exact shortest-path distance of 1, 2, or 3, then assays one of ALL unmeasured choices in that shell. Intermediate and merely displayed structures are not measured and do not unlock branches. Endpoint mode assays one listed secondary endpoint of a previously potency-measured compound; only that endpoint is revealed. Lists express recorded-data support, not a recommendation. Unsupported, duplicate, and malformed requests do not spend assays. An unfavorable valid result does spend an assay. Return exactly one stage-appropriate action with a brief prospective rationale, one sentence of at most 40 words and 400 characters. Each decision may use a fresh call with this full observed ledger and saved decision sentences; prior hidden reasoning is not part of the observation. Numeric IDs carry no assay information.",
+  "stage": "mode",
+  "revision": 0,
+  "environment_compounds": 171,
+  "total_assay_allowance": 8,
+  "assays_used_including_free_start": 1,
+  "assays_remaining": 7,
+  "costs": {
+    "potency": 1,
+    "endpoint": 1,
+    "choose_mode": 0,
+    "branch": 0
+  },
+  "primary_context": {
+    "target": "Tyrosine-protein kinase JAK2",
+    "endpoint": "Ki (nM)",
+    "unit": "nM",
+    "assay": "JAK Enzyme Assay",
+    "assay_description": "The activity of the isolated recombinant JAK1 and JAK2 kinase domain was measured by monitoring phosphorylation of a peptide derived from JAK3 (Val-Ala-Leu-Val-Asp-Gly-Tyr-Phe-Arg-Leu-Thr-Thr, fluorescently labeled on the N-terminus with 5-carboxyfluorescein) using the Caliper LabChip technology (Caliper Life Sciences, Hopkinton, Mass.). To determine inhibition constants (Ki) compounds were diluted serially in DMSO and added to 50 μL kinase reactions containing purified enzyme (1.5 nM JAK1, or 0.2 nM JAK2), 100 mM HEPES buffer (pH 7.2), 0.015% Brij-35, 1.5 μM peptide substrate, ATP (25 μM), 10 mM MgCl2, 4 mM DTT at a final DMSO concentration of 2%. Reactions were incubated at 22° C. in 384-well polypropylene microtiter plates for 30 minutes and then stopped by addition of 25 μL of an EDTA containing solution (100 mM HEPES buffer (pH 7.2), 0.015% Brij-35, 150 mM EDTA), resulting in a final EDTA concentration of 50 mM. After termination of the kinase reaction, the proportion of phosphorylated product was determined as a fraction of total peptide substrate using the Caliper LabChip 3000 according to the manufacturer's specifications. Ki values were then determined using the Morrison tight binding model (Morrison, J. F., Biochim. Biophys. Acta. 185:269-296 (1969); William, J. W. and Morrison, J. F., Meth. Enzymol., 63:437-467 (1979)) modified for ATP-competitive inhibition [Ki=Ki,app/(1+[ATP]/Km,app)]."
+  },
+  "secondary_objectives": [
+    {
+      "endpoint_id": "E002",
+      "direction": "higher",
+      "purpose": "Benchmark JAK2-selectivity objective: reduce JAK1 binding; higher JAK1 Ki is better."
+    }
+  ],
+  "endpoint_catalog": [
+    {
+      "endpoint_id": "E001",
+      "name": "IC50 for inhibition of IL-13-induced STAT6 phosphorylation",
+      "target": "JAK1-dependent STAT6 phosphorylation in human BEAS-2B bronchial epithelial cells",
+      "unit": "nM",
+      "conditions": "BEAS-2B cells were plated at 100,000 cells/well one day before assay in 96-well plates. In complete growth medium, cells were incubated with compound for 1 h at 37 °C (0.2% DMSO), then stimulated with recombinant human IL-13 at its lot-specific EC90 for 15 min at 37 °C. Phosphorylation was measured in lysates by MSD; potency is the concentration giving 50% inhibition relative to DMSO control (L4024–L4029)."
+    },
+    {
+      "endpoint_id": "E002",
+      "name": "JAK1 enzyme inhibition constant (Ki)",
+      "target": "JAK1 kinase domain",
+      "unit": "nM",
+      "conditions": "Isolated recombinant JAK1 (1.5 nM), 1.5 µM fluorescent JAK3-derived peptide and 25 µM ATP; pH 7.2, 2% DMSO, 30 min at 22 °C. Peptide phosphorylation was measured by Caliper LabChip 3000; Ki was calculated with the Morrison tight-binding model adjusted for ATP competition (L4007–L4019)."
+    }
+  ],
+  "potency_history": [
+    {
+      "compound_id": 122,
+      "smiles": "COc1ccc(CN2CCC(CC#N)(n3cc(C(N)=O)c(NC(=O)C4CC4)n3)CC2)cc1",
+      "potency": {
+        "p_activity": 6.769551078621726,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    }
+  ],
+  "endpoint_history": [],
+  "prior_decisions": [],
+  "terminated": false,
+  "termination_reason": null,
+  "available_modes": [
+    "potency"
+  ],
+  "stop_allowed": true
+}

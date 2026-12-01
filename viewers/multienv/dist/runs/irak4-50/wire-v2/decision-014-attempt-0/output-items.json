@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0a4fda1f0d17ce04016b0e7b1da8bc87d0808c8e6cd0635229",
+    "metadata": {
+      "turn_id": "01a23090-e531-74d2-a4de-e4abee96674e"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111133.7867076,
+      "turn_id": "01a23090-e531-74d2-a4de-e4abee96674e"
+    },
+    "call_id": "call_d5b863b3be794d6f91ba895f845d9627",
+    "namespace": "medchem",
+    "name": "branch",
+    "arguments": "{\"branch_compound_id\":27,\"exact_jumps\":1,\"rationale\":\"I will explore remaining immediate neighbors of compound 27, which combines strong potency with the lowest measured efflux, to seek analogues with improved transport properties.\"}",
+    "status": "completed"
+  }
+]

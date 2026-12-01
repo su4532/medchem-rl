@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a230ab-3bd0-73e0-b758-9082ef7679c8",
+      "turnId": "01a230ab-46ac-79b0-8919-36e5f9ae4b2e",
+      "callId": "call_5c4be1db75334f34b58d9974c03fb75c",
+      "namespace": "medchem",
+      "tool": "assay_endpoint",
+      "arguments": {
+        "compound_id": 56,
+        "endpoint_id": "E002",
+        "rationale": "I will measure brain partitioning for the most potent observed compound as supplementary characterization, since no supported unpurchased efflux assays remain."
+      }
+    }
+  }
+]

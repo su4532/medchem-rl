@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0c9e707c80e4055e016b0e7d0260d087d0879b6183932cc522",
+    "metadata": {
+      "turn_id": "01a23098-498f-7352-a089-5be82462648a"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111618.3857136,
+      "turn_id": "01a23098-498f-7352-a089-5be82462648a"
+    },
+    "call_id": "call_e970ac9c1f0d4bafb9958ff5b77d8bc7",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional analogues to seek lower efflux while retaining strong IRAK4 potency, since the most potent measured compound has an unfavorable efflux ratio relative to other tested candidates.\"}",
+    "status": "completed"
+  }
+]

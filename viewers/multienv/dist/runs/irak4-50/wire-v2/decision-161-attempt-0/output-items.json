@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_03b632f1cf6f90c0016b0e8022d67c87d0af080ab61590fadc",
+    "metadata": {
+      "turn_id": "01a230a4-801c-70c3-85f6-4c151dc38c4d"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796112418.8460352,
+      "turn_id": "01a230a4-801c-70c3-85f6-4c151dc38c4d"
+    },
+    "call_id": "call_a71087b8b896460581dcfee31e9a0daf",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will use the remaining potency allowance to seek stronger IRAK4 inhibitors with low-efflux potential, since the latest methylcyclopropyl stereoisomer is substantially weaker than the leading measured candidates.\"}",
+    "status": "completed"
+  }
+]

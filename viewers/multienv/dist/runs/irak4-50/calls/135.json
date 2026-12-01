@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional analogues for high IRAK4 potency and lower efflux, since the latest highly potent stereoisomer retained an unfavorable efflux ratio.\"}",
+      "call_id": "call_419392f6fa9d45e8a99011a1a59fc43f"
+    }
+  ],
+  "thread_id": "01a230a1-368b-7241-9130-466bebd39c7c",
+  "turn_id": "01a230a1-3ec4-7fe3-862d-368f774c7446",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 16952,
+      "outputTokens": 56,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 17008
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 16952,
+      "outputTokens": 56,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 17008
+    }
+  },
+  "elapsed_seconds": 5.327302040532231,
+  "application_retries": 0,
+  "rollout_sha256": "68c095c63ec66e2c3e07363e9f20cfc142497de3b1ea032bf3deeed81fec02d5",
+  "events_sha256": "624f24e136e33fa6383139b81477670f89a3ead55838359463fc4d867ec58c6b"
+}

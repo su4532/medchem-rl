@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_endpoint",
+      "arguments": "{\"compound_id\":1,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 1’s efflux to determine whether the low efflux of compound 83 is retained in its spirocyclopropyl stereoisomer and inform further analogue selection.\"}",
+      "call_id": "call_c2dbe41600d942dea2750a44f2ef77f7"
+    }
+  ],
+  "thread_id": "01a2309c-350e-7cb1-9eb9-048cd1858cd6",
+  "turn_id": "01a2309c-3f8c-7ef2-a971-07d21fb2d158",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 13724,
+      "outputTokens": 70,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 13794
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 13724,
+      "outputTokens": 70,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 13794
+    }
+  },
+  "elapsed_seconds": 6.468930874951184,
+  "application_retries": 0,
+  "rollout_sha256": "7daa4a342dc6cedce1e13bb6cc7e13bc324b2497d73e28b4638e5de562eefcde",
+  "events_sha256": "48ee973683afd26ecb69b566acc73af9cffaaa5df4e38fcae431e1d5e94dd724"
+}

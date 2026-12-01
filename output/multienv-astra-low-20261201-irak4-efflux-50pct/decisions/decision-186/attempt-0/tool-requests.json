@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a230a9-41cf-7a10-a0d3-52e5fec1dd0c",
+      "turnId": "01a230a9-5366-7f90-81ef-7f66b8a9772f",
+      "callId": "call_71850d0941d44b998329a5a834b2395a",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "endpoint",
+        "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."
+      }
+    }
+  }
+]

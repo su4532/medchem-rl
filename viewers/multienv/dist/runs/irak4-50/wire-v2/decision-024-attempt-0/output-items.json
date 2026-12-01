@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0dd4262e4304b8ff016b0e7b76bfb887d0a72d1f3db9c81705",
+    "metadata": {
+      "turn_id": "01a23092-3b20-7500-ab21-8a6283c08fe6"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111222.758906,
+      "turn_id": "01a23092-3b20-7500-ab21-8a6283c08fe6"
+    },
+    "call_id": "call_0a4de76fd75243efb0f20271d66bcc3d",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will measure compound 37’s efflux to assess whether its retained strong potency and methylcyclopropyl substitution provide a better balance of IRAK4 inhibition and transport.\"}",
+    "status": "completed"
+  }
+]

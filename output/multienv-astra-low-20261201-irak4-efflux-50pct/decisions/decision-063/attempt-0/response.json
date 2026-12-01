@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":28,\"exact_jumps\":1,\"rationale\":\"I will explore remaining immediate neighbors of compound 28 to seek substitutions that lower efflux while retaining its strong measured IRAK4 potency.\"}",
+      "call_id": "call_2fb22b719a804adf852b169a38fd5df9"
+    }
+  ],
+  "thread_id": "01a23097-1f58-7b33-bf6c-24101b8b8c5a",
+  "turn_id": "01a23097-35fa-7fa1-aabc-9fb5c7f1af7f",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 9485,
+      "outputTokens": 58,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 9543
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 9485,
+      "outputTokens": 58,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 9543
+    }
+  },
+  "elapsed_seconds": 8.758788207545877,
+  "application_retries": 0,
+  "rollout_sha256": "a67bad77c17ef71c700946415cb3af49e7541d51a655170b8cee46b470ef3af7",
+  "events_sha256": "6655d1c8468cd58db6079367fb17ab5b89be770ce04c669c6c40b08013c45cc6"
+}

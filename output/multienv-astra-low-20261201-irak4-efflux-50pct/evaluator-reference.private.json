@@ -1,0 +1,60 @@
+{
+  "disclosure": "Post-run curator reference only; never supplied to the model or mixed into acquired raw assays.",
+  "qualifiers": [
+    {
+      "compound_id": 59,
+      "node_id": "mol_ddb84a18b3265affa62a",
+      "potency_source_measurement": {
+        "p_activity": 9.698970004336019,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false,
+        "endpoint": "IC50 (nM)",
+        "original_value": 0.2,
+        "original_unit": "nM",
+        "source_compound_id": "BDBM665865",
+        "source_url": "https://patents.google.com/patent/US20240116922/en",
+        "aggregation": "single exact source value",
+        "source_records": [
+          {
+            "id": "bindingdb_patents:1400764:1125985:IC50 (nM)",
+            "smiles": "O=C(Nc1cccn([C@H]2C[C@H]2F)c1=O)c1cn2cc(C34COC(C3)C4)nc2nc1OC1CCC1",
+            "source_compound_id": "BDBM665865",
+            "provided_inchikey": "FIYHECGFLSKHMR-UHFFFAOYSA-N",
+            "bindingdb_reactant_set_id": "1400764",
+            "source_file": "data/curated_raw/BindingDB_Patents_202610_tsv.zip",
+            "source_row": 1125985,
+            "source_url": "https://patents.google.com/patent/US20240116922/en",
+            "endpoint": "IC50 (nM)",
+            "date_publication": "4/11/2024",
+            "date_curation": "6/29/2024",
+            "value": 0.2,
+            "unit": "nM",
+            "relation": "=",
+            "exact": true,
+            "p_activity": 9.698970004336019,
+            "original_value_text": "0.200"
+          }
+        ]
+      },
+      "secondary": [
+        {
+          "raw_value": "2.3",
+          "reported_unit": "dimensionless ratio",
+          "relation": "=",
+          "value_kind": "numeric",
+          "numeric": {
+            "value": 2.3,
+            "relation": "=",
+            "unit": "dimensionless ratio"
+          },
+          "category_definitions": "Numeric ratio; no bins defined."
+        }
+      ],
+      "potency_acquired": false,
+      "secondary_acquired": false
+    }
+  ]
+}

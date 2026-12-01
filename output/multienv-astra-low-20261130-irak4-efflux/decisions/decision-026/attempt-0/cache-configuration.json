@@ -1,0 +1,7 @@
+{
+  "version": "multienv-separate10pct-astra-low-v1",
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "key": "67de52bf-21b2-5141-9650-53df2189a64d",
+  "live": true
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a23095-d5be-7cd1-800a-4e035a0689af",
+      "turnId": "01a23095-de32-7650-8e06-6468bea2f827",
+      "callId": "call_96382799261249f18692013ce4d23fa6",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "potency",
+        "rationale": "I will explore additional analogues around the potent, relatively low-efflux candidates to seek further improvements in the potency–efflux balance."
+      }
+    }
+  }
+]

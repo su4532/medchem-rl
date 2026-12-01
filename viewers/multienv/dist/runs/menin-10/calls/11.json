@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_endpoint",
+      "arguments": "{\"compound_id\":110,\"endpoint_id\":\"E002\",\"rationale\":\"I will measure compound 110’s MV4;11 growth inhibition to test whether the strongest observed menin potency translates into the required cellular activity.\"}",
+      "call_id": "call_f3f4af9481c642e89ab01fdd4b609f85"
+    }
+  ],
+  "thread_id": "01a22f3a-216c-7391-bba8-a470f08e3e37",
+  "turn_id": "01a22f3a-3416-7d90-a627-e15df62b8470",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3104,
+      "outputTokens": 60,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3164
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3104,
+      "outputTokens": 60,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3164
+    }
+  },
+  "elapsed_seconds": 7.622569833882153,
+  "application_retries": 0,
+  "rollout_sha256": "8911015a1807f2018aa1b606c04332146444f6478fe54bb04e68ff9f4912b1a6",
+  "events_sha256": "8da04362fd8bbe7000065e4c833146b9e2447660a6e323f085842c6d3d4908e0"
+}

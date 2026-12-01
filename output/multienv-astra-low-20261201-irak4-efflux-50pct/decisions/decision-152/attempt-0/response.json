@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will seek an efflux measurement for compound 22 to test whether its high IRAK4 potency is accompanied by improved transport relative to the other fluorocyclopropyl analogues.\"}",
+      "call_id": "call_9f60a30bd20e47c9927d820c4bb65a82"
+    }
+  ],
+  "thread_id": "01a230a3-470e-7723-8e4e-257898010b6a",
+  "turn_id": "01a230a3-4e01-7be1-b000-62fc8b800cba",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 18884,
+      "outputTokens": 61,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 18945
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 18884,
+      "outputTokens": 61,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 18945
+    }
+  },
+  "elapsed_seconds": 4.695568292401731,
+  "application_retries": 0,
+  "rollout_sha256": "5b939322ce8e2d9f332760c3bc0a6300922934ead0469c34667561d1fc9a7004",
+  "events_sha256": "0c01a2b925a0f82cb11990c85467c3586315d8b52d6232363593a116a581b73b"
+}

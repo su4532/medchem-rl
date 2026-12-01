@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional analogues to seek high IRAK4 potency with lower efflux, since the latest compact bicyclic ether analogue showed markedly elevated MDR1-mediated efflux.\"}",
+      "call_id": "call_175dcc406443439aab5685181df28be7"
+    }
+  ],
+  "thread_id": "01a2309b-94bb-7f52-bcf8-e43a212482d3",
+  "turn_id": "01a2309b-c3f8-7ec1-a87f-66ca15af6b0e",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 12882,
+      "outputTokens": 59,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 12941
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 12882,
+      "outputTokens": 59,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 12941
+    }
+  },
+  "elapsed_seconds": 14.799696708098054,
+  "application_retries": 0,
+  "rollout_sha256": "9dfabb9e4d36b7af5962a6be5a791395cd2503f56906e1add674e91ebf25a4b7",
+  "events_sha256": "4341c9ad8e5f0343ed6c05846cc8ae50330346ba236073272a1ff273a1a4ab80"
+}

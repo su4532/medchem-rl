@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "upstream_requests": 47,
+  "unique_sdk_threads": 47,
+  "accepted_decisions": 47,
+  "wire_public_fields_reconstructed": true,
+  "inherited_instructions": 0,
+  "replayed_prior_reasoning": 0,
+  "live_model": "gpt-6-astra",
+  "live_effort": "low",
+  "all_evidence_hashes_verified": true,
+  "transitions_replayed": true,
+  "separate_caps_respected": true,
+  "independent_quadratic_rank_check": true,
+  "independent_joint_population": 3,
+  "independent_joint_recovered": 2,
+  "viewer_default": "Only acquired measurements; optional curator reveal is explicitly labeled",
+  "checker_sha256": "201ef3e6a8e2357f689f39557282746f9b2ee147bbab5a116ba7217c4448a5f3"
+}

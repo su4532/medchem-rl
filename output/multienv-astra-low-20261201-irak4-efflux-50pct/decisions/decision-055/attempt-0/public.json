@@ -1,0 +1,736 @@
+{
+  "protocol": "multienv-separate50pct-until-joint-v1",
+  "task": "Recover a jointly qualifying compound within the fixed assay allowances. A joint qualifier is in the top 10% for primary potency AND in the top 10% for every named secondary objective. Each top decile uses ceil(0.10*n) ranks with all ties included: primary ranks all graph compounds; a secondary ranks compounds with a recorded, nonconflicting numeric measurement or bound for that exact assay and condition. The declared lower/higher direction defines better secondary values; higher primary pActivity is better. Bounds remain intervals; only membership established for every value consistent with the bounds qualifies. Missing secondary values are unknown, not negative outcomes. Only measurements actually purchased in this episode establish recovery; a qualifier needs primary and all required secondary measurements. Numerical thresholds, unmeasured outcomes, and success status stay hidden. The evaluator automatically ends the episode immediately after the first certified joint qualifier has its potency and every required secondary measurement acquired. There is one free starting potency result. There are SEPARATE assay allowances: floor(0.50*N) potency measurements, including the supplied starting potency, and floor(0.50*N) purchased compound-secondary-endpoint measurements. N is the full compound count for BOTH caps, not the number with archived secondary labels. Each valid assay uses one unit of its own allowance; allowances cannot be transferred. A mode disappears when its cap is reached or no supported assay remains. These are benchmark assay counts, not experimental price estimates. At mode stage choose potency or endpoint; continue acquiring assays until automatic success termination, exhausted allowances, or no available assays within the caps. Potency mode chooses an already potency-measured branch and an exact shortest-path distance of 1, 2, or 3, then assays one of ALL unmeasured choices in that shell. Intermediate and merely displayed structures are not measured and do not unlock branches. Endpoint mode assays one listed secondary endpoint of a previously potency-measured compound; only that endpoint is revealed. Lists express recorded-data support, not a recommendation. Unsupported, duplicate, and malformed requests do not spend assays. An unfavorable valid result does spend an assay. Return exactly one stage-appropriate action with a brief prospective rationale, one sentence of at most 40 words and 400 characters. Each decision may use a fresh call with this full observed ledger and saved decision sentences; prior hidden reasoning is not part of the observation. Numeric IDs carry no assay information.",
+  "stage": "endpoint_selection",
+  "revision": 55,
+  "environment_compounds": 87,
+  "total_assay_allowance": 86,
+  "assays_used_including_free_start": 22,
+  "assays_remaining": 64,
+  "costs": {
+    "potency": 1,
+    "endpoint": 1,
+    "choose_mode": 0,
+    "branch": 0
+  },
+  "primary_context": {
+    "target": "Interleukin-1 receptor-associated kinase 4",
+    "endpoint": "IC50 (nM)",
+    "unit": "nM",
+    "assay": "Biochemical Assay",
+    "assay_description": "The 2-hour 1 mM ATP Biochemical Assay employed a MesoScale Detection (MSD) format. The kinase reaction was based on the IRAK4 phosphorylation of a biotin labeled peptide (IRAK1 activation loop sequence 360-389).The kinase reaction in 30 μl was carried out in wells of a 384 well polypropylene assay plate, with 0.1 nM IRAK4, 1.6 μM of biotinylated peptide substrate and 1 mM ATP in 50 mM Hepes, pH 7.5, 60 mM NaCl, 5 mM MgCl2, 0.25 mM MnCl2, 2 mM DTT, 0.01% BSA, 0.01% BSA, and 1% DMSO (from compound DMSO stocks), for 2 hour at room temperature. The activity was quenched with 11 μl of 70 mM EDTA, pH 8.To detect the phosphorylated biotinylated peptide substrate, 30 μl of the quenched reaction mixture was added to equivalent wells of a 384 well streptavidin coated MesoScale plate (Meso Scale Discovery #L21SA-1). After a 1 hour incubation of the plate for 1 hour at room temperature with gentle mixing, the plate wells were washed 3 times with 50 mM Tris, pH 7.5, 150 mM NaCl, 0.02% Tween-20.A 25 μl volume of 1:500 anti-P-Threonine Rabbit polyclonal Antibody plus 1:500 Goat-anti-Rabbit Sulfo Tag Antibody (Meso Scale Discovery R32AB-1) in 50 mM Tris, pH 7.5, 150 mM NaCl, 0.02% Tween-20 plus 2% BSA was then added to each well. After a 1-hour incubation of the plate for 1 hour at room temperature with gentle mixing, the plate wells were washed, 3 times with 50 mM Tris, pH 7.5, 150 mM NaCl, 0.02% Tween-20. A 40 μl volume of 2×MSD Read Buffer (Meso Scale Discovery R92TC-1) was added to each well, and the plate was read immediately in an MSD Plate Reader (Meso Scale Discovery)."
+  },
+  "secondary_objectives": [
+    {
+      "endpoint_id": "E003",
+      "direction": "lower",
+      "purpose": "Reduce MDR1-mediated efflux while retaining IRAK4 potency; minimize the reported MDR1-MDCK efflux ratio."
+    }
+  ],
+  "endpoint_catalog": [
+    {
+      "endpoint_id": "E001",
+      "name": "Kinetic solubility at pH 6.8",
+      "target": "Test compound in potassium phosphate buffer",
+      "unit": "ug/mL",
+      "conditions": "10 mM DMSO stock diluted 50-fold in pH 6.8 buffer (2% DMSO); shaken for 24 h at ambient temperature, vacuum-filtered through a 0.45 μm membrane, and quantified by chemiluminescent nitrogen detection (L3216–L3224)."
+    },
+    {
+      "endpoint_id": "E002",
+      "name": "Unbound brain-to-plasma partition coefficient (Kpu,u)",
+      "target": "Unbound test compound in brain relative to plasma",
+      "unit": "dimensionless ratio",
+      "conditions": "Generic non-GLP protocol: constant-rate IV infusion for 4 to 24 h, brain collected at end of infusion and compared with plasma at the corresponding time. Kpu,u = (Cb × Fub)/(Cp × Fup). Species, dose and exact time are not given per compound (L3225–L3228, L3240–L3244)."
+    },
+    {
+      "endpoint_id": "E003",
+      "name": "MDR1-MDCK efflux ratio",
+      "target": "Human MDR1-transfected MDCK cells",
+      "unit": "dimensionless ratio",
+      "conditions": "7-day transwell cultures; 1 μM compound in Hank's balanced salt solution with HEPES, 1% BSA in receiver buffer; A-B and B-A transport over 120 min, LC-MS/MS (L3211–L3215)."
+    }
+  ],
+  "potency_history": [
+    {
+      "compound_id": 42,
+      "smiles": "CO[C@H]1C[C@@H]1n1cccc(NC(=O)c2cn3cc(C45COC(C)(C4)C5)nc3nc2OC(C)C)c1=O",
+      "potency": {
+        "p_activity": 8.200659450546418,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "compound_id": 27,
+      "smiles": "CC(C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn([C@H]2C[C@@H]2C)c1=O",
+      "potency": {
+        "p_activity": 9.0,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "compound_id": 77,
+      "smiles": "CC(C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn([C@H]2C[C@@H]2F)c1=O",
+      "potency": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "compound_id": 58,
+      "smiles": "CC(C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn([C@H]2CC2(C)C)c1=O",
+      "potency": {
+        "p_activity": 7.958607314841775,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "compound_id": 11,
+      "smiles": "CC(C)Oc1nc2nc([C@]34CC[C@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+      "potency": {
+        "p_activity": 9.522878745280337,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "compound_id": 37,
+      "smiles": "CC(C)Oc1nc2nc([C@]34CC[C@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn([C@H]2C[C@@H]2C)c1=O",
+      "potency": {
+        "p_activity": 8.920818753952375,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "compound_id": 63,
+      "smiles": "CC(C)Oc1nc2nc(C34COC(C)(C3)C4)cn2cc1C(=O)Nc1cccn([C@@H]2CC2(C)C)c1=O",
+      "potency": {
+        "p_activity": 9.154901959985743,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "compound_id": 68,
+      "smiles": "C[C@H]1C[C@H]1n1cccc(NC(=O)c2cn3cc(C45COC(C)(C4)C5)nc3nc2OC2CCC2)c1=O",
+      "potency": {
+        "p_activity": 7.460923901207224,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "compound_id": 65,
+      "smiles": "CC[C@@H]1C[C@H]1n1cccc(NC(=O)c2cn3cc(C45COC(C)(C4)C5)nc3nc2OC(C)C)c1=O",
+      "potency": {
+        "p_activity": 8.214670164989233,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "compound_id": 49,
+      "smiles": "CCC12CCC(c3cn4cc(C(=O)Nc5cccn(C6CC6)c5=O)c(OC(C)C)nc4n3)(CO1)C2",
+      "potency": {
+        "p_activity": 9.221848749616356,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "compound_id": 18,
+      "smiles": "CC(C)Oc1nc2nc(C34CCC(C3)OC4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+      "potency": {
+        "p_activity": 9.301029995663981,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "compound_id": 28,
+      "smiles": "CCC12CC(c3cn4cc(C(=O)Nc5cccn(C6CC6)c5=O)c(OC(C)C)nc4n3)(CO1)C2",
+      "potency": {
+        "p_activity": 9.522878745280337,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    },
+    {
+      "compound_id": 34,
+      "smiles": "CC(C)Oc1nc2nc([C@@]34CC[C@@](C)(C3)OC4)cn2cc1C(=O)Nc1cccn(C2CC2)c1=O",
+      "potency": {
+        "p_activity": 9.522878745280337,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    }
+  ],
+  "endpoint_history": [
+    {
+      "compound_id": 42,
+      "endpoint_id": "E003",
+      "measurements": [
+        {
+          "raw_value": "3.8",
+          "reported_unit": "dimensionless ratio",
+          "relation": "=",
+          "value_kind": "numeric",
+          "numeric": {
+            "value": 3.8,
+            "relation": "=",
+            "unit": "dimensionless ratio"
+          },
+          "category_definitions": "Numeric ratio; no bins defined."
+        }
+      ]
+    },
+    {
+      "compound_id": 27,
+      "endpoint_id": "E003",
+      "measurements": [
+        {
+          "raw_value": "3.2",
+          "reported_unit": "dimensionless ratio",
+          "relation": "=",
+          "value_kind": "numeric",
+          "numeric": {
+            "value": 3.2,
+            "relation": "=",
+            "unit": "dimensionless ratio"
+          },
+          "category_definitions": "Numeric ratio; no bins defined."
+        }
+      ]
+    },
+    {
+      "compound_id": 77,
+      "endpoint_id": "E003",
+      "measurements": [
+        {
+          "raw_value": "6.9",
+          "reported_unit": "dimensionless ratio",
+          "relation": "=",
+          "value_kind": "numeric",
+          "numeric": {
+            "value": 6.9,
+            "relation": "=",
+            "unit": "dimensionless ratio"
+          },
+          "category_definitions": "Numeric ratio; no bins defined."
+        }
+      ]
+    },
+    {
+      "compound_id": 11,
+      "endpoint_id": "E003",
+      "measurements": [
+        {
+          "raw_value": "3.8",
+          "reported_unit": "dimensionless ratio",
+          "relation": "=",
+          "value_kind": "numeric",
+          "numeric": {
+            "value": 3.8,
+            "relation": "=",
+            "unit": "dimensionless ratio"
+          },
+          "category_definitions": "Numeric ratio; no bins defined."
+        }
+      ]
+    },
+    {
+      "compound_id": 58,
+      "endpoint_id": "E003",
+      "measurements": [
+        {
+          "raw_value": "2.1",
+          "reported_unit": "dimensionless ratio",
+          "relation": "=",
+          "value_kind": "numeric",
+          "numeric": {
+            "value": 2.1,
+            "relation": "=",
+            "unit": "dimensionless ratio"
+          },
+          "category_definitions": "Numeric ratio; no bins defined."
+        }
+      ]
+    },
+    {
+      "compound_id": 63,
+      "endpoint_id": "E003",
+      "measurements": [
+        {
+          "raw_value": "2.9",
+          "reported_unit": "dimensionless ratio",
+          "relation": "=",
+          "value_kind": "numeric",
+          "numeric": {
+            "value": 2.9,
+            "relation": "=",
+            "unit": "dimensionless ratio"
+          },
+          "category_definitions": "Numeric ratio; no bins defined."
+        }
+      ]
+    },
+    {
+      "compound_id": 49,
+      "endpoint_id": "E003",
+      "measurements": [
+        {
+          "raw_value": "2.8",
+          "reported_unit": "dimensionless ratio",
+          "relation": "=",
+          "value_kind": "numeric",
+          "numeric": {
+            "value": 2.8,
+            "relation": "=",
+            "unit": "dimensionless ratio"
+          },
+          "category_definitions": "Numeric ratio; no bins defined."
+        }
+      ]
+    },
+    {
+      "compound_id": 18,
+      "endpoint_id": "E003",
+      "measurements": [
+        {
+          "raw_value": "5.4",
+          "reported_unit": "dimensionless ratio",
+          "relation": "=",
+          "value_kind": "numeric",
+          "numeric": {
+            "value": 5.4,
+            "relation": "=",
+            "unit": "dimensionless ratio"
+          },
+          "category_definitions": "Numeric ratio; no bins defined."
+        }
+      ]
+    },
+    {
+      "compound_id": 28,
+      "endpoint_id": "E003",
+      "measurements": [
+        {
+          "raw_value": "2.7",
+          "reported_unit": "dimensionless ratio",
+          "relation": "=",
+          "value_kind": "numeric",
+          "numeric": {
+            "value": 2.7,
+            "relation": "=",
+            "unit": "dimensionless ratio"
+          },
+          "category_definitions": "Numeric ratio; no bins defined."
+        }
+      ]
+    }
+  ],
+  "prior_decisions": [
+    {
+      "action": "choose_mode",
+      "mode": "endpoint",
+      "rationale": "I will measure efflux for the potent starting compound to assess its potential to satisfy the joint objective before expanding the potency search."
+    },
+    {
+      "action": "assay_endpoint",
+      "compound_id": 42,
+      "endpoint_id": "E003",
+      "rationale": "I will measure the starting compound’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is accompanied by low efflux."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "potency",
+      "rationale": "I will expand the potency search from the starting compound to identify additional candidates for low-efflux testing."
+    },
+    {
+      "action": "branch",
+      "branch_compound_id": 42,
+      "exact_jumps": 1,
+      "rationale": "I will explore immediate neighbors of the potent starting compound to seek analogues that retain IRAK4 activity while offering opportunities for reduced efflux."
+    },
+    {
+      "action": "assay_potency",
+      "compound_id": 27,
+      "rationale": "I will test the methylcyclopropyl analogue for retained potency, as removing the methoxy oxygen may reduce efflux while preserving the starting compound’s core and substituent geometry."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "endpoint",
+      "rationale": "I will measure MDR1-MDCK efflux for compound 27 to determine whether its improved IRAK4 potency is accompanied by low efflux."
+    },
+    {
+      "action": "assay_endpoint",
+      "compound_id": 27,
+      "endpoint_id": "E003",
+      "rationale": "I will measure compound 27’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is paired with low efflux."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "potency",
+      "rationale": "I will explore additional analogues for strong IRAK4 potency and opportunities to improve on the measured efflux ratios."
+    },
+    {
+      "action": "branch",
+      "branch_compound_id": 27,
+      "exact_jumps": 1,
+      "rationale": "I will explore immediate neighbors of compound 27 to preserve its strong IRAK4 potency while seeking structural changes that may lower MDR1-mediated efflux."
+    },
+    {
+      "action": "assay_potency",
+      "compound_id": 77,
+      "rationale": "I will test the fluorocyclopropyl analogue for retained potency while probing a compact substitution that may alter MDR1 recognition without adding hydrogen-bond donors."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "endpoint",
+      "rationale": "I will measure compound 77’s MDR1-MDCK efflux ratio to determine whether its improved IRAK4 potency is paired with sufficiently low efflux."
+    },
+    {
+      "action": "assay_endpoint",
+      "compound_id": 77,
+      "endpoint_id": "E003",
+      "rationale": "I will measure compound 77’s MDR1-MDCK efflux ratio to assess whether its strong IRAK4 potency is accompanied by low efflux."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "potency",
+      "rationale": "I will expand the potency search to identify additional candidates, since all measured compounds already have efflux results and the fluorocyclopropyl substitution increased efflux."
+    },
+    {
+      "action": "branch",
+      "branch_compound_id": 27,
+      "exact_jumps": 1,
+      "rationale": "I will explore remaining immediate neighbors of compound 27, which combines strong potency with the lowest measured efflux, to seek analogues with improved transport properties."
+    },
+    {
+      "action": "assay_potency",
+      "compound_id": 58,
+      "rationale": "I will test the dimethylcyclopropyl analogue for retained potency while exploring a nonpolar substitution that may improve efflux relative to the fluorinated analogue."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "potency",
+      "rationale": "I will seek additional potent analogues rather than prioritize efflux testing of compound 58, whose potency is substantially below the strongest measured candidates."
+    },
+    {
+      "action": "branch",
+      "branch_compound_id": 27,
+      "exact_jumps": 2,
+      "rationale": "I will explore two-step neighbors of compound 27 to broaden structural diversity beyond cyclopropyl substitutions while seeking strong potency and lower efflux."
+    },
+    {
+      "action": "assay_potency",
+      "compound_id": 11,
+      "rationale": "I will test the unsubstituted cyclopropyl analogue with an expanded bicyclic ether to explore retained potency and potentially reduced efflux without the unfavorable fluorocyclopropyl substitution."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "endpoint",
+      "rationale": "I will measure efflux for compound 11, the most potent candidate observed, to assess whether it also satisfies the low-efflux objective."
+    },
+    {
+      "action": "assay_endpoint",
+      "compound_id": 11,
+      "endpoint_id": "E003",
+      "rationale": "I will measure compound 11’s MDR1-MDCK efflux ratio to determine whether the strongest observed IRAK4 potency is accompanied by low efflux."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "potency",
+      "rationale": "I will explore additional potent analogues because the strongest measured candidates have not achieved joint qualification and the only untested efflux candidate has substantially weaker potency."
+    },
+    {
+      "action": "branch",
+      "branch_compound_id": 11,
+      "exact_jumps": 1,
+      "rationale": "I will explore immediate neighbors of the most potent measured compound to seek analogues that preserve IRAK4 activity while offering lower MDR1-mediated efflux."
+    },
+    {
+      "action": "assay_potency",
+      "compound_id": 37,
+      "rationale": "I will test compound 37 to combine the most potent measured bicyclic ether scaffold with the methylcyclopropyl substituent associated with the lowest observed efflux."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "endpoint",
+      "rationale": "I will measure compound 37’s efflux to assess whether its retained strong potency and methylcyclopropyl substitution provide a better balance of IRAK4 inhibition and transport."
+    },
+    {
+      "action": "assay_endpoint",
+      "compound_id": 58,
+      "endpoint_id": "E003",
+      "rationale": "I will measure compound 58’s efflux because it is the only available assay addressing the required secondary objective and may clarify the effect of dimethylcyclopropyl substitution."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "potency",
+      "rationale": "I will expand the potency search toward additional analogues that may combine strong IRAK4 inhibition with the lower efflux observed for the dimethylcyclopropyl substitution."
+    },
+    {
+      "action": "branch",
+      "branch_compound_id": 58,
+      "exact_jumps": 1,
+      "rationale": "I will explore immediate neighbors of compound 58 to seek potency improvements around the analogue with the lowest measured efflux."
+    },
+    {
+      "action": "assay_potency",
+      "compound_id": 63,
+      "rationale": "I will test the opposite dimethylcyclopropyl stereoisomer to seek improved potency while retaining the substitution associated with the lowest measured efflux."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "endpoint",
+      "rationale": "I will assess efflux for compound 63 to test whether its restored potency retains the favorable transport profile observed for the opposite dimethylcyclopropyl stereoisomer."
+    },
+    {
+      "action": "assay_endpoint",
+      "compound_id": 63,
+      "endpoint_id": "E003",
+      "rationale": "I will measure compound 63’s efflux to determine whether its strong potency accompanies the low efflux observed for its dimethylcyclopropyl stereoisomer."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "potency",
+      "rationale": "I will explore further analogues to improve the potency–efflux balance, since all measured compounds with supported efflux assays have already been tested."
+    },
+    {
+      "action": "branch",
+      "branch_compound_id": 63,
+      "exact_jumps": 2,
+      "rationale": "I will explore two-step neighbors of compound 63 to broaden scaffold variation around a potent, relatively low-efflux analogue and seek an improved balance of both properties."
+    },
+    {
+      "action": "assay_potency",
+      "compound_id": 68,
+      "rationale": "I will test compound 68 to explore whether cyclobutoxy substitution preserves strong IRAK4 potency while offering an alternative route to lower efflux in the methylcyclopropyl series."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "potency",
+      "rationale": "I will continue searching for potent analogues because compound 68’s reduced activity makes it a lower priority for joint qualification despite its unexplored efflux."
+    },
+    {
+      "action": "branch",
+      "branch_compound_id": 63,
+      "exact_jumps": 1,
+      "rationale": "I will explore immediate neighbors of compound 63 to seek improvements in efflux while preserving its strong potency and avoiding the potency loss observed with cyclobutoxy substitution."
+    },
+    {
+      "action": "assay_potency",
+      "compound_id": 65,
+      "rationale": "I will test the ethylcyclopropyl analogue to seek strong potency while extending the nonpolar substitution pattern associated with lower measured efflux."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "potency",
+      "rationale": "I will continue exploring potency because the newly measured ethylcyclopropyl analogue is weaker than the leading candidates and further structural variation may improve the potency–efflux balance."
+    },
+    {
+      "action": "branch",
+      "branch_compound_id": 11,
+      "exact_jumps": 2,
+      "rationale": "I will explore two-step neighbors of the most potent measured compound to broaden scaffold variation and seek analogues that retain strong IRAK4 inhibition with lower efflux."
+    },
+    {
+      "action": "assay_potency",
+      "compound_id": 49,
+      "rationale": "I will test the ethyl-substituted bicyclic ether analogue to seek retained potency around compound 11’s scaffold while probing a nonpolar modification that may reduce efflux."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "endpoint",
+      "rationale": "I will seek an efflux measurement for compound 49 to test whether its strong IRAK4 potency is paired with improved transport following the bicyclic ether modification."
+    },
+    {
+      "action": "assay_endpoint",
+      "compound_id": 49,
+      "endpoint_id": "E003",
+      "rationale": "I will measure compound 49’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is accompanied by reduced efflux after the bicyclic ether modification."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "potency",
+      "rationale": "I will explore additional potent analogues to seek lower efflux than compound 49 while retaining strong IRAK4 inhibition."
+    },
+    {
+      "action": "branch",
+      "branch_compound_id": 49,
+      "exact_jumps": 1,
+      "rationale": "I will explore immediate neighbors of compound 49 to seek lower efflux while preserving the strong potency observed for its ethyl-substituted bicyclic ether scaffold."
+    },
+    {
+      "action": "assay_potency",
+      "compound_id": 18,
+      "rationale": "I will test the unsubstituted bicyclic ether analogue to assess whether reduced steric bulk preserves strong IRAK4 potency while providing another opportunity for lower efflux."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "endpoint",
+      "rationale": "I will seek an efflux measurement for compound 18 to determine whether its strong IRAK4 potency is accompanied by low MDR1-mediated efflux."
+    },
+    {
+      "action": "assay_endpoint",
+      "compound_id": 18,
+      "endpoint_id": "E003",
+      "rationale": "I will measure compound 18’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is paired with low efflux."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "potency",
+      "rationale": "I will explore additional analogues for strong IRAK4 potency and lower efflux, since the latest potent candidate showed increased MDR1-mediated efflux."
+    },
+    {
+      "action": "branch",
+      "branch_compound_id": 49,
+      "exact_jumps": 2,
+      "rationale": "I will explore two-step neighbors of compound 49 to broaden structural variation around a potent, relatively low-efflux scaffold and seek further improvements in the potency–efflux balance."
+    },
+    {
+      "action": "assay_potency",
+      "compound_id": 28,
+      "rationale": "I will test the ring-contracted ethyl-substituted bicyclic ether analogue to seek retained strong potency while preserving the nonpolar substitution associated with relatively low efflux in compound 49."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "endpoint",
+      "rationale": "I will seek an efflux measurement for compound 28 to determine whether its joint-highest observed IRAK4 potency is accompanied by low MDR1-mediated efflux."
+    },
+    {
+      "action": "assay_endpoint",
+      "compound_id": 28,
+      "endpoint_id": "E003",
+      "rationale": "I will measure compound 28’s MDR1-MDCK efflux ratio to test whether its joint-highest observed IRAK4 potency is accompanied by low efflux."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "potency",
+      "rationale": "I will explore additional analogues around the potent, relatively low-efflux candidates to seek further improvements in the potency–efflux balance."
+    },
+    {
+      "action": "branch",
+      "branch_compound_id": 28,
+      "exact_jumps": 1,
+      "rationale": "I will explore immediate neighbors of compound 28 to seek lower efflux while retaining its joint-highest observed IRAK4 potency."
+    },
+    {
+      "action": "assay_potency",
+      "compound_id": 34,
+      "rationale": "I will test the bicyclic ether stereoisomer of compound 11 to seek retained high potency while probing whether stereochemistry can improve its efflux profile."
+    },
+    {
+      "action": "choose_mode",
+      "mode": "endpoint",
+      "rationale": "I will seek an efflux measurement for compound 34 to test whether its joint-highest observed potency is accompanied by improved transport relative to its bicyclic ether stereoisomer."
+    }
+  ],
+  "terminated": false,
+  "termination_reason": null,
+  "available_choices": [
+    {
+      "compound_id": 77,
+      "available_endpoints": [
+        "E001"
+      ]
+    },
+    {
+      "compound_id": 11,
+      "available_endpoints": [
+        "E001"
+      ]
+    },
+    {
+      "compound_id": 37,
+      "available_endpoints": [
+        "E001"
+      ]
+    },
+    {
+      "compound_id": 63,
+      "available_endpoints": [
+        "E001",
+        "E002"
+      ]
+    },
+    {
+      "compound_id": 68,
+      "available_endpoints": [
+        "E003"
+      ]
+    },
+    {
+      "compound_id": 18,
+      "available_endpoints": [
+        "E001"
+      ]
+    },
+    {
+      "compound_id": 28,
+      "available_endpoints": [
+        "E001"
+      ]
+    },
+    {
+      "compound_id": 34,
+      "available_endpoints": [
+        "E001",
+        "E002",
+        "E003"
+      ]
+    }
+  ],
+  "assay_caps": {
+    "potency": 43,
+    "endpoint": 43
+  },
+  "potency_assays_used_including_start": 13,
+  "potency_assays_remaining": 30,
+  "endpoint_assays_used": 9,
+  "endpoint_assays_remaining": 34
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a2309d-bfb9-7de2-9be7-54315ebae9b8",
+      "turnId": "01a2309d-e918-7cd3-af4f-561e6a12ce5b",
+      "callId": "call_19c5e1571d6a476facdf910bdfad3a64",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "potency",
+        "rationale": "I will explore additional analogues to seek high IRAK4 potency with lower efflux, since the latest potent methoxymethyl analogue showed elevated MDR1-mediated efflux."
+      }
+    }
+  }
+]

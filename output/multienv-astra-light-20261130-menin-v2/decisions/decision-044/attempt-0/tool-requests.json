@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a22f41-00b4-7b42-a6bd-48778b2f7eeb",
+      "turnId": "01a22f41-2d7c-7b50-8073-e65e8445d30e",
+      "callId": "call_c518c1f05402422385db663ad12d2ed4",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "endpoint",
+        "rationale": "I will purchase remaining supported E002 measurements to complete assessment of additional potency-tested compounds while endpoint allowance remains."
+      }
+    }
+  }
+]

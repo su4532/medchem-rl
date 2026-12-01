@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a230a1-d5b6-7953-bc2d-f9dbda08cfb1",
+      "turnId": "01a230a1-e17e-71b1-b720-54fd2be36f5d",
+      "callId": "call_00f118ae3fb84422805e792f3c3c4ac9",
+      "namespace": "medchem",
+      "tool": "assay_potency",
+      "arguments": {
+        "compound_id": 40,
+        "rationale": "I will test the sec-butoxy analogue of highly potent compound 21 to seek retained IRAK4 potency while probing whether increased nonpolar substitution improves its efflux profile."
+      }
+    }
+  }
+]

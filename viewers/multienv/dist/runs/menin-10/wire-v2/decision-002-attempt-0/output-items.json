@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0f3fc195fcc08737016b0e230fcc1087d0b096b2d1dbea3c77",
+    "metadata": {
+      "turn_id": "01a22f38-ef21-7a62-810f-ce63219bdb39"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796088591.802845,
+      "turn_id": "01a22f38-ef21-7a62-810f-ce63219bdb39"
+    },
+    "call_id": "call_a8ad32740f534c0bae7f2013c4f323b4",
+    "namespace": "medchem",
+    "name": "branch",
+    "arguments": "{\"branch_compound_id\":115,\"exact_jumps\":3,\"rationale\":\"I will explore the three-jump shell from the weak starting compound to seek more potent menin inhibitors with improved structural diversity.\"}",
+    "status": "completed"
+  }
+]

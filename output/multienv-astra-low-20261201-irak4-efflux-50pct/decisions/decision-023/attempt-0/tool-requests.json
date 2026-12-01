@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a23092-39a9-7eb1-91a6-97f8ed500045",
+      "turnId": "01a23092-3b20-7500-ab21-8a6283c08fe6",
+      "callId": "call_0a4de76fd75243efb0f20271d66bcc3d",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "endpoint",
+        "rationale": "I will measure compound 37’s efflux to assess whether its retained strong potency and methylcyclopropyl substitution provide a better balance of IRAK4 inhibition and transport."
+      }
+    }
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a23096-070c-7921-b183-9f7f94c6840a",
+      "turnId": "01a23096-13a0-7ee1-9276-a2b38bf91a4f",
+      "callId": "call_935908e6cd724733938ebfb5c91da5ab",
+      "namespace": "medchem",
+      "tool": "assay_potency",
+      "arguments": {
+        "compound_id": 34,
+        "rationale": "I will test the bicyclic ether stereoisomer of compound 11 to seek retained high potency while probing whether stereochemistry can improve its efflux profile."
+      }
+    }
+  }
+]

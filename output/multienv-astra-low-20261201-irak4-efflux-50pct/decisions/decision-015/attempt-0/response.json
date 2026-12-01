@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will seek additional potent analogues rather than prioritize efflux testing of compound 58, whose potency is substantially below the strongest measured candidates.\"}",
+      "call_id": "call_9c4ffea2c2b7468f912b8a9a70e81542"
+    }
+  ],
+  "thread_id": "01a23091-11f8-7871-9f6a-14c249140948",
+  "turn_id": "01a23091-21f0-7343-999e-10ffab9e8cf8",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3776,
+      "outputTokens": 52,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3828
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3776,
+      "outputTokens": 52,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3828
+    }
+  },
+  "elapsed_seconds": 6.527916041202843,
+  "application_retries": 0,
+  "rollout_sha256": "060957b1bd6b253283b869af40c1d8bac7d3d38895fdad52658940700f281e52",
+  "events_sha256": "0619c0999cd9eca85b4388688ff71128a9f6bd56d913c36ce1b51c30d70739e3"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_00866ae366df0126016b0e4054e40c87d084a980adc5298201",
+    "metadata": {
+      "turn_id": "01a22fab-41ea-7833-8d37-b870b2433285"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796096084.897788,
+      "turn_id": "01a22fab-41ea-7833-8d37-b870b2433285"
+    },
+    "call_id": "call_406fd2bb3fd2458e8e3d7d7b82da77b6",
+    "namespace": "medchem",
+    "name": "assay_endpoint",
+    "arguments": "{\"compound_id\":44,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 44’s MDR1-MDCK efflux ratio to assess joint qualification alongside its highest observed IRAK4 potency.\"}",
+    "status": "completed"
+  }
+]

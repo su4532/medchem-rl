@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_02ee9b8e6ac2932a016b0e3fcc212087d08fa66bd28fc50412",
+    "metadata": {
+      "turn_id": "01a22fa9-2dc4-7f33-a91a-f5f70ef14a95"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796095948.137326,
+      "turn_id": "01a22fa9-2dc4-7f33-a91a-f5f70ef14a95"
+    },
+    "call_id": "call_83ade3429a3444268b24955f7c4d8e84",
+    "namespace": "medchem",
+    "name": "assay_potency",
+    "arguments": "{\"compound_id\":65,\"rationale\":\"I will test compound 65 to assess whether extending compound 27’s cyclopropyl methyl to ethyl preserves high IRAK4 potency while potentially improving permeability and reducing efflux.\"}",
+    "status": "completed"
+  }
+]

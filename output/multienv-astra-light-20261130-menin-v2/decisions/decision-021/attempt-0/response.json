@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore further analogues of compound 107 to seek additional strong menin binders with improved cellular activity, since bromination increased binding potency but weakened observed growth inhibition.\"}",
+      "call_id": "call_e1e3bba667f94a85bad84c3bb61854e1"
+    }
+  ],
+  "thread_id": "01a22f3c-0a18-7141-834e-d63a3a6923e5",
+  "turn_id": "01a22f3c-1d57-7e12-afdb-c28a7962b5d1",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 4442,
+      "outputTokens": 59,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 4501
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 4442,
+      "outputTokens": 59,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 4501
+    }
+  },
+  "elapsed_seconds": 8.339815333485603,
+  "application_retries": 0,
+  "rollout_sha256": "8556c17b4bfb1b764fbec22c43e45d5dead2bdc48fa4640a8092d8b417c864a2",
+  "events_sha256": "6fd8c1800f395318128101a4c43849378241b021864e096c581f6aa816de8f0e"
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a23096-27be-7312-8bfd-caaacbaaacd6",
+      "turnId": "01a23096-2e99-7690-a0bb-5774c2fa3f3e",
+      "callId": "call_1641fd6c9e8b45fcac9fef480ff6fd72",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 34 to test whether its joint-highest observed potency is accompanied by improved transport relative to its bicyclic ether stereoisomer."
+      }
+    }
+  }
+]

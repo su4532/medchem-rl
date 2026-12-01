@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0fc23697831b7538016b0e2490294487d0ba8ab19e5098cf72",
+    "metadata": {
+      "turn_id": "01a22f3e-cc2b-74a1-aaa0-e245454f9e6a"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796088976.1725514,
+      "turn_id": "01a22f3e-cc2b-74a1-aaa0-e245454f9e6a"
+    },
+    "call_id": "call_e5d79cd2d7db45a5834e5f1238ca5f72",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will use the remaining potency allowance to seek additional strong menin binders, favoring alternatives to the N-ethyl carbamate modification that substantially reduced observed potency.\"}",
+    "status": "completed"
+  }
+]

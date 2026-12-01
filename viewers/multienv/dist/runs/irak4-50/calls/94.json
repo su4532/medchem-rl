@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional analogues to seek strong IRAK4 potency with lower efflux, since compound 21’s high potency was accompanied by an elevated efflux ratio.\"}",
+      "call_id": "call_26e35f629e4447889734efd9926306d4"
+    }
+  ],
+  "thread_id": "01a2309a-d2a4-7a90-a17a-e3ee5c0a49d4",
+  "turn_id": "01a2309a-df61-7990-8501-d5dc24638586",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 12334,
+      "outputTokens": 58,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 12392
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 12334,
+      "outputTokens": 58,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 12392
+    }
+  },
+  "elapsed_seconds": 5.628044790588319,
+  "application_retries": 0,
+  "rollout_sha256": "64877c7809b54951ca118b695d6bb5239e6c65884d29d19dd6c350109b6bfd03",
+  "events_sha256": "a5daf4437de947ce8d920c6cd0534a62d94d9bda5136b27b45c0c7973758a927"
+}

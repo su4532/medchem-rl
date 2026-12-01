@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":107,\"rationale\":\"I will test compound 107 to assess whether repositioning the pyrazole nitrogens preserves compound 110’s strong menin affinity while offering a route to improved cellular activity.\"}",
+      "call_id": "call_269fbae33ef04abe8ddc579460bd13e1"
+    }
+  ],
+  "thread_id": "01a22f3a-d0a0-7951-924e-62b3720b1390",
+  "turn_id": "01a22f3a-eec8-71b1-bac5-e0f572f6def0",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3998,
+      "outputTokens": 63,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 4061
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3998,
+      "outputTokens": 63,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 4061
+    }
+  },
+  "elapsed_seconds": 10.572874124161899,
+  "application_retries": 0,
+  "rollout_sha256": "be85129bdeea1008454e20b432471bfd8751e00007871be070f8067a04e12277",
+  "events_sha256": "9f8945de6e44347a9ec013166d2e2f51b7bc730b224fb7f97d0d7b26ac3977aa"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a22fab-6754-7cf0-8ad8-e01347cb7f9f",
+      "turnId": "01a22fab-7412-7d31-a0c9-69ce3bbcf56e",
+      "callId": "call_5533c19e7f8a4ea6b185015deedf1c14",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 44,
+        "exact_jumps": 1,
+        "rationale": "I will explore immediate neighbors of compound 44 to seek an analogue that retains its exceptional IRAK4 potency while offering structural changes that may reduce efflux."
+      }
+    }
+  }
+]

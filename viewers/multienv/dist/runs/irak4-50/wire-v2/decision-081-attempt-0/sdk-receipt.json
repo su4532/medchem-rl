@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will seek an efflux measurement for compound 83 to test whether its strong IRAK4 potency is accompanied by improved transport from the compact spirocyclopropyl substitution.\"}",
+      "call_id": "call_17c02d0e42344b118bc86ba04df13024"
+    }
+  ],
+  "thread_id": "01a23099-1204-7c31-a167-4377ff3f1b1f",
+  "turn_id": "01a23099-1f7f-7b52-9db0-747b0212c68e",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 10893,
+      "outputTokens": 59,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 10952
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 10893,
+      "outputTokens": 59,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 10952
+    }
+  },
+  "elapsed_seconds": 6.266591291874647,
+  "application_retries": 0,
+  "rollout_sha256": "eaa41901c4e35707c067781bf7114b266e807e446b037ad36ac52e6af312532a",
+  "events_sha256": "64ef10f95490c509cc61b159ed1913bc37e7116fd3a3d2ae0c50ca32733f59cf"
+}

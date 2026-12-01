@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_075770393fc0d405016b0e7df5d15887d09863cb3ab40167aa",
+    "metadata": {
+      "turn_id": "01a2309b-fffc-7f91-acac-41989beb9e74"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111862.0281777,
+      "turn_id": "01a2309b-fffc-7f91-acac-41989beb9e74"
+    },
+    "call_id": "call_b666d0aaa53540438b666bf511d59015",
+    "namespace": "medchem",
+    "name": "assay_potency",
+    "arguments": "{\"compound_id\":50,\"rationale\":\"I will test the alternative trans-methylcyclopropyl stereoisomer to seek improved IRAK4 potency while retaining a nonpolar substitution associated with lower efflux than the fluorinated analogues.\"}",
+    "status": "completed"
+  }
+]

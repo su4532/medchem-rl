@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will acquire remaining supported efflux measurements for potency-tested compounds, since the potency allowance is exhausted and secondary measurements are still available.\"}",
+      "call_id": "call_1f262f66f3b842028bafeec809dd657f"
+    }
+  ],
+  "thread_id": "01a230a6-f493-7530-a6e6-fcb6f4d8e890",
+  "turn_id": "01a230a6-fb3f-74b2-8434-d09d53d9f48b",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 21326,
+      "outputTokens": 49,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 21375
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 21326,
+      "outputTokens": 49,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 21375
+    }
+  },
+  "elapsed_seconds": 4.45943049993366,
+  "application_retries": 0,
+  "rollout_sha256": "00dc3e9be6cab4c749fb7c23a88a91e424fb1e1fed5e3b130e6a124fd4432a52",
+  "events_sha256": "62ed74433be3a9be4e5e4a1c39f34c46817e8d871628030b579342bc4ed4c7c8"
+}

@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_endpoint",
+      "arguments": "{\"compound_id\":58,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 58’s MDR1-MDCK efflux ratio to assess whether its dimethylcyclopropyl substitution improves efflux relative to the measured analogues.\"}",
+      "call_id": "call_5c7b07206b754c5abadf57d662ef8d46"
+    }
+  ],
+  "thread_id": "01a22fa9-6909-7181-8a5b-3ced6ace0ade",
+  "turn_id": "01a22fa9-7560-7101-aac8-b1d60caa4ba5",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3576,
+      "outputTokens": 67,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3643
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3576,
+      "outputTokens": 67,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3643
+    }
+  },
+  "elapsed_seconds": 6.646092584356666,
+  "application_retries": 0,
+  "rollout_sha256": "e4fe3cf4a13a28eba247d4cbcb69dd38d1b708d55b43fb601a8a7df31832059b",
+  "events_sha256": "99afb78c38f78e41ae8ae88f7d14cb38a1134178a6b71fdb3798cc9f52305ad3"
+}

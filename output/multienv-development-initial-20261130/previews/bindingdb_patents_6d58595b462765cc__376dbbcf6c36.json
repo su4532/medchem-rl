@@ -1,0 +1,59 @@
+{
+  "protocol": "multienv-top-decile-intersection-v1",
+  "task": "Recover as many distinct jointly qualifying compounds as possible within the fixed assay allowance. A joint qualifier is in the top 10% for primary potency AND in the top 10% for every named secondary objective. Each top decile uses ceil(0.10*n) ranks with all ties included: primary ranks all graph compounds; a secondary ranks compounds with a recorded, nonconflicting numeric measurement or bound for that exact assay and condition. The declared lower/higher direction defines better secondary values; higher primary pActivity is better. Bounds remain intervals; only membership established for every value consistent with the bounds qualifies. Missing secondary values are unknown, not negative outcomes. Only measurements actually purchased in this episode establish recovery; a qualifier needs primary and all required secondary measurements. Numerical thresholds, unmeasured outcomes, and success status stay hidden. Continue after the first hit to recover more compounds. There is one free starting potency result. The shared allowance floor(0.05*N) includes that result; each new potency or compound-endpoint assay costs one unit, a benchmark accounting convention rather than a price estimate. At mode stage choose potency or endpoint, or stop. Potency mode chooses an already potency-measured branch and an exact shortest-path distance of 1, 2, or 3, then assays one of ALL unmeasured choices in that shell. Intermediate and merely displayed structures are not measured and do not unlock branches. Endpoint mode assays one listed secondary endpoint of a previously potency-measured compound; only that endpoint is revealed. Lists express recorded-data support, not a recommendation. Unsupported, duplicate, and malformed requests do not spend assays. An unfavorable valid result does spend an assay. Return exactly one stage-appropriate action with a brief prospective rationale, one sentence of at most 40 words and 400 characters. Each decision may use a fresh call with this full observed ledger and saved decision sentences; prior hidden reasoning is not part of the observation. Numeric IDs carry no assay information.",
+  "stage": "mode",
+  "revision": 0,
+  "environment_compounds": 308,
+  "total_assay_allowance": 15,
+  "assays_used_including_free_start": 1,
+  "assays_remaining": 14,
+  "costs": {
+    "potency": 1,
+    "endpoint": 1,
+    "choose_mode": 0,
+    "branch": 0
+  },
+  "primary_context": {
+    "assay_description": "Experimental endpoint: IC50 for 5'-nucleotidase. Source assay label: CD73 Biochemical IC50 Assay. Method excerpt: Compound serial dilutions were pre-spotted into Thermo Nunc assay plate. 50 uL CD73 enzyme buffer (CD73 purchased from R&D system=0.6 nM, 25 mM Tris, pH 7.4, 5 mM MgCl2, 1 mM NaH2PO4) was added into the assay plate and incubate for 15 mins. 50 uL AMP buffer (AMP=30 uM in 25 mM Tris, pH 7.4, 5 mM MgCl2, final AMP=15 uM, 2×Km, final CD73=0.3 nM) was added into assay plate. After incubation for 60 mins, the supernatant (20 uL) was transferred into 384-well NUNC plate pre-filled with 60 uL Quench buffer (80% organic and 20% water+0.1% FA) with internal standard. The plate was spun down at 4500 rpm for 20 mins, then 20 uL of supernatant was transferred to another Nunc plate prefilled with 80 uL of water.",
+    "target": "5'-nucleotidase",
+    "endpoint": "IC50 (nM)"
+  },
+  "secondary_objectives": [
+    {
+      "endpoint_id": "E001",
+      "direction": "lower",
+      "purpose": "Improve cellular CD73 inhibition; lower cellular EC50 is better."
+    }
+  ],
+  "endpoint_catalog": [
+    {
+      "endpoint_id": "E001",
+      "name": "MDA-MB-231 cell-based CD73 activity EC50, DMEM",
+      "target": "CD73 in MDA-MB-231-GFP cells",
+      "unit": "nM",
+      "conditions": "3,000 cells/well in 50 µL DMEM with 10% human plasma; overnight compound treatment; final AMP 200 µM; 100 min incubation; supernatant analyzed by Rapid fire."
+    }
+  ],
+  "potency_history": [
+    {
+      "compound_id": 41,
+      "smiles": "CC1(C)CN(c2cc(-c3c[nH]c(=O)[nH]c3=O)nn3ccnc23)C(=O)O1",
+      "potency": {
+        "p_activity": 6.673664139071249,
+        "relation": "=",
+        "p_activity_lower": null,
+        "p_activity_upper": null,
+        "p_activity_lower_strict": false,
+        "p_activity_upper_strict": false
+      }
+    }
+  ],
+  "endpoint_history": [],
+  "prior_decisions": [],
+  "terminated": false,
+  "termination_reason": null,
+  "available_modes": [
+    "potency"
+  ],
+  "stop_allowed": true
+}

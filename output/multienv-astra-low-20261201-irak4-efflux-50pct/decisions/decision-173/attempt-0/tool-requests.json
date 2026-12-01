@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a230a6-cc35-7de3-9c6d-01704d5df957",
+      "turnId": "01a230a6-df51-78b0-9b13-12a5247909e4",
+      "callId": "call_345eb4bad13048c5819bd9a51a37e069",
+      "namespace": "medchem",
+      "tool": "assay_potency",
+      "arguments": {
+        "compound_id": 36,
+        "rationale": "I will test the remaining cis-methylcyclopropyl stereoisomer to seek the high potency observed in related analogues while probing a stereochemical change that may alter efflux."
+      }
+    }
+  }
+]

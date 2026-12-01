@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "transitions_replayed": true,
+  "original_primary_source_hash_verified": true,
+  "acquired_compounds": 43,
+  "potency_assays": 43,
+  "endpoint_assays": 43,
+  "raw_observation_rows": 86,
+  "hidden_model_reasoning_exported": false,
+  "exporter_sha256": "e0a07a7516c93f2d4281c7a2e22024de11923b8a077e140d068c18662a9ca03d",
+  "completed": true
+}

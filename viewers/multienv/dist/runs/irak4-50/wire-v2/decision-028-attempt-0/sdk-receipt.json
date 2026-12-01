@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":63,\"rationale\":\"I will test the opposite dimethylcyclopropyl stereoisomer to seek improved potency while retaining the substitution associated with the lowest measured efflux.\"}",
+      "call_id": "call_4dc860dd9787445db4def61eb5a43451"
+    }
+  ],
+  "thread_id": "01a23092-ac5d-7b50-96d5-4749d478fcc2",
+  "turn_id": "01a23092-b337-7cc0-b97b-cc77dfd6ec7c",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 5825,
+      "outputTokens": 57,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 5882
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 5825,
+      "outputTokens": 57,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 5882
+    }
+  },
+  "elapsed_seconds": 4.283626249991357,
+  "application_retries": 0,
+  "rollout_sha256": "7b9a5a54d214e380d6f3dcfd2b5baec731b45fb683ce2f76b66960da97a87e36",
+  "events_sha256": "63db09ee75f16699fc8b5998b0b980b44b8bcccb7b363118f756229674711860"
+}

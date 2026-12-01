@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_endpoint",
+      "arguments": "{\"compound_id\":80,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 80’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is accompanied by reduced efflux following sec-butoxy substitution.\"}",
+      "call_id": "call_aa44c7f373d6401196771ff33e4f20ee"
+    }
+  ],
+  "thread_id": "01a2309e-87ab-7701-911a-b5917ecbab2e",
+  "turn_id": "01a2309e-a953-7c20-a267-c0244facf107",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 15495,
+      "outputTokens": 67,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 15562
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 15495,
+      "outputTokens": 67,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 15562
+    }
+  },
+  "elapsed_seconds": 12.147137791849673,
+  "application_retries": 0,
+  "rollout_sha256": "0dc8d2c3486706e59e24017ae621d099e0c02e1dca83f0bc8d220af27f9ab517",
+  "events_sha256": "170d0d969863fceee5878648b929b20a12dcf91ebed602761fb919218949d90c"
+}

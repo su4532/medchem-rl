@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0e1b151b7afce05d016b0e7ea48dcc87d08451ca16ffd28148",
+    "metadata": {
+      "turn_id": "01a2309e-a953-7c20-a267-c0244facf107"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796112036.592035,
+      "turn_id": "01a2309e-a953-7c20-a267-c0244facf107"
+    },
+    "call_id": "call_aa44c7f373d6401196771ff33e4f20ee",
+    "namespace": "medchem",
+    "name": "assay_endpoint",
+    "arguments": "{\"compound_id\":80,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 80’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is accompanied by reduced efflux following sec-butoxy substitution.\"}",
+    "status": "completed"
+  }
+]

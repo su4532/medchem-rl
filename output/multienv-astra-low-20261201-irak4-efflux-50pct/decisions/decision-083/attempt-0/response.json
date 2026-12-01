@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":83,\"exact_jumps\":1,\"rationale\":\"I will explore immediate neighbors of compound 83 to seek improved IRAK4 potency while retaining the lowest efflux ratio observed in the measured series.\"}",
+      "call_id": "call_43220e6c3d504a59b185c5def45a2904"
+    }
+  ],
+  "thread_id": "01a23099-6fab-7f33-9d86-b878df17cda3",
+  "turn_id": "01a23099-8455-71e3-bed8-ff2cd6898dca",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 11835,
+      "outputTokens": 60,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 11895
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 11835,
+      "outputTokens": 60,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 11895
+    }
+  },
+  "elapsed_seconds": 8.077093458734453,
+  "application_retries": 0,
+  "rollout_sha256": "3374d2e6d56451ac1a0b38b1b14cf4033acebd15454deb8e316d94a179efe44a",
+  "events_sha256": "a08cd3268184475a88f5c96887657e77277d68af6f8a36f620cfe7a401bdbdfa"
+}

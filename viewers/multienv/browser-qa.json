@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "runs": {"irak4-50": 212, "irak4-10": 34, "menin-10": 47},
+  "run_switching_verified": true,
+  "switch_resets_curator_reveal": true,
+  "initial_replay_state": {"potency": 1, "secondary": 0, "joint_score": "Hidden", "raw_rows": 1},
+  "irak4_50_final": {"potency": 43, "secondary": 43, "efflux": 37, "auxiliary": 6, "raw_rows": 86},
+  "compound_59": {"hidden_by_default": true, "offers": 8, "next_offer_first_decision": 62, "current_candidates": 17, "revealed_ic50_nM": 0.2, "revealed_efflux": 2.3},
+  "exact_input_and_native_receipt_loaded": true,
+  "private_rank_ids_absent_from_actual_input": true,
+  "independent_log_scroll": {"page_y_before": 618.5, "page_y_after": 618.5, "log_scroll_before": 40, "log_scroll_after": 500.5},
+  "viewport_width": 638,
+  "document_width": 638,
+  "console_errors": 0,
+  "all_run_structure_input_and_call_links_valid": true
+}

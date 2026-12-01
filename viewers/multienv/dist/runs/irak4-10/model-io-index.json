@@ -1,0 +1,1265 @@
+{
+  "calls": [
+    {
+      "decision": 1,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-001-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-001-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-001-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-001-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-001-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-001-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "99ee7fc16ae56f53fef704bdc8a144189ead3a240f43c0582e63158a0e0b0b32",
+      "sdk_request_sha256": "dcd0ae4b09d3f45e1c425732d9a37f70584af783a2ebb7afd299d96473c8ba60",
+      "original_stream_sha256": "be2838f82d9bc1ccd2ec6fd0405980de3ea8e7b13e7f1d4d62fafe98d569ccdb",
+      "exported_response_sha256": "93d1baf2fcbffae7a5f49c774fa5c957aa022248f99de5ade3bd6e8c9b1189e1",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 2,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-002-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-002-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-002-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-002-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-002-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-002-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "47eef9f77380ac714788c864e0f2c9e9f79ba154ac14bb502b2380c1f4c30418",
+      "sdk_request_sha256": "3fe077f872b4350b5e0414b5370b959c09a7c54caad3ad320751030dcede14b0",
+      "original_stream_sha256": "01b18ea037ee0ff6c03890df15dae499a6d2525a71eed760b6cef8c007edae1f",
+      "exported_response_sha256": "48a281db99292bbac23e8a5bd5ec53d8e37aa68ae7be1b780443669ae64c1fcd",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 3,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-003-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-003-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-003-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-003-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-003-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-003-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "7b412e018ada92f8ac1703ac7e2f6a5eba6f8377cfa57e4f654c114bda3e1deb",
+      "sdk_request_sha256": "b33d47399282b3e97466029c4f8b00072b5a035442ba270b437de1d8b795dfcb",
+      "original_stream_sha256": "fa71880e915f746349b1bef7f244eaf6d814799ac7999b9aea78a10aa1876d70",
+      "exported_response_sha256": "7ef0627e34c53dfc381be94e3195bfe805e4c3366c54cd48da217f693cb1c2e3",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 4,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-004-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-004-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-004-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-004-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-004-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-004-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "28852f4376990e12f91b31b797ced2ad7f3b4428cbf1bc64818dc44ffd7fe10d",
+      "sdk_request_sha256": "32dbca15655fa6a7c2ba646071e014b1af526c9928b54f0448be2bf16c55b72f",
+      "original_stream_sha256": "89bbd2e7c131f7c2fbe599eeb39272a7817350ad738fab2a1ccf18ab3af56782",
+      "exported_response_sha256": "b49e7a684fd06e77b6aab7cc93f6e5c98f70e8a5a669ac3c2aec21c60f3b4dc9",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 5,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-005-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-005-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-005-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-005-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-005-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-005-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "69eb5adff50944871c7e76394e273043bd1faafe211f68a504575743f593650a",
+      "sdk_request_sha256": "c43ec6547bece2f530161182e21da98afbb0ac3d6a0bf8f92e828786d2b9daf0",
+      "original_stream_sha256": "462e134bf43e1109eddad700ace1210fd4241163962b27102072dc04545cb02b",
+      "exported_response_sha256": "d4e42ce7403dd36ad5fd1416f21af1edf082c440fad58e70c89fa642c151aaea",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 6,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-006-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-006-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-006-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-006-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-006-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-006-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "84ca62cf9986686cb7b55e15101ccfc674cf3322ffc99e0cf5731ad7f0ff0e74",
+      "sdk_request_sha256": "96bd9652eb6a30b21415d06188d4cf9be4c926e6f05dc0c9b9adb1a2ac43b4ff",
+      "original_stream_sha256": "6f1544ddb82efcf37c5080621b1dc19d363bc6ff74e363f7b91ac12cd4862077",
+      "exported_response_sha256": "130b0588f13d466b6e4231b4e9ea6f0a828d7e6eec1e3a788045f219b5ff9d8e",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 7,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-007-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-007-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-007-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-007-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-007-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-007-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "835907920f137b2e2110049e9e215ab0346a23eb524eebf13dcb5c0c48c9094d",
+      "sdk_request_sha256": "cbc8d94136a3e96d49d7490ce869603ad3f25735f731896d7acb8a7e57da9c77",
+      "original_stream_sha256": "321d4b900b5366e4761ec1ff4048fbaf65fc598c059b4845163b2e861ef05d8a",
+      "exported_response_sha256": "763a1b8f61ea93fc02225f1bf0364bb47a37862be101d2495d1d5c342fb484a0",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 8,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-008-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-008-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-008-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-008-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-008-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-008-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "feaab0d29759182963ef9a82fe039744669c21fdacf15bafb1408f55354f93a5",
+      "sdk_request_sha256": "1d4a3581c3c80d3b700ee0f67a61a48f41cccfb2f531935ee2fa2f18d7f2a3b9",
+      "original_stream_sha256": "8b30bdf2d3c2699e49ab0f3f6021367950e49bc51d28a66423e12bc2fdb71777",
+      "exported_response_sha256": "4360e35658a6b51ed0380a691c15a61c6f9f833b3d456974b1d549a1fd0cfdf3",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 9,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-009-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-009-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-009-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-009-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-009-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-009-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "e476176b297d66582576775c13e4ac37cc830b33617858c487f555c11abde367",
+      "sdk_request_sha256": "164985b93c835c40d28ca7a2b2822e7bfffa7952db5a8b815aeb3746838f2559",
+      "original_stream_sha256": "8543d34eab8388464c84a96b324de45a20eee74df15f1f448adff7e8c10042dc",
+      "exported_response_sha256": "ab09fa082b976a4a70192dedbe1a7cabc66491c521fd323da6d96876a1193421",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 10,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-010-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-010-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-010-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-010-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-010-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-010-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "6a0df2f5ed33eb3e193ea55c2b35a8de936030fbddb78e7ca3339fd7ee527f01",
+      "sdk_request_sha256": "af9b73215d1854e426faaa336e0216163a30a938eff4f2af994b149cd8b7c9a8",
+      "original_stream_sha256": "757cb2eaadd92d3aaf0879329d34ce774929f6f45a70831fbb2304babcc4f2f8",
+      "exported_response_sha256": "2212c0dfd7c1c0f09cd037142ea0d6c74b1c91f94234bd743065f0afe7d99254",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 11,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-011-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-011-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-011-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-011-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-011-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-011-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "13b572a90839cc46aa93d8f208b1b5530e57f8aadf264e9076631e1c1802515d",
+      "sdk_request_sha256": "9683b3d12efb48cd49c26bae2e2d1099061473c310d5a3ce5a235a52cf2b7d83",
+      "original_stream_sha256": "42bf32a648fade43cb30ed583b696ac00eef121aa0060017df433f75f369c6e9",
+      "exported_response_sha256": "4017ff3d267e5459f479be2d21b8dc07f7137c66267b4d144abafe4dbc39c2f7",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 12,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-012-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-012-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-012-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-012-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-012-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-012-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "9f9fa33789fd5cba52afea72c771076051f5a648d45a5b4eed6aa376e9293588",
+      "sdk_request_sha256": "2aecce3e5a4cc636c20d3088be3578e0176540a09ee35d942ec4da8a5f150930",
+      "original_stream_sha256": "89466797b0e03d5cbf6dcdd37ba8e17bbb234bac16f5a02feeff4d992ef236c4",
+      "exported_response_sha256": "359c0ae2800566705500b9885e4b0ad9231ce410a8f7b223989bc8cc363b07de",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 13,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-013-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-013-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-013-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-013-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-013-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-013-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "d1f6bf01d19f7d24b03a9d25baaf4a90040862e4a6bbc8df9c0c2d3ae4675a43",
+      "sdk_request_sha256": "8ad5519bb42c5582dc734f221d4e0e70e9cd092c9135c695003f147376357fa7",
+      "original_stream_sha256": "b46ebda221ac6b2d2665405f88e5da417904de10b684bb951b9568d2ee985ef1",
+      "exported_response_sha256": "2c8cf1a53a933b5b814b381c40c9129d948969577c72b84491f62ff1808e3c6c",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 14,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-014-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-014-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-014-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-014-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-014-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-014-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "e47fa1a30c00b3f07cfcb82696a873a31eef7908d33b468bbff4323240fda5c7",
+      "sdk_request_sha256": "192150d5e96cbacaac91da04bf3f7a2369edcf9b4417d370e2bc6a519726a83a",
+      "original_stream_sha256": "b2076b49ec1504d9b8f39c77b36548588374783895e8f1e8512d106b9c4e931d",
+      "exported_response_sha256": "14d3c8f73c4f3343b8ce4033c24d190352d15a632d4789d979a83d2bfefd67f8",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 15,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-015-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-015-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-015-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-015-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-015-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-015-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "b870acec7f5fd4a42e733cdb66caf5d7595956c25400afc88fac6e8514956fd2",
+      "sdk_request_sha256": "0c591780033fa7bb3e72b6e79a6ac8615f15b1f76d7d61e490985cfe47b94e6a",
+      "original_stream_sha256": "630459a010a2b6ae848342d56f8f176939925d4e46fba1f83ddd657b9eb27569",
+      "exported_response_sha256": "00c08d1d77c43c7f4ac5a148c37952bb147d399a758e15ca413125b8f62f2b29",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 16,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-016-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-016-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-016-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-016-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-016-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-016-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "8aae862d4f4d32a9ae623e714b6e4795f51fc2878533e94af8f1d87c492bfeed",
+      "sdk_request_sha256": "f3eefd44b378a87938924787c74bff1c5ad37da35e0b4695e298b0a80e786445",
+      "original_stream_sha256": "45e7b655929d2e22fc54912ffab625c3384c2f0cd3c1a43ff4111e1751f426de",
+      "exported_response_sha256": "2f8e872a766c68a5a38c152dd10a3e83fb5f356f9735cbb535b64242a4b50bcb",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 17,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-017-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-017-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-017-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-017-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-017-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-017-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "69284f105b39b61422a0fa9085e78a29e39a4b1f844396c94ab2d72e7820f02e",
+      "sdk_request_sha256": "ec17b9b9bc3255155e0e472a87e84b94f426d883b66a1b0054068a1629582741",
+      "original_stream_sha256": "bc6156e0ba71bae00f07f18eda29e6990c5a0ea82213ca8b9333505062e89a3e",
+      "exported_response_sha256": "bb79157826c9fe185acc25d58c6c292b9caa798596f45ee72844c88618f99a33",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 18,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-018-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-018-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-018-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-018-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-018-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-018-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "a2e19de89089aeb7de79f4449222c6889c8f1b4b470679250b2a150d9c625b11",
+      "sdk_request_sha256": "ebf7849a8a219131c958c7e1a8e90bd5c2592adae2c8862412b8a14673d5c98f",
+      "original_stream_sha256": "444e4b6f164214e4c9c95645ea2a67d9c47474fe52e683855c86a1dc4a9a5c23",
+      "exported_response_sha256": "54e2134a60a249ad38e050635dc95e93decb33b0b653ce42b013e5ab9f785bb4",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 19,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-019-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-019-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-019-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-019-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-019-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-019-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "9300459957bd3eab1e50867ef0343bc27e1273639475ba968aa252acd6e58ed6",
+      "sdk_request_sha256": "7e309154abb880b528abd0f4574a73f612f7e133843fd6ad8c280e0ccbdde1fa",
+      "original_stream_sha256": "14da69721143fe83e7637572c7e6a0548d338ae2b4264e57fcd598250856c519",
+      "exported_response_sha256": "baae59e26db4f1157f9e451059dc4dabaa1f1270acbbe42ad4c2794636f045d4",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 20,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-020-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-020-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-020-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-020-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-020-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-020-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "27649d319b8c47bc556184e0d10ab572a98a719924d9cb572dd4b2f3df8cc0d5",
+      "sdk_request_sha256": "569cce8ece11725d840425f677c620a63856030ba2b0433857d44ef17945060f",
+      "original_stream_sha256": "63af17bdd480502e267b3b06d5ccf218d6486bb3dca1a0cb393423b55b3ebbdf",
+      "exported_response_sha256": "01d6512eac474123a1bccd74c45ba7e8938929cc8d6ae4516ea76818861efea6",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 21,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-021-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-021-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-021-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-021-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-021-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-021-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "a248495acf49cac9ffd318edb994934de8c8a4507896784e1da5552e5c337c93",
+      "sdk_request_sha256": "7ac24d59d2c843454eaf747185a884f5e3e716efc4321fe90d5893643d3dbe42",
+      "original_stream_sha256": "78d7791488e84e7ec4253d7ba2a245a357fb5b096341d5f7007c02c3c2220980",
+      "exported_response_sha256": "69d58c887b5967697ea419b65773c6d1c8dbc58221d83b0b335217ea772f8f23",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 22,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-022-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-022-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-022-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-022-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-022-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-022-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "0078ba7ed4b2aac64d11f4740e1665c46289b2cd35a00c3706399312d6dff5f9",
+      "sdk_request_sha256": "3f75d155aea13971018753eaadf1641db62309a849b8ff6ae7f2f5f5eae55b9b",
+      "original_stream_sha256": "a76f5d18d28a8b4dd02acaf14aeb56967c82143041047afe878f9b6746b8d715",
+      "exported_response_sha256": "312c499a6a33e4c2ec07249a2fffe0794f5b2fa6e916b3fc93a3c295e33fbf01",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 23,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-023-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-023-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-023-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-023-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-023-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-023-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "c498c38e316bd501939d87d7e03fee558e42734bececa20af8b34f7e2f4df8a5",
+      "sdk_request_sha256": "475d7569ee0b8825ab1021b982314dbaaee30f6237e8c41dab7790fe2d3228c6",
+      "original_stream_sha256": "49cd048ad5637158005120f7a37243a4913eee36ed34f229e9147ee02881b6c8",
+      "exported_response_sha256": "3627ba2a1044ec970acbb9df18a81b03909391d433db951fcf76e39e67945735",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 24,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-024-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-024-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-024-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-024-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-024-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-024-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "d5ab4d13714a7ba047bf9fa6d0950b3800af78ec8906439b0e9154c649da7ded",
+      "sdk_request_sha256": "0a79a3475740802c80effc927c7b71e6e5fedca99b1ef5eda8d2647c04aff7ac",
+      "original_stream_sha256": "ab57011eed13ca75888b358719051e41a98aa3febf28e3bc82c67d6a010afb5d",
+      "exported_response_sha256": "df11103e20c818ec1351b3142b63da7ac6ecf36c39355c2054bb25ec426ef375",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 25,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-025-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-025-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-025-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-025-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-025-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-025-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "44faac1462ecb9774858943390598f4ca9013abb0577555a2a89f5a0912aa3be",
+      "sdk_request_sha256": "93d17833d506e9114f9375223b1673fcdc250a2d897e5e6e231cc1bace91412d",
+      "original_stream_sha256": "6765bdd191a2fd3342dc658ac8dc92abab0b9ebca56da4cbe46aacadf40a8f3e",
+      "exported_response_sha256": "16be99a24784ed6054004ea23dddf4b4d19e8aaf5626430d0bc5b90355fb786e",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 26,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-026-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-026-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-026-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-026-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-026-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-026-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "88356a25958735077e0d85c0926da2bf2b6ee2752b25c519316b810292103070",
+      "sdk_request_sha256": "2be5128630f6134d7fad15dae55216ee5d285b33b5f2c0c925a679459bb8498d",
+      "original_stream_sha256": "2594c7a242fe4b501c4644a340f7fe8293d03f00c5e5d324a29d330ffc658b3a",
+      "exported_response_sha256": "3a1229b8943a2489e47764bcefdcb9a72a67c26cf486b6ab49f3714012e4e478",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 27,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-027-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-027-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-027-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-027-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-027-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-027-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "7eb2a0e8565baa3ad6252cb86314ee079069873087dc3bc3bd521643b56c9e94",
+      "sdk_request_sha256": "ffb792db328438412a046ea789f093b65577dac4fae6b723de53dc67ef78056c",
+      "original_stream_sha256": "f2521060e8bcef0659f96eef060fdd45b897f10bf705fb21e9ac3cac35339bba",
+      "exported_response_sha256": "6009626654f1ff7605deb0c3ea445a17f5b90f6b95c52982108b5e1e21d72dac",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 28,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-028-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-028-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-028-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-028-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-028-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-028-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "c2e121feda08a96bc088c218006c45ba57e6277f1409186e55121fd845dbc746",
+      "sdk_request_sha256": "9db8134963d18ee644a94c4f1427d0ad0c1ab7fd9840a0621808dbf2977118aa",
+      "original_stream_sha256": "5cc8abac4081270487de8e9fe5d9af2ec652e845bc77aeb39fb9e37e45046d16",
+      "exported_response_sha256": "78b4be6df283d5133ae0ffc3ef16f91d18860f359065c09dcd5e0cd3d1b04195",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 29,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-029-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-029-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-029-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-029-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-029-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-029-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "092f5a5b7944db60d590787c141d3dee9ba4a450882c1a307353899e864ad780",
+      "sdk_request_sha256": "31d6947c4293f139d8151e50090266207a74f3ef48d2a18e7837909b556c13de",
+      "original_stream_sha256": "fae08a0f031032f5466235f73a1f147ce28354e15020b7d76841f455a5f3de8a",
+      "exported_response_sha256": "1d114e03d4f1a85d384e598038afc4e8bffb3024d2b60ac8cf043721b2245445",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 30,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-030-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-030-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-030-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-030-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-030-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-030-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "ca266feabfce9ca0fb412eb0e8d1ce25dce5e29ed4a6cbe0ee97f5f2b62353e7",
+      "sdk_request_sha256": "1eb48334e977e31972e0c998605fbc0e83891648c27b8a266fb276512ac5cb45",
+      "original_stream_sha256": "0f60c3529a552b8e8f0b01033f1c9a05bcab7338170f4bc08146a8417834b7f2",
+      "exported_response_sha256": "4027c0cf0f74e8c75ae34d2273d206103dce18e05892dae4dbbe26a04eba65a5",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 31,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-031-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-031-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-031-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-031-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-031-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-031-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "030758fdaa0a387bf947653f6ff3abf8fe36c0759ad37fc610ee6f9aaf1351e1",
+      "sdk_request_sha256": "a90025c86ed79041f4dd7e1e8d3e7a8d964c999370b7c47cff135e475d68de94",
+      "original_stream_sha256": "fe93620263043071a4ade6bef68364054409104e7b91cf7b87fcdde39913e822",
+      "exported_response_sha256": "02020a8f56b3bfdb088046f5444b200910850e10c6b58a1a5d7c994c89ca8ffc",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 32,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-032-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-032-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-032-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-032-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-032-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-032-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "d268280a329d1f5bf0bb41167546f7cb48626bd9aa8ed698570566eea1cab891",
+      "sdk_request_sha256": "ae8eaa950f87a1399a85cc0f9e467837306aa0df51ec86e0fcfe07efa2557b19",
+      "original_stream_sha256": "15cdc09cc395d35537573b77c3da9c891a5cabef128f024bc42356dcea8e5c97",
+      "exported_response_sha256": "3aaaf88edb13aa0dd04d03ac2046eec61fe8d44488bf432c54c23d2dc19bd784",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 33,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-033-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-033-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-033-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-033-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-033-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-033-attempt-0/provider-stream.sse",
+      "request_verbatim": true,
+      "stream_verbatim": true,
+      "internal_reasoning_items_omitted": 0,
+      "request_sha256": "96a74b52110cf94435bd061efb9c9d2f48b8827eb154c43d98f8f0735d4f94c1",
+      "sdk_request_sha256": "75c396e7468cd915ae946eccf640d38c3b3f3613eb2d187f8d0612a7bac94b1a",
+      "original_stream_sha256": "f59eb63cec1eb3fc29969bbc07a5ea476ee162d87efc78037da720673620f271",
+      "exported_response_sha256": "8b0c40b6dadbf137030b573a9a4e24bdba859ae93cadde851d39c4e79e988b5c",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "function_call"
+      ]
+    },
+    {
+      "decision": 34,
+      "attempt": 0,
+      "accepted": true,
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "request_url": "runs/irak4-10/wire-v2/decision-034-attempt-0/request.json",
+      "sdk_request_url": "runs/irak4-10/wire-v2/decision-034-attempt-0/sdk-request.json",
+      "response_url": "runs/irak4-10/wire-v2/decision-034-attempt-0/provider-response.json",
+      "output_url": "runs/irak4-10/wire-v2/decision-034-attempt-0/output-items.json",
+      "receipt_url": "runs/irak4-10/wire-v2/decision-034-attempt-0/sdk-receipt.json",
+      "stream_url": "runs/irak4-10/wire-v2/decision-034-attempt-0/provider-stream.redacted.sse",
+      "request_verbatim": true,
+      "stream_verbatim": false,
+      "internal_reasoning_items_omitted": 1,
+      "request_sha256": "722635bd9168d5684055a14e78c43ef00a128591a8c9e1c33bdb50e555968738",
+      "sdk_request_sha256": "dd8bc9e6e8390a3c79d3e4c95ec26aeaf83bafe4e59466c9148aeac1c943bebf",
+      "original_stream_sha256": "c1c11df4cd09a1fa1ac6a94964f2002471c099e011a7d48bcb772bcc1b86c5be",
+      "exported_response_sha256": "15bf4e23b124f5dd4b9a6c8653e2986d8a8b80e5ec34f09668e6d5d762f42152",
+      "input_message_roles": [
+        "developer",
+        "user",
+        "user",
+        "developer"
+      ],
+      "input_item_types": [
+        "additional_tools",
+        "message",
+        "message",
+        "message",
+        "message",
+        "configuration_update"
+      ],
+      "output_item_types": [
+        "reasoning",
+        "function_call"
+      ]
+    }
+  ],
+  "scope": "Recorded provider request bodies, final response objects extracted from SSE, output items, and SSE streams. Request and unchanged-stream bytes match original evidence hashes. Internal reasoning payloads are omitted and labeled.",
+  "new_model_calls": 0
+}

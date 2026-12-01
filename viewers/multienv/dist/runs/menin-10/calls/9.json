@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":110,\"rationale\":\"I will test compound 110 to assess whether reversing the carbamate orientation and removing azetidine substitution improves menin potency while retaining the heteroaryl sulfone.\"}",
+      "call_id": "call_b822c61bb6604e3c93568f5d69866855"
+    }
+  ],
+  "thread_id": "01a22f39-c433-77c2-84ef-f7653507ad43",
+  "turn_id": "01a22f39-e685-78a0-94c5-fe5404273955",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3341,
+      "outputTokens": 60,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3401
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3341,
+      "outputTokens": 60,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3401
+    }
+  },
+  "elapsed_seconds": 11.85187566652894,
+  "application_retries": 0,
+  "rollout_sha256": "4c1b5342d193d22a804ed4c82f83e3962a0c5a24aeab34674dee2a733a25a288",
+  "events_sha256": "7257f8f690867d3a43ceebe8011bcb2dc2dc28617e97e33454b66d43d47cf641"
+}

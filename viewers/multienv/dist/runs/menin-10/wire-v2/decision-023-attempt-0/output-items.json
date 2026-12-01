@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_05d40ac100709bdf016b0e23ebbf9c87d0b062c2e71b4e6107",
+    "metadata": {
+      "turn_id": "01a22f3c-4a38-7d41-abb1-c01db2db8761"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796088811.754615,
+      "turn_id": "01a22f3c-4a38-7d41-abb1-c01db2db8761"
+    },
+    "call_id": "call_f56c44f5d0be423a8fbb865fa2e1355a",
+    "namespace": "medchem",
+    "name": "branch",
+    "arguments": "{\"branch_compound_id\":107,\"exact_jumps\":1,\"rationale\":\"I will examine remaining immediate analogues of compound 107 to seek strong menin potency while preserving or improving its best observed cellular growth inhibition.\"}",
+    "status": "completed"
+  }
+]

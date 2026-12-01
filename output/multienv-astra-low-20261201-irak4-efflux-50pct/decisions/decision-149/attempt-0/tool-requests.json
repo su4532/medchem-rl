@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a230a3-040e-7893-a217-5b16352d11b2",
+      "turnId": "01a230a3-0c3a-7040-b5be-127014becb51",
+      "callId": "call_8ae0b3c160594c1d8050c85e6b03771e",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "potency",
+        "rationale": "I will continue exploring potency to seek stronger IRAK4 inhibitors with low-efflux potential, since compound 54 does not improve on the leading measured candidates."
+      }
+    }
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_endpoint",
+      "arguments": "{\"compound_id\":83,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 83’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is paired with reduced efflux from the spirocyclopropyl substitution.\"}",
+      "call_id": "call_d2d42a6d1c0d4b8c9a14923ca4c66702"
+    }
+  ],
+  "thread_id": "01a23099-2cd6-7470-ba9f-18eba6c19162",
+  "turn_id": "01a23099-3b9e-7d83-bff1-afbf955456ab",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 11271,
+      "outputTokens": 71,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 11342
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 11271,
+      "outputTokens": 71,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 11342
+    }
+  },
+  "elapsed_seconds": 6.913097124546766,
+  "application_retries": 0,
+  "rollout_sha256": "ea6651dc6a98e5902a3c805e68b68eb90c8338777705b7a15e7f016b5c89c4bb",
+  "events_sha256": "cae30123f4166505305d4ec4dd0ed450304628c94db1ea7ec6004c4685306258"
+}

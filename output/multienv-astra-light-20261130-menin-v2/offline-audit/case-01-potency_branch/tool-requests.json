@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a22f37-ca94-70a3-8edc-0ec4c6f5d682",
+      "turnId": "01a22f37-d044-7630-ba69-0d732bf7e9ad",
+      "callId": "call_mock",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 49,
+        "exact_jumps": 1,
+        "rationale": "Choose a legal offline audit action."
+      }
+    }
+  }
+]

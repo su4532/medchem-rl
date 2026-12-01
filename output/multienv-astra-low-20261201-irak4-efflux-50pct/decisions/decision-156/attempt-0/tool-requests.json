@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a230a3-ddbd-7a60-9f03-94efdf891f45",
+      "turnId": "01a230a3-f350-7af0-81fc-613501563ebf",
+      "callId": "call_66540515092942e7a20d0572c3f9d2cc",
+      "namespace": "medchem",
+      "tool": "assay_potency",
+      "arguments": {
+        "compound_id": 29,
+        "rationale": "I will test the opposite sec-butoxy stereoisomer of compound 80 to seek improved IRAK4 potency while avoiding fluorocyclopropyl and methoxymethyl substitutions associated with elevated efflux."
+      }
+    }
+  }
+]

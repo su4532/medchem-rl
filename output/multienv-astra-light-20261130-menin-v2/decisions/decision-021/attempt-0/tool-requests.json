@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a22f3c-0a18-7141-834e-d63a3a6923e5",
+      "turnId": "01a22f3c-1d57-7e12-afdb-c28a7962b5d1",
+      "callId": "call_e1e3bba667f94a85bad84c3bb61854e1",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "potency",
+        "rationale": "I will explore further analogues of compound 107 to seek additional strong menin binders with improved cellular activity, since bromination increased binding potency but weakened observed growth inhibition."
+      }
+    }
+  }
+]

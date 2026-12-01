@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_076a98ae1f00fe00016b0e8142365c87d088694aa222d4c13d",
+    "metadata": {
+      "turn_id": "01a230a8-deb9-7d71-b798-7e8b44aa7a14"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796112706.3930655,
+      "turn_id": "01a230a8-deb9-7d71-b798-7e8b44aa7a14"
+    },
+    "call_id": "call_b7fa57f2817f4cf69f94be88c6c6940d",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available.\"}",
+    "status": "completed"
+  }
+]

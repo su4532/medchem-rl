@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a22fa9-41f2-73a0-a4eb-660904b0b1f9",
+      "turnId": "01a22fa9-55ff-7171-a10e-2fc1c79f2552",
+      "callId": "call_3607b562df64413ca9d78ede8b264c0f",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "endpoint",
+        "rationale": "I will assess efflux among newly potency-measured analogues to inform further exploration while using the separate secondary-assay allowance."
+      }
+    }
+  }
+]

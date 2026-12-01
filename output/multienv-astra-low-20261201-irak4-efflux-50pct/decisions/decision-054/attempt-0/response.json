@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will seek an efflux measurement for compound 34 to test whether its joint-highest observed potency is accompanied by improved transport relative to its bicyclic ether stereoisomer.\"}",
+      "call_id": "call_1641fd6c9e8b45fcac9fef480ff6fd72"
+    }
+  ],
+  "thread_id": "01a23096-27be-7312-8bfd-caaacbaaacd6",
+  "turn_id": "01a23096-2e99-7690-a0bb-5774c2fa3f3e",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 8033,
+      "outputTokens": 58,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 8091
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 8033,
+      "outputTokens": 58,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 8091
+    }
+  },
+  "elapsed_seconds": 4.385033457539976,
+  "application_retries": 0,
+  "rollout_sha256": "59ef1e7e4a740b8bc2f5effefe85767667c26a434443f75c5273f5077f8344b8",
+  "events_sha256": "00873d7165d8f0a5f823a5113a41919c4b01da13ec9a8bf2ee682fd45df62ce0"
+}

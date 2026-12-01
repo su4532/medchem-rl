@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0c65ce03992badca016b0e7d0f0a3887d0b067499b27d4838e",
+    "metadata": {
+      "turn_id": "01a23098-7bde-7381-814d-5a5de664bdee"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111631.0505955,
+      "turn_id": "01a23098-7bde-7381-814d-5a5de664bdee"
+    },
+    "call_id": "call_7509a8c29215498fa4e2bf33d25b6baf",
+    "namespace": "medchem",
+    "name": "assay_potency",
+    "arguments": "{\"compound_id\":26,\"rationale\":\"I will test the methylene-linked tetrahydrofuran analogue to seek retained strong IRAK4 potency while exploring a different ether geometry that may improve efflux.\"}",
+    "status": "completed"
+  }
+]

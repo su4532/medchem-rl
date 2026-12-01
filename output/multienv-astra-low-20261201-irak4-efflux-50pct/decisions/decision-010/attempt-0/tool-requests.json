@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a23090-711b-7c21-b45d-4f269bcd9f3c",
+      "turnId": "01a23090-7bc0-7793-b70a-1a49719921c9",
+      "callId": "call_7d9276ceaf7c4d86a3da1164ad2c4a6d",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "endpoint",
+        "rationale": "I will measure compound 77’s MDR1-MDCK efflux ratio to determine whether its improved IRAK4 potency is paired with sufficiently low efflux."
+      }
+    }
+  }
+]

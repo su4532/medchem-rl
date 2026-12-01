@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_05d1de7b20d1fa11016b0e3f995d9087d0b25baccb9fac2aa8",
+    "metadata": {
+      "turn_id": "01a22fa8-66db-7231-8df7-faa14f07a3b2"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796095897.3741417,
+      "turn_id": "01a22fa8-66db-7231-8df7-faa14f07a3b2"
+    },
+    "call_id": "call_466f6d08df604fd6822eb9054f7717b4",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will expand potency testing to find additional strong IRAK4 inhibitors for subsequent efflux measurements and potential joint recovery.\"}",
+    "status": "completed"
+  }
+]

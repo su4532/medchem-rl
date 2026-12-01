@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a22f3b-67f3-7680-bcc8-256933a364c8",
+      "turnId": "01a22f3b-6d7b-7bd1-acdf-1b649a2696fa",
+      "callId": "call_8f24e24475e243a08e458a2e27d0f58b",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 107,
+        "exact_jumps": 1,
+        "rationale": "I will examine immediate analogues of compound 107 to seek additional compounds retaining its strong menin potency and favorable observed cellular activity."
+      }
+    }
+  }
+]

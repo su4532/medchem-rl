@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore analogues of compound 110 to seek additional potent menin inhibitors with improved cellular growth inhibition.\"}",
+      "call_id": "call_37234d4f960249d5abe86c58fd9c17ec"
+    }
+  ],
+  "thread_id": "01a22f3a-46f3-79e1-b277-0eefc8e0d2b4",
+  "turn_id": "01a22f3a-7586-7c62-893f-a8290d2f6d09",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3269,
+      "outputTokens": 46,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3315
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3269,
+      "outputTokens": 46,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3315
+    }
+  },
+  "elapsed_seconds": 15.238604250364006,
+  "application_retries": 0,
+  "rollout_sha256": "7e49e31de17d87f4480afd2a777ab1fe1afa696673952ec874c6079d902bf00f",
+  "events_sha256": "883f16d596b777be77ca8351e8d8654cd4d08bb1e013bb8fb79d65483bf775ca"
+}

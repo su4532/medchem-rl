@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":28,\"exact_jumps\":3,\"rationale\":\"I will explore remaining three-step neighbors of compound 28 to seek structural alternatives that preserve its high IRAK4 potency while improving its relatively favorable efflux profile.\"}",
+      "call_id": "call_7aecf5f629284f3786f74f7aa65fbd40"
+    }
+  ],
+  "thread_id": "01a230a3-bb84-74c3-a790-194fcb40f452",
+  "turn_id": "01a230a3-c6fd-7c30-aea6-cf9b8cf270b1",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 20425,
+      "outputTokens": 63,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 20488
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 20425,
+      "outputTokens": 63,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 20488
+    }
+  },
+  "elapsed_seconds": 6.292361750267446,
+  "application_retries": 0,
+  "rollout_sha256": "ee0e0a1f7a0d476fad91b4002e6a98c38fbcc2f7260ec7c2ef82a7a3d9fb55ad",
+  "events_sha256": "edc1f35ab8f40f3f96412133367913d0f5c4d1bdaee6e0968eba1cd599b8ecc4"
+}

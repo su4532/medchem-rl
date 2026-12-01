@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a23094-c840-7e82-8d73-68eedc03af3e",
+      "turnId": "01a23094-d35d-7190-b78e-66dcc890de7d",
+      "callId": "call_b36118fd2aa34ccbbc581e12ef4fc76f",
+      "namespace": "medchem",
+      "tool": "assay_potency",
+      "arguments": {
+        "compound_id": 18,
+        "rationale": "I will test the unsubstituted bicyclic ether analogue to assess whether reduced steric bulk preserves strong IRAK4 potency while providing another opportunity for lower efflux."
+      }
+    }
+  }
+]

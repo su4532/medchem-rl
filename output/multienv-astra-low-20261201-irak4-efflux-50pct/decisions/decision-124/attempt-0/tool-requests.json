@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a2309f-f6b0-7b40-b5d4-b40e3b60dbe4",
+      "turnId": "01a230a0-0339-79d0-905f-446d487247f9",
+      "callId": "call_cf0510baf2154cad9d04a8a8368b8278",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 28,
+        "exact_jumps": 2,
+        "rationale": "I will explore remaining two-step neighbors of compound 28 to seek lower efflux while retaining the high potency of its relatively favorable bicyclic ether series."
+      }
+    }
+  }
+]

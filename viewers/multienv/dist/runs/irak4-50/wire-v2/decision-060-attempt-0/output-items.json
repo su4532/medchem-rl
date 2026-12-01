@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0ad77efbe8877773016b0e7ca019b887d0a92bf148f2ffd8cc",
+    "metadata": {
+      "turn_id": "01a23096-c9ff-78c3-abce-6dedc72fea36"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111520.1301332,
+      "turn_id": "01a23096-c9ff-78c3-abce-6dedc72fea36"
+    },
+    "call_id": "call_ceb192fd05904a739907b73445ed3042",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will continue exploring potency to identify stronger candidates with potential for low efflux, since the latest sec-butoxy analogue is weaker than the leading measured compounds.\"}",
+    "status": "completed"
+  }
+]

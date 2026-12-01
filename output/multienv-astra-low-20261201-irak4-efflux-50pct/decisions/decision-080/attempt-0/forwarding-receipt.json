@@ -1,0 +1,13 @@
+{
+  "version": "multienv-separate50pct-until-joint-v1",
+  "upstream": "https://chatgpt.com/backend-api/codex/responses",
+  "sdk_session_id": "01a23099-1204-7c31-a167-4377ff3f1b1f",
+  "session_id": "92057e23-8942-5c5b-8bf5-b0918b48d086",
+  "thread_id": "01a23099-1204-7c31-a167-4377ff3f1b1f",
+  "authentication_present": true,
+  "sdk_prompt_cache_key": "01a23099-1204-7c31-a167-4377ff3f1b1f",
+  "prompt_cache_key": "92057e23-8942-5c5b-8bf5-b0918b48d086",
+  "credentials_persisted": false,
+  "sdk_request_sha256": "2c8dd07135f07c8611b306a30dce903e7e343555e4cd51da9d9ef5dea8266f7d",
+  "upstream_request_sha256": "a117cbfe01131ac5ffa98445c67227985540c96a6eeb383b19c56e4e92e268ab"
+}

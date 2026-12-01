@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a22faa-8ff4-7073-b154-0807db650867",
+      "turnId": "01a22faa-9857-7911-b928-24e34b7e998e",
+      "callId": "call_1623fa404e084e34a4ed4c8d31075e7c",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "potency",
+        "rationale": "I will seek additional potent analogues with supported MDR1-MDCK measurements to increase opportunities for joint recovery using the remaining potency allowance."
+      }
+    }
+  }
+]

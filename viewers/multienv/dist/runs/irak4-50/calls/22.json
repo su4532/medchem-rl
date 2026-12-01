@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":11,\"exact_jumps\":1,\"rationale\":\"I will explore immediate neighbors of the most potent measured compound to seek analogues that preserve IRAK4 activity while offering lower MDR1-mediated efflux.\"}",
+      "call_id": "call_de679625d3a04446abc30816f1bbfffa"
+    }
+  ],
+  "thread_id": "01a23091-f52d-7c03-9789-076965903c87",
+  "turn_id": "01a23092-0f8a-7161-8ecf-6fe5f5f460a9",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 4546,
+      "outputTokens": 61,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 4607
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 4546,
+      "outputTokens": 61,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 4607
+    }
+  },
+  "elapsed_seconds": 10.857805125415325,
+  "application_retries": 0,
+  "rollout_sha256": "821e18202ae86a413531ce138588f2bf0780fba08aa53d84705751534c5ac265",
+  "events_sha256": "a223061a471d71043976fb0254d4e286c675316a5681caee21dcf01d5c30c43b"
+}

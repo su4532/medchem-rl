@@ -1,0 +1,13 @@
+{
+  "version": "multienv-separate10pct-astra-low-v1",
+  "upstream": "offline mock",
+  "sdk_session_id": "01a22fa7-0330-7ea3-a064-1d136d37b66e",
+  "session_id": "67de52bf-21b2-5141-9650-53df2189a64d",
+  "thread_id": "01a22fa7-0330-7ea3-a064-1d136d37b66e",
+  "authentication_present": false,
+  "sdk_prompt_cache_key": "01a22fa7-0330-7ea3-a064-1d136d37b66e",
+  "prompt_cache_key": "67de52bf-21b2-5141-9650-53df2189a64d",
+  "credentials_persisted": false,
+  "sdk_request_sha256": "9aa36b5b82281239ebedb5a88fc1cedb82143389819217f50a2faf8cc6730cc5",
+  "upstream_request_sha256": "63cf5b6968269defc3f99193fd3c21dc178ecf772cb177af66f2de2c9508afb3"
+}

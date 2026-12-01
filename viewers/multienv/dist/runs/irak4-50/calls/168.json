@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":83,\"exact_jumps\":2,\"rationale\":\"I will explore remaining two-step neighbors of compound 83 to seek potency-enhancing changes around the spirocyclopropyl series with the lowest measured efflux.\"}",
+      "call_id": "call_ae6fb48fdc3e485babdeebfae9b72216"
+    }
+  ],
+  "thread_id": "01a230a5-b42a-7822-9645-76388d6b136a",
+  "turn_id": "01a230a5-ecb7-7032-9477-4f577a3793a4",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 21868,
+      "outputTokens": 64,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 21932
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 21868,
+      "outputTokens": 64,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 21932
+    }
+  },
+  "elapsed_seconds": 17.278984999284148,
+  "application_retries": 0,
+  "rollout_sha256": "b5b8eec088ea5ba796ac80a83b9c63cd5cbf31cfd3102805642d0cd810127a48",
+  "events_sha256": "3ca4159d3f8dc1761865544dd269e717563ce1b8bacd0a8382e3cacb593f95b2"
+}

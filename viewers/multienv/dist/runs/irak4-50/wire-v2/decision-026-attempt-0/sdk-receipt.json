@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will expand the potency search toward additional analogues that may combine strong IRAK4 inhibition with the lower efflux observed for the dimethylcyclopropyl substitution.\"}",
+      "call_id": "call_ed5f932b89674731a5e180882fa1e424"
+    }
+  ],
+  "thread_id": "01a23092-728c-7ee0-9007-4c26a3a4be90",
+  "turn_id": "01a23092-82cd-7c73-96ac-2e24f3f5bbd3",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 4889,
+      "outputTokens": 58,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 4947
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 4889,
+      "outputTokens": 58,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 4947
+    }
+  },
+  "elapsed_seconds": 6.836313457228243,
+  "application_retries": 0,
+  "rollout_sha256": "92828603c37f0bcb61dda78a8eb26df17ec5c7bb4c9c55cf06935c0244db576d",
+  "events_sha256": "8c5511deeddaf1abe22cad84594c8f66515c2daa0cef6727372159a7574af0d6"
+}

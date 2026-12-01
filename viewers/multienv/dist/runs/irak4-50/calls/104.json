@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore further analogues to seek higher IRAK4 potency while retaining the low efflux observed for both spirocyclopropyl stereoisomers.\"}",
+      "call_id": "call_189581342a63495aa1718626540f12bd"
+    }
+  ],
+  "thread_id": "01a2309c-5716-7b41-8711-e21ab4db4fe3",
+  "turn_id": "01a2309c-625d-7113-9ef3-071554d8ea2a",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 13454,
+      "outputTokens": 56,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 13510
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 13454,
+      "outputTokens": 56,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 13510
+    }
+  },
+  "elapsed_seconds": 6.725506667047739,
+  "application_retries": 0,
+  "rollout_sha256": "b9df6ae79e717e5ce8218544d6d7966b7a2ca74a9e24f1c1381d45dc1813b81f",
+  "events_sha256": "28122862eea73bf40689b314bf736702cbf0e19edff59cbe512235017e4f21e1"
+}

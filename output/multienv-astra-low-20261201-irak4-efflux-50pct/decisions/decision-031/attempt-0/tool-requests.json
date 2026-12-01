@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a23093-3429-7702-bfd4-ab6303fb36a3",
+      "turnId": "01a23093-417e-7a03-86df-9115a2244420",
+      "callId": "call_e1b63f14a88b432c9e24d9a566897d1a",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 63,
+        "exact_jumps": 2,
+        "rationale": "I will explore two-step neighbors of compound 63 to broaden scaffold variation around a potent, relatively low-efflux analogue and seek an improved balance of both properties."
+      }
+    }
+  }
+]

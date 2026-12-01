@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a22f3c-dc1f-7e03-8fcf-1a9cf11d017c",
+      "turnId": "01a22f3c-f2d8-70f0-b420-f729316c6f85",
+      "callId": "call_f087a727f05847d0bf45ec12b1f3d27c",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 107,
+        "exact_jumps": 1,
+        "rationale": "I will examine remaining immediate analogues of compound 107 to seek additional strong menin binders with cellular activity matching or improving its best observed growth inhibition."
+      }
+    }
+  }
+]

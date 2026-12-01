@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a22faa-ab6c-7430-91ec-80cdc83ea271",
+      "turnId": "01a22faa-b113-7011-ae00-6940b6d6048a",
+      "callId": "call_efe004639bdd4e34a4f7eba83d59c538",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 37,
+        "exact_jumps": 1,
+        "rationale": "I will explore immediate neighbors of potent compound 37 to seek analogues retaining IRAK4 activity with supported MDR1-MDCK measurements for potential joint recovery."
+      }
+    }
+  }
+]

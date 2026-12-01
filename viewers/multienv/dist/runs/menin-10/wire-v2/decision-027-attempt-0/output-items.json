@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0b8db2a698d1a6ff016b0e240c6ec487d09b9f76af96c601ee",
+    "metadata": {
+      "turn_id": "01a22f3c-c8fd-73d2-b68d-8be85ac82e89"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796088844.4875636,
+      "turn_id": "01a22f3c-c8fd-73d2-b68d-8be85ac82e89"
+    },
+    "call_id": "call_ae5022b09d2e4c9a96eb6074bdce713e",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional analogues near compound 107 to seek more potent menin inhibitors with cellular growth inhibition comparable to or better than its 92 nM result.\"}",
+    "status": "completed"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":56,\"rationale\":\"I will test the opposite tetrahydropyranyl stereoisomer to seek retained high IRAK4 potency while probing whether stereochemistry can lower efflux relative to compound 8.\"}",
+      "call_id": "call_1e1e59387ed44884b87767bb17a0a659"
+    }
+  ],
+  "thread_id": "01a23097-eaa4-7ee1-b2d9-d97a3eb8dd59",
+  "turn_id": "01a23097-eef9-7750-bb99-29f2cb150dce",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 9897,
+      "outputTokens": 63,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 9960
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 9897,
+      "outputTokens": 63,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 9960
+    }
+  },
+  "elapsed_seconds": 3.4696812918409705,
+  "application_retries": 0,
+  "rollout_sha256": "685c4f5173a82a21bb1f1412b6c460ba780c207abdc8a0e78c1533d103ab05a0",
+  "events_sha256": "4ff02c0fc6feed9aa83948876ae572833fe6316e5f0c176238358833ec744ec9"
+}

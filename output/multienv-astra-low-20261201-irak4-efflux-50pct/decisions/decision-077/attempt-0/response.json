@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional analogues for strong IRAK4 potency and lower efflux, since the latest cyclic ether modification increased the measured efflux ratio.\"}",
+      "call_id": "call_afeaf31155ee43df8638057f3f34c413"
+    }
+  ],
+  "thread_id": "01a23098-becd-7400-9c20-a96ce31944c0",
+  "turn_id": "01a23098-c668-7502-9de9-ae6506020cc6",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 10572,
+      "outputTokens": 54,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 10626
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 10572,
+      "outputTokens": 54,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 10626
+    }
+  },
+  "elapsed_seconds": 4.777607291936874,
+  "application_retries": 0,
+  "rollout_sha256": "333fbfa03b1abd64989b5d59c1380291ecfcab8be57704fa7f3b3322807341e3",
+  "events_sha256": "6b136bc7ed452474a74105be04c92a4544bde510dde07467b1ccf3262b3e9de0"
+}

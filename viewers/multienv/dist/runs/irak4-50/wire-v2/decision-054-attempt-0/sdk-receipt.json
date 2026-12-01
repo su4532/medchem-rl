@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":34,\"rationale\":\"I will test the bicyclic ether stereoisomer of compound 11 to seek retained high potency while probing whether stereochemistry can improve its efflux profile.\"}",
+      "call_id": "call_935908e6cd724733938ebfb5c91da5ab"
+    }
+  ],
+  "thread_id": "01a23096-070c-7921-b183-9f7f94c6840a",
+  "turn_id": "01a23096-13a0-7ee1-9276-a2b38bf91a4f",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 8273,
+      "outputTokens": 58,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 8331
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 8273,
+      "outputTokens": 58,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 8331
+    }
+  },
+  "elapsed_seconds": 6.017438624985516,
+  "application_retries": 0,
+  "rollout_sha256": "1a16b1739fe460966fa81a9075c57f9ba69ff655fb16fd0f087c4da4bc019559",
+  "events_sha256": "f4add98541ff7cde2a29cf35594bafa85f4c51372bc9319eead06160e2f7fb88"
+}

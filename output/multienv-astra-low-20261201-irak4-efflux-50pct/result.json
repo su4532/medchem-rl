@@ -1,0 +1,233 @@
+{
+  "status": "complete",
+  "failure": null,
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "target": "Interleukin-1 receptor-associated kinase 4",
+  "environment_id": "bindingdb_patents_10429f287cee4226__db29073f905b",
+  "decisions": 212,
+  "initial_metrics": {
+    "protocol": "multienv-top-decile-intersection-v1",
+    "objective": "top-decile-intersection-with-interval-certification",
+    "joint_objective_status": "nonempty_certified",
+    "certified_joint_compounds": 1,
+    "possible_joint_compounds": 1,
+    "recovered_joint_compounds": 0,
+    "joint_success": false,
+    "joint_recall_percent": 0.0,
+    "reward": 0.0,
+    "recall_scope": "Certified joint set among recorded-data endpoint populations; missing labels are unknown; not full-population joint recall.",
+    "potency_elite_count": 25,
+    "recovered_potency_elites": 0,
+    "potency_elite_recall_percent": 0.0,
+    "primary_top_decile_count": 13,
+    "primary_top_decile_recovered": 0,
+    "fully_profiled_compounds": 0,
+    "potency_measurements_including_start": 1,
+    "endpoint_measurements": 0,
+    "assays_used_including_start": 1,
+    "assay_budget_including_start": 86,
+    "remaining_budget": 85,
+    "termination_reason": null,
+    "primary_rank": {
+      "population": 87,
+      "nominal_top_count": 9,
+      "guaranteed": [
+        "mol_245293f0248dbfefd79c",
+        "mol_2844024bfef4608c029e",
+        "mol_3accb42d62fb9a142e43",
+        "mol_4e99555450461d96c5f8",
+        "mol_663993d3438f797ea27e",
+        "mol_93076c665a52f966c925",
+        "mol_b65d03100401d463398f",
+        "mol_ccd10d2eff3713dfb454",
+        "mol_d0e1666865a49a89a022",
+        "mol_ddb84a18b3265affa62a",
+        "mol_fa4054d9e1ed0f4b2f7a",
+        "mol_fce1b79b1a6d0a11cc98",
+        "mol_fdeabee23e9ddbdb6166"
+      ],
+      "possible": [
+        "mol_245293f0248dbfefd79c",
+        "mol_2844024bfef4608c029e",
+        "mol_3accb42d62fb9a142e43",
+        "mol_4e99555450461d96c5f8",
+        "mol_663993d3438f797ea27e",
+        "mol_93076c665a52f966c925",
+        "mol_b65d03100401d463398f",
+        "mol_ccd10d2eff3713dfb454",
+        "mol_d0e1666865a49a89a022",
+        "mol_ddb84a18b3265affa62a",
+        "mol_fa4054d9e1ed0f4b2f7a",
+        "mol_fce1b79b1a6d0a11cc98",
+        "mol_fdeabee23e9ddbdb6166"
+      ],
+      "ambiguous": [],
+      "cutoff": {
+        "lower": 9.698970004336019,
+        "upper": 9.698970004336019
+      }
+    },
+    "secondary_ranks": {
+      "E003": {
+        "population": 74,
+        "nominal_top_count": 8,
+        "guaranteed": [
+          "mol_0b709d12b46252869b9b",
+          "mol_0c36989db90378927e8f",
+          "mol_218c24cbbca7c36ce38b",
+          "mol_3f10cefe6580e9726bac",
+          "mol_93605ccbf5db9b0acfe6",
+          "mol_b43abd31d6bc7e218172",
+          "mol_ddb84a18b3265affa62a",
+          "mol_faa68cce189ae2024d18"
+        ],
+        "possible": [
+          "mol_0b709d12b46252869b9b",
+          "mol_0c36989db90378927e8f",
+          "mol_218c24cbbca7c36ce38b",
+          "mol_3f10cefe6580e9726bac",
+          "mol_93605ccbf5db9b0acfe6",
+          "mol_b43abd31d6bc7e218172",
+          "mol_ddb84a18b3265affa62a",
+          "mol_faa68cce189ae2024d18"
+        ],
+        "ambiguous": [],
+        "cutoff": {
+          "lower": 2.7,
+          "upper": 2.7
+        }
+      }
+    },
+    "certified_joint_node_ids": [
+      "mol_ddb84a18b3265affa62a"
+    ],
+    "recovered_joint_node_ids": [],
+    "run_protocol": "multienv-separate50pct-until-joint-v1",
+    "assay_caps": {
+      "potency": 43,
+      "endpoint": 43
+    },
+    "potency_assays_remaining": 42,
+    "endpoint_assays_remaining": 43
+  },
+  "final_metrics": {
+    "protocol": "multienv-top-decile-intersection-v1",
+    "objective": "top-decile-intersection-with-interval-certification",
+    "joint_objective_status": "nonempty_certified",
+    "certified_joint_compounds": 1,
+    "possible_joint_compounds": 1,
+    "recovered_joint_compounds": 0,
+    "joint_success": false,
+    "joint_recall_percent": 0.0,
+    "reward": 0.0,
+    "recall_scope": "Certified joint set among recorded-data endpoint populations; missing labels are unknown; not full-population joint recall.",
+    "potency_elite_count": 25,
+    "recovered_potency_elites": 11,
+    "potency_elite_recall_percent": 44.0,
+    "primary_top_decile_count": 13,
+    "primary_top_decile_recovered": 5,
+    "fully_profiled_compounds": 37,
+    "potency_measurements_including_start": 43,
+    "endpoint_measurements": 43,
+    "assays_used_including_start": 86,
+    "assay_budget_including_start": 86,
+    "remaining_budget": 0,
+    "termination_reason": "assay_caps_exhausted",
+    "primary_rank": {
+      "population": 87,
+      "nominal_top_count": 9,
+      "guaranteed": [
+        "mol_245293f0248dbfefd79c",
+        "mol_2844024bfef4608c029e",
+        "mol_3accb42d62fb9a142e43",
+        "mol_4e99555450461d96c5f8",
+        "mol_663993d3438f797ea27e",
+        "mol_93076c665a52f966c925",
+        "mol_b65d03100401d463398f",
+        "mol_ccd10d2eff3713dfb454",
+        "mol_d0e1666865a49a89a022",
+        "mol_ddb84a18b3265affa62a",
+        "mol_fa4054d9e1ed0f4b2f7a",
+        "mol_fce1b79b1a6d0a11cc98",
+        "mol_fdeabee23e9ddbdb6166"
+      ],
+      "possible": [
+        "mol_245293f0248dbfefd79c",
+        "mol_2844024bfef4608c029e",
+        "mol_3accb42d62fb9a142e43",
+        "mol_4e99555450461d96c5f8",
+        "mol_663993d3438f797ea27e",
+        "mol_93076c665a52f966c925",
+        "mol_b65d03100401d463398f",
+        "mol_ccd10d2eff3713dfb454",
+        "mol_d0e1666865a49a89a022",
+        "mol_ddb84a18b3265affa62a",
+        "mol_fa4054d9e1ed0f4b2f7a",
+        "mol_fce1b79b1a6d0a11cc98",
+        "mol_fdeabee23e9ddbdb6166"
+      ],
+      "ambiguous": [],
+      "cutoff": {
+        "lower": 9.698970004336019,
+        "upper": 9.698970004336019
+      }
+    },
+    "secondary_ranks": {
+      "E003": {
+        "population": 74,
+        "nominal_top_count": 8,
+        "guaranteed": [
+          "mol_0b709d12b46252869b9b",
+          "mol_0c36989db90378927e8f",
+          "mol_218c24cbbca7c36ce38b",
+          "mol_3f10cefe6580e9726bac",
+          "mol_93605ccbf5db9b0acfe6",
+          "mol_b43abd31d6bc7e218172",
+          "mol_ddb84a18b3265affa62a",
+          "mol_faa68cce189ae2024d18"
+        ],
+        "possible": [
+          "mol_0b709d12b46252869b9b",
+          "mol_0c36989db90378927e8f",
+          "mol_218c24cbbca7c36ce38b",
+          "mol_3f10cefe6580e9726bac",
+          "mol_93605ccbf5db9b0acfe6",
+          "mol_b43abd31d6bc7e218172",
+          "mol_ddb84a18b3265affa62a",
+          "mol_faa68cce189ae2024d18"
+        ],
+        "ambiguous": [],
+        "cutoff": {
+          "lower": 2.7,
+          "upper": 2.7
+        }
+      }
+    },
+    "certified_joint_node_ids": [
+      "mol_ddb84a18b3265affa62a"
+    ],
+    "recovered_joint_node_ids": [],
+    "run_protocol": "multienv-separate50pct-until-joint-v1",
+    "assay_caps": {
+      "potency": 43,
+      "endpoint": 43
+    },
+    "potency_assays_remaining": 0,
+    "endpoint_assays_remaining": 0
+  },
+  "joint_recall_change": 0.0,
+  "potency_elite_recall_change": 44.0,
+  "usage": {
+    "cacheWriteInputTokens": 0,
+    "cachedInputTokens": 0,
+    "inputTokens": 3001850,
+    "outputTokens": 12535,
+    "reasoningOutputTokens": 0,
+    "totalTokens": 3014385
+  },
+  "elapsed_this_process_seconds": 1950.5310819149017,
+  "final_state_sha256": "95b679df3eb7362c5178bd06fbc85d808e95aea1362654054b4dbc352529b6de",
+  "replay_verified": true,
+  "independent_call_threads": 212
+}

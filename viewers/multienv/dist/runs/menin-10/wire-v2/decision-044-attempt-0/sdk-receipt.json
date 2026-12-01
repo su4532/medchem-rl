@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_endpoint",
+      "arguments": "{\"compound_id\":41,\"endpoint_id\":\"E002\",\"rationale\":\"I will measure compound 41’s required cellular endpoint because it has the strongest observed potency among candidates with unmeasured E002, completing its joint assessment.\"}",
+      "call_id": "call_67ec75f8a5c74e9f91ffe798e36599b6"
+    }
+  ],
+  "thread_id": "01a22f40-d21e-7563-940c-3b822873ffdf",
+  "turn_id": "01a22f40-e79e-74a1-9f7a-bb5180c0a008",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 7133,
+      "outputTokens": 62,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 7195
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 7133,
+      "outputTokens": 62,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 7195
+    }
+  },
+  "elapsed_seconds": 9.767670083791018,
+  "application_retries": 0,
+  "rollout_sha256": "7aced7d1ef94da51ec2454a010a9e8be6ecd2cae4c77a0962b6b1f100cff6448",
+  "events_sha256": "499f3abe6e6233ee68061aa6443da07e421517ffdc3a6dcccb009f24af9a7306"
+}

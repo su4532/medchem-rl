@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_056d57eb7d0b07e7016b0e7d29e9c087d0b1e51c3225827e1d",
+    "metadata": {
+      "turn_id": "01a23098-e4c0-7741-b77f-9e07b4d16860"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111657.9216359,
+      "turn_id": "01a23098-e4c0-7741-b77f-9e07b4d16860"
+    },
+    "call_id": "call_9763f73761664e348eb5e14e05d87dd0",
+    "namespace": "medchem",
+    "name": "branch",
+    "arguments": "{\"branch_compound_id\":56,\"exact_jumps\":2,\"rationale\":\"I will explore two-step neighbors of compound 56 to broaden structural variation around the strongest measured IRAK4 inhibitor while seeking modifications that could reduce efflux.\"}",
+    "status": "completed"
+  }
+]

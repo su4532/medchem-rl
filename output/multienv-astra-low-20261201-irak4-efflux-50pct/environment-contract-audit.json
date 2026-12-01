@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "caps": {
+    "potency": 43,
+    "endpoint": 43
+  },
+  "same_start_as_parent": true,
+  "both_required_assays_acquired_before_termination": true,
+  "extra_action_after_recovery_rejected": true,
+  "final_replay_identical": true,
+  "actual_environment_oracle_recovery": true,
+  "model_calls": 0,
+  "test_source_sha256": "024e4e7156a870e40a358c88ebf98f66bde266677bd792b4e78e3d0ae0009db5"
+}

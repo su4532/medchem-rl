@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0a829f7bf34cef9a016b0e25442c0087d0845356f5133c1d72",
+    "metadata": {
+      "turn_id": "01a22f41-87f2-7622-9b95-f49d8c319369"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796089156.2316637,
+      "turn_id": "01a22f41-87f2-7622-9b95-f49d8c319369"
+    },
+    "call_id": "call_ba79e326240b4067b66ca7459249984c",
+    "namespace": "medchem",
+    "name": "stop",
+    "arguments": "{\"rationale\":\"I will stop because potency allowance is exhausted and all supported measurements of the required E002 objective have been purchased, so further assays cannot recover additional joint qualifiers.\"}",
+    "status": "completed"
+  }
+]

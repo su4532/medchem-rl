@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\": 42, \"exact_jumps\": 1, \"rationale\": \"Choose a legal offline audit action.\"}",
+      "call_id": "call_mock"
+    }
+  ],
+  "thread_id": "01a2308e-5ade-7282-b099-e02d85190a07",
+  "turn_id": "01a2308e-6593-7293-be23-8047fe35653f",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 2000,
+      "outputTokens": 30,
+      "reasoningOutputTokens": 10,
+      "totalTokens": 2030
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 2000,
+      "outputTokens": 30,
+      "reasoningOutputTokens": 10,
+      "totalTokens": 2030
+    }
+  },
+  "elapsed_seconds": 3.311288290657103,
+  "application_retries": 0,
+  "rollout_sha256": "2948b5a8262a2315b2bb536dfc404b324054fed294aeb35a3d342e52f62fd3ba",
+  "events_sha256": "077942b4792c5aacdad4157f5b43b0f8557b4e0f168103090efb8dad95d58cf8"
+}

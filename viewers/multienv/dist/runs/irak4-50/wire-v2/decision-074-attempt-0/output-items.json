@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_039397a742307285016b0e7d08581c87d0b5e18de63ec1a2f4",
+    "metadata": {
+      "turn_id": "01a23098-61c4-7ed2-b95f-e137f90c675c"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111624.3543098,
+      "turn_id": "01a23098-61c4-7ed2-b95f-e137f90c675c"
+    },
+    "call_id": "call_b211d01046144441b474fc1a98866333",
+    "namespace": "medchem",
+    "name": "branch",
+    "arguments": "{\"branch_compound_id\":56,\"exact_jumps\":1,\"rationale\":\"I will explore immediate neighbors of compound 56 to seek modifications that reduce efflux while retaining its exceptionally strong measured IRAK4 potency.\"}",
+    "status": "completed"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0e70c0b092e20247016b0e7c944d3887d0b59ba3c35a4e38f5",
+    "metadata": {
+      "turn_id": "01a23096-9af2-7473-92bd-d1037a16ebdc"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111508.4882612,
+      "turn_id": "01a23096-9af2-7473-92bd-d1037a16ebdc"
+    },
+    "call_id": "call_3fc37338e6e04697be66fbcbc682addd",
+    "namespace": "medchem",
+    "name": "branch",
+    "arguments": "{\"branch_compound_id\":28,\"exact_jumps\":2,\"rationale\":\"I will explore two-step neighbors of compound 28 to broaden structural variation around a highly potent, relatively low-efflux scaffold and seek a better balance of both objectives.\"}",
+    "status": "completed"
+  }
+]

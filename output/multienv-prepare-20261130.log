@@ -1,0 +1,119 @@
+{
+  "summary": {
+    "censoring_unresolved": 3,
+    "nonempty_certified": 6,
+    "empty_certified": 1
+  },
+  "environments": [
+    {
+      "environment_id": "bindingdb_patents_04a9bdb907adee2f__1dde38949ad3",
+      "stratum": "elite100",
+      "target": "Potassium channel subfamily K member 3",
+      "percent_with_secondary": 1.1363636363636365,
+      "goal_endpoint": "IC50 for inhibition of hERG tail current",
+      "goal_direction": "higher",
+      "joint_status": "censoring_unresolved",
+      "certified_joint_compounds": 0,
+      "possible_joint_compounds": 1
+    },
+    {
+      "environment_id": "bindingdb_patents_6222de3cb1519276__ebdeadb0de04",
+      "stratum": "elite100",
+      "target": "Glycogen synthase kinase-3 beta",
+      "percent_with_secondary": 21.923076923076923,
+      "goal_endpoint": "Ki",
+      "goal_direction": "higher",
+      "joint_status": "nonempty_certified",
+      "certified_joint_compounds": 3,
+      "possible_joint_compounds": 3
+    },
+    {
+      "environment_id": "bindingdb_patents_6d58595b462765cc__376dbbcf6c36",
+      "stratum": "elite100",
+      "target": "5'-nucleotidase",
+      "percent_with_secondary": 61.36363636363637,
+      "goal_endpoint": "MDA-MB-231 cell-based CD73 activity EC50, DMEM",
+      "goal_direction": "lower",
+      "joint_status": "nonempty_certified",
+      "certified_joint_compounds": 11,
+      "possible_joint_compounds": 11
+    },
+    {
+      "environment_id": "bindingdb_patents_55b5260931b700d7__8b973eb4acd8",
+      "stratum": "elite100",
+      "target": "Casein kinase I isoform delta",
+      "percent_with_secondary": 74.26470588235294,
+      "goal_endpoint": "CK1\u03b5 kinase inhibition IC50",
+      "goal_direction": "higher",
+      "joint_status": "nonempty_certified",
+      "certified_joint_compounds": 1,
+      "possible_joint_compounds": 1
+    },
+    {
+      "environment_id": "bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8",
+      "stratum": "elite100",
+      "target": "Non-receptor tyrosine-protein kinase TYK2 [580-1182,C936A,C1142A]",
+      "percent_with_secondary": 92.26190476190476,
+      "goal_endpoint": "Solubility in simulated intestinal fluid",
+      "goal_direction": "higher",
+      "joint_status": "censoring_unresolved",
+      "certified_joint_compounds": 0,
+      "possible_joint_compounds": 3
+    },
+    {
+      "environment_id": "bindingdb_patents_fb6c779faeae575e__66ef2c54bec5",
+      "stratum": "other",
+      "target": "P2X purinoceptor 3",
+      "percent_with_secondary": 0.9950248756218906,
+      "goal_endpoint": "Oral bioavailability",
+      "goal_direction": "higher",
+      "joint_status": "nonempty_certified",
+      "certified_joint_compounds": 1,
+      "possible_joint_compounds": 1
+    },
+    {
+      "environment_id": "bindingdb_patents_0288169a3014ead2__7c8a1cbae865",
+      "stratum": "other",
+      "target": "Menin",
+      "percent_with_secondary": 24.369747899159663,
+      "goal_endpoint": "Cell growth inhibition IC50",
+      "goal_direction": "lower",
+      "joint_status": "nonempty_certified",
+      "certified_joint_compounds": 3,
+      "possible_joint_compounds": 3
+    },
+    {
+      "environment_id": "bindingdb_patents_22f242fa3802caa2__e010bcd5f60d",
+      "stratum": "other",
+      "target": "Cyclin-dependent kinase 4",
+      "percent_with_secondary": 51.65876777251185,
+      "goal_endpoint": "Cdk 6 kinase inhibition IC50",
+      "goal_direction": "lower",
+      "joint_status": "nonempty_certified",
+      "certified_joint_compounds": 7,
+      "possible_joint_compounds": 7
+    },
+    {
+      "environment_id": "bindingdb_patents_3c4b59b5af877e68__ede2b16e7287",
+      "stratum": "other",
+      "target": "Tyrosine-protein kinase JAK2",
+      "percent_with_secondary": 76.0233918128655,
+      "goal_endpoint": "JAK1 enzyme inhibition constant (Ki)",
+      "goal_direction": "higher",
+      "joint_status": "empty_certified",
+      "certified_joint_compounds": 0,
+      "possible_joint_compounds": 0
+    },
+    {
+      "environment_id": "bindingdb_patents_39368c5e16412339__1343f8b586d7",
+      "stratum": "other",
+      "target": "Replicase polyprotein 1a",
+      "percent_with_secondary": 100.0,
+      "goal_endpoint": "Cytotoxicity CC50",
+      "goal_direction": "higher",
+      "joint_status": "censoring_unresolved",
+      "certified_joint_compounds": 0,
+      "possible_joint_compounds": 17
+    }
+  ]
+}

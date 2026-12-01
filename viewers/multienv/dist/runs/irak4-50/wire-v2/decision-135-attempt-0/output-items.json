@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0ae6060f5244227f016b0e7f4e096887d0a98992ff2e145b68",
+    "metadata": {
+      "turn_id": "01a230a1-3ec4-7fe3-862d-368f774c7446"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796112206.044308,
+      "turn_id": "01a230a1-3ec4-7fe3-862d-368f774c7446"
+    },
+    "call_id": "call_419392f6fa9d45e8a99011a1a59fc43f",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional analogues for high IRAK4 potency and lower efflux, since the latest highly potent stereoisomer retained an unfavorable efflux ratio.\"}",
+    "status": "completed"
+  }
+]

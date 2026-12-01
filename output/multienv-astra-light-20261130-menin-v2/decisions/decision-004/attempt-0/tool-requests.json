@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a22f39-38d3-75b0-a533-b896d3d1dac8",
+      "turnId": "01a22f39-3f5e-7d03-b207-b213b1a5d13f",
+      "callId": "call_e76520c428104a93b4d8e22c83891227",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 29,
+        "exact_jumps": 1,
+        "rationale": "I will examine immediate analogues of compound 29 to exploit its improved potency while seeking substitutions compatible with cellular activity."
+      }
+    }
+  }
+]

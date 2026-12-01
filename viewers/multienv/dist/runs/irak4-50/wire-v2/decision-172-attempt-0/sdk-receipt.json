@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will use the final potency measurement to seek another highly potent candidate with potential for low efflux before completing supported secondary assays.\"}",
+      "call_id": "call_d4314a31d3a34303b42d6e790f10a8c3"
+    }
+  ],
+  "thread_id": "01a230a6-8816-77f1-8899-470a4d0582f3",
+  "turn_id": "01a230a6-8eb2-7c13-a4a1-a474e1cb58fa",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 21010,
+      "outputTokens": 49,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 21059
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 21010,
+      "outputTokens": 49,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 21059
+    }
+  },
+  "elapsed_seconds": 9.38287500012666,
+  "application_retries": 0,
+  "rollout_sha256": "5acdedf2e43bdd0f9b290b14feb12c72c289be42788800f34221f865cf65bf60",
+  "events_sha256": "518b8cffb32fb5f294ed5b7285c92d9860d39451c735d2c08da0a992b787fed1"
+}

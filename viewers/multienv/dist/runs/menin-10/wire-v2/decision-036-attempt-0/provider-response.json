@@ -1,0 +1,222 @@
+{
+  "input_transformations": [],
+  "id": "resp_0f275b67cb330910016b0e249f3dfc87d0aaaabe372958859e",
+  "object": "response",
+  "created_at": 1796088991,
+  "completed_at": 1796088993,
+  "status": "completed",
+  "background": false,
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "moderation": null,
+  "model": "gpt-6-astra",
+  "access_programs": {
+    "cyber": "standard"
+  },
+  "previous_response_id": null,
+  "instructions": null,
+  "output": [
+    {
+      "type": "function_call",
+      "id": "fc_0f275b67cb330910016b0e24a017c887d084b6f079b4e676ba",
+      "metadata": {
+        "turn_id": "01a22f3f-0997-7b32-8632-b49eb3ea4067"
+      },
+      "internal_chat_message_metadata_passthrough": {
+        "create_time": 1796088992.1010914,
+        "turn_id": "01a22f3f-0997-7b32-8632-b49eb3ea4067"
+      },
+      "call_id": "call_1041e0daaa704209aa689e13b2af99b4",
+      "namespace": "medchem",
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":107,\"exact_jumps\":1,\"rationale\":\"I will revisit remaining immediate analogues of compound 107 to prioritize retention of its strong binding and best observed cellular activity while avoiding the detrimental N-ethyl carbamate modification.\"}",
+      "status": "completed"
+    }
+  ],
+  "error": null,
+  "incomplete_details": null,
+  "tools": [
+    {
+      "type": "namespace",
+      "name": "medchem",
+      "description": "Measured medicinal chemistry environment.",
+      "tools": [
+        {
+          "type": "function",
+          "strict": false,
+          "name": "branch",
+          "description": "Commit a potency-measured branch and exact shortest-path distance.",
+          "output_schema": null,
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "branch_compound_id": {
+                "type": "integer"
+              },
+              "exact_jumps": {
+                "type": "integer",
+                "enum": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              "rationale": {
+                "type": "string",
+                "description": "One prospective sentence, at most 40 words and 400 characters."
+              }
+            },
+            "required": [
+              "branch_compound_id",
+              "exact_jumps",
+              "rationale"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    }
+  ],
+  "tool_choice": "auto",
+  "parallel_tool_calls": false,
+  "prompt_cache_key": "49b98f69-c28a-5633-aff5-fb3b908c007a",
+  "prompt_cache_retention": "24h",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "low"
+  },
+  "top_p": 0.98,
+  "top_logprobs": 0,
+  "temperature": 1.0,
+  "reasoning": {
+    "effort": "low",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "user": null,
+  "usage": {
+    "input_tokens": 6300,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 65,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6365,
+    "attribution": {
+      "items": {
+        "at_0f275b67cb330910016b0e249f402c87d09088e4358b96ad35": {
+          "input_tokens": 168,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        },
+        "cnfu_0f275b67cb330910016b0e249f402c87d0b4fff0d7c69defc4": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        },
+        "fc_0f275b67cb330910016b0e24a017c887d084b6f079b4e676ba": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 65
+        },
+        "msg_0f275b67cb330910016b0e249f402c87d0965123e4a061944f": {
+          "input_tokens": 422,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 422,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0f275b67cb330910016b0e249f402c87d0a6469edb366ccb51": {
+          "input_tokens": 1487,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 1487,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0f275b67cb330910016b0e249f402c87d0add4b03d432618ec": {
+          "input_tokens": 4169,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 4169,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0f275b67cb330910016b0e249f402c87d0b8434130b7a5398c": {
+          "input_tokens": 52,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 52,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "input_tokens_details": {
+        "text_tokens": 0,
+        "image_tokens": 0
+      },
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "safety_identifier": "user-b7mMFWBpmzbZVfZEAME0kLTR",
+  "store": false,
+  "metadata": {},
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "service_tier": "default",
+  "truncation": "disabled",
+  "image": {
+    "context_compression": "disabled"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional compounds for stronger menin potency and access to the required cellular endpoint.\"}",
+      "call_id": "call_a4a30b8ea13a44578fd66af98415fa42"
+    }
+  ],
+  "thread_id": "01a22f38-ad92-7b01-8f42-2b17a3821b90",
+  "turn_id": "01a22f38-c436-7210-b190-27522e7d7e2d",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 2048,
+      "outputTokens": 42,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 2090
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 2048,
+      "outputTokens": 42,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 2090
+    }
+  },
+  "elapsed_seconds": 9.857116125524044,
+  "application_retries": 0,
+  "rollout_sha256": "f875d0d1c2ffda776a11de27bfb124c4511a1e1c645907c75ef377ab7f5550b5",
+  "events_sha256": "407863c16f4789bef25dd7b9efe58cd4f8ed4194b8cda7fbb575dd3ccc3d0ce8"
+}

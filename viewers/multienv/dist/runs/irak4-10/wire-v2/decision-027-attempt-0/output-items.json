@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_09dfde132c89936f016b0e404c3c2887d0b17419524cb329ae",
+    "metadata": {
+      "turn_id": "01a22fab-1faf-7651-9892-811a95e974ed"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796096076.2404754,
+      "turn_id": "01a22fab-1faf-7651-9892-811a95e974ed"
+    },
+    "call_id": "call_0a2e53d3278148b9b79b822307e88047",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will check supported efflux assays for the newly measured, highly potent compound 44 to assess its potential joint qualification.\"}",
+    "status": "completed"
+  }
+]

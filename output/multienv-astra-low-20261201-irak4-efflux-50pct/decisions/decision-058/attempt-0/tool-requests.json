@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a23096-ab50-7003-92aa-39f0a705e3ce",
+      "turnId": "01a23096-ace1-7da0-b542-c80177d9827a",
+      "callId": "call_ecb410a21e694b6fa25e005493492c0e",
+      "namespace": "medchem",
+      "tool": "assay_potency",
+      "arguments": {
+        "compound_id": 2,
+        "rationale": "I will test the sec-butoxy analogue of compound 11 to seek retained high potency while exploring a modest nonpolar substitution that may reduce efflux."
+      }
+    }
+  }
+]

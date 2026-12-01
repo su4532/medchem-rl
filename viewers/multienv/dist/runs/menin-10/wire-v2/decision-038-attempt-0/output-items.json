@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_07aa51e70793dc50016b0e24b3cef887d0b9b9cb6675b9870c",
+    "metadata": {
+      "turn_id": "01a22f3f-556e-7831-bc16-2c3c0355dab6"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796089012.2298822,
+      "turn_id": "01a22f3f-556e-7831-bc16-2c3c0355dab6"
+    },
+    "call_id": "call_a57d30e026924a1cbd0ba9706fc54ed7",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will assess the required cellular endpoint for compound 49 to determine whether its strong menin potency translates into favorable MV4;11 growth inhibition.\"}",
+    "status": "completed"
+  }
+]

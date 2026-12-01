@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a23096-d758-7be1-88b8-517daa698fa7",
+      "turnId": "01a23096-d922-7373-a0d4-29417f1ff217",
+      "callId": "call_0243e738cb0b45c68648bbc8e434a1ba",
+      "namespace": "medchem",
+      "tool": "branch",
+      "arguments": {
+        "branch_compound_id": 28,
+        "exact_jumps": 3,
+        "rationale": "I will explore three-step neighbors of compound 28 to diversify beyond the tested local analogues while seeking strong IRAK4 potency and lower MDR1-mediated efflux."
+      }
+    }
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_endpoint",
+      "arguments": "{\"compound_id\":36,\"endpoint_id\":\"E003\",\"rationale\":\"I will measure compound 36’s efflux because it has the highest measured potency among remaining candidates with a supported, unpurchased assay for the required secondary objective.\"}",
+      "call_id": "call_c63d4561fe86498a9aef5b35e848ddf8"
+    }
+  ],
+  "thread_id": "01a230a9-9f49-7be3-a4a8-3fbcf8f65196",
+  "turn_id": "01a230a9-bb94-7b91-9032-e9eddd575ae6",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 23780,
+      "outputTokens": 64,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 23844
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 23780,
+      "outputTokens": 64,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 23844
+    }
+  },
+  "elapsed_seconds": 9.95601520780474,
+  "application_retries": 0,
+  "rollout_sha256": "109f8cfa7926b8b98989cd76224272b6721acfb19b9fa6e04fc8fdf7502141d2",
+  "events_sha256": "101540fd1d416f1e571dac60d3ad716ed7cfbd47dc9378af2355d3b6642a251e"
+}

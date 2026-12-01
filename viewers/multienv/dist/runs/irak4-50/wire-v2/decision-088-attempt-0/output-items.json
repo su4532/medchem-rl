@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_05d8fa30d5b032b8016b0e7d74108887d09d30f9d5765fa57d",
+    "metadata": {
+      "turn_id": "01a2309a-04b2-7a51-a909-c1e09fb9aa5e"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111732.0727923,
+      "turn_id": "01a2309a-04b2-7a51-a909-c1e09fb9aa5e"
+    },
+    "call_id": "call_e07f448a19cc44f08e9c75b544d2f10e",
+    "namespace": "medchem",
+    "name": "assay_potency",
+    "arguments": "{\"compound_id\":84,\"rationale\":\"I will test the alternative methylcyclopropyl stereoisomer to seek improved potency while retaining a nonpolar substituent associated with relatively low efflux.\"}",
+    "status": "completed"
+  }
+]

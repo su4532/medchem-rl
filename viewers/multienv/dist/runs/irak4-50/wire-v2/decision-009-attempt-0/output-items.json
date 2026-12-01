@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_08bc3b4fd07476ab016b0e7af0edb487d0b9b662d0fd01293f",
+    "metadata": {
+      "turn_id": "01a23090-3667-7532-b43c-63de90fde0ed"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111088.935546,
+      "turn_id": "01a23090-3667-7532-b43c-63de90fde0ed"
+    },
+    "call_id": "call_75fc5433485a4792b326381407dd4d9a",
+    "namespace": "medchem",
+    "name": "branch",
+    "arguments": "{\"branch_compound_id\":27,\"exact_jumps\":1,\"rationale\":\"I will explore immediate neighbors of compound 27 to preserve its strong IRAK4 potency while seeking structural changes that may lower MDR1-mediated efflux.\"}",
+    "status": "completed"
+  }
+]

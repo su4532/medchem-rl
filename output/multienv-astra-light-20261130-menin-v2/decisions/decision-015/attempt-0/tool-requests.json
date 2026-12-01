@@ -1,0 +1,18 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a22f3b-26f1-76a3-9817-e02a14852b4f",
+      "turnId": "01a22f3b-300c-7cf1-be8a-0254da6fd13d",
+      "callId": "call_95ce3704a4794cc69f7ebefd7017603f",
+      "namespace": "medchem",
+      "tool": "assay_endpoint",
+      "arguments": {
+        "compound_id": 107,
+        "endpoint_id": "E002",
+        "rationale": "I will measure compound 107’s MV4;11 growth inhibition to determine whether its strong menin potency is accompanied by improved cellular activity relative to compound 110."
+      }
+    }
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a22f38-ad92-7b01-8f42-2b17a3821b90",
+      "turnId": "01a22f38-c436-7210-b190-27522e7d7e2d",
+      "callId": "call_a4a30b8ea13a44578fd66af98415fa42",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "potency",
+        "rationale": "I will explore additional compounds for stronger menin potency and access to the required cellular endpoint."
+      }
+    }
+  }
+]

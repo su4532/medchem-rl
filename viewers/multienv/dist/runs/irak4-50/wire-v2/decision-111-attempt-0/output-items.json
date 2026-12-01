@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_017a146b4ffeb6c0016b0e7e4a180487d0b5e5b0d91a642ff0",
+    "metadata": {
+      "turn_id": "01a2309d-4aa5-7f51-bf41-c1a484ce371c"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111946.2099433,
+      "turn_id": "01a2309d-4aa5-7f51-bf41-c1a484ce371c"
+    },
+    "call_id": "call_0b7238d0705b447695aaeb9dd006855d",
+    "namespace": "medchem",
+    "name": "assay_potency",
+    "arguments": "{\"compound_id\":32,\"rationale\":\"I will test the methoxymethyl bicyclic ether analogue to seek retained high IRAK4 potency while exploring a new substituent that may alter efflux relative to the methyl and fluoromethyl analogues.\"}",
+    "status": "completed"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":27,\"exact_jumps\":1,\"rationale\":\"I will examine remaining immediate neighbors of compound 27 to seek substitutions that preserve its high measured potency while potentially lowering MDR1 efflux.\"}",
+      "call_id": "call_b9165dfc8cb245928d07fe09e5a5ffa9"
+    }
+  ],
+  "thread_id": "01a22fa8-f4aa-75d1-8844-8c4d607fc78b",
+  "turn_id": "01a22fa9-0174-7b61-9c04-9a0805573747",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3352,
+      "outputTokens": 58,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3410
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3352,
+      "outputTokens": 58,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3410
+    }
+  },
+  "elapsed_seconds": 6.444002375006676,
+  "application_retries": 0,
+  "rollout_sha256": "57e384522d62e76cbe649db24211dffd96742ee1c236e294a3e08b9d8df639b8",
+  "events_sha256": "2ea6a13aa0cf9b11270ba771e4594e1e8286befa1507b73fefb2457ea0faa287"
+}

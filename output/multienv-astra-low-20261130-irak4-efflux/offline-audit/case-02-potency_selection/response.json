@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\": 7, \"rationale\": \"Choose a legal offline audit action.\"}",
+      "call_id": "call_mock"
+    }
+  ],
+  "thread_id": "01a22fa6-f19f-7941-96a5-522aeb8a9cf3",
+  "turn_id": "01a22fa6-fcd4-78f2-9c65-697d2d7608e2",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 2000,
+      "outputTokens": 30,
+      "reasoningOutputTokens": 10,
+      "totalTokens": 2030
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 2000,
+      "outputTokens": 30,
+      "reasoningOutputTokens": 10,
+      "totalTokens": 2030
+    }
+  },
+  "elapsed_seconds": 3.464337999932468,
+  "application_retries": 0,
+  "rollout_sha256": "dcd1c079de1f9ee2ae9619a36a42d9d401afbb619cd0b0ade66c899c378b7f15",
+  "events_sha256": "1a538d68d4559f628ecfe3b0bf4a8f3ad2eef6c257937094187555773def8ce0"
+}

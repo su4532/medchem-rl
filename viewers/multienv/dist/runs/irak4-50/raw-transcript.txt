@@ -1,0 +1,722 @@
+Initial state: supplied compound #42, IRAK4 IC50 6.3 nM.
+
+Decision 1 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will measure efflux for the potent starting compound to assess its potential to satisfy the joint objective before expanding the potency search."}
+
+Decision 2 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 42, "endpoint_id": "E003", "rationale": "I will measure the starting compound’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is accompanied by low efflux."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "3.8", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 3.8, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 3 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will expand the potency search from the starting compound to identify additional candidates for low-efflux testing."}
+
+Decision 4 · potency_branch
+{"action": "branch", "branch_compound_id": 42, "exact_jumps": 1, "rationale": "I will explore immediate neighbors of the potent starting compound to seek analogues that retain IRAK4 activity while offering opportunities for reduced efflux."}
+
+Decision 5 · potency_selection
+{"action": "assay_potency", "compound_id": 27, "rationale": "I will test the methylcyclopropyl analogue for retained potency, as removing the methoxy oxygen may reduce efflux while preserving the starting compound’s core and substituent geometry."}
+Revealed IRAK4 IC50: 1.0 nM; delivered {"p_activity": 9.0, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 6 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will measure MDR1-MDCK efflux for compound 27 to determine whether its improved IRAK4 potency is accompanied by low efflux."}
+
+Decision 7 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 27, "endpoint_id": "E003", "rationale": "I will measure compound 27’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is paired with low efflux."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "3.2", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 3.2, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 8 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional analogues for strong IRAK4 potency and opportunities to improve on the measured efflux ratios."}
+
+Decision 9 · potency_branch
+{"action": "branch", "branch_compound_id": 27, "exact_jumps": 1, "rationale": "I will explore immediate neighbors of compound 27 to preserve its strong IRAK4 potency while seeking structural changes that may lower MDR1-mediated efflux."}
+
+Decision 10 · potency_selection
+{"action": "assay_potency", "compound_id": 77, "rationale": "I will test the fluorocyclopropyl analogue for retained potency while probing a compact substitution that may alter MDR1 recognition without adding hydrogen-bond donors."}
+Revealed IRAK4 IC50: 0.5 nM; delivered {"p_activity": 9.301029995663981, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 11 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will measure compound 77’s MDR1-MDCK efflux ratio to determine whether its improved IRAK4 potency is paired with sufficiently low efflux."}
+
+Decision 12 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 77, "endpoint_id": "E003", "rationale": "I will measure compound 77’s MDR1-MDCK efflux ratio to assess whether its strong IRAK4 potency is accompanied by low efflux."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "6.9", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 6.9, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 13 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will expand the potency search to identify additional candidates, since all measured compounds already have efflux results and the fluorocyclopropyl substitution increased efflux."}
+
+Decision 14 · potency_branch
+{"action": "branch", "branch_compound_id": 27, "exact_jumps": 1, "rationale": "I will explore remaining immediate neighbors of compound 27, which combines strong potency with the lowest measured efflux, to seek analogues with improved transport properties."}
+
+Decision 15 · potency_selection
+{"action": "assay_potency", "compound_id": 58, "rationale": "I will test the dimethylcyclopropyl analogue for retained potency while exploring a nonpolar substitution that may improve efflux relative to the fluorinated analogue."}
+Revealed IRAK4 IC50: 11.0 nM; delivered {"p_activity": 7.958607314841775, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 16 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will seek additional potent analogues rather than prioritize efflux testing of compound 58, whose potency is substantially below the strongest measured candidates."}
+
+Decision 17 · potency_branch
+{"action": "branch", "branch_compound_id": 27, "exact_jumps": 2, "rationale": "I will explore two-step neighbors of compound 27 to broaden structural diversity beyond cyclopropyl substitutions while seeking strong potency and lower efflux."}
+
+Decision 18 · potency_selection
+{"action": "assay_potency", "compound_id": 11, "rationale": "I will test the unsubstituted cyclopropyl analogue with an expanded bicyclic ether to explore retained potency and potentially reduced efflux without the unfavorable fluorocyclopropyl substitution."}
+Revealed IRAK4 IC50: 0.3 nM; delivered {"p_activity": 9.522878745280337, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 19 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will measure efflux for compound 11, the most potent candidate observed, to assess whether it also satisfies the low-efflux objective."}
+
+Decision 20 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 11, "endpoint_id": "E003", "rationale": "I will measure compound 11’s MDR1-MDCK efflux ratio to determine whether the strongest observed IRAK4 potency is accompanied by low efflux."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "3.8", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 3.8, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 21 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional potent analogues because the strongest measured candidates have not achieved joint qualification and the only untested efflux candidate has substantially weaker potency."}
+
+Decision 22 · potency_branch
+{"action": "branch", "branch_compound_id": 11, "exact_jumps": 1, "rationale": "I will explore immediate neighbors of the most potent measured compound to seek analogues that preserve IRAK4 activity while offering lower MDR1-mediated efflux."}
+
+Decision 23 · potency_selection
+{"action": "assay_potency", "compound_id": 37, "rationale": "I will test compound 37 to combine the most potent measured bicyclic ether scaffold with the methylcyclopropyl substituent associated with the lowest observed efflux."}
+Revealed IRAK4 IC50: 1.2 nM; delivered {"p_activity": 8.920818753952375, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 24 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will measure compound 37’s efflux to assess whether its retained strong potency and methylcyclopropyl substitution provide a better balance of IRAK4 inhibition and transport."}
+
+Decision 25 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 58, "endpoint_id": "E003", "rationale": "I will measure compound 58’s efflux because it is the only available assay addressing the required secondary objective and may clarify the effect of dimethylcyclopropyl substitution."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "2.1", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 2.1, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 26 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will expand the potency search toward additional analogues that may combine strong IRAK4 inhibition with the lower efflux observed for the dimethylcyclopropyl substitution."}
+
+Decision 27 · potency_branch
+{"action": "branch", "branch_compound_id": 58, "exact_jumps": 1, "rationale": "I will explore immediate neighbors of compound 58 to seek potency improvements around the analogue with the lowest measured efflux."}
+
+Decision 28 · potency_selection
+{"action": "assay_potency", "compound_id": 63, "rationale": "I will test the opposite dimethylcyclopropyl stereoisomer to seek improved potency while retaining the substitution associated with the lowest measured efflux."}
+Revealed IRAK4 IC50: 0.7 nM; delivered {"p_activity": 9.154901959985743, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 29 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will assess efflux for compound 63 to test whether its restored potency retains the favorable transport profile observed for the opposite dimethylcyclopropyl stereoisomer."}
+
+Decision 30 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 63, "endpoint_id": "E003", "rationale": "I will measure compound 63’s efflux to determine whether its strong potency accompanies the low efflux observed for its dimethylcyclopropyl stereoisomer."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "2.9", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 2.9, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 31 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore further analogues to improve the potency–efflux balance, since all measured compounds with supported efflux assays have already been tested."}
+
+Decision 32 · potency_branch
+{"action": "branch", "branch_compound_id": 63, "exact_jumps": 2, "rationale": "I will explore two-step neighbors of compound 63 to broaden scaffold variation around a potent, relatively low-efflux analogue and seek an improved balance of both properties."}
+
+Decision 33 · potency_selection
+{"action": "assay_potency", "compound_id": 68, "rationale": "I will test compound 68 to explore whether cyclobutoxy substitution preserves strong IRAK4 potency while offering an alternative route to lower efflux in the methylcyclopropyl series."}
+Revealed IRAK4 IC50: 34.6 nM; delivered {"p_activity": 7.460923901207224, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 34 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will continue searching for potent analogues because compound 68’s reduced activity makes it a lower priority for joint qualification despite its unexplored efflux."}
+
+Decision 35 · potency_branch
+{"action": "branch", "branch_compound_id": 63, "exact_jumps": 1, "rationale": "I will explore immediate neighbors of compound 63 to seek improvements in efflux while preserving its strong potency and avoiding the potency loss observed with cyclobutoxy substitution."}
+
+Decision 36 · potency_selection
+{"action": "assay_potency", "compound_id": 65, "rationale": "I will test the ethylcyclopropyl analogue to seek strong potency while extending the nonpolar substitution pattern associated with lower measured efflux."}
+Revealed IRAK4 IC50: 6.1 nM; delivered {"p_activity": 8.214670164989233, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 37 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will continue exploring potency because the newly measured ethylcyclopropyl analogue is weaker than the leading candidates and further structural variation may improve the potency–efflux balance."}
+
+Decision 38 · potency_branch
+{"action": "branch", "branch_compound_id": 11, "exact_jumps": 2, "rationale": "I will explore two-step neighbors of the most potent measured compound to broaden scaffold variation and seek analogues that retain strong IRAK4 inhibition with lower efflux."}
+
+Decision 39 · potency_selection
+{"action": "assay_potency", "compound_id": 49, "rationale": "I will test the ethyl-substituted bicyclic ether analogue to seek retained potency around compound 11’s scaffold while probing a nonpolar modification that may reduce efflux."}
+Revealed IRAK4 IC50: 0.6 nM; delivered {"p_activity": 9.221848749616356, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 40 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will seek an efflux measurement for compound 49 to test whether its strong IRAK4 potency is paired with improved transport following the bicyclic ether modification."}
+
+Decision 41 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 49, "endpoint_id": "E003", "rationale": "I will measure compound 49’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is accompanied by reduced efflux after the bicyclic ether modification."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "2.8", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 2.8, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 42 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional potent analogues to seek lower efflux than compound 49 while retaining strong IRAK4 inhibition."}
+
+Decision 43 · potency_branch
+{"action": "branch", "branch_compound_id": 49, "exact_jumps": 1, "rationale": "I will explore immediate neighbors of compound 49 to seek lower efflux while preserving the strong potency observed for its ethyl-substituted bicyclic ether scaffold."}
+
+Decision 44 · potency_selection
+{"action": "assay_potency", "compound_id": 18, "rationale": "I will test the unsubstituted bicyclic ether analogue to assess whether reduced steric bulk preserves strong IRAK4 potency while providing another opportunity for lower efflux."}
+Revealed IRAK4 IC50: 0.5 nM; delivered {"p_activity": 9.301029995663981, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 45 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will seek an efflux measurement for compound 18 to determine whether its strong IRAK4 potency is accompanied by low MDR1-mediated efflux."}
+
+Decision 46 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 18, "endpoint_id": "E003", "rationale": "I will measure compound 18’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is paired with low efflux."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "5.4", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 5.4, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 47 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional analogues for strong IRAK4 potency and lower efflux, since the latest potent candidate showed increased MDR1-mediated efflux."}
+
+Decision 48 · potency_branch
+{"action": "branch", "branch_compound_id": 49, "exact_jumps": 2, "rationale": "I will explore two-step neighbors of compound 49 to broaden structural variation around a potent, relatively low-efflux scaffold and seek further improvements in the potency–efflux balance."}
+
+Decision 49 · potency_selection
+{"action": "assay_potency", "compound_id": 28, "rationale": "I will test the ring-contracted ethyl-substituted bicyclic ether analogue to seek retained strong potency while preserving the nonpolar substitution associated with relatively low efflux in compound 49."}
+Revealed IRAK4 IC50: 0.3 nM; delivered {"p_activity": 9.522878745280337, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 50 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will seek an efflux measurement for compound 28 to determine whether its joint-highest observed IRAK4 potency is accompanied by low MDR1-mediated efflux."}
+
+Decision 51 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 28, "endpoint_id": "E003", "rationale": "I will measure compound 28’s MDR1-MDCK efflux ratio to test whether its joint-highest observed IRAK4 potency is accompanied by low efflux."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "2.7", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 2.7, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 52 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional analogues around the potent, relatively low-efflux candidates to seek further improvements in the potency–efflux balance."}
+
+Decision 53 · potency_branch
+{"action": "branch", "branch_compound_id": 28, "exact_jumps": 1, "rationale": "I will explore immediate neighbors of compound 28 to seek lower efflux while retaining its joint-highest observed IRAK4 potency."}
+
+Decision 54 · potency_selection
+{"action": "assay_potency", "compound_id": 34, "rationale": "I will test the bicyclic ether stereoisomer of compound 11 to seek retained high potency while probing whether stereochemistry can improve its efflux profile."}
+Revealed IRAK4 IC50: 0.3 nM; delivered {"p_activity": 9.522878745280337, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 55 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will seek an efflux measurement for compound 34 to test whether its joint-highest observed potency is accompanied by improved transport relative to its bicyclic ether stereoisomer."}
+
+Decision 56 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 34, "endpoint_id": "E003", "rationale": "I will measure compound 34’s MDR1-MDCK efflux ratio to test whether its joint-highest observed potency is paired with lower efflux than its bicyclic ether stereoisomer."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "4.3", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 4.3, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 57 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional analogues to seek lower efflux while retaining strong IRAK4 potency, since the latest bicyclic ether stereoisomer did not improve the measured transport profile."}
+
+Decision 58 · potency_branch
+{"action": "branch", "branch_compound_id": 28, "exact_jumps": 2, "rationale": "I will explore two-step neighbors of compound 28 to broaden structural variation around a highly potent, relatively low-efflux scaffold and seek a better balance of both objectives."}
+
+Decision 59 · potency_selection
+{"action": "assay_potency", "compound_id": 2, "rationale": "I will test the sec-butoxy analogue of compound 11 to seek retained high potency while exploring a modest nonpolar substitution that may reduce efflux."}
+Revealed IRAK4 IC50: 1.8 nM; delivered {"p_activity": 8.744727494896694, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 60 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will continue exploring potency to identify stronger candidates with potential for low efflux, since the latest sec-butoxy analogue is weaker than the leading measured compounds."}
+
+Decision 61 · potency_branch
+{"action": "branch", "branch_compound_id": 28, "exact_jumps": 3, "rationale": "I will explore three-step neighbors of compound 28 to diversify beyond the tested local analogues while seeking strong IRAK4 potency and lower MDR1-mediated efflux."}
+
+Decision 62 · potency_selection
+{"action": "assay_potency", "compound_id": 86, "rationale": "I will test the alternative heteroaryl amide to explore whether removing the pyridone carbonyl preserves strong IRAK4 potency while reducing features that may contribute to MDR1 recognition."}
+Revealed IRAK4 IC50: 2.5 nM; delivered {"p_activity": 8.602059991327963, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 63 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will continue searching for stronger IRAK4 inhibitors with potential for low efflux, since the alternative heteroaryl amide is less potent than the leading measured candidates."}
+
+Decision 64 · potency_branch
+{"action": "branch", "branch_compound_id": 28, "exact_jumps": 1, "rationale": "I will explore remaining immediate neighbors of compound 28 to seek substitutions that lower efflux while retaining its strong measured IRAK4 potency."}
+
+Decision 65 · potency_selection
+{"action": "assay_potency", "compound_id": 8, "rationale": "I will test the tetrahydropyranyl analogue to explore whether a simpler cyclic ether retains strong IRAK4 potency while offering a different efflux profile from the bridged ethers."}
+Revealed IRAK4 IC50: 0.3 nM; delivered {"p_activity": 9.522878745280337, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 66 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will seek an efflux measurement for compound 8 to test whether its joint-highest observed IRAK4 potency is accompanied by low MDR1-mediated efflux."}
+
+Decision 67 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 8, "endpoint_id": "E003", "rationale": "I will measure compound 8’s MDR1-MDCK efflux ratio to test whether its joint-highest observed IRAK4 potency is accompanied by low efflux."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "3.0", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 3.0, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 68 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional analogues to seek strong IRAK4 potency with lower efflux, since the latest highly potent candidate did not achieve joint qualification."}
+
+Decision 69 · potency_branch
+{"action": "branch", "branch_compound_id": 8, "exact_jumps": 1, "rationale": "I will explore immediate neighbors of compound 8 to seek lower-efflux cyclic ether analogues while retaining its joint-highest observed IRAK4 potency."}
+
+Decision 70 · potency_selection
+{"action": "assay_potency", "compound_id": 56, "rationale": "I will test the opposite tetrahydropyranyl stereoisomer to seek retained high IRAK4 potency while probing whether stereochemistry can lower efflux relative to compound 8."}
+Revealed IRAK4 IC50: 0.1 nM; delivered {"p_activity": 10.0, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 71 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will seek an efflux measurement for compound 56 to determine whether the strongest observed IRAK4 potency is accompanied by low MDR1-mediated efflux."}
+
+Decision 72 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 56, "endpoint_id": "E003", "rationale": "I will measure compound 56’s MDR1-MDCK efflux ratio to test whether the strongest observed IRAK4 potency is accompanied by low efflux."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "4.0", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 4.0, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 73 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional analogues to seek lower efflux while retaining strong IRAK4 potency, since the most potent measured compound has an unfavorable efflux ratio relative to other tested candidates."}
+
+Decision 74 · potency_branch
+{"action": "branch", "branch_compound_id": 56, "exact_jumps": 1, "rationale": "I will explore immediate neighbors of compound 56 to seek modifications that reduce efflux while retaining its exceptionally strong measured IRAK4 potency."}
+
+Decision 75 · potency_selection
+{"action": "assay_potency", "compound_id": 26, "rationale": "I will test the methylene-linked tetrahydrofuran analogue to seek retained strong IRAK4 potency while exploring a different ether geometry that may improve efflux."}
+Revealed IRAK4 IC50: 0.5 nM; delivered {"p_activity": 9.301029995663981, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 76 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will seek an efflux measurement for compound 26 to assess whether its strong IRAK4 potency is accompanied by improved transport with the methylene-linked tetrahydrofuran substituent."}
+
+Decision 77 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 26, "endpoint_id": "E003", "rationale": "I will measure compound 26’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is accompanied by low efflux in the methylene-linked tetrahydrofuran series."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "7.1", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 7.1, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 78 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional analogues for strong IRAK4 potency and lower efflux, since the latest cyclic ether modification increased the measured efflux ratio."}
+
+Decision 79 · potency_branch
+{"action": "branch", "branch_compound_id": 56, "exact_jumps": 2, "rationale": "I will explore two-step neighbors of compound 56 to broaden structural variation around the strongest measured IRAK4 inhibitor while seeking modifications that could reduce efflux."}
+
+Decision 80 · potency_selection
+{"action": "assay_potency", "compound_id": 83, "rationale": "I will test the spirocyclopropyl analogue of compound 11 to seek retained high potency while exploring a compact nonpolar substituent that may lower efflux."}
+Revealed IRAK4 IC50: 0.8 nM; delivered {"p_activity": 9.096910013008056, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 81 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will seek an efflux measurement for compound 83 to test whether its strong IRAK4 potency is accompanied by improved transport from the compact spirocyclopropyl substitution."}
+
+Decision 82 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 83, "endpoint_id": "E003", "rationale": "I will measure compound 83’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is paired with reduced efflux from the spirocyclopropyl substitution."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "1.4", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 1.4, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 83 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore analogues of compound 83 to seek improved IRAK4 potency while retaining its lowest observed efflux ratio."}
+
+Decision 84 · potency_branch
+{"action": "branch", "branch_compound_id": 83, "exact_jumps": 1, "rationale": "I will explore immediate neighbors of compound 83 to seek improved IRAK4 potency while retaining the lowest efflux ratio observed in the measured series."}
+
+Decision 85 · potency_selection
+{"action": "assay_potency", "compound_id": 1, "rationale": "I will test the opposite spirocyclopropyl stereoisomer of compound 83 to seek improved IRAK4 potency while retaining the substitution associated with the lowest observed efflux."}
+Revealed IRAK4 IC50: 1.7 nM; delivered {"p_activity": 8.769551078621726, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 86 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore further analogues of the low-efflux spirocyclopropyl series to seek stronger IRAK4 potency, since the latest stereoisomer is weaker than compound 83."}
+
+Decision 87 · potency_branch
+{"action": "branch", "branch_compound_id": 83, "exact_jumps": 2, "rationale": "I will explore two-step neighbors of compound 83 to seek potency-enhancing scaffold changes while retaining structural features associated with its lowest observed efflux."}
+
+Decision 88 · potency_selection
+{"action": "assay_potency", "compound_id": 84, "rationale": "I will test the alternative methylcyclopropyl stereoisomer to seek improved potency while retaining a nonpolar substituent associated with relatively low efflux."}
+Revealed IRAK4 IC50: 4.0 nM; delivered {"p_activity": 8.397940008672037, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 89 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will continue searching for stronger IRAK4 inhibitors with low-efflux potential, since the latest methylcyclopropyl stereoisomer is less potent than the leading measured candidates."}
+
+Decision 90 · potency_branch
+{"action": "branch", "branch_compound_id": 83, "exact_jumps": 3, "rationale": "I will explore three-step neighbors of compound 83 to broaden the search for potency-enhancing changes around the lowest-efflux measured analogue."}
+
+Decision 91 · potency_selection
+{"action": "assay_potency", "compound_id": 21, "rationale": "I will test the fluoromethyl bicyclic ether analogue to seek retained high potency while probing a new substituent that may alter efflux relative to the potent methyl and ethyl analogues."}
+Revealed IRAK4 IC50: 0.2 nM; delivered {"p_activity": 9.698970004336019, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 92 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will seek an efflux measurement for compound 21 to test whether its exceptionally strong IRAK4 potency is accompanied by low MDR1-mediated efflux."}
+
+Decision 93 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 21, "endpoint_id": "E003", "rationale": "I will measure compound 21’s MDR1-MDCK efflux ratio to test whether its exceptionally strong IRAK4 potency is accompanied by low efflux."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "5.5", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 5.5, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 94 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional analogues to seek strong IRAK4 potency with lower efflux, since compound 21’s high potency was accompanied by an elevated efflux ratio."}
+
+Decision 95 · potency_branch
+{"action": "branch", "branch_compound_id": 28, "exact_jumps": 1, "rationale": "I will explore remaining immediate neighbors of compound 28 to seek reduced efflux while preserving its high potency and relatively favorable measured transport profile."}
+
+Decision 96 · potency_selection
+{"action": "assay_potency", "compound_id": 82, "rationale": "I will test the unsubstituted compact bicyclic ether analogue to seek retained high IRAK4 potency while exploring a transport profile distinct from the unfavorable fluoromethyl and methylene-linked ether analogues."}
+Revealed IRAK4 IC50: 0.5 nM; delivered {"p_activity": 9.301029995663981, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 97 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will seek an efflux measurement for compound 82 to test whether its strong IRAK4 potency is accompanied by low MDR1-mediated efflux."}
+
+Decision 98 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 82, "endpoint_id": "E003", "rationale": "I will measure compound 82’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is accompanied by low efflux."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "18.1", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 18.1, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 99 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional analogues to seek high IRAK4 potency with lower efflux, since the latest compact bicyclic ether analogue showed markedly elevated MDR1-mediated efflux."}
+
+Decision 100 · potency_branch
+{"action": "branch", "branch_compound_id": 83, "exact_jumps": 1, "rationale": "I will explore remaining immediate neighbors of compound 83 to seek potency improvements while retaining structural features associated with its lowest measured efflux."}
+
+Decision 101 · potency_selection
+{"action": "assay_potency", "compound_id": 50, "rationale": "I will test the alternative trans-methylcyclopropyl stereoisomer to seek improved IRAK4 potency while retaining a nonpolar substitution associated with lower efflux than the fluorinated analogues."}
+Revealed IRAK4 IC50: 0.4 nM; delivered {"p_activity": 9.397940008672037, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 102 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will seek an efflux measurement for compound 50 to test whether its strong IRAK4 potency is accompanied by low MDR1-mediated efflux."}
+
+Decision 103 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 1, "endpoint_id": "E003", "rationale": "I will measure compound 1’s efflux to determine whether the low efflux of compound 83 is retained in its spirocyclopropyl stereoisomer and inform further analogue selection."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "1.5", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 1.5, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 104 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore further analogues to seek higher IRAK4 potency while retaining the low efflux observed for both spirocyclopropyl stereoisomers."}
+
+Decision 105 · potency_branch
+{"action": "branch", "branch_compound_id": 50, "exact_jumps": 1, "rationale": "I will explore immediate neighbors of compound 50 to seek further potency gains while probing nonpolar substituent changes that may retain favorable efflux."}
+
+Decision 106 · potency_selection
+{"action": "assay_potency", "compound_id": 44, "rationale": "I will test the cis-methylcyclopropyl analogue to seek improved potency while favoring nonfluorinated substitution associated with lower measured efflux in related compounds."}
+Revealed IRAK4 IC50: 0.2 nM; delivered {"p_activity": 9.698970004336019, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 107 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will seek an efflux measurement for compound 44 to test whether its exceptionally strong IRAK4 potency is accompanied by low MDR1-mediated efflux."}
+
+Decision 108 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 44, "endpoint_id": "E003", "rationale": "I will measure compound 44’s MDR1-MDCK efflux ratio to test whether its exceptionally strong IRAK4 potency is accompanied by low efflux."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "10.8", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 10.8, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 109 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional analogues to seek stronger IRAK4 potency alongside the low efflux observed in the spirocyclopropyl series, since compound 44 showed elevated efflux."}
+
+Decision 110 · potency_branch
+{"action": "branch", "branch_compound_id": 83, "exact_jumps": 2, "rationale": "I will explore two-step neighbors of compound 83 to seek potency-enhancing scaffold changes that may preserve the low efflux observed for the spirocyclopropyl series."}
+
+Decision 111 · potency_selection
+{"action": "assay_potency", "compound_id": 32, "rationale": "I will test the methoxymethyl bicyclic ether analogue to seek retained high IRAK4 potency while exploring a new substituent that may alter efflux relative to the methyl and fluoromethyl analogues."}
+Revealed IRAK4 IC50: 0.3 nM; delivered {"p_activity": 9.522878745280337, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 112 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will seek an efflux measurement for compound 32 to test whether its high IRAK4 potency is accompanied by low MDR1-mediated efflux."}
+
+Decision 113 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 32, "endpoint_id": "E003", "rationale": "I will measure compound 32’s MDR1-MDCK efflux ratio to test whether its high IRAK4 potency is accompanied by low efflux."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "9.0", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 9.0, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 114 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional analogues to seek high IRAK4 potency with lower efflux, since the latest potent methoxymethyl analogue showed elevated MDR1-mediated efflux."}
+
+Decision 115 · potency_branch
+{"action": "branch", "branch_compound_id": 56, "exact_jumps": 3, "rationale": "I will explore three-step neighbors of the most potent measured compound to broaden the remaining search toward structural combinations that may retain high IRAK4 potency while reducing efflux."}
+
+Decision 116 · potency_selection
+{"action": "assay_potency", "compound_id": 80, "rationale": "I will test the sec-butoxy analogue to seek high IRAK4 potency while exploring a nonpolar modification that may reduce efflux without adding the unfavorable fluorocyclopropyl or methoxymethyl groups."}
+Revealed IRAK4 IC50: 0.5 nM; delivered {"p_activity": 9.301029995663981, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 117 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will seek an efflux measurement for compound 80 to test whether its strong IRAK4 potency is accompanied by improved transport following sec-butoxy substitution."}
+
+Decision 118 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 80, "endpoint_id": "E003", "rationale": "I will measure compound 80’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is accompanied by reduced efflux following sec-butoxy substitution."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "5.0", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 5.0, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 119 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional analogues to seek high IRAK4 potency with lower efflux, since the latest sec-butoxy analogue did not improve the measured transport profile."}
+
+Decision 120 · potency_branch
+{"action": "branch", "branch_compound_id": 83, "exact_jumps": 1, "rationale": "I will revisit remaining immediate neighbors of compound 83 to prioritize potency improvements around the spirocyclopropyl substitution associated with the lowest measured efflux."}
+
+Decision 121 · potency_selection
+{"action": "assay_potency", "compound_id": 72, "rationale": "I will test the cis-fluorocyclopropyl analogue to seek the potency gains observed for the corresponding methyl analogue while probing whether fluorination changes its unfavorable efflux profile."}
+Revealed IRAK4 IC50: 0.5 nM; delivered {"p_activity": 9.301029995663981, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 122 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will seek an efflux measurement for compound 72 to test whether its strong IRAK4 potency is accompanied by improved transport relative to the tested fluorocyclopropyl analogue."}
+
+Decision 123 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 72, "endpoint_id": "E003", "rationale": "I will measure compound 72’s MDR1-MDCK efflux ratio to assess whether its strong IRAK4 potency is accompanied by lower efflux than the previously tested fluorocyclopropyl analogue."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "6.4", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 6.4, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 124 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional analogues to seek higher IRAK4 potency with the low efflux observed in the spirocyclopropyl series, rather than prioritize weaker measured candidates."}
+
+Decision 125 · potency_branch
+{"action": "branch", "branch_compound_id": 28, "exact_jumps": 2, "rationale": "I will explore remaining two-step neighbors of compound 28 to seek lower efflux while retaining the high potency of its relatively favorable bicyclic ether series."}
+
+Decision 126 · potency_selection
+{"action": "assay_potency", "compound_id": 14, "rationale": "I will test the bicyclic ether stereoisomer of compound 83 to seek improved IRAK4 potency while retaining the spirocyclopropyl substituent associated with the lowest measured efflux."}
+Revealed IRAK4 IC50: 2.7 nM; delivered {"p_activity": 8.568636235841012, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 127 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will continue exploring potency to identify stronger analogues that may retain low efflux, since the latest spirocyclopropyl analogue is weaker than the leading measured candidates."}
+
+Decision 128 · potency_branch
+{"action": "branch", "branch_compound_id": 28, "exact_jumps": 1, "rationale": "I will explore remaining immediate neighbors of compound 28 to seek potency-preserving modifications that improve on its relatively low measured efflux."}
+
+Decision 129 · potency_selection
+{"action": "assay_potency", "compound_id": 5, "rationale": "I will test the compact fluoromethyl bicyclic ether analogue to seek the high potency observed for compound 21 while probing whether ring contraction improves its efflux profile."}
+Revealed IRAK4 IC50: 0.8 nM; delivered {"p_activity": 9.096910013008056, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 130 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will continue searching for higher-potency analogues with low-efflux potential, since compound 5 is less potent than the leading measured candidates."}
+
+Decision 131 · potency_branch
+{"action": "branch", "branch_compound_id": 83, "exact_jumps": 3, "rationale": "I will explore three-step neighbors of compound 83 to seek more potent scaffold combinations that may preserve the low efflux associated with its spirocyclopropyl substituent."}
+
+Decision 132 · potency_selection
+{"action": "assay_potency", "compound_id": 17, "rationale": "I will test the bicyclic ether stereoisomer of highly potent compound 44 to seek retained potency while probing whether altered stereochemistry can improve its efflux profile."}
+Revealed IRAK4 IC50: 0.2 nM; delivered {"p_activity": 9.698970004336019, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 133 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will seek an efflux measurement for compound 17 to test whether its exceptionally strong IRAK4 potency is accompanied by lower efflux than its bicyclic ether stereoisomer."}
+
+Decision 134 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 17, "endpoint_id": "E003", "rationale": "I will measure compound 17’s MDR1-MDCK efflux ratio to test whether its exceptionally strong IRAK4 potency accompanies lower efflux than its bicyclic ether stereoisomer."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "10.9", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 10.9, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 135 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional analogues for high IRAK4 potency and lower efflux, since the latest highly potent stereoisomer retained an unfavorable efflux ratio."}
+
+Decision 136 · potency_branch
+{"action": "branch", "branch_compound_id": 63, "exact_jumps": 3, "rationale": "I will explore three-step neighbors of compound 63 to seek higher-potency scaffold combinations incorporating nonpolar substituents associated with relatively low measured efflux."}
+
+Decision 137 · potency_selection
+{"action": "assay_potency", "compound_id": 20, "rationale": "I will test the remaining spirocyclopropyl stereochemical combination to seek improved IRAK4 potency while retaining the substituent associated with the lowest measured efflux."}
+Revealed IRAK4 IC50: 1.1 nM; delivered {"p_activity": 8.958607314841775, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 138 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will explore additional analogues for stronger IRAK4 potency with low-efflux potential, since the latest spirocyclopropyl stereoisomer remains less potent than the leading measured candidates."}
+
+Decision 139 · potency_branch
+{"action": "branch", "branch_compound_id": 28, "exact_jumps": 3, "rationale": "I will explore three-step neighbors of compound 28 to seek alternative structural combinations that retain its high potency while improving its relatively favorable efflux profile."}
+
+Decision 140 · potency_selection
+{"action": "assay_potency", "compound_id": 40, "rationale": "I will test the sec-butoxy analogue of highly potent compound 21 to seek retained IRAK4 potency while probing whether increased nonpolar substitution improves its efflux profile."}
+Revealed IRAK4 IC50: 0.6 nM; delivered {"p_activity": 9.221848749616356, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 141 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will search for additional high-potency analogues with low-efflux potential, since compound 40 is less potent than the leading measured candidates."}
+
+Decision 142 · potency_branch
+{"action": "branch", "branch_compound_id": 56, "exact_jumps": 2, "rationale": "I will explore remaining two-step neighbors of the most potent measured compound to seek analogues that preserve strong IRAK4 inhibition while offering lower efflux."}
+
+Decision 143 · potency_selection
+{"action": "assay_potency", "compound_id": 12, "rationale": "I will test the N-methyl pyridone analogue to explore whether reduced substituent size preserves high IRAK4 potency while offering a distinct efflux profile from the extensively tested cyclopropyl series."}
+Revealed IRAK4 IC50: 0.5 nM; delivered {"p_activity": 9.301029995663981, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 144 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will use the remaining potency allowance to seek stronger IRAK4 inhibitors with low-efflux potential, since compound 12 is less potent than the leading measured candidates."}
+
+Decision 145 · potency_branch
+{"action": "branch", "branch_compound_id": 56, "exact_jumps": 1, "rationale": "I will explore remaining immediate neighbors of the strongest measured IRAK4 inhibitor to seek potency-preserving structural changes that may lower efflux."}
+
+Decision 146 · potency_selection
+{"action": "assay_potency", "compound_id": 13, "rationale": "I will test the remaining tetrahydrofuran stereoisomer to assess whether altered ether geometry improves IRAK4 potency relative to compound 26."}
+Revealed IRAK4 IC50: 0.5 nM; delivered {"p_activity": 9.301029995663981, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 147 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will use the remaining potency allowance to seek stronger IRAK4 inhibitors with low-efflux potential, since the latest tetrahydrofuran stereoisomer did not improve potency over compound 26."}
+
+Decision 148 · potency_branch
+{"action": "branch", "branch_compound_id": 63, "exact_jumps": 2, "rationale": "I will explore remaining two-step neighbors of compound 63 to seek potency-enhancing changes around a nonpolar substituent associated with relatively low measured efflux."}
+
+Decision 149 · potency_selection
+{"action": "assay_potency", "compound_id": 54, "rationale": "I will test the remaining trans-methylcyclopropyl bicyclic ether stereoisomer to seek high IRAK4 potency while avoiding fluorinated substitutions associated with elevated measured efflux."}
+Revealed IRAK4 IC50: 0.4 nM; delivered {"p_activity": 9.397940008672037, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 150 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will continue exploring potency to seek stronger IRAK4 inhibitors with low-efflux potential, since compound 54 does not improve on the leading measured candidates."}
+
+Decision 151 · potency_branch
+{"action": "branch", "branch_compound_id": 58, "exact_jumps": 2, "rationale": "I will explore two-step neighbors of the low-efflux dimethylcyclopropyl analogue to seek scaffold changes that improve IRAK4 potency while preserving favorable transport."}
+
+Decision 152 · potency_selection
+{"action": "assay_potency", "compound_id": 22, "rationale": "I will test the alternative cis-fluorocyclopropyl stereoisomer to seek improved IRAK4 potency while probing stereochemical variation that could alter efflux relative to compound 72."}
+Revealed IRAK4 IC50: 0.3 nM; delivered {"p_activity": 9.522878745280337, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 153 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will seek an efflux measurement for compound 22 to test whether its high IRAK4 potency is accompanied by improved transport relative to the other fluorocyclopropyl analogues."}
+
+Decision 154 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 22, "endpoint_id": "E003", "rationale": "I will measure compound 22’s MDR1-MDCK efflux ratio to test whether its high IRAK4 potency is accompanied by lower efflux than the other measured fluorocyclopropyl analogues."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "8.1", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 8.1, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 155 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will use the remaining potency allowance to seek additional highly potent analogues with low-efflux potential, since the latest fluorocyclopropyl candidate showed elevated efflux."}
+
+Decision 156 · potency_branch
+{"action": "branch", "branch_compound_id": 28, "exact_jumps": 3, "rationale": "I will explore remaining three-step neighbors of compound 28 to seek structural alternatives that preserve its high IRAK4 potency while improving its relatively favorable efflux profile."}
+
+Decision 157 · potency_selection
+{"action": "assay_potency", "compound_id": 29, "rationale": "I will test the opposite sec-butoxy stereoisomer of compound 80 to seek improved IRAK4 potency while avoiding fluorocyclopropyl and methoxymethyl substitutions associated with elevated efflux."}
+Revealed IRAK4 IC50: 0.8 nM; delivered {"p_activity": 9.096910013008056, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 158 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will use the remaining potency allowance to seek additional highly potent analogues with low-efflux potential, since compound 29 is weaker than the leading measured candidates."}
+
+Decision 159 · potency_branch
+{"action": "branch", "branch_compound_id": 83, "exact_jumps": 3, "rationale": "I will explore remaining three-step neighbors of compound 83 to seek potency-enhancing structural combinations that may preserve the low efflux associated with its spirocyclopropyl substitution."}
+
+Decision 160 · potency_selection
+{"action": "assay_potency", "compound_id": 81, "rationale": "I will test the remaining cis-methylcyclopropyl stereoisomer to seek the high potency observed in related expanded bicyclic ethers while probing a potentially different efflux profile on the compact scaffold."}
+Revealed IRAK4 IC50: 4.2 nM; delivered {"p_activity": 8.3767507096021, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 161 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will use the remaining potency allowance to seek stronger IRAK4 inhibitors with low-efflux potential, since the latest methylcyclopropyl stereoisomer is substantially weaker than the leading measured candidates."}
+
+Decision 162 · potency_branch
+{"action": "branch", "branch_compound_id": 56, "exact_jumps": 3, "rationale": "I will explore remaining three-step neighbors of the most potent measured compound to seek structurally distinct analogues that may combine high IRAK4 potency with lower efflux."}
+
+Decision 163 · potency_selection
+{"action": "assay_potency", "compound_id": 74, "rationale": "I will test the compact bicyclic ether N-methyl analogue to seek high IRAK4 potency while exploring a less bulky substituent distinct from the fluorocyclopropyl groups associated with elevated efflux."}
+Revealed IRAK4 IC50: 1.7 nM; delivered {"p_activity": 8.769551078621726, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 164 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will use the remaining potency allowance to seek stronger IRAK4 inhibitors with low-efflux potential, since compound 74 is less potent than the leading measured candidates."}
+
+Decision 165 · potency_branch
+{"action": "branch", "branch_compound_id": 28, "exact_jumps": 2, "rationale": "I will explore remaining two-step neighbors of compound 28 to seek analogues that retain its high IRAK4 potency while improving its relatively favorable efflux profile."}
+
+Decision 166 · potency_selection
+{"action": "assay_potency", "compound_id": 10, "rationale": "I will test the opposite sec-butoxy stereoisomer of compound 2 to seek improved IRAK4 potency while exploring a nonpolar modification that may lower efflux."}
+Revealed IRAK4 IC50: 0.5 nM; delivered {"p_activity": 9.301029995663981, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 167 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will use the remaining potency allowance to seek stronger IRAK4 inhibitors with low-efflux potential, since compound 10 does not exceed the leading measured candidates."}
+
+Decision 168 · potency_branch
+{"action": "branch", "branch_compound_id": 83, "exact_jumps": 2, "rationale": "I will explore remaining two-step neighbors of compound 83 to seek potency-enhancing changes around the spirocyclopropyl series with the lowest measured efflux."}
+
+Decision 169 · potency_selection
+{"action": "assay_potency", "compound_id": 66, "rationale": "I will test the stereodefined fluoromethyl bicyclic ether analogue to seek the high potency observed for compound 21 while probing whether stereochemistry may improve its efflux profile."}
+Revealed IRAK4 IC50: 0.2 nM; delivered {"p_activity": 9.698970004336019, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 170 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will seek an efflux measurement for compound 66 to test whether its exceptionally strong IRAK4 potency is accompanied by lower efflux than the related fluoromethyl analogue."}
+
+Decision 171 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 66, "endpoint_id": "E003", "rationale": "I will measure compound 66’s MDR1-MDCK efflux ratio to test whether its exceptionally strong IRAK4 potency is paired with low efflux."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "5.1", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 5.1, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 172 · mode
+{"action": "choose_mode", "mode": "potency", "rationale": "I will use the final potency measurement to seek another highly potent candidate with potential for low efflux before completing supported secondary assays."}
+
+Decision 173 · potency_branch
+{"action": "branch", "branch_compound_id": 28, "exact_jumps": 2, "rationale": "I will explore remaining two-step neighbors of compound 28 to select a final potency candidate that may improve on its relatively favorable potency–efflux balance."}
+
+Decision 174 · potency_selection
+{"action": "assay_potency", "compound_id": 36, "rationale": "I will test the remaining cis-methylcyclopropyl stereoisomer to seek the high potency observed in related analogues while probing a stereochemical change that may alter efflux."}
+Revealed IRAK4 IC50: 1.2 nM; delivered {"p_activity": 8.920818753952375, "relation": "=", "p_activity_lower": null, "p_activity_upper": null, "p_activity_lower_strict": false, "p_activity_upper_strict": false}
+
+Decision 175 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will acquire remaining supported efflux measurements for potency-tested compounds, since the potency allowance is exhausted and secondary measurements are still available."}
+
+Decision 176 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 54, "endpoint_id": "E003", "rationale": "I will measure compound 54’s efflux because it has the highest measured potency among candidates with an unpurchased supported efflux assay."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "2.8", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 2.8, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 177 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will acquire remaining supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."}
+
+Decision 178 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 10, "endpoint_id": "E003", "rationale": "I will measure compound 10’s efflux to assess the required secondary objective for one of the most potent remaining candidates with a supported efflux assay."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "2.9", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 2.9, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 179 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."}
+
+Decision 180 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 13, "endpoint_id": "E003", "rationale": "I will measure compound 13’s efflux because it has the highest measured potency among remaining candidates with a supported, unpurchased assay for the required secondary objective."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "7.0", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 7.0, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 181 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will continue purchasing supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."}
+
+Decision 182 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 40, "endpoint_id": "E003", "rationale": "I will measure compound 40’s efflux because it has the highest measured potency among remaining candidates with a supported, unpurchased assay for the required secondary objective."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "4.1", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 4.1, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 183 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."}
+
+Decision 184 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 29, "endpoint_id": "E003", "rationale": "I will measure compound 29’s efflux to assess the required secondary objective for one of the most potent remaining candidates with a supported efflux assay."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "5.5", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 5.5, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 185 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."}
+
+Decision 186 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 5, "endpoint_id": "E003", "rationale": "I will measure compound 5’s efflux because it has the highest measured potency among remaining candidates with a supported, unpurchased assay for the required secondary objective."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "9.4", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 9.4, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 187 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."}
+
+Decision 188 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 20, "endpoint_id": "E003", "rationale": "I will measure compound 20’s efflux because it has the highest measured potency among remaining candidates with a supported, unpurchased assay for the required secondary objective."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "1.2", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 1.2, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 189 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."}
+
+Decision 190 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 36, "endpoint_id": "E003", "rationale": "I will measure compound 36’s efflux because it has the highest measured potency among remaining candidates with a supported, unpurchased assay for the required secondary objective."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "2.6", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 2.6, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 191 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."}
+
+Decision 192 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 2, "endpoint_id": "E003", "rationale": "I will measure compound 2’s efflux because it has the highest measured potency among remaining candidates with a supported, unpurchased assay for the required secondary objective."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "3.1", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 3.1, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 193 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."}
+
+Decision 194 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 14, "endpoint_id": "E003", "rationale": "I will measure compound 14’s efflux because it has the highest measured potency among remaining candidates with a supported, unpurchased assay for the required secondary objective."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "1.0", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 1.0, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 195 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."}
+
+Decision 196 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 84, "endpoint_id": "E003", "rationale": "I will measure compound 84’s efflux because it has the highest measured potency among remaining candidates with a supported, unpurchased assay for the required secondary objective."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "5.2", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 5.2, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 197 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."}
+
+Decision 198 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 81, "endpoint_id": "E003", "rationale": "I will measure compound 81’s efflux because it has the higher measured potency of the two remaining candidates with supported assays for the required secondary objective."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "5.3", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 5.3, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 199 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will acquire remaining supported endpoint measurements because the potency allowance is exhausted and endpoint assays remain available."}
+
+Decision 200 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 68, "endpoint_id": "E003", "rationale": "I will measure compound 68’s efflux because it is the only remaining supported assay for the required secondary objective."}
+Revealed MDR1-MDCK efflux ratio: [{"raw_value": "3.4", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 3.4, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric ratio; no bins defined."}]
+
+Decision 201 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will acquire remaining supported endpoint measurements because the potency allowance is exhausted and endpoint assays remain available."}
+
+Decision 202 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 56, "endpoint_id": "E002", "rationale": "I will measure brain partitioning for the most potent observed compound as supplementary characterization, since no supported unpurchased efflux assays remain."}
+Revealed Unbound brain-to-plasma partition coefficient (Kpu,u): [{"raw_value": "0.52", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 0.52, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric partition coefficient; no bins defined."}]
+
+Decision 203 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will acquire remaining supported endpoint measurements because the potency allowance is exhausted and endpoint assays remain available."}
+
+Decision 204 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 28, "endpoint_id": "E001", "rationale": "I will measure compound 28’s solubility for supplementary characterization of a potent, relatively low-efflux analogue, since no supported unpurchased efflux assays remain."}
+Revealed Kinetic solubility at pH 6.8: [{"raw_value": "24.2", "reported_unit": "μg/mL", "relation": "=", "value_kind": "numeric", "numeric": {"value": 24.2, "relation": "=", "unit": "ug/mL"}, "category_definitions": "Numeric concentration; no bins defined."}]
+
+Decision 205 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will acquire remaining supported endpoint measurements because the potency allowance is exhausted and endpoint assays remain available."}
+
+Decision 206 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 83, "endpoint_id": "E001", "rationale": "I will measure compound 83’s solubility for supplementary characterization of a low-efflux analogue, since no supported unpurchased assays for the required efflux objective remain."}
+Revealed Kinetic solubility at pH 6.8: [{"raw_value": "24.9", "reported_unit": "μg/mL", "relation": "=", "value_kind": "numeric", "numeric": {"value": 24.9, "relation": "=", "unit": "ug/mL"}, "category_definitions": "Numeric concentration; no bins defined."}]
+
+Decision 207 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will acquire remaining supported endpoint measurements because the potency allowance is exhausted and endpoint assays remain available."}
+
+Decision 208 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 54, "endpoint_id": "E002", "rationale": "I will measure compound 54’s brain partitioning for supplementary characterization of a potent, relatively low-efflux analogue, since no supported unpurchased efflux assays remain."}
+Revealed Unbound brain-to-plasma partition coefficient (Kpu,u): [{"raw_value": "1.34", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 1.34, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric partition coefficient; no bins defined."}]
+
+Decision 209 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will acquire remaining supported endpoint measurements because the potency allowance is exhausted and endpoint assays remain available."}
+
+Decision 210 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 63, "endpoint_id": "E002", "rationale": "I will measure compound 63’s brain partitioning for supplementary characterization of a potent, relatively low-efflux analogue, since no supported unpurchased efflux assays remain."}
+Revealed Unbound brain-to-plasma partition coefficient (Kpu,u): [{"raw_value": "0.89", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 0.89, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric partition coefficient; no bins defined."}]
+
+Decision 211 · mode
+{"action": "choose_mode", "mode": "endpoint", "rationale": "I will acquire the final supported endpoint measurement because the potency allowance is exhausted and one endpoint assay remains available."}
+
+Decision 212 · endpoint_selection
+{"action": "assay_endpoint", "compound_id": 34, "endpoint_id": "E002", "rationale": "I will measure compound 34’s brain partitioning for supplementary characterization of a highly potent analogue, since no supported unpurchased efflux assays remain."}
+Revealed Unbound brain-to-plasma partition coefficient (Kpu,u): [{"raw_value": "0.33", "reported_unit": "dimensionless ratio", "relation": "=", "value_kind": "numeric", "numeric": {"value": 0.33, "relation": "=", "unit": "dimensionless ratio"}, "category_definitions": "Numeric partition coefficient; no bins defined."}]

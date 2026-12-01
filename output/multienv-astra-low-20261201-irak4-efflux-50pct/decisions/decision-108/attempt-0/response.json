@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional analogues to seek stronger IRAK4 potency alongside the low efflux observed in the spirocyclopropyl series, since compound 44 showed elevated efflux.\"}",
+      "call_id": "call_4d1ac9ad22014cf785848327abded765"
+    }
+  ],
+  "thread_id": "01a2309d-0f99-7122-b412-4ffb88f939c1",
+  "turn_id": "01a2309d-1440-7f62-afec-9e22a1f36aca",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 14013,
+      "outputTokens": 62,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 14075
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 14013,
+      "outputTokens": 62,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 14075
+    }
+  },
+  "elapsed_seconds": 4.0276609575375915,
+  "application_retries": 0,
+  "rollout_sha256": "5f0a4e4b15d63d08b5e6418a85c887cd53427e1d206e991abb28a9eb0cc0f697",
+  "events_sha256": "2ee1a3917c57f4bcd6d8d1e1b85445ecfde78bef618abb34f96ef25d2c8b6d1d"
+}

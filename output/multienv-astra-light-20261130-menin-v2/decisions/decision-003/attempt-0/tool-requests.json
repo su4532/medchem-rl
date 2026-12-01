@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a22f39-1f21-7ae0-abff-998c9660d965",
+      "turnId": "01a22f39-274e-7d12-969e-97eb7ec46c45",
+      "callId": "call_52667ef5f9f24a8cb039e822376e2c08",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "potency",
+        "rationale": "I will explore analogues of the improved compound 29 to seek stronger menin potency before prioritizing cellular endpoint measurements."
+      }
+    }
+  }
+]

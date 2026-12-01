@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "branch",
+      "arguments": "{\"branch_compound_id\":63,\"exact_jumps\":2,\"rationale\":\"I will explore remaining two-step neighbors of compound 63 to seek potency-enhancing changes around a nonpolar substituent associated with relatively low measured efflux.\"}",
+      "call_id": "call_350fd89626814a9682ea3cddac97f1eb"
+    }
+  ],
+  "thread_id": "01a230a2-c778-7dc1-9525-7a166c28ab7a",
+  "turn_id": "01a230a2-d28b-72a0-aa63-2eec930dd304",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 19438,
+      "outputTokens": 62,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 19500
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 19438,
+      "outputTokens": 62,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 19500
+    }
+  },
+  "elapsed_seconds": 5.886548666283488,
+  "application_retries": 0,
+  "rollout_sha256": "f4b3de363b3ad5e1030ee4409771d5995a37c68a829641f2e3dfeabe8731b3a6",
+  "events_sha256": "58f3341bc1fb4ac40fa2cc55ce322c5b86b9c7e05fcf84e5fab27078e30dabdc"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0a366697a8b9ea9a016b0e7ae6473887d09055920fa89f9afe",
+    "metadata": {
+      "turn_id": "01a23090-0c8c-7e02-bcd7-750aeac39fd8"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111078.6727061,
+      "turn_id": "01a23090-0c8c-7e02-bcd7-750aeac39fd8"
+    },
+    "call_id": "call_341bd85909a648eb9c8b46c4ebf47f5c",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional analogues for strong IRAK4 potency and opportunities to improve on the measured efflux ratios.\"}",
+    "status": "completed"
+  }
+]

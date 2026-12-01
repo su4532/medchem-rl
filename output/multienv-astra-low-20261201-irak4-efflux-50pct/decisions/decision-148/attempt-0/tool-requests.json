@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a230a2-e6aa-7480-8cbd-c3ebf37f28ae",
+      "turnId": "01a230a2-ef20-7700-9e48-8630ce1f70ae",
+      "callId": "call_965ae1a830fc48169f239b52087febc9",
+      "namespace": "medchem",
+      "tool": "assay_potency",
+      "arguments": {
+        "compound_id": 54,
+        "rationale": "I will test the remaining trans-methylcyclopropyl bicyclic ether stereoisomer to seek high IRAK4 potency while avoiding fluorinated substitutions associated with elevated measured efflux."
+      }
+    }
+  }
+]

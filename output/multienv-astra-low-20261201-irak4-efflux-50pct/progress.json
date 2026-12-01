@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "decisions": 212,
+  "potency_used": 43,
+  "secondary_used": 43,
+  "potency_cap": 43,
+  "secondary_cap": 43,
+  "termination_reason": "assay_caps_exhausted"
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "name": "assay_potency",
+    "description": "Purchase the archived potency of one listed unmeasured compound.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "compound_id": {
+          "type": "integer"
+        },
+        "rationale": {
+          "type": "string",
+          "maxLength": 400,
+          "description": "One prospective sentence, at most 40 words and 400 characters."
+        }
+      },
+      "required": [
+        "compound_id",
+        "rationale"
+      ]
+    }
+  }
+]

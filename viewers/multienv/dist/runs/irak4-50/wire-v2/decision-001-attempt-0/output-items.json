@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0face0319836b6ac016b0e7a9a804c87d0a99267e6a534590d",
+    "metadata": {
+      "turn_id": "01a2308e-e0a6-7b12-abce-339a759c49d0"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796111002.5086074,
+      "turn_id": "01a2308e-e0a6-7b12-abce-339a759c49d0"
+    },
+    "call_id": "call_d1236077e7b046b7933b8fa9ada32923",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will measure efflux for the potent starting compound to assess its potential to satisfy the joint objective before expanding the potency search.\"}",
+    "status": "completed"
+  }
+]

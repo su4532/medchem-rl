@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a2309c-5716-7b41-8711-e21ab4db4fe3",
+      "turnId": "01a2309c-625d-7113-9ef3-071554d8ea2a",
+      "callId": "call_189581342a63495aa1718626540f12bd",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "potency",
+        "rationale": "I will explore further analogues to seek higher IRAK4 potency while retaining the low efflux observed for both spirocyclopropyl stereoisomers."
+      }
+    }
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_03a8fe12ca523af4016b0e7eb3f91887d0a636c2e374f8c509",
+    "metadata": {
+      "turn_id": "01a2309e-e77e-7721-9e8e-ba61db094aac"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796112051.9806943,
+      "turn_id": "01a2309e-e77e-7721-9e8e-ba61db094aac"
+    },
+    "call_id": "call_5e079a3839ea4373a4ca224d0e3a1fb8",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will explore additional analogues to seek high IRAK4 potency with lower efflux, since the latest sec-butoxy analogue did not improve the measured transport profile.\"}",
+    "status": "completed"
+  }
+]

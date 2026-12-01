@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":44,\"rationale\":\"I will test the cis-methylcyclopropyl analogue to seek improved potency while favoring nonfluorinated substitution associated with lower measured efflux in related compounds.\"}",
+      "call_id": "call_7ac92613cd5748f58f38700b8d69e6a9"
+    }
+  ],
+  "thread_id": "01a2309c-aa9a-7362-a32b-dcc6e7279ba1",
+  "turn_id": "01a2309c-b43f-74b3-84f5-6e9ff93bdc7c",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 13957,
+      "outputTokens": 61,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 14018
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 13957,
+      "outputTokens": 61,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 14018
+    }
+  },
+  "elapsed_seconds": 5.260762584395707,
+  "application_retries": 0,
+  "rollout_sha256": "bdc53fea2b3f5011522576cbd084056318ea6977bdfb3a9e8dfd21ef6e0d68a2",
+  "events_sha256": "f15fd4726efcd513bd1ca156483978683d04158452426c062da90afeffae78a7"
+}

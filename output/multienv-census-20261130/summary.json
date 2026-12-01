@@ -1,0 +1,83 @@
+{
+  "all": {
+    "environments": 621,
+    "endpoint_conditions": 875,
+    "with_measured_secondary": 291,
+    "lower": {
+      "no_rankable_secondary": 331,
+      "censoring_unresolved": 13,
+      "nonempty_certified": 252,
+      "empty_certified": 25
+    },
+    "higher": {
+      "no_rankable_secondary": 331,
+      "censoring_unresolved": 31,
+      "empty_certified": 162,
+      "nonempty_certified": 97
+    },
+    "lower_endpoint_counts": {
+      "censoring_unresolved": 51,
+      "nonempty_certified": 536,
+      "empty_certified": 288
+    },
+    "higher_endpoint_counts": {
+      "censoring_unresolved": 86,
+      "empty_certified": 615,
+      "nonempty_certified": 174
+    }
+  },
+  "elite100": {
+    "environments": 100,
+    "endpoint_conditions": 167,
+    "with_measured_secondary": 52,
+    "lower": {
+      "no_rankable_secondary": 48,
+      "censoring_unresolved": 2,
+      "nonempty_certified": 48,
+      "empty_certified": 2
+    },
+    "higher": {
+      "no_rankable_secondary": 48,
+      "censoring_unresolved": 6,
+      "empty_certified": 22,
+      "nonempty_certified": 24
+    },
+    "lower_endpoint_counts": {
+      "censoring_unresolved": 3,
+      "nonempty_certified": 110,
+      "empty_certified": 54
+    },
+    "higher_endpoint_counts": {
+      "censoring_unresolved": 19,
+      "empty_certified": 106,
+      "nonempty_certified": 42
+    }
+  },
+  "other": {
+    "environments": 521,
+    "endpoint_conditions": 708,
+    "with_measured_secondary": 239,
+    "lower": {
+      "no_rankable_secondary": 283,
+      "censoring_unresolved": 11,
+      "nonempty_certified": 204,
+      "empty_certified": 23
+    },
+    "higher": {
+      "no_rankable_secondary": 283,
+      "censoring_unresolved": 25,
+      "empty_certified": 140,
+      "nonempty_certified": 73
+    },
+    "lower_endpoint_counts": {
+      "censoring_unresolved": 48,
+      "nonempty_certified": 426,
+      "empty_certified": 234
+    },
+    "higher_endpoint_counts": {
+      "censoring_unresolved": 67,
+      "empty_certified": 509,
+      "nonempty_certified": 132
+    }
+  }
+}

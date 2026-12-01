@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":8,\"rationale\":\"I will test the tetrahydropyranyl analogue to explore whether a simpler cyclic ether retains strong IRAK4 potency while offering a different efflux profile from the bridged ethers.\"}",
+      "call_id": "call_2d19b6f5a06445ab9df060c77049005f"
+    }
+  ],
+  "thread_id": "01a23097-4ad0-7232-9337-b60c8aba31e5",
+  "turn_id": "01a23097-4ead-7773-b1ea-cb2f5db8c8cb",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 9406,
+      "outputTokens": 63,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 9469
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 9406,
+      "outputTokens": 63,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 9469
+    }
+  },
+  "elapsed_seconds": 3.7235884172841907,
+  "application_retries": 0,
+  "rollout_sha256": "9a6e8cbd076cd66ff2b9b5efc87887ff05af5e5ac3beb6feb6fef97ec2e19b1b",
+  "events_sha256": "959035099ea6da8d2902104024fc80ae8b336695769dbeb53adaa2a11568e9d0"
+}

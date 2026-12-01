@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function_call",
+    "id": "fc_0dc1cd5fc2ab700d016b0e7f0fee1087d0b1ab566b16e275f7",
+    "metadata": {
+      "turn_id": "01a230a0-4d95-7ef3-9793-d666dfc261a1"
+    },
+    "internal_chat_message_metadata_passthrough": {
+      "create_time": 1796112143.97729,
+      "turn_id": "01a230a0-4d95-7ef3-9793-d666dfc261a1"
+    },
+    "call_id": "call_57dcb37b4e894ad9b830bb2756914074",
+    "namespace": "medchem",
+    "name": "choose_mode",
+    "arguments": "{\"mode\":\"potency\",\"rationale\":\"I will continue exploring potency to identify stronger analogues that may retain low efflux, since the latest spirocyclopropyl analogue is weaker than the leading measured candidates.\"}",
+    "status": "completed"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "choose_mode",
+      "arguments": "{\"mode\":\"endpoint\",\"rationale\":\"I will assess cellular endpoint availability for the potent compound 110 to determine whether its improved menin binding translates into the required growth inhibition.\"}",
+      "call_id": "call_6b599b817a8142ac92af06669577d313"
+    }
+  ],
+  "thread_id": "01a22f39-fbd1-7310-8956-ae7e0231c79a",
+  "turn_id": "01a22f3a-1296-7722-94e1-3757beca3972",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3014,
+      "outputTokens": 50,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3064
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 3014,
+      "outputTokens": 50,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 3064
+    }
+  },
+  "elapsed_seconds": 8.280024457722902,
+  "application_retries": 0,
+  "rollout_sha256": "ad9debc50f622fbfba6cc3f3e27a31bbff4109ded48da9ea991a0d1ae2a05035",
+  "events_sha256": "515981ec2df8b3cef0b83425092f1ed43234430ebea31a0c089e1613e6c8e47f"
+}

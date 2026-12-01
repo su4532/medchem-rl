@@ -1,0 +1,1789 @@
+{
+  "protocol": "multienv-top-decile-intersection-v1",
+  "environment_fingerprint": "2905f120b09e9a406d4025e490c5f5c49875a11057cf90c8c83c0488869339b8",
+  "seed": 0,
+  "budget": 86,
+  "events": [
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will measure efflux for the potent starting compound to assess its potential to satisfy the joint objective before expanding the potency search."
+      },
+      "request_id": "decision-0"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 42,
+        "endpoint_id": "E003",
+        "rationale": "I will measure the starting compound’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is accompanied by low efflux."
+      },
+      "request_id": "decision-1"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will expand the potency search from the starting compound to identify additional candidates for low-efflux testing."
+      },
+      "request_id": "decision-2"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 42,
+        "exact_jumps": 1,
+        "rationale": "I will explore immediate neighbors of the potent starting compound to seek analogues that retain IRAK4 activity while offering opportunities for reduced efflux."
+      },
+      "request_id": "decision-3"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 27,
+        "rationale": "I will test the methylcyclopropyl analogue for retained potency, as removing the methoxy oxygen may reduce efflux while preserving the starting compound’s core and substituent geometry."
+      },
+      "request_id": "decision-4"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will measure MDR1-MDCK efflux for compound 27 to determine whether its improved IRAK4 potency is accompanied by low efflux."
+      },
+      "request_id": "decision-5"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 27,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 27’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is paired with low efflux."
+      },
+      "request_id": "decision-6"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore additional analogues for strong IRAK4 potency and opportunities to improve on the measured efflux ratios."
+      },
+      "request_id": "decision-7"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 27,
+        "exact_jumps": 1,
+        "rationale": "I will explore immediate neighbors of compound 27 to preserve its strong IRAK4 potency while seeking structural changes that may lower MDR1-mediated efflux."
+      },
+      "request_id": "decision-8"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 77,
+        "rationale": "I will test the fluorocyclopropyl analogue for retained potency while probing a compact substitution that may alter MDR1 recognition without adding hydrogen-bond donors."
+      },
+      "request_id": "decision-9"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will measure compound 77’s MDR1-MDCK efflux ratio to determine whether its improved IRAK4 potency is paired with sufficiently low efflux."
+      },
+      "request_id": "decision-10"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 77,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 77’s MDR1-MDCK efflux ratio to assess whether its strong IRAK4 potency is accompanied by low efflux."
+      },
+      "request_id": "decision-11"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will expand the potency search to identify additional candidates, since all measured compounds already have efflux results and the fluorocyclopropyl substitution increased efflux."
+      },
+      "request_id": "decision-12"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 27,
+        "exact_jumps": 1,
+        "rationale": "I will explore remaining immediate neighbors of compound 27, which combines strong potency with the lowest measured efflux, to seek analogues with improved transport properties."
+      },
+      "request_id": "decision-13"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 58,
+        "rationale": "I will test the dimethylcyclopropyl analogue for retained potency while exploring a nonpolar substitution that may improve efflux relative to the fluorinated analogue."
+      },
+      "request_id": "decision-14"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will seek additional potent analogues rather than prioritize efflux testing of compound 58, whose potency is substantially below the strongest measured candidates."
+      },
+      "request_id": "decision-15"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 27,
+        "exact_jumps": 2,
+        "rationale": "I will explore two-step neighbors of compound 27 to broaden structural diversity beyond cyclopropyl substitutions while seeking strong potency and lower efflux."
+      },
+      "request_id": "decision-16"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 11,
+        "rationale": "I will test the unsubstituted cyclopropyl analogue with an expanded bicyclic ether to explore retained potency and potentially reduced efflux without the unfavorable fluorocyclopropyl substitution."
+      },
+      "request_id": "decision-17"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will measure efflux for compound 11, the most potent candidate observed, to assess whether it also satisfies the low-efflux objective."
+      },
+      "request_id": "decision-18"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 11,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 11’s MDR1-MDCK efflux ratio to determine whether the strongest observed IRAK4 potency is accompanied by low efflux."
+      },
+      "request_id": "decision-19"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore additional potent analogues because the strongest measured candidates have not achieved joint qualification and the only untested efflux candidate has substantially weaker potency."
+      },
+      "request_id": "decision-20"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 11,
+        "exact_jumps": 1,
+        "rationale": "I will explore immediate neighbors of the most potent measured compound to seek analogues that preserve IRAK4 activity while offering lower MDR1-mediated efflux."
+      },
+      "request_id": "decision-21"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 37,
+        "rationale": "I will test compound 37 to combine the most potent measured bicyclic ether scaffold with the methylcyclopropyl substituent associated with the lowest observed efflux."
+      },
+      "request_id": "decision-22"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will measure compound 37’s efflux to assess whether its retained strong potency and methylcyclopropyl substitution provide a better balance of IRAK4 inhibition and transport."
+      },
+      "request_id": "decision-23"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 58,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 58’s efflux because it is the only available assay addressing the required secondary objective and may clarify the effect of dimethylcyclopropyl substitution."
+      },
+      "request_id": "decision-24"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will expand the potency search toward additional analogues that may combine strong IRAK4 inhibition with the lower efflux observed for the dimethylcyclopropyl substitution."
+      },
+      "request_id": "decision-25"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 58,
+        "exact_jumps": 1,
+        "rationale": "I will explore immediate neighbors of compound 58 to seek potency improvements around the analogue with the lowest measured efflux."
+      },
+      "request_id": "decision-26"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 63,
+        "rationale": "I will test the opposite dimethylcyclopropyl stereoisomer to seek improved potency while retaining the substitution associated with the lowest measured efflux."
+      },
+      "request_id": "decision-27"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will assess efflux for compound 63 to test whether its restored potency retains the favorable transport profile observed for the opposite dimethylcyclopropyl stereoisomer."
+      },
+      "request_id": "decision-28"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 63,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 63’s efflux to determine whether its strong potency accompanies the low efflux observed for its dimethylcyclopropyl stereoisomer."
+      },
+      "request_id": "decision-29"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore further analogues to improve the potency–efflux balance, since all measured compounds with supported efflux assays have already been tested."
+      },
+      "request_id": "decision-30"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 63,
+        "exact_jumps": 2,
+        "rationale": "I will explore two-step neighbors of compound 63 to broaden scaffold variation around a potent, relatively low-efflux analogue and seek an improved balance of both properties."
+      },
+      "request_id": "decision-31"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 68,
+        "rationale": "I will test compound 68 to explore whether cyclobutoxy substitution preserves strong IRAK4 potency while offering an alternative route to lower efflux in the methylcyclopropyl series."
+      },
+      "request_id": "decision-32"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will continue searching for potent analogues because compound 68’s reduced activity makes it a lower priority for joint qualification despite its unexplored efflux."
+      },
+      "request_id": "decision-33"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 63,
+        "exact_jumps": 1,
+        "rationale": "I will explore immediate neighbors of compound 63 to seek improvements in efflux while preserving its strong potency and avoiding the potency loss observed with cyclobutoxy substitution."
+      },
+      "request_id": "decision-34"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 65,
+        "rationale": "I will test the ethylcyclopropyl analogue to seek strong potency while extending the nonpolar substitution pattern associated with lower measured efflux."
+      },
+      "request_id": "decision-35"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will continue exploring potency because the newly measured ethylcyclopropyl analogue is weaker than the leading candidates and further structural variation may improve the potency–efflux balance."
+      },
+      "request_id": "decision-36"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 11,
+        "exact_jumps": 2,
+        "rationale": "I will explore two-step neighbors of the most potent measured compound to broaden scaffold variation and seek analogues that retain strong IRAK4 inhibition with lower efflux."
+      },
+      "request_id": "decision-37"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 49,
+        "rationale": "I will test the ethyl-substituted bicyclic ether analogue to seek retained potency around compound 11’s scaffold while probing a nonpolar modification that may reduce efflux."
+      },
+      "request_id": "decision-38"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 49 to test whether its strong IRAK4 potency is paired with improved transport following the bicyclic ether modification."
+      },
+      "request_id": "decision-39"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 49,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 49’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is accompanied by reduced efflux after the bicyclic ether modification."
+      },
+      "request_id": "decision-40"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore additional potent analogues to seek lower efflux than compound 49 while retaining strong IRAK4 inhibition."
+      },
+      "request_id": "decision-41"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 49,
+        "exact_jumps": 1,
+        "rationale": "I will explore immediate neighbors of compound 49 to seek lower efflux while preserving the strong potency observed for its ethyl-substituted bicyclic ether scaffold."
+      },
+      "request_id": "decision-42"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 18,
+        "rationale": "I will test the unsubstituted bicyclic ether analogue to assess whether reduced steric bulk preserves strong IRAK4 potency while providing another opportunity for lower efflux."
+      },
+      "request_id": "decision-43"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 18 to determine whether its strong IRAK4 potency is accompanied by low MDR1-mediated efflux."
+      },
+      "request_id": "decision-44"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 18,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 18’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is paired with low efflux."
+      },
+      "request_id": "decision-45"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore additional analogues for strong IRAK4 potency and lower efflux, since the latest potent candidate showed increased MDR1-mediated efflux."
+      },
+      "request_id": "decision-46"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 49,
+        "exact_jumps": 2,
+        "rationale": "I will explore two-step neighbors of compound 49 to broaden structural variation around a potent, relatively low-efflux scaffold and seek further improvements in the potency–efflux balance."
+      },
+      "request_id": "decision-47"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 28,
+        "rationale": "I will test the ring-contracted ethyl-substituted bicyclic ether analogue to seek retained strong potency while preserving the nonpolar substitution associated with relatively low efflux in compound 49."
+      },
+      "request_id": "decision-48"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 28 to determine whether its joint-highest observed IRAK4 potency is accompanied by low MDR1-mediated efflux."
+      },
+      "request_id": "decision-49"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 28,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 28’s MDR1-MDCK efflux ratio to test whether its joint-highest observed IRAK4 potency is accompanied by low efflux."
+      },
+      "request_id": "decision-50"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore additional analogues around the potent, relatively low-efflux candidates to seek further improvements in the potency–efflux balance."
+      },
+      "request_id": "decision-51"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 28,
+        "exact_jumps": 1,
+        "rationale": "I will explore immediate neighbors of compound 28 to seek lower efflux while retaining its joint-highest observed IRAK4 potency."
+      },
+      "request_id": "decision-52"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 34,
+        "rationale": "I will test the bicyclic ether stereoisomer of compound 11 to seek retained high potency while probing whether stereochemistry can improve its efflux profile."
+      },
+      "request_id": "decision-53"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 34 to test whether its joint-highest observed potency is accompanied by improved transport relative to its bicyclic ether stereoisomer."
+      },
+      "request_id": "decision-54"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 34,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 34’s MDR1-MDCK efflux ratio to test whether its joint-highest observed potency is paired with lower efflux than its bicyclic ether stereoisomer."
+      },
+      "request_id": "decision-55"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore additional analogues to seek lower efflux while retaining strong IRAK4 potency, since the latest bicyclic ether stereoisomer did not improve the measured transport profile."
+      },
+      "request_id": "decision-56"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 28,
+        "exact_jumps": 2,
+        "rationale": "I will explore two-step neighbors of compound 28 to broaden structural variation around a highly potent, relatively low-efflux scaffold and seek a better balance of both objectives."
+      },
+      "request_id": "decision-57"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 2,
+        "rationale": "I will test the sec-butoxy analogue of compound 11 to seek retained high potency while exploring a modest nonpolar substitution that may reduce efflux."
+      },
+      "request_id": "decision-58"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will continue exploring potency to identify stronger candidates with potential for low efflux, since the latest sec-butoxy analogue is weaker than the leading measured compounds."
+      },
+      "request_id": "decision-59"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 28,
+        "exact_jumps": 3,
+        "rationale": "I will explore three-step neighbors of compound 28 to diversify beyond the tested local analogues while seeking strong IRAK4 potency and lower MDR1-mediated efflux."
+      },
+      "request_id": "decision-60"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 86,
+        "rationale": "I will test the alternative heteroaryl amide to explore whether removing the pyridone carbonyl preserves strong IRAK4 potency while reducing features that may contribute to MDR1 recognition."
+      },
+      "request_id": "decision-61"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will continue searching for stronger IRAK4 inhibitors with potential for low efflux, since the alternative heteroaryl amide is less potent than the leading measured candidates."
+      },
+      "request_id": "decision-62"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 28,
+        "exact_jumps": 1,
+        "rationale": "I will explore remaining immediate neighbors of compound 28 to seek substitutions that lower efflux while retaining its strong measured IRAK4 potency."
+      },
+      "request_id": "decision-63"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 8,
+        "rationale": "I will test the tetrahydropyranyl analogue to explore whether a simpler cyclic ether retains strong IRAK4 potency while offering a different efflux profile from the bridged ethers."
+      },
+      "request_id": "decision-64"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 8 to test whether its joint-highest observed IRAK4 potency is accompanied by low MDR1-mediated efflux."
+      },
+      "request_id": "decision-65"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 8,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 8’s MDR1-MDCK efflux ratio to test whether its joint-highest observed IRAK4 potency is accompanied by low efflux."
+      },
+      "request_id": "decision-66"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore additional analogues to seek strong IRAK4 potency with lower efflux, since the latest highly potent candidate did not achieve joint qualification."
+      },
+      "request_id": "decision-67"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 8,
+        "exact_jumps": 1,
+        "rationale": "I will explore immediate neighbors of compound 8 to seek lower-efflux cyclic ether analogues while retaining its joint-highest observed IRAK4 potency."
+      },
+      "request_id": "decision-68"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 56,
+        "rationale": "I will test the opposite tetrahydropyranyl stereoisomer to seek retained high IRAK4 potency while probing whether stereochemistry can lower efflux relative to compound 8."
+      },
+      "request_id": "decision-69"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 56 to determine whether the strongest observed IRAK4 potency is accompanied by low MDR1-mediated efflux."
+      },
+      "request_id": "decision-70"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 56,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 56’s MDR1-MDCK efflux ratio to test whether the strongest observed IRAK4 potency is accompanied by low efflux."
+      },
+      "request_id": "decision-71"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore additional analogues to seek lower efflux while retaining strong IRAK4 potency, since the most potent measured compound has an unfavorable efflux ratio relative to other tested candidates."
+      },
+      "request_id": "decision-72"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 56,
+        "exact_jumps": 1,
+        "rationale": "I will explore immediate neighbors of compound 56 to seek modifications that reduce efflux while retaining its exceptionally strong measured IRAK4 potency."
+      },
+      "request_id": "decision-73"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 26,
+        "rationale": "I will test the methylene-linked tetrahydrofuran analogue to seek retained strong IRAK4 potency while exploring a different ether geometry that may improve efflux."
+      },
+      "request_id": "decision-74"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 26 to assess whether its strong IRAK4 potency is accompanied by improved transport with the methylene-linked tetrahydrofuran substituent."
+      },
+      "request_id": "decision-75"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 26,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 26’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is accompanied by low efflux in the methylene-linked tetrahydrofuran series."
+      },
+      "request_id": "decision-76"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore additional analogues for strong IRAK4 potency and lower efflux, since the latest cyclic ether modification increased the measured efflux ratio."
+      },
+      "request_id": "decision-77"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 56,
+        "exact_jumps": 2,
+        "rationale": "I will explore two-step neighbors of compound 56 to broaden structural variation around the strongest measured IRAK4 inhibitor while seeking modifications that could reduce efflux."
+      },
+      "request_id": "decision-78"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 83,
+        "rationale": "I will test the spirocyclopropyl analogue of compound 11 to seek retained high potency while exploring a compact nonpolar substituent that may lower efflux."
+      },
+      "request_id": "decision-79"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 83 to test whether its strong IRAK4 potency is accompanied by improved transport from the compact spirocyclopropyl substitution."
+      },
+      "request_id": "decision-80"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 83,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 83’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is paired with reduced efflux from the spirocyclopropyl substitution."
+      },
+      "request_id": "decision-81"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore analogues of compound 83 to seek improved IRAK4 potency while retaining its lowest observed efflux ratio."
+      },
+      "request_id": "decision-82"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 83,
+        "exact_jumps": 1,
+        "rationale": "I will explore immediate neighbors of compound 83 to seek improved IRAK4 potency while retaining the lowest efflux ratio observed in the measured series."
+      },
+      "request_id": "decision-83"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 1,
+        "rationale": "I will test the opposite spirocyclopropyl stereoisomer of compound 83 to seek improved IRAK4 potency while retaining the substitution associated with the lowest observed efflux."
+      },
+      "request_id": "decision-84"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore further analogues of the low-efflux spirocyclopropyl series to seek stronger IRAK4 potency, since the latest stereoisomer is weaker than compound 83."
+      },
+      "request_id": "decision-85"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 83,
+        "exact_jumps": 2,
+        "rationale": "I will explore two-step neighbors of compound 83 to seek potency-enhancing scaffold changes while retaining structural features associated with its lowest observed efflux."
+      },
+      "request_id": "decision-86"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 84,
+        "rationale": "I will test the alternative methylcyclopropyl stereoisomer to seek improved potency while retaining a nonpolar substituent associated with relatively low efflux."
+      },
+      "request_id": "decision-87"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will continue searching for stronger IRAK4 inhibitors with low-efflux potential, since the latest methylcyclopropyl stereoisomer is less potent than the leading measured candidates."
+      },
+      "request_id": "decision-88"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 83,
+        "exact_jumps": 3,
+        "rationale": "I will explore three-step neighbors of compound 83 to broaden the search for potency-enhancing changes around the lowest-efflux measured analogue."
+      },
+      "request_id": "decision-89"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 21,
+        "rationale": "I will test the fluoromethyl bicyclic ether analogue to seek retained high potency while probing a new substituent that may alter efflux relative to the potent methyl and ethyl analogues."
+      },
+      "request_id": "decision-90"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 21 to test whether its exceptionally strong IRAK4 potency is accompanied by low MDR1-mediated efflux."
+      },
+      "request_id": "decision-91"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 21,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 21’s MDR1-MDCK efflux ratio to test whether its exceptionally strong IRAK4 potency is accompanied by low efflux."
+      },
+      "request_id": "decision-92"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore additional analogues to seek strong IRAK4 potency with lower efflux, since compound 21’s high potency was accompanied by an elevated efflux ratio."
+      },
+      "request_id": "decision-93"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 28,
+        "exact_jumps": 1,
+        "rationale": "I will explore remaining immediate neighbors of compound 28 to seek reduced efflux while preserving its high potency and relatively favorable measured transport profile."
+      },
+      "request_id": "decision-94"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 82,
+        "rationale": "I will test the unsubstituted compact bicyclic ether analogue to seek retained high IRAK4 potency while exploring a transport profile distinct from the unfavorable fluoromethyl and methylene-linked ether analogues."
+      },
+      "request_id": "decision-95"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 82 to test whether its strong IRAK4 potency is accompanied by low MDR1-mediated efflux."
+      },
+      "request_id": "decision-96"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 82,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 82’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is accompanied by low efflux."
+      },
+      "request_id": "decision-97"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore additional analogues to seek high IRAK4 potency with lower efflux, since the latest compact bicyclic ether analogue showed markedly elevated MDR1-mediated efflux."
+      },
+      "request_id": "decision-98"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 83,
+        "exact_jumps": 1,
+        "rationale": "I will explore remaining immediate neighbors of compound 83 to seek potency improvements while retaining structural features associated with its lowest measured efflux."
+      },
+      "request_id": "decision-99"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 50,
+        "rationale": "I will test the alternative trans-methylcyclopropyl stereoisomer to seek improved IRAK4 potency while retaining a nonpolar substitution associated with lower efflux than the fluorinated analogues."
+      },
+      "request_id": "decision-100"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 50 to test whether its strong IRAK4 potency is accompanied by low MDR1-mediated efflux."
+      },
+      "request_id": "decision-101"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 1,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 1’s efflux to determine whether the low efflux of compound 83 is retained in its spirocyclopropyl stereoisomer and inform further analogue selection."
+      },
+      "request_id": "decision-102"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore further analogues to seek higher IRAK4 potency while retaining the low efflux observed for both spirocyclopropyl stereoisomers."
+      },
+      "request_id": "decision-103"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 50,
+        "exact_jumps": 1,
+        "rationale": "I will explore immediate neighbors of compound 50 to seek further potency gains while probing nonpolar substituent changes that may retain favorable efflux."
+      },
+      "request_id": "decision-104"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 44,
+        "rationale": "I will test the cis-methylcyclopropyl analogue to seek improved potency while favoring nonfluorinated substitution associated with lower measured efflux in related compounds."
+      },
+      "request_id": "decision-105"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 44 to test whether its exceptionally strong IRAK4 potency is accompanied by low MDR1-mediated efflux."
+      },
+      "request_id": "decision-106"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 44,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 44’s MDR1-MDCK efflux ratio to test whether its exceptionally strong IRAK4 potency is accompanied by low efflux."
+      },
+      "request_id": "decision-107"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore additional analogues to seek stronger IRAK4 potency alongside the low efflux observed in the spirocyclopropyl series, since compound 44 showed elevated efflux."
+      },
+      "request_id": "decision-108"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 83,
+        "exact_jumps": 2,
+        "rationale": "I will explore two-step neighbors of compound 83 to seek potency-enhancing scaffold changes that may preserve the low efflux observed for the spirocyclopropyl series."
+      },
+      "request_id": "decision-109"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 32,
+        "rationale": "I will test the methoxymethyl bicyclic ether analogue to seek retained high IRAK4 potency while exploring a new substituent that may alter efflux relative to the methyl and fluoromethyl analogues."
+      },
+      "request_id": "decision-110"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 32 to test whether its high IRAK4 potency is accompanied by low MDR1-mediated efflux."
+      },
+      "request_id": "decision-111"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 32,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 32’s MDR1-MDCK efflux ratio to test whether its high IRAK4 potency is accompanied by low efflux."
+      },
+      "request_id": "decision-112"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore additional analogues to seek high IRAK4 potency with lower efflux, since the latest potent methoxymethyl analogue showed elevated MDR1-mediated efflux."
+      },
+      "request_id": "decision-113"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 56,
+        "exact_jumps": 3,
+        "rationale": "I will explore three-step neighbors of the most potent measured compound to broaden the remaining search toward structural combinations that may retain high IRAK4 potency while reducing efflux."
+      },
+      "request_id": "decision-114"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 80,
+        "rationale": "I will test the sec-butoxy analogue to seek high IRAK4 potency while exploring a nonpolar modification that may reduce efflux without adding the unfavorable fluorocyclopropyl or methoxymethyl groups."
+      },
+      "request_id": "decision-115"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 80 to test whether its strong IRAK4 potency is accompanied by improved transport following sec-butoxy substitution."
+      },
+      "request_id": "decision-116"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 80,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 80’s MDR1-MDCK efflux ratio to test whether its strong IRAK4 potency is accompanied by reduced efflux following sec-butoxy substitution."
+      },
+      "request_id": "decision-117"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore additional analogues to seek high IRAK4 potency with lower efflux, since the latest sec-butoxy analogue did not improve the measured transport profile."
+      },
+      "request_id": "decision-118"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 83,
+        "exact_jumps": 1,
+        "rationale": "I will revisit remaining immediate neighbors of compound 83 to prioritize potency improvements around the spirocyclopropyl substitution associated with the lowest measured efflux."
+      },
+      "request_id": "decision-119"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 72,
+        "rationale": "I will test the cis-fluorocyclopropyl analogue to seek the potency gains observed for the corresponding methyl analogue while probing whether fluorination changes its unfavorable efflux profile."
+      },
+      "request_id": "decision-120"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 72 to test whether its strong IRAK4 potency is accompanied by improved transport relative to the tested fluorocyclopropyl analogue."
+      },
+      "request_id": "decision-121"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 72,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 72’s MDR1-MDCK efflux ratio to assess whether its strong IRAK4 potency is accompanied by lower efflux than the previously tested fluorocyclopropyl analogue."
+      },
+      "request_id": "decision-122"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore additional analogues to seek higher IRAK4 potency with the low efflux observed in the spirocyclopropyl series, rather than prioritize weaker measured candidates."
+      },
+      "request_id": "decision-123"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 28,
+        "exact_jumps": 2,
+        "rationale": "I will explore remaining two-step neighbors of compound 28 to seek lower efflux while retaining the high potency of its relatively favorable bicyclic ether series."
+      },
+      "request_id": "decision-124"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 14,
+        "rationale": "I will test the bicyclic ether stereoisomer of compound 83 to seek improved IRAK4 potency while retaining the spirocyclopropyl substituent associated with the lowest measured efflux."
+      },
+      "request_id": "decision-125"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will continue exploring potency to identify stronger analogues that may retain low efflux, since the latest spirocyclopropyl analogue is weaker than the leading measured candidates."
+      },
+      "request_id": "decision-126"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 28,
+        "exact_jumps": 1,
+        "rationale": "I will explore remaining immediate neighbors of compound 28 to seek potency-preserving modifications that improve on its relatively low measured efflux."
+      },
+      "request_id": "decision-127"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 5,
+        "rationale": "I will test the compact fluoromethyl bicyclic ether analogue to seek the high potency observed for compound 21 while probing whether ring contraction improves its efflux profile."
+      },
+      "request_id": "decision-128"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will continue searching for higher-potency analogues with low-efflux potential, since compound 5 is less potent than the leading measured candidates."
+      },
+      "request_id": "decision-129"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 83,
+        "exact_jumps": 3,
+        "rationale": "I will explore three-step neighbors of compound 83 to seek more potent scaffold combinations that may preserve the low efflux associated with its spirocyclopropyl substituent."
+      },
+      "request_id": "decision-130"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 17,
+        "rationale": "I will test the bicyclic ether stereoisomer of highly potent compound 44 to seek retained potency while probing whether altered stereochemistry can improve its efflux profile."
+      },
+      "request_id": "decision-131"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 17 to test whether its exceptionally strong IRAK4 potency is accompanied by lower efflux than its bicyclic ether stereoisomer."
+      },
+      "request_id": "decision-132"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 17,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 17’s MDR1-MDCK efflux ratio to test whether its exceptionally strong IRAK4 potency accompanies lower efflux than its bicyclic ether stereoisomer."
+      },
+      "request_id": "decision-133"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore additional analogues for high IRAK4 potency and lower efflux, since the latest highly potent stereoisomer retained an unfavorable efflux ratio."
+      },
+      "request_id": "decision-134"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 63,
+        "exact_jumps": 3,
+        "rationale": "I will explore three-step neighbors of compound 63 to seek higher-potency scaffold combinations incorporating nonpolar substituents associated with relatively low measured efflux."
+      },
+      "request_id": "decision-135"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 20,
+        "rationale": "I will test the remaining spirocyclopropyl stereochemical combination to seek improved IRAK4 potency while retaining the substituent associated with the lowest measured efflux."
+      },
+      "request_id": "decision-136"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore additional analogues for stronger IRAK4 potency with low-efflux potential, since the latest spirocyclopropyl stereoisomer remains less potent than the leading measured candidates."
+      },
+      "request_id": "decision-137"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 28,
+        "exact_jumps": 3,
+        "rationale": "I will explore three-step neighbors of compound 28 to seek alternative structural combinations that retain its high potency while improving its relatively favorable efflux profile."
+      },
+      "request_id": "decision-138"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 40,
+        "rationale": "I will test the sec-butoxy analogue of highly potent compound 21 to seek retained IRAK4 potency while probing whether increased nonpolar substitution improves its efflux profile."
+      },
+      "request_id": "decision-139"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will search for additional high-potency analogues with low-efflux potential, since compound 40 is less potent than the leading measured candidates."
+      },
+      "request_id": "decision-140"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 56,
+        "exact_jumps": 2,
+        "rationale": "I will explore remaining two-step neighbors of the most potent measured compound to seek analogues that preserve strong IRAK4 inhibition while offering lower efflux."
+      },
+      "request_id": "decision-141"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 12,
+        "rationale": "I will test the N-methyl pyridone analogue to explore whether reduced substituent size preserves high IRAK4 potency while offering a distinct efflux profile from the extensively tested cyclopropyl series."
+      },
+      "request_id": "decision-142"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will use the remaining potency allowance to seek stronger IRAK4 inhibitors with low-efflux potential, since compound 12 is less potent than the leading measured candidates."
+      },
+      "request_id": "decision-143"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 56,
+        "exact_jumps": 1,
+        "rationale": "I will explore remaining immediate neighbors of the strongest measured IRAK4 inhibitor to seek potency-preserving structural changes that may lower efflux."
+      },
+      "request_id": "decision-144"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 13,
+        "rationale": "I will test the remaining tetrahydrofuran stereoisomer to assess whether altered ether geometry improves IRAK4 potency relative to compound 26."
+      },
+      "request_id": "decision-145"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will use the remaining potency allowance to seek stronger IRAK4 inhibitors with low-efflux potential, since the latest tetrahydrofuran stereoisomer did not improve potency over compound 26."
+      },
+      "request_id": "decision-146"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 63,
+        "exact_jumps": 2,
+        "rationale": "I will explore remaining two-step neighbors of compound 63 to seek potency-enhancing changes around a nonpolar substituent associated with relatively low measured efflux."
+      },
+      "request_id": "decision-147"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 54,
+        "rationale": "I will test the remaining trans-methylcyclopropyl bicyclic ether stereoisomer to seek high IRAK4 potency while avoiding fluorinated substitutions associated with elevated measured efflux."
+      },
+      "request_id": "decision-148"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will continue exploring potency to seek stronger IRAK4 inhibitors with low-efflux potential, since compound 54 does not improve on the leading measured candidates."
+      },
+      "request_id": "decision-149"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 58,
+        "exact_jumps": 2,
+        "rationale": "I will explore two-step neighbors of the low-efflux dimethylcyclopropyl analogue to seek scaffold changes that improve IRAK4 potency while preserving favorable transport."
+      },
+      "request_id": "decision-150"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 22,
+        "rationale": "I will test the alternative cis-fluorocyclopropyl stereoisomer to seek improved IRAK4 potency while probing stereochemical variation that could alter efflux relative to compound 72."
+      },
+      "request_id": "decision-151"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 22 to test whether its high IRAK4 potency is accompanied by improved transport relative to the other fluorocyclopropyl analogues."
+      },
+      "request_id": "decision-152"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 22,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 22’s MDR1-MDCK efflux ratio to test whether its high IRAK4 potency is accompanied by lower efflux than the other measured fluorocyclopropyl analogues."
+      },
+      "request_id": "decision-153"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will use the remaining potency allowance to seek additional highly potent analogues with low-efflux potential, since the latest fluorocyclopropyl candidate showed elevated efflux."
+      },
+      "request_id": "decision-154"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 28,
+        "exact_jumps": 3,
+        "rationale": "I will explore remaining three-step neighbors of compound 28 to seek structural alternatives that preserve its high IRAK4 potency while improving its relatively favorable efflux profile."
+      },
+      "request_id": "decision-155"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 29,
+        "rationale": "I will test the opposite sec-butoxy stereoisomer of compound 80 to seek improved IRAK4 potency while avoiding fluorocyclopropyl and methoxymethyl substitutions associated with elevated efflux."
+      },
+      "request_id": "decision-156"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will use the remaining potency allowance to seek additional highly potent analogues with low-efflux potential, since compound 29 is weaker than the leading measured candidates."
+      },
+      "request_id": "decision-157"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 83,
+        "exact_jumps": 3,
+        "rationale": "I will explore remaining three-step neighbors of compound 83 to seek potency-enhancing structural combinations that may preserve the low efflux associated with its spirocyclopropyl substitution."
+      },
+      "request_id": "decision-158"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 81,
+        "rationale": "I will test the remaining cis-methylcyclopropyl stereoisomer to seek the high potency observed in related expanded bicyclic ethers while probing a potentially different efflux profile on the compact scaffold."
+      },
+      "request_id": "decision-159"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will use the remaining potency allowance to seek stronger IRAK4 inhibitors with low-efflux potential, since the latest methylcyclopropyl stereoisomer is substantially weaker than the leading measured candidates."
+      },
+      "request_id": "decision-160"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 56,
+        "exact_jumps": 3,
+        "rationale": "I will explore remaining three-step neighbors of the most potent measured compound to seek structurally distinct analogues that may combine high IRAK4 potency with lower efflux."
+      },
+      "request_id": "decision-161"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 74,
+        "rationale": "I will test the compact bicyclic ether N-methyl analogue to seek high IRAK4 potency while exploring a less bulky substituent distinct from the fluorocyclopropyl groups associated with elevated efflux."
+      },
+      "request_id": "decision-162"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will use the remaining potency allowance to seek stronger IRAK4 inhibitors with low-efflux potential, since compound 74 is less potent than the leading measured candidates."
+      },
+      "request_id": "decision-163"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 28,
+        "exact_jumps": 2,
+        "rationale": "I will explore remaining two-step neighbors of compound 28 to seek analogues that retain its high IRAK4 potency while improving its relatively favorable efflux profile."
+      },
+      "request_id": "decision-164"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 10,
+        "rationale": "I will test the opposite sec-butoxy stereoisomer of compound 2 to seek improved IRAK4 potency while exploring a nonpolar modification that may lower efflux."
+      },
+      "request_id": "decision-165"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will use the remaining potency allowance to seek stronger IRAK4 inhibitors with low-efflux potential, since compound 10 does not exceed the leading measured candidates."
+      },
+      "request_id": "decision-166"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 83,
+        "exact_jumps": 2,
+        "rationale": "I will explore remaining two-step neighbors of compound 83 to seek potency-enhancing changes around the spirocyclopropyl series with the lowest measured efflux."
+      },
+      "request_id": "decision-167"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 66,
+        "rationale": "I will test the stereodefined fluoromethyl bicyclic ether analogue to seek the high potency observed for compound 21 while probing whether stereochemistry may improve its efflux profile."
+      },
+      "request_id": "decision-168"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 66 to test whether its exceptionally strong IRAK4 potency is accompanied by lower efflux than the related fluoromethyl analogue."
+      },
+      "request_id": "decision-169"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 66,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 66’s MDR1-MDCK efflux ratio to test whether its exceptionally strong IRAK4 potency is paired with low efflux."
+      },
+      "request_id": "decision-170"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will use the final potency measurement to seek another highly potent candidate with potential for low efflux before completing supported secondary assays."
+      },
+      "request_id": "decision-171"
+    },
+    {
+      "action": {
+        "action": "branch",
+        "branch_compound_id": 28,
+        "exact_jumps": 2,
+        "rationale": "I will explore remaining two-step neighbors of compound 28 to select a final potency candidate that may improve on its relatively favorable potency–efflux balance."
+      },
+      "request_id": "decision-172"
+    },
+    {
+      "action": {
+        "action": "assay_potency",
+        "compound_id": 36,
+        "rationale": "I will test the remaining cis-methylcyclopropyl stereoisomer to seek the high potency observed in related analogues while probing a stereochemical change that may alter efflux."
+      },
+      "request_id": "decision-173"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will acquire remaining supported efflux measurements for potency-tested compounds, since the potency allowance is exhausted and secondary measurements are still available."
+      },
+      "request_id": "decision-174"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 54,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 54’s efflux because it has the highest measured potency among candidates with an unpurchased supported efflux assay."
+      },
+      "request_id": "decision-175"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will acquire remaining supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."
+      },
+      "request_id": "decision-176"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 10,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 10’s efflux to assess the required secondary objective for one of the most potent remaining candidates with a supported efflux assay."
+      },
+      "request_id": "decision-177"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."
+      },
+      "request_id": "decision-178"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 13,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 13’s efflux because it has the highest measured potency among remaining candidates with a supported, unpurchased assay for the required secondary objective."
+      },
+      "request_id": "decision-179"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will continue purchasing supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."
+      },
+      "request_id": "decision-180"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 40,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 40’s efflux because it has the highest measured potency among remaining candidates with a supported, unpurchased assay for the required secondary objective."
+      },
+      "request_id": "decision-181"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."
+      },
+      "request_id": "decision-182"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 29,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 29’s efflux to assess the required secondary objective for one of the most potent remaining candidates with a supported efflux assay."
+      },
+      "request_id": "decision-183"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."
+      },
+      "request_id": "decision-184"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 5,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 5’s efflux because it has the highest measured potency among remaining candidates with a supported, unpurchased assay for the required secondary objective."
+      },
+      "request_id": "decision-185"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."
+      },
+      "request_id": "decision-186"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 20,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 20’s efflux because it has the highest measured potency among remaining candidates with a supported, unpurchased assay for the required secondary objective."
+      },
+      "request_id": "decision-187"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."
+      },
+      "request_id": "decision-188"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 36,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 36’s efflux because it has the highest measured potency among remaining candidates with a supported, unpurchased assay for the required secondary objective."
+      },
+      "request_id": "decision-189"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."
+      },
+      "request_id": "decision-190"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 2,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 2’s efflux because it has the highest measured potency among remaining candidates with a supported, unpurchased assay for the required secondary objective."
+      },
+      "request_id": "decision-191"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."
+      },
+      "request_id": "decision-192"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 14,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 14’s efflux because it has the highest measured potency among remaining candidates with a supported, unpurchased assay for the required secondary objective."
+      },
+      "request_id": "decision-193"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."
+      },
+      "request_id": "decision-194"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 84,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 84’s efflux because it has the highest measured potency among remaining candidates with a supported, unpurchased assay for the required secondary objective."
+      },
+      "request_id": "decision-195"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will continue acquiring supported efflux measurements for potency-tested compounds because the potency allowance is exhausted and endpoint assays remain available."
+      },
+      "request_id": "decision-196"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 81,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 81’s efflux because it has the higher measured potency of the two remaining candidates with supported assays for the required secondary objective."
+      },
+      "request_id": "decision-197"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will acquire remaining supported endpoint measurements because the potency allowance is exhausted and endpoint assays remain available."
+      },
+      "request_id": "decision-198"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 68,
+        "endpoint_id": "E003",
+        "rationale": "I will measure compound 68’s efflux because it is the only remaining supported assay for the required secondary objective."
+      },
+      "request_id": "decision-199"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will acquire remaining supported endpoint measurements because the potency allowance is exhausted and endpoint assays remain available."
+      },
+      "request_id": "decision-200"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 56,
+        "endpoint_id": "E002",
+        "rationale": "I will measure brain partitioning for the most potent observed compound as supplementary characterization, since no supported unpurchased efflux assays remain."
+      },
+      "request_id": "decision-201"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will acquire remaining supported endpoint measurements because the potency allowance is exhausted and endpoint assays remain available."
+      },
+      "request_id": "decision-202"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 28,
+        "endpoint_id": "E001",
+        "rationale": "I will measure compound 28’s solubility for supplementary characterization of a potent, relatively low-efflux analogue, since no supported unpurchased efflux assays remain."
+      },
+      "request_id": "decision-203"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will acquire remaining supported endpoint measurements because the potency allowance is exhausted and endpoint assays remain available."
+      },
+      "request_id": "decision-204"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 83,
+        "endpoint_id": "E001",
+        "rationale": "I will measure compound 83’s solubility for supplementary characterization of a low-efflux analogue, since no supported unpurchased assays for the required efflux objective remain."
+      },
+      "request_id": "decision-205"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will acquire remaining supported endpoint measurements because the potency allowance is exhausted and endpoint assays remain available."
+      },
+      "request_id": "decision-206"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 54,
+        "endpoint_id": "E002",
+        "rationale": "I will measure compound 54’s brain partitioning for supplementary characterization of a potent, relatively low-efflux analogue, since no supported unpurchased efflux assays remain."
+      },
+      "request_id": "decision-207"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will acquire remaining supported endpoint measurements because the potency allowance is exhausted and endpoint assays remain available."
+      },
+      "request_id": "decision-208"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 63,
+        "endpoint_id": "E002",
+        "rationale": "I will measure compound 63’s brain partitioning for supplementary characterization of a potent, relatively low-efflux analogue, since no supported unpurchased efflux assays remain."
+      },
+      "request_id": "decision-209"
+    },
+    {
+      "action": {
+        "action": "choose_mode",
+        "mode": "endpoint",
+        "rationale": "I will acquire the final supported endpoint measurement because the potency allowance is exhausted and one endpoint assay remains available."
+      },
+      "request_id": "decision-210"
+    },
+    {
+      "action": {
+        "action": "assay_endpoint",
+        "compound_id": 34,
+        "endpoint_id": "E002",
+        "rationale": "I will measure compound 34’s brain partitioning for supplementary characterization of a highly potent analogue, since no supported unpurchased efflux assays remain."
+      },
+      "request_id": "decision-211"
+    }
+  ]
+}

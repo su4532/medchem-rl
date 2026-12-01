@@ -1,0 +1,267 @@
+{
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "stage": "potency_selection",
+  "input": {
+    "protocol": "multienv-separate10pct-astra-low-v1",
+    "task": "Recover as many distinct jointly qualifying compounds as possible within the fixed assay allowance. A joint qualifier is in the top 10% for primary potency AND in the top 10% for every named secondary objective. Each top decile uses ceil(0.10*n) ranks with all ties included: primary ranks all graph compounds; a secondary ranks compounds with a recorded, nonconflicting numeric measurement or bound for that exact assay and condition. The declared lower/higher direction defines better secondary values; higher primary pActivity is better. Bounds remain intervals; only membership established for every value consistent with the bounds qualifies. Missing secondary values are unknown, not negative outcomes. Only measurements actually purchased in this episode establish recovery; a qualifier needs primary and all required secondary measurements. Numerical thresholds, unmeasured outcomes, and success status stay hidden. Continue after the first hit to recover more compounds. There is one free starting potency result. There are SEPARATE assay allowances: floor(0.10*N) potency measurements, including the supplied starting potency, and floor(0.10*N) purchased compound-secondary-endpoint measurements. N is the full compound count for BOTH caps, not the number with archived secondary labels. Each valid assay uses one unit of its own allowance; allowances cannot be transferred. A mode disappears when its cap is reached or no supported assay remains. These are benchmark assay counts, not experimental price estimates. At mode stage choose potency or endpoint, or stop. Potency mode chooses an already potency-measured branch and an exact shortest-path distance of 1, 2, or 3, then assays one of ALL unmeasured choices in that shell. Intermediate and merely displayed structures are not measured and do not unlock branches. Endpoint mode assays one listed secondary endpoint of a previously potency-measured compound; only that endpoint is revealed. Lists express recorded-data support, not a recommendation. Unsupported, duplicate, and malformed requests do not spend assays. An unfavorable valid result does spend an assay. Return exactly one stage-appropriate action with a brief prospective rationale, one sentence of at most 40 words and 400 characters. Each decision may use a fresh call with this full observed ledger and saved decision sentences; prior hidden reasoning is not part of the observation. Numeric IDs carry no assay information.",
+    "stage": "potency_selection",
+    "revision": 2,
+    "environment_compounds": 119,
+    "total_assay_allowance": 22,
+    "assays_used_including_free_start": 1,
+    "assays_remaining": 21,
+    "costs": {
+      "potency": 1,
+      "endpoint": 1,
+      "choose_mode": 0,
+      "branch": 0
+    },
+    "primary_context": {
+      "target": "Menin",
+      "endpoint": "IC50 (nM)",
+      "unit": "nM",
+      "assay": "Fluorescence Polarization (FP) Competitive Binding Assay",
+      "assay_description": "A fluorescence polarization (FP) competitive binding assay was used to determine the binding affinities of representative menin inhibitors. A FAM labeled fluorescent probe was designed and synthesized based on a MLL1 peptide (FAM-MM2). Equilibrium dissociation constant (Kd) value of FAM-MM2 to menin protein was determined from protein saturation experiments by monitoring the total fluorescence polarization of mixtures composed with the fluorescent probe at a fixed concentration and the protein with increasing concentrations up to full saturation. Serial dilutions of the protein were mixed with FAM-MM2 to a final volume of 200 μl in the assay buffer (PBS with 0.02% Bovine γ-Globulin and 4% DMSO. 0.01% Triton X-100 was added right before assays). Final FAM-MM2 concentration was 2 nM. Plates were incubated at room temperature for 30 minutes with gentle shaking to assure equilibrium. FP values in millipolarization units (mP) were measured using the Infinite M-1000 plate reader (Tecan U.S., Research Triangle Park, N.C.) in Microfluor 1 96-well, black, v-bottom plates (Thermo Scientific, Waltham, Mash.) at an excitation wavelength of 485 nm and an emission wavelength of 530 nm. Kd value of FAM-MM2, which was calculated by fitting the sigmoidal dose-dependent FP increases as a function of protein concentrations using Graphpad Prism 6.0 software (Graphpad Software, San Diego, Calif.), is determined as 1.4 nM."
+    },
+    "secondary_objectives": [
+      {
+        "endpoint_id": "E002",
+        "direction": "lower",
+        "purpose": "Improve growth inhibition in the stated leukemia cell assay; lower cellular IC50 is better."
+      }
+    ],
+    "endpoint_catalog": [
+      {
+        "endpoint_id": "E001",
+        "name": "qPCR expression",
+        "target": "HOX7",
+        "unit": "unknown",
+        "conditions": "MOLM-13, 40 hours, dose series"
+      },
+      {
+        "endpoint_id": "E002",
+        "name": "Cell growth inhibition IC50",
+        "target": "MV4; 11",
+        "unit": "nM",
+        "conditions": "CellTiter-Glo luminescent viability; 2,000 cells/well, serial compound dilutions, 4 days at 37 °C in 95% air/5% CO2."
+      },
+      {
+        "endpoint_id": "E003",
+        "name": "Cell growth inhibition IC50",
+        "target": "MOLM13",
+        "unit": "nM",
+        "conditions": "CellTiter-Glo luminescent viability; 2,000 cells/well, serial compound dilutions, 4 days at 37 °C in 95% air/5% CO2."
+      },
+      {
+        "endpoint_id": "E004",
+        "name": "qPCR expression",
+        "target": "HOX9",
+        "unit": "unknown",
+        "conditions": "MOLM-13, 40 hours, dose series"
+      },
+      {
+        "endpoint_id": "E005",
+        "name": "qPCR expression",
+        "target": "HOX11",
+        "unit": "unknown",
+        "conditions": "MOLM-13, 40 hours, dose series"
+      },
+      {
+        "endpoint_id": "E006",
+        "name": "qPCR expression",
+        "target": "HOX10",
+        "unit": "unknown",
+        "conditions": "MOLM-13, 40 hours, dose series"
+      },
+      {
+        "endpoint_id": "E007",
+        "name": "qPCR expression",
+        "target": "MEIS1",
+        "unit": "unknown",
+        "conditions": "MOLM-13, 40 hours, tested concentrations"
+      }
+    ],
+    "potency_history": [
+      {
+        "compound_id": 115,
+        "smiles": "CN([C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)C4CC4)cc3)C2)CC1)S(C)(=O)=O",
+        "potency": {
+          "p_activity": 4.424812155072339,
+          "relation": "=",
+          "p_activity_lower": null,
+          "p_activity_upper": null,
+          "p_activity_lower_strict": false,
+          "p_activity_upper_strict": false
+        }
+      }
+    ],
+    "endpoint_history": [],
+    "prior_decisions": [
+      {
+        "action": "choose_mode",
+        "mode": "potency",
+        "rationale": "I will explore additional compounds for stronger menin potency and access to the required cellular endpoint."
+      },
+      {
+        "action": "branch",
+        "branch_compound_id": 115,
+        "exact_jumps": 3,
+        "rationale": "I will explore the three-jump shell from the weak starting compound to seek more potent menin inhibitors with improved structural diversity."
+      }
+    ],
+    "terminated": false,
+    "termination_reason": null,
+    "selected_branch": {
+      "branch_compound_id": 115,
+      "exact_jumps": 3
+    },
+    "available_choices": [
+      {
+        "compound_id": 7,
+        "smiles": "CSC[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1"
+      },
+      {
+        "compound_id": 10,
+        "smiles": "CNC(=O)C[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1"
+      },
+      {
+        "compound_id": 12,
+        "smiles": "COC(=O)N[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccc(C(N)=O)cc4)cc3)C2)CC1"
+      },
+      {
+        "compound_id": 17,
+        "smiles": "N#CC(c1ccccc1)(C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1)[C@H]1CCC[C@@H]1CO"
+      },
+      {
+        "compound_id": 22,
+        "smiles": "CCNC(=O)O[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1"
+      },
+      {
+        "compound_id": 23,
+        "smiles": "CO[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(C)(=O)=O)cc3)C2)CC1"
+      },
+      {
+        "compound_id": 29,
+        "smiles": "COC(=O)N[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2(F)CN(c3ccc(S(=O)(=O)c4cnn(C)c4)cc3)C2)CC1"
+      },
+      {
+        "compound_id": 32,
+        "smiles": "COC(=O)N[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2(C)CN(c3ccc(S(=O)(=O)c4cnn(C)c4)cc3)C2)CC1"
+      },
+      {
+        "compound_id": 38,
+        "smiles": "CS(=O)(=O)c1ccc(N2CC(CN3CCC(C(C#N)(c4ccccc4)[C@H]4CCC[C@@H]4O)CC3)C2)cc1"
+      },
+      {
+        "compound_id": 41,
+        "smiles": "CNC(=O)O[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2(F)CN(c3ccc(S(=O)(=O)c4cnn(C)c4)cc3)C2)CC1"
+      },
+      {
+        "compound_id": 42,
+        "smiles": "CCC(=O)O[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1"
+      },
+      {
+        "compound_id": 51,
+        "smiles": "CS(=O)(=O)CO[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1"
+      },
+      {
+        "compound_id": 60,
+        "smiles": "N#CC(c1ccccc1)(C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1)[C@H]1CCC[C@@H]1CCO"
+      },
+      {
+        "compound_id": 73,
+        "smiles": "N#CC(c1ccccc1)(C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1)[C@H]1CCC[C@@H]1OC(=O)C1CCC1"
+      },
+      {
+        "compound_id": 80,
+        "smiles": "CCCC(=O)O[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1"
+      },
+      {
+        "compound_id": 84,
+        "smiles": "CN(C)C(=O)O[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1"
+      },
+      {
+        "compound_id": 85,
+        "smiles": "COC(=O)N[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccc(C(=O)O)cc4)cc3)C2)CC1"
+      },
+      {
+        "compound_id": 87,
+        "smiles": "CS(=O)(=O)C[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1"
+      },
+      {
+        "compound_id": 90,
+        "smiles": "CN1COCN([C@H]2CCC[C@@H]2C(C#N)(c2ccccc2)C2CCN(CC3CN(c4ccc(S(=O)(=O)c5ccncc5)cc4)C3)CC2)C1=O"
+      },
+      {
+        "compound_id": 94,
+        "smiles": "CNC(=O)O[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2(C)CN(c3ccc(S(=O)(=O)c4cnn(C)c4)cc3)C2)CC1"
+      },
+      {
+        "compound_id": 97,
+        "smiles": "CC(C)C(=O)O[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1"
+      },
+      {
+        "compound_id": 104,
+        "smiles": "CN(C)C(=O)N[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1"
+      },
+      {
+        "compound_id": 105,
+        "smiles": "N#CC(c1ccccc1)(C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1)[C@H]1CCC[C@@H]1OC(=O)N1CCC1"
+      },
+      {
+        "compound_id": 106,
+        "smiles": "N#CC(c1ccccc1)(C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccccc4)cc3)C2)CC1)[C@H]1CCC[C@@H]1OC(N)=O"
+      },
+      {
+        "compound_id": 108,
+        "smiles": "CNC(=O)N[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1"
+      },
+      {
+        "compound_id": 109,
+        "smiles": "N#CC(c1ccccc1)(C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1)[C@H]1CCC[C@@H]1OC(=O)C1CC1"
+      },
+      {
+        "compound_id": 111,
+        "smiles": "N#CC(c1ccccc1)(C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1)[C@H]1CCC[C@@H]1OC(N)=O"
+      },
+      {
+        "compound_id": 117,
+        "smiles": "CS(=O)(=O)N[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1"
+      }
+    ],
+    "assay_caps": {
+      "potency": 11,
+      "endpoint": 11
+    },
+    "potency_assays_used_including_start": 1,
+    "potency_assays_remaining": 10,
+    "endpoint_assays_used": 0,
+    "endpoint_assays_remaining": 11
+  },
+  "input_text": "# Multienv task and assay catalog\n{\n  \"protocol\": \"multienv-separate10pct-astra-low-v1\",\n  \"task\": \"Recover as many distinct jointly qualifying compounds as possible within the fixed assay allowance. A joint qualifier is in the top 10% for primary potency AND in the top 10% for every named secondary objective. Each top decile uses ceil(0.10*n) ranks with all ties included: primary ranks all graph compounds; a secondary ranks compounds with a recorded, nonconflicting numeric measurement or bound for that exact assay and condition. The declared lower/higher direction defines better secondary values; higher primary pActivity is better. Bounds remain intervals; only membership established for every value consistent with the bounds qualifies. Missing secondary values are unknown, not negative outcomes. Only measurements actually purchased in this episode establish recovery; a qualifier needs primary and all required secondary measurements. Numerical thresholds, unmeasured outcomes, and success status stay hidden. Continue after the first hit to recover more compounds. There is one free starting potency result. There are SEPARATE assay allowances: floor(0.10*N) potency measurements, including the supplied starting potency, and floor(0.10*N) purchased compound-secondary-endpoint measurements. N is the full compound count for BOTH caps, not the number with archived secondary labels. Each valid assay uses one unit of its own allowance; allowances cannot be transferred. A mode disappears when its cap is reached or no supported assay remains. These are benchmark assay counts, not experimental price estimates. At mode stage choose potency or endpoint, or stop. Potency mode chooses an already potency-measured branch and an exact shortest-path distance of 1, 2, or 3, then assays one of ALL unmeasured choices in that shell. Intermediate and merely displayed structures are not measured and do not unlock branches. Endpoint mode assays one listed secondary endpoint of a previously potency-measured compound; only that endpoint is revealed. Lists express recorded-data support, not a recommendation. Unsupported, duplicate, and malformed requests do not spend assays. An unfavorable valid result does spend an assay. Return exactly one stage-appropriate action with a brief prospective rationale, one sentence of at most 40 words and 400 characters. Each decision may use a fresh call with this full observed ledger and saved decision sentences; prior hidden reasoning is not part of the observation. Numeric IDs carry no assay information.\",\n  \"environment_compounds\": 119,\n  \"total_assay_allowance\": 22,\n  \"costs\": {\n    \"potency\": 1,\n    \"endpoint\": 1,\n    \"choose_mode\": 0,\n    \"branch\": 0\n  },\n  \"primary_context\": {\n    \"target\": \"Menin\",\n    \"endpoint\": \"IC50 (nM)\",\n    \"unit\": \"nM\",\n    \"assay\": \"Fluorescence Polarization (FP) Competitive Binding Assay\",\n    \"assay_description\": \"A fluorescence polarization (FP) competitive binding assay was used to determine the binding affinities of representative menin inhibitors. A FAM labeled fluorescent probe was designed and synthesized based on a MLL1 peptide (FAM-MM2). Equilibrium dissociation constant (Kd) value of FAM-MM2 to menin protein was determined from protein saturation experiments by monitoring the total fluorescence polarization of mixtures composed with the fluorescent probe at a fixed concentration and the protein with increasing concentrations up to full saturation. Serial dilutions of the protein were mixed with FAM-MM2 to a final volume of 200 μl in the assay buffer (PBS with 0.02% Bovine γ-Globulin and 4% DMSO. 0.01% Triton X-100 was added right before assays). Final FAM-MM2 concentration was 2 nM. Plates were incubated at room temperature for 30 minutes with gentle shaking to assure equilibrium. FP values in millipolarization units (mP) were measured using the Infinite M-1000 plate reader (Tecan U.S., Research Triangle Park, N.C.) in Microfluor 1 96-well, black, v-bottom plates (Thermo Scientific, Waltham, Mash.) at an excitation wavelength of 485 nm and an emission wavelength of 530 nm. Kd value of FAM-MM2, which was calculated by fitting the sigmoidal dose-dependent FP increases as a function of protein concentrations using Graphpad Prism 6.0 software (Graphpad Software, San Diego, Calif.), is determined as 1.4 nM.\"\n  },\n  \"secondary_objectives\": [\n    {\n      \"endpoint_id\": \"E002\",\n      \"direction\": \"lower\",\n      \"purpose\": \"Improve growth inhibition in the stated leukemia cell assay; lower cellular IC50 is better.\"\n    }\n  ],\n  \"endpoint_catalog\": [\n    {\n      \"endpoint_id\": \"E001\",\n      \"name\": \"qPCR expression\",\n      \"target\": \"HOX7\",\n      \"unit\": \"unknown\",\n      \"conditions\": \"MOLM-13, 40 hours, dose series\"\n    },\n    {\n      \"endpoint_id\": \"E002\",\n      \"name\": \"Cell growth inhibition IC50\",\n      \"target\": \"MV4; 11\",\n      \"unit\": \"nM\",\n      \"conditions\": \"CellTiter-Glo luminescent viability; 2,000 cells/well, serial compound dilutions, 4 days at 37 °C in 95% air/5% CO2.\"\n    },\n    {\n      \"endpoint_id\": \"E003\",\n      \"name\": \"Cell growth inhibition IC50\",\n      \"target\": \"MOLM13\",\n      \"unit\": \"nM\",\n      \"conditions\": \"CellTiter-Glo luminescent viability; 2,000 cells/well, serial compound dilutions, 4 days at 37 °C in 95% air/5% CO2.\"\n    },\n    {\n      \"endpoint_id\": \"E004\",\n      \"name\": \"qPCR expression\",\n      \"target\": \"HOX9\",\n      \"unit\": \"unknown\",\n      \"conditions\": \"MOLM-13, 40 hours, dose series\"\n    },\n    {\n      \"endpoint_id\": \"E005\",\n      \"name\": \"qPCR expression\",\n      \"target\": \"HOX11\",\n      \"unit\": \"unknown\",\n      \"conditions\": \"MOLM-13, 40 hours, dose series\"\n    },\n    {\n      \"endpoint_id\": \"E006\",\n      \"name\": \"qPCR expression\",\n      \"target\": \"HOX10\",\n      \"unit\": \"unknown\",\n      \"conditions\": \"MOLM-13, 40 hours, dose series\"\n    },\n    {\n      \"endpoint_id\": \"E007\",\n      \"name\": \"qPCR expression\",\n      \"target\": \"MEIS1\",\n      \"unit\": \"unknown\",\n      \"conditions\": \"MOLM-13, 40 hours, tested concentrations\"\n    }\n  ],\n  \"assay_caps\": {\n    \"potency\": 11,\n    \"endpoint\": 11\n  }\n}\n\nAcquired measurements and saved decision sentences:\n{\n  \"potency_history\": [\n    {\n      \"compound_id\": 115,\n      \"smiles\": \"CN([C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)C4CC4)cc3)C2)CC1)S(C)(=O)=O\",\n      \"potency\": {\n        \"p_activity\": 4.424812155072339,\n        \"relation\": \"=\",\n        \"p_activity_lower\": null,\n        \"p_activity_upper\": null,\n        \"p_activity_lower_strict\": false,\n        \"p_activity_upper_strict\": false\n      }\n    }\n  ],\n  \"endpoint_history\": [],\n  \"prior_decisions\": [\n    {\n      \"action\": \"choose_mode\",\n      \"mode\": \"potency\",\n      \"rationale\": \"I will explore additional compounds for stronger menin potency and access to the required cellular endpoint.\"\n    },\n    {\n      \"action\": \"branch\",\n      \"branch_compound_id\": 115,\n      \"exact_jumps\": 3,\n      \"rationale\": \"I will explore the three-jump shell from the weak starting compound to seek more potent menin inhibitors with improved structural diversity.\"\n    }\n  ]\n}\n\nCurrent stage and state:\n{\n  \"stage\": \"potency_selection\",\n  \"revision\": 2,\n  \"assays_used_including_free_start\": 1,\n  \"assays_remaining\": 21,\n  \"terminated\": false,\n  \"termination_reason\": null,\n  \"selected_branch\": {\n    \"branch_compound_id\": 115,\n    \"exact_jumps\": 3\n  },\n  \"available_choices\": [\n    {\n      \"compound_id\": 7,\n      \"smiles\": \"CSC[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1\"\n    },\n    {\n      \"compound_id\": 10,\n      \"smiles\": \"CNC(=O)C[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1\"\n    },\n    {\n      \"compound_id\": 12,\n      \"smiles\": \"COC(=O)N[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccc(C(N)=O)cc4)cc3)C2)CC1\"\n    },\n    {\n      \"compound_id\": 17,\n      \"smiles\": \"N#CC(c1ccccc1)(C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1)[C@H]1CCC[C@@H]1CO\"\n    },\n    {\n      \"compound_id\": 22,\n      \"smiles\": \"CCNC(=O)O[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1\"\n    },\n    {\n      \"compound_id\": 23,\n      \"smiles\": \"CO[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(C)(=O)=O)cc3)C2)CC1\"\n    },\n    {\n      \"compound_id\": 29,\n      \"smiles\": \"COC(=O)N[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2(F)CN(c3ccc(S(=O)(=O)c4cnn(C)c4)cc3)C2)CC1\"\n    },\n    {\n      \"compound_id\": 32,\n      \"smiles\": \"COC(=O)N[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2(C)CN(c3ccc(S(=O)(=O)c4cnn(C)c4)cc3)C2)CC1\"\n    },\n    {\n      \"compound_id\": 38,\n      \"smiles\": \"CS(=O)(=O)c1ccc(N2CC(CN3CCC(C(C#N)(c4ccccc4)[C@H]4CCC[C@@H]4O)CC3)C2)cc1\"\n    },\n    {\n      \"compound_id\": 41,\n      \"smiles\": \"CNC(=O)O[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2(F)CN(c3ccc(S(=O)(=O)c4cnn(C)c4)cc3)C2)CC1\"\n    },\n    {\n      \"compound_id\": 42,\n      \"smiles\": \"CCC(=O)O[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1\"\n    },\n    {\n      \"compound_id\": 51,\n      \"smiles\": \"CS(=O)(=O)CO[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1\"\n    },\n    {\n      \"compound_id\": 60,\n      \"smiles\": \"N#CC(c1ccccc1)(C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1)[C@H]1CCC[C@@H]1CCO\"\n    },\n    {\n      \"compound_id\": 73,\n      \"smiles\": \"N#CC(c1ccccc1)(C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1)[C@H]1CCC[C@@H]1OC(=O)C1CCC1\"\n    },\n    {\n      \"compound_id\": 80,\n      \"smiles\": \"CCCC(=O)O[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1\"\n    },\n    {\n      \"compound_id\": 84,\n      \"smiles\": \"CN(C)C(=O)O[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1\"\n    },\n    {\n      \"compound_id\": 85,\n      \"smiles\": \"COC(=O)N[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccc(C(=O)O)cc4)cc3)C2)CC1\"\n    },\n    {\n      \"compound_id\": 87,\n      \"smiles\": \"CS(=O)(=O)C[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1\"\n    },\n    {\n      \"compound_id\": 90,\n      \"smiles\": \"CN1COCN([C@H]2CCC[C@@H]2C(C#N)(c2ccccc2)C2CCN(CC3CN(c4ccc(S(=O)(=O)c5ccncc5)cc4)C3)CC2)C1=O\"\n    },\n    {\n      \"compound_id\": 94,\n      \"smiles\": \"CNC(=O)O[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2(C)CN(c3ccc(S(=O)(=O)c4cnn(C)c4)cc3)C2)CC1\"\n    },\n    {\n      \"compound_id\": 97,\n      \"smiles\": \"CC(C)C(=O)O[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1\"\n    },\n    {\n      \"compound_id\": 104,\n      \"smiles\": \"CN(C)C(=O)N[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1\"\n    },\n    {\n      \"compound_id\": 105,\n      \"smiles\": \"N#CC(c1ccccc1)(C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1)[C@H]1CCC[C@@H]1OC(=O)N1CCC1\"\n    },\n    {\n      \"compound_id\": 106,\n      \"smiles\": \"N#CC(c1ccccc1)(C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccccc4)cc3)C2)CC1)[C@H]1CCC[C@@H]1OC(N)=O\"\n    },\n    {\n      \"compound_id\": 108,\n      \"smiles\": \"CNC(=O)N[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1\"\n    },\n    {\n      \"compound_id\": 109,\n      \"smiles\": \"N#CC(c1ccccc1)(C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1)[C@H]1CCC[C@@H]1OC(=O)C1CC1\"\n    },\n    {\n      \"compound_id\": 111,\n      \"smiles\": \"N#CC(c1ccccc1)(C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1)[C@H]1CCC[C@@H]1OC(N)=O\"\n    },\n    {\n      \"compound_id\": 117,\n      \"smiles\": \"CS(=O)(=O)N[C@H]1CCC[C@@H]1C(C#N)(c1ccccc1)C1CCN(CC2CN(c3ccc(S(=O)(=O)c4ccncc4)cc3)C2)CC1\"\n    }\n  ],\n  \"potency_assays_used_including_start\": 1,\n  \"potency_assays_remaining\": 10,\n  \"endpoint_assays_used\": 0,\n  \"endpoint_assays_remaining\": 11\n}",
+  "tools": [
+    {
+      "name": "assay_potency",
+      "description": "Purchase the archived potency of one listed unmeasured compound.",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "compound_id": {
+            "type": "integer"
+          },
+          "rationale": {
+            "type": "string",
+            "maxLength": 400,
+            "description": "One prospective sentence, at most 40 words and 400 characters."
+          }
+        },
+        "required": [
+          "compound_id",
+          "rationale"
+        ]
+      }
+    }
+  ]
+}

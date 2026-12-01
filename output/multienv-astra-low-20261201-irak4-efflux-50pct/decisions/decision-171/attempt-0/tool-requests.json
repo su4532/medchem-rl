@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a230a6-8816-77f1-8899-470a4d0582f3",
+      "turnId": "01a230a6-8eb2-7c13-a4a1-a474e1cb58fa",
+      "callId": "call_d4314a31d3a34303b42d6e790f10a8c3",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "potency",
+        "rationale": "I will use the final potency measurement to seek another highly potent candidate with potential for low efflux before completing supported secondary assays."
+      }
+    }
+  }
+]

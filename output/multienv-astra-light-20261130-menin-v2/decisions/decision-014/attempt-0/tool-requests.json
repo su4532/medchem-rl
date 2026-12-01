@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a22f3b-03c4-76c1-a40d-63f08d106532",
+      "turnId": "01a22f3b-1789-73c1-886c-cedb8eed4701",
+      "callId": "call_3b9dad1e856b4a1ca1774020cd92ea83",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "endpoint",
+        "rationale": "I will assess the required cellular endpoint for compound 107 to determine whether its strongest observed menin potency translates into improved MV4;11 growth inhibition."
+      }
+    }
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":74,\"rationale\":\"I will test the compact bicyclic ether N-methyl analogue to seek high IRAK4 potency while exploring a less bulky substituent distinct from the fluorocyclopropyl groups associated with elevated efflux.\"}",
+      "call_id": "call_984fa65eede44fc28560c46839f84583"
+    }
+  ],
+  "thread_id": "01a230a4-ad37-7dd2-b8de-80916b6219f4",
+  "turn_id": "01a230a4-b97c-7830-adb3-e0e23b0b732c",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 20788,
+      "outputTokens": 69,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 20857
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 20788,
+      "outputTokens": 69,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 20857
+    }
+  },
+  "elapsed_seconds": 6.175710332579911,
+  "application_retries": 0,
+  "rollout_sha256": "ea519c269b602a60e797c997b9949431b5f47d02082c4a9d5f61db96b89bc204",
+  "events_sha256": "1e2847d54fff8e89f2fa3cff801cf0e69d2ee2a753f573ef35a4d67d3a737184"
+}

@@ -1,0 +1,37 @@
+{
+  "status": "decision_captured",
+  "calls": [
+    {
+      "name": "assay_potency",
+      "arguments": "{\"compound_id\":65,\"rationale\":\"I will test the ethylcyclopropyl analogue to seek strong potency while extending the nonpolar substitution pattern associated with lower measured efflux.\"}",
+      "call_id": "call_9f277e67091d4b03bdcf3e29bd4b7f04"
+    }
+  ],
+  "thread_id": "01a23093-bd9f-7273-9365-299e84b40d50",
+  "turn_id": "01a23093-de0d-7410-9ed9-9aa3555b4c8c",
+  "sdk_turn_status": "interrupted",
+  "intentional_decision_boundary": true,
+  "token_usage": {
+    "last": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 6635,
+      "outputTokens": 56,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 6691
+    },
+    "modelContextWindow": 258400,
+    "total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 6635,
+      "outputTokens": 56,
+      "reasoningOutputTokens": 0,
+      "totalTokens": 6691
+    }
+  },
+  "elapsed_seconds": 10.976614874787629,
+  "application_retries": 0,
+  "rollout_sha256": "f9afda0bb78b5410915ba4ef93faeca87c040db67ae3cc8d4cc94642c8e4c0c6",
+  "events_sha256": "d8922122d79b74dc1a15cb081d28b86ba48fbc869a77633e9cfbc1858520f0ae"
+}

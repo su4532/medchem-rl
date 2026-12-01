@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a230a4-42bc-7c12-8f3e-7151b0ce4923",
+      "turnId": "01a230a4-509d-7da2-82b8-552755d62cf9",
+      "callId": "call_aeaefb30ffd345068e4ac678cc199e68",
+      "namespace": "medchem",
+      "tool": "assay_potency",
+      "arguments": {
+        "compound_id": 81,
+        "rationale": "I will test the remaining cis-methylcyclopropyl stereoisomer to seek the high potency observed in related expanded bicyclic ethers while probing a potentially different efflux profile on the compact scaffold."
+      }
+    }
+  }
+]

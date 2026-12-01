@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv*/
+.test-venv/
+node_modules/
+.DS_Store
+.benchmark-codex-state/
+auth.json
+credentials.json
+.env
+llmproxy-key
+*.pem
+*.key
+

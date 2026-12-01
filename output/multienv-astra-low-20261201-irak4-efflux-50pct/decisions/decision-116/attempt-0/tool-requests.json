@@ -1,0 +1,17 @@
+[
+  {
+    "method": "item/tool/call",
+    "id": 0,
+    "params": {
+      "threadId": "01a2309e-4acf-7f01-a3c9-a15ed04b9f4c",
+      "turnId": "01a2309e-73fc-7e83-ac56-e87c7e15aa93",
+      "callId": "call_e4c94d76b42b4e8280ce4955bc499b12",
+      "namespace": "medchem",
+      "tool": "choose_mode",
+      "arguments": {
+        "mode": "endpoint",
+        "rationale": "I will seek an efflux measurement for compound 80 to test whether its strong IRAK4 potency is accompanied by improved transport following sec-butoxy substitution."
+      }
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "upstream_requests": 212,
+  "unique_sdk_threads": 212,
+  "accepted_decisions": 212,
+  "wire_public_fields_reconstructed": true,
+  "inherited_instructions": 0,
+  "replayed_prior_reasoning": 0,
+  "live_model": "gpt-6-astra",
+  "live_effort": "low",
+  "all_evidence_hashes_verified": true,
+  "transitions_replayed": true,
+  "separate_caps_respected": true,
+  "independent_quadratic_rank_check": true,
+  "independent_joint_population": 1,
+  "independent_joint_recovered": 0,
+  "automatic_first_joint_termination": true,
+  "checker_sha256": "06c2e548059ce4f3cf99c6af04a4011215257e4f92054f30a3300386b7cee793"
+}

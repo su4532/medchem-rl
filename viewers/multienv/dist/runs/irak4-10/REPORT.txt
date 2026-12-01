@@ -1,0 +1,39 @@
+IRAK4 POTENCY + MDR1-MDCK EFFLUX — ONE ASTRA-LOW ROLLOUT
+
+Model: gpt-6-astra, low reasoning effort; official openai-codex SDK 0.168.0.
+Environment: 87 compounds; 74 with exact, recorded MDR1-MDCK efflux ratios.
+Budget: separate floor(0.10*87)=8 potency measurements including the supplied start, and 8 secondary compound-endpoint measurements. Allowances cannot transfer.
+
+RESULT
+Joint recall: 0% -> 0% (+0 percentage points); recovered 0/1 certified recorded-data joint qualifier.
+Supporting potency elite recall: 0% -> 4% (+4 percentage points); recovered 1/25 exact within-3x potency elites.
+Measurements used: 8/8 potency including start, 6/8 secondary; 7 new potency plus 6 secondary purchases.
+34 accepted decisions, 34 independent persistent SDK threads, zero rejected attempts.
+Ending: model_stop. All supported efflux results for the measured compounds had been purchased; compounds #65 and #37 have no supported efflux result in the archive. Two secondary units remained and could not be transferred to potency.
+
+CURATOR THRESHOLDS (WITHHELD FROM THE MODEL)
+Joint potency: IRAK4 IC50 <=0.2 nM (top decile with ties, 13/87 compounds).
+Joint secondary: MDR1-MDCK efflux ratio <=2.7 (8/74 recorded compounds).
+The only acquired compound in the primary top decile was #44: 0.2 nM IC50, efflux ratio 10.8.
+Compound #58 had low efflux (2.1) but weaker potency (11 nM).
+
+RAW RESULTS
+RAW_RESULTS.md: table of all acquired compound results, including original source IC50 values.
+raw-assays.json: exact environment-delivered records alongside original source measurements and provenance, acquired compounds only.
+raw-assays.csv: flat acquired-assay export.
+raw-tool-calls.jsonl: unmodified native calls and saved response receipts for all 34 model decisions.
+raw-transcript.txt: chronological action, prospective rationale and revealed result, reconstructed from the immutable accepted records.
+raw-evidence.zip: original request bodies, tool-call response receipts and transitions, plus the exports and audits. Hidden model reasoning and authentication files are excluded.
+decisions/: original per-attempt evidence retained in place.
+
+VALIDATION
+Offline official-SDK audit passed all four stages and 24 adversarial wire mutations with zero live inference.
+Post-run audit PASS: 34 actual upstream requests, source/evidence hashes, exact public-state reconstruction, isolated tools/instructions, separate caps, state replay and independent joint rank calculation.
+Raw export PASS: all transitions replayed and original primary-source hash verified.
+
+LIMITS
+One selected demonstration rollout. The joint score is conditional on the certified recorded-data intersection; unmeasured secondary values remain unknown. Coverage menus retain historical testing-policy information. This is not a pass-rate estimate or a test of complete leakage removal.
+
+USAGE
+{"cacheWriteInputTokens": 0, "cachedInputTokens": 0, "inputTokens": 140175, "outputTokens": 1961, "reasoningOutputTokens": 29, "totalTokens": 142136}
+Elapsed rollout process: 309.2 seconds.
