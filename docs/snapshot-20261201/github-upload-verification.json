@@ -1,0 +1,910 @@
+{
+  "release_id": 464634266,
+  "tag": "workspace-20261201",
+  "assets": [
+    {
+      "name": "bindingdb_campaigns.part-001.tar.gz",
+      "bytes": 415930167,
+      "sha256": "acff0f28b1a843c0f15cdf1c890cc9bffb6dca30678de37be5c2de7b4993c65a",
+      "asset_id": 817023323,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "bindingdb_campaigns.part-002.tar.gz",
+      "bytes": 156018068,
+      "sha256": "5f48631eeb623dc626ff6b7984e8a05d2a784dc8213237a4e37c87027c99e92a",
+      "asset_id": 817023294,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "bindingdb_campaigns.part-003.tar.gz",
+      "bytes": 145170157,
+      "sha256": "6df04e95b7fd73ec2798896379f5a975dd398fa4ebb730c66172c61e24f71952",
+      "asset_id": 817024757,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "bindingdb_campaigns.part-004.tar.gz",
+      "bytes": 144205579,
+      "sha256": "31705c3af34b5a65d6f0d779e29226136b7fdc0660317782044ef363e3689446",
+      "asset_id": 817023788,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "bindingdb_campaigns.part-005.tar.gz",
+      "bytes": 306058491,
+      "sha256": "b0d40c47e93fdbc290856131d192d2ca2f6368f0eb18544b00a5fb2e88cc900c",
+      "asset_id": 817026112,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "bindingdb_campaigns.part-006.tar.gz",
+      "bytes": 230132994,
+      "sha256": "6a5738fe1286d9b09b0477668c7f402ff6a9e4bd0477f844f8713e29a16c3465",
+      "asset_id": 817026518,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "bindingdb_campaigns.part-007.tar.gz",
+      "bytes": 516688142,
+      "sha256": "7e572d4f7db0b882b32c7d20c7c9654f25892ec8d0f81968721725c7dafe92c3",
+      "asset_id": 817032655,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "bindingdb_campaigns.part-008.tar.gz",
+      "bytes": 418398931,
+      "sha256": "4d8c53872c5c99e54848528a341654128663f20362af2eb253c4641c0ef868c0",
+      "asset_id": 817032653,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "bindingdb_campaigns.manifest.tar.gz",
+      "bytes": 7319913,
+      "sha256": "83508c0a6f9ec4e1fba5f55ba45fe402b6a9d10c03e48eb4c8345fc5d2695050",
+      "asset_id": 817034748,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "bindingdb_raw_source_archives.part-001.tar.gz",
+      "bytes": 77756647,
+      "sha256": "b2cb232875c04d56b87b42dc3b1cb207cb05c7c72cb7782f2b49e98ce4c22b27",
+      "asset_id": 817064874,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "bindingdb_raw_source_archives.manifest.tar.gz",
+      "bytes": 898,
+      "sha256": "c5764d3e48b865cd6e520d73ed64bc68d6298fe42b61f9f6c04bff38e768edb5",
+      "asset_id": 817064871,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "chembl_pubchem_mining.part-001.tar.gz",
+      "bytes": 4984652,
+      "sha256": "8fd9ef35209cf8f010530a618158002679583dfb1bc7eb9b3c132dcfad58e094",
+      "asset_id": 816996707,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "chembl_pubchem_mining.manifest.tar.gz",
+      "bytes": 14402,
+      "sha256": "3c6ae356e0fdca1be855904d89f7d99e589d05b01222932763fe128f97846b66",
+      "asset_id": 816996830,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "deploy.part-001.tar.gz",
+      "bytes": 55218,
+      "sha256": "bce65ad731d3796a70e8cb63d1ebd6c5a8406fcdcf9fea4272b3e2e34329b40d",
+      "asset_id": 816996412,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "deploy.manifest.tar.gz",
+      "bytes": 1110,
+      "sha256": "78993811006b9fbed2d6e1efb50d4391f232101be7d22e0916e28318b9e71ada",
+      "asset_id": 816996477,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "gepa_endpoint10_20261128.part-001.tar.gz",
+      "bytes": 48675066,
+      "sha256": "0b672f893b7f4758d0cf4179a057ef863efae2b3071adc485c7205a5d6abd77f",
+      "asset_id": 816996930,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "gepa_endpoint10_20261128.manifest.tar.gz",
+      "bytes": 816314,
+      "sha256": "f14d1c9db9aa95e9c16917cea3c4066f67c337bb72f8b31a7ff9d8ebb34ad775",
+      "asset_id": 816996951,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "gepa_endpoint_20261128.part-001.tar.gz",
+      "bytes": 24903381,
+      "sha256": "62248381cb27c021ee0f50da5dc6fc72c1342e0c9773086e72916fc7501b7c85",
+      "asset_id": 816996318,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "gepa_endpoint_20261128.manifest.tar.gz",
+      "bytes": 451962,
+      "sha256": "e1897d36fd421b7c4700ed3fe90f2d872ccf15286cecbdd6cda8fba0d192b644",
+      "asset_id": 816996317,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "gepa_strategy_20261127.part-001.tar.gz",
+      "bytes": 140209270,
+      "sha256": "4ba5fb43165b9bcb32a0e37aa8110a820533fb650ae495fc9a1a68f8d8cd70ea",
+      "asset_id": 816996528,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "gepa_strategy_20261127.manifest.tar.gz",
+      "bytes": 14991,
+      "sha256": "a6474814a2c408cd2ac35bc7f9a26dfaada76b156d3a71864d076a3045e6d07b",
+      "asset_id": 816996574,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "handoff.part-001.tar.gz",
+      "bytes": 430776737,
+      "sha256": "a82a47d35be04f3c0e390888e98415394819601c78d8c0190e9df5d7972f71c4",
+      "asset_id": 817000612,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "handoff.manifest.tar.gz",
+      "bytes": 8343,
+      "sha256": "4d2b4ede88074c601095e8b37f8268a23c7e9e4fb2f5e00c03295d76c027e19b",
+      "asset_id": 817000593,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_1.part-001.tar.gz",
+      "bytes": 371520288,
+      "sha256": "fbd1938c5f98053123d7277a3a19f7f686390fe38971e48e6474d33591ddd1bd",
+      "asset_id": 817106037,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_1.part-002.tar.gz",
+      "bytes": 224772236,
+      "sha256": "2586edbfa74a0670a4c86af4be0d10fceade34b6c14739689ad96a087e758bac",
+      "asset_id": 817106039,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_1.part-003.tar.gz",
+      "bytes": 263924884,
+      "sha256": "f65a3049bb5a0ed7b2e43df76263cc6d966060cc08d0a7872a9169a389a21d8d",
+      "asset_id": 817107347,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_1.part-004.tar.gz",
+      "bytes": 57452043,
+      "sha256": "ad8ebccdbd83d379b660b051adb3826f775886a5f9834f7e0d76725828d895cb",
+      "asset_id": 817107860,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_1.manifest.tar.gz",
+      "bytes": 13186605,
+      "sha256": "6ef71b6c80146393683ba57f536b8e1b73ff78dc6b0e5ee2d0545dd63b01ba14",
+      "asset_id": 817108481,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_2.part-001.tar.gz",
+      "bytes": 357446758,
+      "sha256": "43bf162d261d22217aa97f62cfd54b46d63b86fbded413559eb06e581fa11b51",
+      "asset_id": 817113315,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_2.part-002.tar.gz",
+      "bytes": 232443201,
+      "sha256": "dfd366a078e78f49f5d18baeb1bcee0b6bc9ca4316c98a4c29929571cba6c575",
+      "asset_id": 817113340,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_2.part-003.tar.gz",
+      "bytes": 264931107,
+      "sha256": "3130d34fc90f2da0fce082f40ebd15eef8f57f90a80aa2b04df8888d08074e86",
+      "asset_id": 817114596,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_2.part-004.tar.gz",
+      "bytes": 46783109,
+      "sha256": "fddd835d0afdc4ef59c85062f25fd95159235f3c0870b4c4fd18e8a4b370e1d6",
+      "asset_id": 817114672,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_2.manifest.tar.gz",
+      "bytes": 13172186,
+      "sha256": "9b3d7c5ece24fe06e35449d2950cd7d4b163f9748a4490f1c924ba41c4461843",
+      "asset_id": 817115011,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_3.part-001.tar.gz",
+      "bytes": 348884649,
+      "sha256": "8d7f9eccf353b05c6c872df02ba9ba1e5c1bec720e5f3fd74d80403335c5c63e",
+      "asset_id": 817108862,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_3.part-002.tar.gz",
+      "bytes": 231557650,
+      "sha256": "0ba389b7f20f7626ce99314bbf5cdfa02da82f37d7d18353264f526a9f825e01",
+      "asset_id": 817109327,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_3.part-003.tar.gz",
+      "bytes": 283152428,
+      "sha256": "4736034646b74b4749ec3cbb5e4c1629c95bbde0ccc076823e3e6ba4e6405d2a",
+      "asset_id": 817110731,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_3.part-004.tar.gz",
+      "bytes": 73538554,
+      "sha256": "c308614c9b819770e63865862817454bc90c1fa8a857c7f19bd284d309d7fdd7",
+      "asset_id": 817111297,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_3.manifest.tar.gz",
+      "bytes": 13145657,
+      "sha256": "cf63f7fef427d0c73046e4f55c0653cde592fb1c92b10b700284c80d4d83dbba",
+      "asset_id": 817111603,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_4.part-001.tar.gz",
+      "bytes": 534694912,
+      "sha256": "8281e8c871556ee9bb062cfad5d627108f9e829f8f807af91a74bdf2ecc6fb51",
+      "asset_id": 817115554,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_4.part-002.tar.gz",
+      "bytes": 215366479,
+      "sha256": "f9dcdee7958d8c633cb095bf94913aa93d3292515b605a8d75c4ba211772bfce",
+      "asset_id": 817115606,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_4.part-003.tar.gz",
+      "bytes": 271591149,
+      "sha256": "bb6d5913af99fccd8a4144bad05b220dfc7743a1dc9e3cd9e08a52302c3297e9",
+      "asset_id": 817116943,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_4.part-004.tar.gz",
+      "bytes": 107369914,
+      "sha256": "b66af0a14256e8f7d5c675fa28e59f4decbdfae9789b34135ee273a7022a2865",
+      "asset_id": 817118135,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_4.manifest.tar.gz",
+      "bytes": 13137126,
+      "sha256": "7d2668b3aeec3295d2db77cb267f52188c5c215dc7f74ae57215b974c42f6b72",
+      "asset_id": 817118177,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_encrypted_receipts.part-001.tar.gz",
+      "bytes": 286892,
+      "sha256": "69a3b0c4f5a1c799bcb453c4548b5ab2d824ac19228576459c9f6663ea782c4b",
+      "asset_id": 817120960,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_encrypted_receipts.manifest.tar.gz",
+      "bytes": 1306,
+      "sha256": "38062a68a8ec94694259fd43934dd9490f92b4386c8c1e4b0aca93b9c1dea0ce",
+      "asset_id": 817121125,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness.part-001.tar.gz",
+      "bytes": 133196604,
+      "sha256": "2b92c750ac022c8579d5892c160ac4ea36379fa65ab26621a0acebf6228ac1ad",
+      "asset_id": 817062159,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness.part-002.tar.gz",
+      "bytes": 122245482,
+      "sha256": "ab5966841b2ccf21e712c73deb0f2b96a89ec1a972aa5e243234a9f23546d518",
+      "asset_id": 817062174,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness.part-003.tar.gz",
+      "bytes": 107819394,
+      "sha256": "0d79a897fb010e315674751162ac23b0abf75be34ab6811f81534c5f9c906522",
+      "asset_id": 817062749,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness.part-004.tar.gz",
+      "bytes": 309305627,
+      "sha256": "625d3d21e15e3f57150b898b6ad1d79a12e4609e1724c31a114216696782a0d5",
+      "asset_id": 817062996,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "harness_prefix.manifest.tar.gz",
+      "bytes": 12898163,
+      "sha256": "28f264a2d9fa5944078d70eab24a598afc2ee56a130c01337126f845a2ed48c8",
+      "asset_id": 817063276,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "llmproxy_chat.part-001.tar.gz",
+      "bytes": 61027,
+      "sha256": "a9c6d725faaa1c7ded456d5ec4d3f37eb275a94f4a1dbb1461af5f627b86abbf",
+      "asset_id": 817035050,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "llmproxy_chat.manifest.tar.gz",
+      "bytes": 766,
+      "sha256": "45f4315fc58f42d5b71773dea0a9a309e4c0961c0c657b41836fdd1023937692",
+      "asset_id": 817035181,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "output.part-001.tar.gz",
+      "bytes": 1275613233,
+      "sha256": "816533607eddcdd8bc0978c23ced5a0e052c53c174f58bd5c588fa1b4b69f18e",
+      "asset_id": 817052816,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "output.part-002.tar.gz",
+      "bytes": 22870020,
+      "sha256": "d229552657cdaa51bc2ed6428c3ce4fdc0837e4337c443c0f2d367b0af337c6c",
+      "asset_id": 817052745,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "output.manifest.tar.gz",
+      "bytes": 411677,
+      "sha256": "0624eeeeed17d41388a024ba844f6266ebc5548eb3c83c07ecd792c7bdae88eb",
+      "asset_id": 817052924,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "pilot.part-001.tar.gz",
+      "bytes": 91240040,
+      "sha256": "069ee32b4af545eb14c99f261ec89eece6ea13c2184b2f44c0e4422df8a8a914",
+      "asset_id": 817058520,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "pilot.manifest.tar.gz",
+      "bytes": 32747,
+      "sha256": "89642989d9b743c6bdc64227fc73e51fa5709ba5ea15631290600b82ed4f7b8d",
+      "asset_id": 817058528,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "research.part-001.tar.gz",
+      "bytes": 550132767,
+      "sha256": "5aefb341a972dc5f18583f64538b1f70a4957000246476cadff2973471e9a574",
+      "asset_id": 817088586,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "research.part-002.tar.gz",
+      "bytes": 320949507,
+      "sha256": "ec479584572ab68983b40cec3b7718cea1c3a24cd19b97e7f30648372409b7b2",
+      "asset_id": 817088589,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "research.part-003.tar.gz",
+      "bytes": 353583091,
+      "sha256": "5e183960a442e483fb32282e260b499c118d8718bcdd249705dbfcbef88d9719",
+      "asset_id": 817091207,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "research.part-004.tar.gz",
+      "bytes": 224312842,
+      "sha256": "cbce5516ca49d4a36aaa80a733a299a83f76555df33e95b279c68b574422ebe1",
+      "asset_id": 817093526,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "research.part-005.tar.gz",
+      "bytes": 600431968,
+      "sha256": "1645ef69b7b97271e954877d608ddecd163706f6b433568aed51dc655f806737",
+      "asset_id": 817093966,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "research.manifest.tar.gz",
+      "bytes": 1770994,
+      "sha256": "0d224527e74dc943096009dec4c756c7bf91e8c17780fd53211dfb0b8c6e7fb7",
+      "asset_id": 817094416,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "research_reviewed_artifacts.part-001.tar.gz",
+      "bytes": 142188226,
+      "sha256": "9f7b4f9608aeb4c11ba56fcbff34c39b7151005ddc6ffaf49fe66266c617e639",
+      "asset_id": 817140024,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "research_reviewed_artifacts.manifest.tar.gz",
+      "bytes": 700,
+      "sha256": "36249540e98800dd235d34fa66d0fd0ea9e1678f95db9b8aa78ee6fefe0ddea2",
+      "asset_id": 817140005,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "research_secondary_database.part-001.tar.gz",
+      "bytes": 100538766,
+      "sha256": "4e7e93004381c909289700beda5222b01a490517c359893dde99c9b9e80fdec0",
+      "asset_id": 817101872,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "research_secondary_database.manifest.tar.gz",
+      "bytes": 416,
+      "sha256": "aa7e64fc635458615f2f63c1623f182c5b35b46c6c71c3e030ed5107f2d98418",
+      "asset_id": 817101863,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_elite.part-001.tar.gz",
+      "bytes": 44638593,
+      "sha256": "e687d65aed186bdd7194b48059af0385d6108d4baecbdc750650afedc02ae23a",
+      "asset_id": 817115311,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_elite.manifest.tar.gz",
+      "bytes": 3389,
+      "sha256": "c4de208909efe2396c3a49003978e06712a3fe2e5567b1882c5b95c136180d52",
+      "asset_id": 817115352,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_elite_analysis.part-001.tar.gz",
+      "bytes": 255935,
+      "sha256": "45761d1adb97a0a0e7f34b65b80c9870a815978433c0cc7f5b993d949d445ded",
+      "asset_id": 817112938,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_elite_analysis.manifest.tar.gz",
+      "bytes": 839,
+      "sha256": "9eeb45350f292918480c131a0c3bfe5bc53a36b2fcc2cf7a99a97b0d97172a68",
+      "asset_id": 817112963,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_elite_batched.part-001.tar.gz",
+      "bytes": 16082246,
+      "sha256": "687b762e0dd1ad24b7468a6fe54bc3d35eb8f10094cd4fadf06e41e424d56284",
+      "asset_id": 817113047,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_elite_batched.manifest.tar.gz",
+      "bytes": 48228,
+      "sha256": "16a49379015f35f6f971fa1757b67bdb14035f1217b7535fa4a6a192556bd6e3",
+      "asset_id": 817113080,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_elite_precision.part-001.tar.gz",
+      "bytes": 1749476954,
+      "sha256": "2d84e32f656aa877da738c9ff42752e1f6dfb244b14e92297806fa6b6be70a68",
+      "asset_id": 817140247,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_elite_precision.part-002.tar.gz",
+      "bytes": 1342723114,
+      "sha256": "bfaae68b1bbbacaaf424dd373f4cd0dfaa892b6add93085da1f1dbd415de01b1",
+      "asset_id": 817140607,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_elite_precision.part-003.tar.gz",
+      "bytes": 485357913,
+      "sha256": "e3af30b149a90fe9dea92f4098d848f752fe192bbd8c9169f2cc76d4420a740e",
+      "asset_id": 817146288,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_elite_precision.manifest.tar.gz",
+      "bytes": 267211,
+      "sha256": "ea9ceb4ebf8bec836e407055bbff6ee243e9b7df3a410fb0b880bb5fb37430dd",
+      "asset_id": 817147591,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_followup.part-001.tar.gz",
+      "bytes": 1582113,
+      "sha256": "280d3a39cc2208aa908f07dacdab7df214d9e342b97bfdf0c9dfde0613623f78",
+      "asset_id": 817112731,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_followup.manifest.tar.gz",
+      "bytes": 9722,
+      "sha256": "1722a794c5a6e35da05b26d276c3816d653f68e363265b5d1d45a8589fd58e1b",
+      "asset_id": 817112809,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_precision_compare_20261127.part-001.tar.gz",
+      "bytes": 3992877,
+      "sha256": "4644ab6cc59cd781f693188b047d2620022989acad6e0b1f622788dc75fcb4b3",
+      "asset_id": 817113184,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_precision_compare_20261127.manifest.tar.gz",
+      "bytes": 12126,
+      "sha256": "e8c44fa2605b2f300cecf04aa1cfd55be8e670e1b7189f1b935acdd1fcada4a3",
+      "asset_id": 817113186,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_precision_pair_20261130.part-001.tar.gz",
+      "bytes": 485232906,
+      "sha256": "a3147206d77f4d51a7b869616985d5bef86e42625e763403116abe7938e92665",
+      "asset_id": 817119182,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_precision_pair_20261130.manifest.tar.gz",
+      "bytes": 4272,
+      "sha256": "cd73e2e93d51ac337f08a1faabefc4b377c251281fd63c2abc6471fe7c4e9b7a",
+      "asset_id": 817119133,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_recovery_followup.part-001.tar.gz",
+      "bytes": 10246398,
+      "sha256": "40c6c83bfe1c9dfd4ffaf2ca658d78f671c6de3c0a9b40dfdcc5950cab13fdf0",
+      "asset_id": 817112440,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_recovery_followup.manifest.tar.gz",
+      "bytes": 20609,
+      "sha256": "4a5b5f36516d8643bbbc0c39b91d11395de1b267cb394269755d65f59fb72484",
+      "asset_id": 817112441,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_recovery_resume.part-001.tar.gz",
+      "bytes": 18374077,
+      "sha256": "277ee0d2cc132c45a34aacc9f2b37955acd2a17975e471ec5d22f88f088c97f7",
+      "asset_id": 817112600,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_recovery_resume.manifest.tar.gz",
+      "bytes": 36696,
+      "sha256": "6913e75e7c15a6aafde3298f5db219cf4634218164486083bc2e2fbe9f6b4dba",
+      "asset_id": 817112605,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_smoke.part-001.tar.gz",
+      "bytes": 264774760,
+      "sha256": "6111626ff72512db93fbacc4eabecce0236565484eb82fc66e88992b14afa251",
+      "asset_id": 817119792,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_smoke.manifest.tar.gz",
+      "bytes": 46813,
+      "sha256": "8397930ab924687b07e616c04ff6a9c59945d28a3e5e02ca7f120169076751ac",
+      "asset_id": 817120773,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_audit_20261129.part-001.tar.gz",
+      "bytes": 1351629703,
+      "sha256": "7ca63f440e1b65f97e35c10200e5f437289c5bc1fc396266ee2df142240ab5a2",
+      "asset_id": 817123382,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_audit_20261129.manifest.tar.gz",
+      "bytes": 3868,
+      "sha256": "d611418a73934f33db582cca5d54c135b107e1c4d6068bdce37b31841e036766",
+      "asset_id": 817123269,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_budget_probe_20261128.part-001.tar.gz",
+      "bytes": 77249907,
+      "sha256": "161f18bd7bf0259566abe57df5e6de8d0923fbcf7d3a92c1e776c02f77d3fbc4",
+      "asset_id": 817119297,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_budget_probe_20261128.manifest.tar.gz",
+      "bytes": 250225,
+      "sha256": "857c6e3718e27f9cc759fff707ebeb227dfaad588d1e932ee7af8d255ad3eb95",
+      "asset_id": 817119605,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_continue_20261128.part-001.tar.gz",
+      "bytes": 479001832,
+      "sha256": "687b71609b807d80da2bcdfcfe574d5c3e2e67abb5f652e6645ef19046294efe",
+      "asset_id": 817128408,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_continue_20261128.part-002.tar.gz",
+      "bytes": 6563078,
+      "sha256": "b102ec97657d5ce819a2e418bcafa024a3f9cd3c3acf9faa2d788ceac8f19b88",
+      "asset_id": 817128374,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_continue_20261128.manifest.tar.gz",
+      "bytes": 1030519,
+      "sha256": "4591ac7922515913afe44994eb420e5d53e601dea9375209c24264c6aa27cf31",
+      "asset_id": 817128587,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_curriculum_20261128.part-001.tar.gz",
+      "bytes": 356862,
+      "sha256": "8cf90ebba5f22ca5a367bcd1b1287dd8b86fe172492e1f5146994467f8481312",
+      "asset_id": 817121132,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_curriculum_20261128.manifest.tar.gz",
+      "bytes": 2410,
+      "sha256": "4836387f4a0d464472aa8d59a0b57a9a7181f3b402a39ff810c52ec8a36787a1",
+      "asset_id": 817121397,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_fixed10pct_20261128.part-001.tar.gz",
+      "bytes": 450673331,
+      "sha256": "54ee775b1db0f707e56291fe7fbbdbde7cfd736f9ac17a92fc7ba670bbbdd784",
+      "asset_id": 817137015,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_fixed10pct_20261128.part-002.tar.gz",
+      "bytes": 457326552,
+      "sha256": "2a519601dc651c1538a7bb1a44dca5c2a8fa5e522b4fc0fa93daafc6e0df865a",
+      "asset_id": 817137016,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_fixed10pct_20261128.part-003.tar.gz",
+      "bytes": 272769880,
+      "sha256": "b3653594b909a5967e9fc67a0bb43c10112fe0fae63e9baa3879c9e29233a426",
+      "asset_id": 817138750,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_fixed10pct_20261128.manifest.tar.gz",
+      "bytes": 2241782,
+      "sha256": "af3e12068bf708b5d4a6b75adedda7fc8888c737e7cb06fe16ac422f13901d5d",
+      "asset_id": 817139081,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_fixed20pct_20261129.part-001.tar.gz",
+      "bytes": 415482888,
+      "sha256": "ac155c316e95c80d766501c070d3b41f09d8cd5957575064ee0f5ac8842c8b75",
+      "asset_id": 817149453,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_fixed20pct_20261129.part-002.tar.gz",
+      "bytes": 428337666,
+      "sha256": "575a83f59c8b97c573c61503548a4c6569fdbbe1fa6f7bed101b816337e2ec5e",
+      "asset_id": 817149451,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_fixed20pct_20261129.part-003.tar.gz",
+      "bytes": 427178834,
+      "sha256": "93ddf1d40932dec299e2051aeb3ca7194e8bba9798f87e78c8ad4857e56c8ec6",
+      "asset_id": 817151085,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_fixed20pct_20261129.part-004.tar.gz",
+      "bytes": 423943257,
+      "sha256": "51bf9fc278e4b34f94b840b9dbc74076d99b0599b93894ecc190253d33531096",
+      "asset_id": 817151082,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_fixed20pct_20261129.part-005.tar.gz",
+      "bytes": 435927551,
+      "sha256": "cd4ca392d1634c84146a86b5442e7d4f89ea80579be372e43d5adce683f667de",
+      "asset_id": 817152491,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_fixed20pct_20261129.part-006.tar.gz",
+      "bytes": 82028949,
+      "sha256": "50c1c36417e51a2f985a8c532d95850bc6a40926acd2f3734bb6bdcabffc464c",
+      "asset_id": 817153550,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_fixed20pct_20261129.manifest.tar.gz",
+      "bytes": 3428176,
+      "sha256": "f3c4875710e8581ef2b711116acf45edd6502aa6d263bbe0798425d2f8968bf7",
+      "asset_id": 817153653,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_pilot_20261127.part-001.tar.gz",
+      "bytes": 386041,
+      "sha256": "db11840e1eecefc035f9ad98274dec85addf91a6dc9131583b8be44482c1407e",
+      "asset_id": 817128739,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_pilot_20261127.manifest.tar.gz",
+      "bytes": 2870,
+      "sha256": "d9f8f88fe504d959e473c329a369ff801bcb1089b979b4ad363baaf3fb49ef2d",
+      "asset_id": 817129067,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_pilot_20261127_low.part-001.tar.gz",
+      "bytes": 939655946,
+      "sha256": "0cc524d8f53eb6226429e93f05275744e20e9b439aac82bb6a39670b1b4b2b60",
+      "asset_id": 817132684,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_pilot_20261127_low.manifest.tar.gz",
+      "bytes": 70679,
+      "sha256": "3d4f1cb32d68fa241e7437670c3cc52741e2986ad19f5de768b793ffd6fae20f",
+      "asset_id": 817132647,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_pilot_20261127_v2.part-001.tar.gz",
+      "bytes": 4855511,
+      "sha256": "96064dd7422462b2cb0ccacf5d3a12c5046b934fc450673c08435599f5b3e2c4",
+      "asset_id": 817132448,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "rl_tinker_pilot_20261127_v2.manifest.tar.gz",
+      "bytes": 7693,
+      "sha256": "0e9501b028dad3fb5fd1d7ba8a60c7962ce2057f58cc0076c17fc3877467ea43",
+      "asset_id": 817132454,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "root-files.part-001.tar.gz",
+      "bytes": 3697,
+      "sha256": "388e89db69270ce583bd02a67d6cb8e6e3459dea7ffc7f28756947df039ccd22",
+      "asset_id": 817132326,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "root-files.manifest.tar.gz",
+      "bytes": 475,
+      "sha256": "369d1a954e4ce38a20074e571fb1be7e5246c425333e04bf17c78cccb78b2623",
+      "asset_id": 817132335,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "bundle-index.json",
+      "bytes": 38315,
+      "sha256": "de928aa87091cecaa6f47c1a17a24fccc6f70ac785cb219ba32224d0b2c2fe78",
+      "asset_id": 817162750,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "inventory-summary.json",
+      "bytes": 3424,
+      "sha256": "c11fef0e6bab8d59919929e8dc768fa2d3bd8b2589f21db138456ba904357dde",
+      "asset_id": 817162737,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "snapshot-summary.json",
+      "bytes": 3718,
+      "sha256": "9b4f8472a56cde06fc391dd60f6cfb11d67696f61758729c2c9922ef22e0bbbd",
+      "asset_id": 817162851,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "inventory-full.jsonl.gz",
+      "bytes": 15691396,
+      "sha256": "32ce93baed0945b7804e82e13b1c97ed9849c576a7936781c7a1b72657615014",
+      "asset_id": 817162878,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "gzip-screening.json",
+      "bytes": 339,
+      "sha256": "979153c4c52425f95dc74487d02c9e5057bf9410e9b8d53af0b6e058a9ae7a4b",
+      "asset_id": 817162986,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "archive-recovery.json",
+      "bytes": 128,
+      "sha256": "98a3bde219a38d09475fbde8d7eda7d7f997a39bb1e3688871f8d857f9cb4ae8",
+      "asset_id": 817163052,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "sqlite-screening.json",
+      "bytes": 572,
+      "sha256": "0898e0f80cbda7cad6b830146e923c241ec47aa0566c6b0407cdedeafe8bd3b9",
+      "asset_id": 817163107,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "structured-token-screening.json",
+      "bytes": 6070,
+      "sha256": "a716944d77f3637896ff77ca4386a2fbc2e7b51c0e91753c58232db42746f05f",
+      "asset_id": 817163196,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "peptide-token-screening.json",
+      "bytes": 495,
+      "sha256": "ce7a597eb29583b1bea05d136ce70d045951e339718c73e99511f61d369c50ee",
+      "asset_id": 817163263,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "third-party-trace-screening.json",
+      "bytes": 487,
+      "sha256": "0bd97590724667f15485d293f6b219cc6d7fd5ec168d192049308777dfd24a27",
+      "asset_id": 817163327,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "download-format-screening.json",
+      "bytes": 262,
+      "sha256": "0f489b589d8c23046a876e06f3b3229881a43ad075d74396d27e3c416f85311f",
+      "asset_id": 817163371,
+      "verification": "github_sha256_digest"
+    },
+    {
+      "name": "SHA256SUMS",
+      "bytes": 12754,
+      "sha256": "0bc2d3c1dbc71395a87c7d6e55672bd5f57aa8f6ceaa1ad5a967c19994102f92",
+      "asset_id": 817163461,
+      "verification": "github_sha256_digest"
+    }
+  ],
+  "complete": true
+}

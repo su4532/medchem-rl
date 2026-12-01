@@ -32,6 +32,7 @@ def main():
     p.add_argument('--tag', required=True)
     p.add_argument('--out', type=Path, required=True)
     p.add_argument('--skip-group', action='append', default=[])
+    p.add_argument('--hold-finalization', action='store_true')
     a = p.parse_args(); out = a.out.resolve()
     lock = (out / 'upload.lock').open('w')
     fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
@@ -85,11 +86,14 @@ def main():
                 continue
             desired.update({x['name']: x for x in data['assets']})
         final = out / 'bundle-index.json'
-        if final.exists() and not a.skip_group:
+        if final.exists() and not a.skip_group and not a.hold_finalization:
             data = json.loads(final.read_text())
             desired = {x['name']: x for g in data['groups'] for x in g['assets']}
             for name in ['bundle-index.json', 'inventory-summary.json', 'snapshot-summary.json',
-                         'inventory-full.jsonl.gz', 'gzip-screening.json', 'archive-recovery.json']:
+                         'inventory-full.jsonl.gz', 'gzip-screening.json', 'archive-recovery.json',
+                         'sqlite-screening.json', 'structured-token-screening.json',
+                         'peptide-token-screening.json', 'third-party-trace-screening.json',
+                         'download-format-screening.json']:
                 path = out / name
                 if not path.exists():
                     continue
@@ -104,8 +108,8 @@ def main():
                 for item in pool.map(lambda x: upload(x, remote), pending):
                     verified[item['name']] = item
             (out / 'upload-verification.json').write_text(json.dumps({'release_id': rid,
-                'tag': a.tag, 'assets': list(verified.values()), 'complete': not a.skip_group and final.exists() and len(verified)==len(desired)}, indent=2)+'\n')
-        if not a.skip_group and final.exists() and len(verified) == len(desired):
+                'tag': a.tag, 'assets': list(verified.values()), 'complete': not a.skip_group and not a.hold_finalization and final.exists() and len(verified)==len(desired)}, indent=2)+'\n')
+        if not a.skip_group and not a.hold_finalization and final.exists() and len(verified) == len(desired):
             print(json.dumps({'all_assets_verified': len(verified), 'release_id': rid,
                               'uploaded_bytes': sum(x['bytes'] for x in verified.values())}), flush=True)
             return

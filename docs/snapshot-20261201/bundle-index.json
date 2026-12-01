@@ -1,0 +1,1081 @@
+{
+  "schema": 1,
+  "snapshot": "workspace-20261201",
+  "coverage": {
+    "status": "PASS",
+    "date": "2026-12-01",
+    "expected_source_files": 1782827,
+    "included_files": 1782825,
+    "explicitly_omitted_files": 2,
+    "unaccounted_files": 0,
+    "duplicate_paths": 0,
+    "groups": 40,
+    "archive_assets": 117,
+    "archive_bytes": 22060152596,
+    "omissions": [
+      {
+        "path": "research/2026-10-27-halmos-ktkx438x/code-inventory/evidence/code-prefix.gz",
+        "reason": "unreadable_prebuilt_archive"
+      },
+      {
+        "path": "research/2026-10-27-halmos-ktkx438x/code-inventory/evidence/raw-prefix.gz",
+        "reason": "openai_token"
+      }
+    ],
+    "resolved_omissions_in_supplements": [
+      "bindingdb_campaigns/data/raw_sources/GC2_FXR.zip",
+      "bindingdb_campaigns/data/raw_sources/GC3_ABL1.zip",
+      "bindingdb_campaigns/data/raw_sources/GC3_CatS.zip",
+      "bindingdb_campaigns/data/raw_sources/GC3_JAK2_SC2.zip",
+      "bindingdb_campaigns/data/raw_sources/GC3_JAK2_SC3.zip",
+      "bindingdb_campaigns/data/raw_sources/GC3_TIE2.zip",
+      "bindingdb_campaigns/data/raw_sources/GC3_VEGFR2.zip",
+      "bindingdb_campaigns/data/raw_sources/GC3_p38a.zip",
+      "bindingdb_campaigns/data/raw_sources/GC4_BACE1.zip",
+      "bindingdb_campaigns/data/raw_sources/GC4_CatS.zip",
+      "harness/elite10-recovery-only-v2-20261126/episodes/astra-high/repeat-2/bindingdb_patents_5512469076f7e0b1__f541ec327d83/cycle-004/selection/attempt-1/upstream-response.sse",
+      "harness/elite10-recovery-only-v2-20261126/episodes/luna-high/repeat-7/bindingdb_patents_1e9173734c6f1400__e9ff7fabcef5/cycle-000/selection/attempt-1/rollout.jsonl",
+      "harness/elite10-recovery-only-v2-20261126/episodes/luna-high/repeat-7/bindingdb_patents_1e9173734c6f1400__e9ff7fabcef5/cycle-000/selection/attempt-1/upstream-response.sse",
+      "harness/elite8-20261126/episodes/astra-high/repeat-3/bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3/cycle-005/branch/attempt-1/rollout.jsonl",
+      "harness/elite8-20261126/episodes/astra-high/repeat-3/bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3/cycle-005/branch/attempt-1/upstream-response.sse",
+      "harness/frontier100-rationale-20261115/episodes/rationale_only/repeat-1/gpt-6-luna/bindingdb_patents_50644467f69e10aa__69b44d1ee61f/decision-044/rollout.jsonl",
+      "harness/frontier100-rationale-noref-20261115/episodes/rationale_only/repeat-1/gpt-6-luna/bindingdb_patents_65efc64a6ac49065__d35cf7ed3d65/decision-067/rollout.jsonl",
+      "harness/gap95-pilot-20261122/episodes/gpt-6-astra/repeat-1/bindingdb_patents_657cffc0df78d160__c4349843ad19/cycle-001/selection/attempt-1/rollout.jsonl",
+      "harness/gap95-pilot-20261122/episodes/gpt-6-astra/repeat-1/bindingdb_patents_657cffc0df78d160__c4349843ad19/cycle-001/selection/attempt-1/upstream-response.sse",
+      "harness/luna-retry-high-20261116/episodes/repeat-1/bindingdb_patents_4a1e2f2b656229f7__c16b823d47d5/decision-043/attempt-01/rollout.jsonl",
+      "harness/memory-history-pilot-20261112/replicate-1/luna-high/bindingdb_patents_0b928afb02e3f901__a7f9f974e714/thread-rollout.jsonl",
+      "research/2026-10-27-halmos-ktkx438x/code-inventory/BOReasoning-raw-sample/results_ablation2x2/tripeptide/agent-gpt-5-4-2026-03-05-default-context-none/trace_bank.jsonl",
+      "research/2026-11-13-peptide-datasets-10FjIl/round-1/researcher-immune/raw/NetMHCIIpan4.3-training.tar.gz",
+      "research/2026-11-26-secondary-endpoint-screen/deliverables/secondary_endpoints.sqlite",
+      "research/2026-11-26-secondary-endpoint-screen/moonshot-current-supplementary-tables.zip"
+    ],
+    "verification": "All selected source paths accounted for; every archive checked against local SHA-256; per-file captured hashes included in manifests. Remote asset digest verification is recorded separately.",
+    "new_model_calls": 0,
+    "new_training_jobs": 0
+  },
+  "groups": [
+    {
+      "group": "bindingdb_campaigns",
+      "source_files": 139606,
+      "included_files": 139596,
+      "assets": [
+        {
+          "name": "bindingdb_campaigns.part-001.tar.gz",
+          "bytes": 415930167,
+          "sha256": "acff0f28b1a843c0f15cdf1c890cc9bffb6dca30678de37be5c2de7b4993c65a"
+        },
+        {
+          "name": "bindingdb_campaigns.part-002.tar.gz",
+          "bytes": 156018068,
+          "sha256": "5f48631eeb623dc626ff6b7984e8a05d2a784dc8213237a4e37c87027c99e92a"
+        },
+        {
+          "name": "bindingdb_campaigns.part-003.tar.gz",
+          "bytes": 145170157,
+          "sha256": "6df04e95b7fd73ec2798896379f5a975dd398fa4ebb730c66172c61e24f71952"
+        },
+        {
+          "name": "bindingdb_campaigns.part-004.tar.gz",
+          "bytes": 144205579,
+          "sha256": "31705c3af34b5a65d6f0d779e29226136b7fdc0660317782044ef363e3689446"
+        },
+        {
+          "name": "bindingdb_campaigns.part-005.tar.gz",
+          "bytes": 306058491,
+          "sha256": "b0d40c47e93fdbc290856131d192d2ca2f6368f0eb18544b00a5fb2e88cc900c"
+        },
+        {
+          "name": "bindingdb_campaigns.part-006.tar.gz",
+          "bytes": 230132994,
+          "sha256": "6a5738fe1286d9b09b0477668c7f402ff6a9e4bd0477f844f8713e29a16c3465"
+        },
+        {
+          "name": "bindingdb_campaigns.part-007.tar.gz",
+          "bytes": 516688142,
+          "sha256": "7e572d4f7db0b882b32c7d20c7c9654f25892ec8d0f81968721725c7dafe92c3"
+        },
+        {
+          "name": "bindingdb_campaigns.part-008.tar.gz",
+          "bytes": 418398931,
+          "sha256": "4d8c53872c5c99e54848528a341654128663f20362af2eb253c4641c0ef868c0"
+        },
+        {
+          "name": "bindingdb_campaigns.manifest.tar.gz",
+          "bytes": 7319913,
+          "sha256": "83508c0a6f9ec4e1fba5f55ba45fe402b6a9d10c03e48eb4c8345fc5d2695050"
+        }
+      ],
+      "omitted": [
+        {
+          "path": "bindingdb_campaigns/data/raw_sources/GC2_FXR.zip",
+          "reason": "archive_contains_excluded_path"
+        },
+        {
+          "path": "bindingdb_campaigns/data/raw_sources/GC3_ABL1.zip",
+          "reason": "archive_contains_excluded_path"
+        },
+        {
+          "path": "bindingdb_campaigns/data/raw_sources/GC3_CatS.zip",
+          "reason": "archive_contains_excluded_path"
+        },
+        {
+          "path": "bindingdb_campaigns/data/raw_sources/GC3_JAK2_SC2.zip",
+          "reason": "archive_contains_excluded_path"
+        },
+        {
+          "path": "bindingdb_campaigns/data/raw_sources/GC3_JAK2_SC3.zip",
+          "reason": "archive_contains_excluded_path"
+        },
+        {
+          "path": "bindingdb_campaigns/data/raw_sources/GC3_TIE2.zip",
+          "reason": "archive_contains_excluded_path"
+        },
+        {
+          "path": "bindingdb_campaigns/data/raw_sources/GC3_VEGFR2.zip",
+          "reason": "archive_contains_excluded_path"
+        },
+        {
+          "path": "bindingdb_campaigns/data/raw_sources/GC3_p38a.zip",
+          "reason": "archive_contains_excluded_path"
+        },
+        {
+          "path": "bindingdb_campaigns/data/raw_sources/GC4_BACE1.zip",
+          "reason": "archive_contains_excluded_path"
+        },
+        {
+          "path": "bindingdb_campaigns/data/raw_sources/GC4_CatS.zip",
+          "reason": "archive_contains_excluded_path"
+        }
+      ]
+    },
+    {
+      "group": "bindingdb_raw_source_archives",
+      "source_files": 10,
+      "included_files": 10,
+      "assets": [
+        {
+          "name": "bindingdb_raw_source_archives.part-001.tar.gz",
+          "bytes": 77756647,
+          "sha256": "b2cb232875c04d56b87b42dc3b1cb207cb05c7c72cb7782f2b49e98ce4c22b27"
+        },
+        {
+          "name": "bindingdb_raw_source_archives.manifest.tar.gz",
+          "bytes": 898,
+          "sha256": "c5764d3e48b865cd6e520d73ed64bc68d6298fe42b61f9f6c04bff38e768edb5"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "chembl_pubchem_mining",
+      "source_files": 279,
+      "included_files": 279,
+      "assets": [
+        {
+          "name": "chembl_pubchem_mining.part-001.tar.gz",
+          "bytes": 4984652,
+          "sha256": "8fd9ef35209cf8f010530a618158002679583dfb1bc7eb9b3c132dcfad58e094"
+        },
+        {
+          "name": "chembl_pubchem_mining.manifest.tar.gz",
+          "bytes": 14402,
+          "sha256": "3c6ae356e0fdca1be855904d89f7d99e589d05b01222932763fe128f97846b66"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "deploy",
+      "source_files": 14,
+      "included_files": 14,
+      "assets": [
+        {
+          "name": "deploy.part-001.tar.gz",
+          "bytes": 55218,
+          "sha256": "bce65ad731d3796a70e8cb63d1ebd6c5a8406fcdcf9fea4272b3e2e34329b40d"
+        },
+        {
+          "name": "deploy.manifest.tar.gz",
+          "bytes": 1110,
+          "sha256": "78993811006b9fbed2d6e1efb50d4391f232101be7d22e0916e28318b9e71ada"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "gepa_endpoint10_20261128",
+      "source_files": 17316,
+      "included_files": 17316,
+      "assets": [
+        {
+          "name": "gepa_endpoint10_20261128.part-001.tar.gz",
+          "bytes": 48675066,
+          "sha256": "0b672f893b7f4758d0cf4179a057ef863efae2b3071adc485c7205a5d6abd77f"
+        },
+        {
+          "name": "gepa_endpoint10_20261128.manifest.tar.gz",
+          "bytes": 816314,
+          "sha256": "f14d1c9db9aa95e9c16917cea3c4066f67c337bb72f8b31a7ff9d8ebb34ad775"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "gepa_endpoint_20261128",
+      "source_files": 9564,
+      "included_files": 9564,
+      "assets": [
+        {
+          "name": "gepa_endpoint_20261128.part-001.tar.gz",
+          "bytes": 24903381,
+          "sha256": "62248381cb27c021ee0f50da5dc6fc72c1342e0c9773086e72916fc7501b7c85"
+        },
+        {
+          "name": "gepa_endpoint_20261128.manifest.tar.gz",
+          "bytes": 451962,
+          "sha256": "e1897d36fd421b7c4700ed3fe90f2d872ccf15286cecbdd6cda8fba0d192b644"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "gepa_strategy_20261127",
+      "source_files": 273,
+      "included_files": 273,
+      "assets": [
+        {
+          "name": "gepa_strategy_20261127.part-001.tar.gz",
+          "bytes": 140209270,
+          "sha256": "4ba5fb43165b9bcb32a0e37aa8110a820533fb650ae495fc9a1a68f8d8cd70ea"
+        },
+        {
+          "name": "gepa_strategy_20261127.manifest.tar.gz",
+          "bytes": 14991,
+          "sha256": "a6474814a2c408cd2ac35bc7f9a26dfaada76b156d3a71864d076a3045e6d07b"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "handoff",
+      "source_files": 151,
+      "included_files": 151,
+      "assets": [
+        {
+          "name": "handoff.part-001.tar.gz",
+          "bytes": 430776737,
+          "sha256": "a82a47d35be04f3c0e390888e98415394819601c78d8c0190e9df5d7972f71c4"
+        },
+        {
+          "name": "handoff.manifest.tar.gz",
+          "bytes": 8343,
+          "sha256": "4d2b4ede88074c601095e8b37f8268a23c7e9e4fb2f5e00c03295d76c027e19b"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "harness_1",
+      "source_files": 282643,
+      "included_files": 282639,
+      "assets": [
+        {
+          "name": "harness_1.part-001.tar.gz",
+          "bytes": 371520288,
+          "sha256": "fbd1938c5f98053123d7277a3a19f7f686390fe38971e48e6474d33591ddd1bd"
+        },
+        {
+          "name": "harness_1.part-002.tar.gz",
+          "bytes": 224772236,
+          "sha256": "2586edbfa74a0670a4c86af4be0d10fceade34b6c14739689ad96a087e758bac"
+        },
+        {
+          "name": "harness_1.part-003.tar.gz",
+          "bytes": 263924884,
+          "sha256": "f65a3049bb5a0ed7b2e43df76263cc6d966060cc08d0a7872a9169a389a21d8d"
+        },
+        {
+          "name": "harness_1.part-004.tar.gz",
+          "bytes": 57452043,
+          "sha256": "ad8ebccdbd83d379b660b051adb3826f775886a5f9834f7e0d76725828d895cb"
+        },
+        {
+          "name": "harness_1.manifest.tar.gz",
+          "bytes": 13186605,
+          "sha256": "6ef71b6c80146393683ba57f536b8e1b73ff78dc6b0e5ee2d0545dd63b01ba14"
+        }
+      ],
+      "omitted": [
+        {
+          "path": "harness/frontier100-rationale-noref-20261115/episodes/rationale_only/repeat-1/gpt-6-luna/bindingdb_patents_65efc64a6ac49065__d35cf7ed3d65/decision-067/rollout.jsonl",
+          "reason": "openai_token"
+        },
+        {
+          "path": "harness/gap95-pilot-20261122/episodes/gpt-6-astra/repeat-1/bindingdb_patents_657cffc0df78d160__c4349843ad19/cycle-001/selection/attempt-1/rollout.jsonl",
+          "reason": "openai_token"
+        },
+        {
+          "path": "harness/elite10-recovery-only-v2-20261126/episodes/luna-high/repeat-7/bindingdb_patents_1e9173734c6f1400__e9ff7fabcef5/cycle-000/selection/attempt-1/rollout.jsonl",
+          "reason": "openai_token"
+        },
+        {
+          "path": "harness/elite8-20261126/episodes/astra-high/repeat-3/bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3/cycle-005/branch/attempt-1/upstream-response.sse",
+          "reason": "openai_token"
+        }
+      ]
+    },
+    {
+      "group": "harness_2",
+      "source_files": 282643,
+      "included_files": 282642,
+      "assets": [
+        {
+          "name": "harness_2.part-001.tar.gz",
+          "bytes": 357446758,
+          "sha256": "43bf162d261d22217aa97f62cfd54b46d63b86fbded413559eb06e581fa11b51"
+        },
+        {
+          "name": "harness_2.part-002.tar.gz",
+          "bytes": 232443201,
+          "sha256": "dfd366a078e78f49f5d18baeb1bcee0b6bc9ca4316c98a4c29929571cba6c575"
+        },
+        {
+          "name": "harness_2.part-003.tar.gz",
+          "bytes": 264931107,
+          "sha256": "3130d34fc90f2da0fce082f40ebd15eef8f57f90a80aa2b04df8888d08074e86"
+        },
+        {
+          "name": "harness_2.part-004.tar.gz",
+          "bytes": 46783109,
+          "sha256": "fddd835d0afdc4ef59c85062f25fd95159235f3c0870b4c4fd18e8a4b370e1d6"
+        },
+        {
+          "name": "harness_2.manifest.tar.gz",
+          "bytes": 13172186,
+          "sha256": "9b3d7c5ece24fe06e35449d2950cd7d4b163f9748a4490f1c924ba41c4461843"
+        }
+      ],
+      "omitted": [
+        {
+          "path": "harness/elite8-20261126/episodes/astra-high/repeat-3/bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3/cycle-005/branch/attempt-1/rollout.jsonl",
+          "reason": "openai_token"
+        }
+      ]
+    },
+    {
+      "group": "harness_3",
+      "source_files": 282643,
+      "included_files": 282642,
+      "assets": [
+        {
+          "name": "harness_3.part-001.tar.gz",
+          "bytes": 348884649,
+          "sha256": "8d7f9eccf353b05c6c872df02ba9ba1e5c1bec720e5f3fd74d80403335c5c63e"
+        },
+        {
+          "name": "harness_3.part-002.tar.gz",
+          "bytes": 231557650,
+          "sha256": "0ba389b7f20f7626ce99314bbf5cdfa02da82f37d7d18353264f526a9f825e01"
+        },
+        {
+          "name": "harness_3.part-003.tar.gz",
+          "bytes": 283152428,
+          "sha256": "4736034646b74b4749ec3cbb5e4c1629c95bbde0ccc076823e3e6ba4e6405d2a"
+        },
+        {
+          "name": "harness_3.part-004.tar.gz",
+          "bytes": 73538554,
+          "sha256": "c308614c9b819770e63865862817454bc90c1fa8a857c7f19bd284d309d7fdd7"
+        },
+        {
+          "name": "harness_3.manifest.tar.gz",
+          "bytes": 13145657,
+          "sha256": "cf63f7fef427d0c73046e4f55c0653cde592fb1c92b10b700284c80d4d83dbba"
+        }
+      ],
+      "omitted": [
+        {
+          "path": "harness/elite10-recovery-only-v2-20261126/episodes/astra-high/repeat-2/bindingdb_patents_5512469076f7e0b1__f541ec327d83/cycle-004/selection/attempt-1/upstream-response.sse",
+          "reason": "openai_token"
+        }
+      ]
+    },
+    {
+      "group": "harness_4",
+      "source_files": 282643,
+      "included_files": 282638,
+      "assets": [
+        {
+          "name": "harness_4.part-001.tar.gz",
+          "bytes": 534694912,
+          "sha256": "8281e8c871556ee9bb062cfad5d627108f9e829f8f807af91a74bdf2ecc6fb51"
+        },
+        {
+          "name": "harness_4.part-002.tar.gz",
+          "bytes": 215366479,
+          "sha256": "f9dcdee7958d8c633cb095bf94913aa93d3292515b605a8d75c4ba211772bfce"
+        },
+        {
+          "name": "harness_4.part-003.tar.gz",
+          "bytes": 271591149,
+          "sha256": "bb6d5913af99fccd8a4144bad05b220dfc7743a1dc9e3cd9e08a52302c3297e9"
+        },
+        {
+          "name": "harness_4.part-004.tar.gz",
+          "bytes": 107369914,
+          "sha256": "b66af0a14256e8f7d5c675fa28e59f4decbdfae9789b34135ee273a7022a2865"
+        },
+        {
+          "name": "harness_4.manifest.tar.gz",
+          "bytes": 13137126,
+          "sha256": "7d2668b3aeec3295d2db77cb267f52188c5c215dc7f74ae57215b974c42f6b72"
+        }
+      ],
+      "omitted": [
+        {
+          "path": "harness/memory-history-pilot-20261112/replicate-1/luna-high/bindingdb_patents_0b928afb02e3f901__a7f9f974e714/thread-rollout.jsonl",
+          "reason": "openai_token"
+        },
+        {
+          "path": "harness/frontier100-rationale-20261115/episodes/rationale_only/repeat-1/gpt-6-luna/bindingdb_patents_50644467f69e10aa__69b44d1ee61f/decision-044/rollout.jsonl",
+          "reason": "openai_token"
+        },
+        {
+          "path": "harness/gap95-pilot-20261122/episodes/gpt-6-astra/repeat-1/bindingdb_patents_657cffc0df78d160__c4349843ad19/cycle-001/selection/attempt-1/upstream-response.sse",
+          "reason": "openai_token"
+        },
+        {
+          "path": "harness/elite10-recovery-only-v2-20261126/episodes/luna-high/repeat-7/bindingdb_patents_1e9173734c6f1400__e9ff7fabcef5/cycle-000/selection/attempt-1/upstream-response.sse",
+          "reason": "openai_token"
+        },
+        {
+          "path": "harness/luna-retry-high-20261116/episodes/repeat-1/bindingdb_patents_4a1e2f2b656229f7__c16b823d47d5/decision-043/attempt-01/rollout.jsonl",
+          "reason": "openai_token"
+        }
+      ]
+    },
+    {
+      "group": "harness_encrypted_receipts",
+      "source_files": 11,
+      "included_files": 11,
+      "assets": [
+        {
+          "name": "harness_encrypted_receipts.part-001.tar.gz",
+          "bytes": 286892,
+          "sha256": "69a3b0c4f5a1c799bcb453c4548b5ab2d824ac19228576459c9f6663ea782c4b"
+        },
+        {
+          "name": "harness_encrypted_receipts.manifest.tar.gz",
+          "bytes": 1306,
+          "sha256": "38062a68a8ec94694259fd43934dd9490f92b4386c8c1e4b0aca93b9c1dea0ce"
+        }
+      ],
+      "omitted": [],
+      "note": "Credential-pattern matches confined to opaque encrypted_content values; all other fields and original known-secret bytes screened. Original evidence bytes preserved."
+    },
+    {
+      "group": "harness_prefix",
+      "source_files": 282047,
+      "included_files": 282047,
+      "assets": [
+        {
+          "name": "harness.part-001.tar.gz",
+          "bytes": 133196604,
+          "sha256": "2b92c750ac022c8579d5892c160ac4ea36379fa65ab26621a0acebf6228ac1ad"
+        },
+        {
+          "name": "harness.part-002.tar.gz",
+          "bytes": 122245482,
+          "sha256": "ab5966841b2ccf21e712c73deb0f2b96a89ec1a972aa5e243234a9f23546d518"
+        },
+        {
+          "name": "harness.part-003.tar.gz",
+          "bytes": 107819394,
+          "sha256": "0d79a897fb010e315674751162ac23b0abf75be34ab6811f81534c5f9c906522"
+        },
+        {
+          "name": "harness.part-004.tar.gz",
+          "bytes": 309305627,
+          "sha256": "625d3d21e15e3f57150b898b6ad1d79a12e4609e1724c31a114216696782a0d5"
+        },
+        {
+          "name": "harness_prefix.manifest.tar.gz",
+          "bytes": 12898163,
+          "sha256": "28f264a2d9fa5944078d70eab24a598afc2ee56a130c01337126f845a2ed48c8"
+        }
+      ],
+      "omitted": [],
+      "note": "Recovered complete chunks; every archived file verified against its captured SHA-256 before reuse."
+    },
+    {
+      "group": "llmproxy_chat",
+      "source_files": 8,
+      "included_files": 8,
+      "assets": [
+        {
+          "name": "llmproxy_chat.part-001.tar.gz",
+          "bytes": 61027,
+          "sha256": "a9c6d725faaa1c7ded456d5ec4d3f37eb275a94f4a1dbb1461af5f627b86abbf"
+        },
+        {
+          "name": "llmproxy_chat.manifest.tar.gz",
+          "bytes": 766,
+          "sha256": "45f4315fc58f42d5b71773dea0a9a309e4c0961c0c657b41836fdd1023937692"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "output",
+      "source_files": 9352,
+      "included_files": 9352,
+      "assets": [
+        {
+          "name": "output.part-001.tar.gz",
+          "bytes": 1275613233,
+          "sha256": "816533607eddcdd8bc0978c23ced5a0e052c53c174f58bd5c588fa1b4b69f18e"
+        },
+        {
+          "name": "output.part-002.tar.gz",
+          "bytes": 22870020,
+          "sha256": "d229552657cdaa51bc2ed6428c3ce4fdc0837e4337c443c0f2d367b0af337c6c"
+        },
+        {
+          "name": "output.manifest.tar.gz",
+          "bytes": 411677,
+          "sha256": "0624eeeeed17d41388a024ba844f6266ebc5548eb3c83c07ecd792c7bdae88eb"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "pilot",
+      "source_files": 575,
+      "included_files": 575,
+      "assets": [
+        {
+          "name": "pilot.part-001.tar.gz",
+          "bytes": 91240040,
+          "sha256": "069ee32b4af545eb14c99f261ec89eece6ea13c2184b2f44c0e4422df8a8a914"
+        },
+        {
+          "name": "pilot.manifest.tar.gz",
+          "bytes": 32747,
+          "sha256": "89642989d9b743c6bdc64227fc73e51fa5709ba5ea15631290600b82ed4f7b8d"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "research",
+      "source_files": 38643,
+      "included_files": 38637,
+      "assets": [
+        {
+          "name": "research.part-001.tar.gz",
+          "bytes": 550132767,
+          "sha256": "5aefb341a972dc5f18583f64538b1f70a4957000246476cadff2973471e9a574"
+        },
+        {
+          "name": "research.part-002.tar.gz",
+          "bytes": 320949507,
+          "sha256": "ec479584572ab68983b40cec3b7718cea1c3a24cd19b97e7f30648372409b7b2"
+        },
+        {
+          "name": "research.part-003.tar.gz",
+          "bytes": 353583091,
+          "sha256": "5e183960a442e483fb32282e260b499c118d8718bcdd249705dbfcbef88d9719"
+        },
+        {
+          "name": "research.part-004.tar.gz",
+          "bytes": 224312842,
+          "sha256": "cbce5516ca49d4a36aaa80a733a299a83f76555df33e95b279c68b574422ebe1"
+        },
+        {
+          "name": "research.part-005.tar.gz",
+          "bytes": 600431968,
+          "sha256": "1645ef69b7b97271e954877d608ddecd163706f6b433568aed51dc655f806737"
+        },
+        {
+          "name": "research.manifest.tar.gz",
+          "bytes": 1770994,
+          "sha256": "0d224527e74dc943096009dec4c756c7bf91e8c17780fd53211dfb0b8c6e7fb7"
+        }
+      ],
+      "omitted": [
+        {
+          "path": "research/2026-10-27-halmos-ktkx438x/code-inventory/evidence/code-prefix.gz",
+          "reason": "unreadable_prebuilt_archive"
+        },
+        {
+          "path": "research/2026-10-27-halmos-ktkx438x/code-inventory/evidence/raw-prefix.gz",
+          "reason": "openai_token"
+        },
+        {
+          "path": "research/2026-10-27-halmos-ktkx438x/code-inventory/BOReasoning-raw-sample/results_ablation2x2/tripeptide/agent-gpt-5-4-2026-03-05-default-context-none/trace_bank.jsonl",
+          "reason": "openai_token"
+        },
+        {
+          "path": "research/2026-11-26-secondary-endpoint-screen/moonshot-current-supplementary-tables.zip",
+          "reason": "unreadable_prebuilt_archive"
+        },
+        {
+          "path": "research/2026-11-26-secondary-endpoint-screen/deliverables/secondary_endpoints.sqlite",
+          "reason": "openai_token"
+        },
+        {
+          "path": "research/2026-11-13-peptide-datasets-10FjIl/round-1/researcher-immune/raw/NetMHCIIpan4.3-training.tar.gz",
+          "reason": "archive_contains_credential"
+        }
+      ]
+    },
+    {
+      "group": "research_reviewed_artifacts",
+      "source_files": 3,
+      "included_files": 3,
+      "assets": [
+        {
+          "name": "research_reviewed_artifacts.part-001.tar.gz",
+          "bytes": 142188226,
+          "sha256": "9f7b4f9608aeb4c11ba56fcbff34c39b7151005ddc6ffaf49fe66266c617e639"
+        },
+        {
+          "name": "research_reviewed_artifacts.manifest.tar.gz",
+          "bytes": 700,
+          "sha256": "36249540e98800dd235d34fa66d0fd0ea9e1678f95db9b8aa78ee6fefe0ddea2"
+        }
+      ],
+      "omitted": [],
+      "note": "Format-aware review cleared peptide sequences resembling access-key IDs, opaque encrypted response duplicates, and a plaintext failed-download receipt. Original bytes retained; see screening audits."
+    },
+    {
+      "group": "research_secondary_database",
+      "source_files": 1,
+      "included_files": 1,
+      "assets": [
+        {
+          "name": "research_secondary_database.part-001.tar.gz",
+          "bytes": 100538766,
+          "sha256": "4e7e93004381c909289700beda5222b01a490517c359893dde99c9b9e80fdec0"
+        },
+        {
+          "name": "research_secondary_database.manifest.tar.gz",
+          "bytes": 416,
+          "sha256": "aa7e64fc635458615f2f63c1623f182c5b35b46c6c71c3e030ed5107f2d98418"
+        }
+      ],
+      "omitted": [],
+      "note": "Original SQLite bytes retained after full logical-value screening established the binary-page credential flag was a false positive; see sqlite-screening.json."
+    },
+    {
+      "group": "rl_elite",
+      "source_files": 54,
+      "included_files": 54,
+      "assets": [
+        {
+          "name": "rl_elite.part-001.tar.gz",
+          "bytes": 44638593,
+          "sha256": "e687d65aed186bdd7194b48059af0385d6108d4baecbdc750650afedc02ae23a"
+        },
+        {
+          "name": "rl_elite.manifest.tar.gz",
+          "bytes": 3389,
+          "sha256": "c4de208909efe2396c3a49003978e06712a3fe2e5567b1882c5b95c136180d52"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "rl_elite_analysis",
+      "source_files": 9,
+      "included_files": 9,
+      "assets": [
+        {
+          "name": "rl_elite_analysis.part-001.tar.gz",
+          "bytes": 255935,
+          "sha256": "45761d1adb97a0a0e7f34b65b80c9870a815978433c0cc7f5b993d949d445ded"
+        },
+        {
+          "name": "rl_elite_analysis.manifest.tar.gz",
+          "bytes": 839,
+          "sha256": "9eeb45350f292918480c131a0c3bfe5bc53a36b2fcc2cf7a99a97b0d97172a68"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "rl_elite_batched",
+      "source_files": 983,
+      "included_files": 983,
+      "assets": [
+        {
+          "name": "rl_elite_batched.part-001.tar.gz",
+          "bytes": 16082246,
+          "sha256": "687b762e0dd1ad24b7468a6fe54bc3d35eb8f10094cd4fadf06e41e424d56284"
+        },
+        {
+          "name": "rl_elite_batched.manifest.tar.gz",
+          "bytes": 48228,
+          "sha256": "16a49379015f35f6f971fa1757b67bdb14035f1217b7535fa4a6a192556bd6e3"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "rl_elite_precision",
+      "source_files": 5558,
+      "included_files": 5558,
+      "assets": [
+        {
+          "name": "rl_elite_precision.part-001.tar.gz",
+          "bytes": 1749476954,
+          "sha256": "2d84e32f656aa877da738c9ff42752e1f6dfb244b14e92297806fa6b6be70a68"
+        },
+        {
+          "name": "rl_elite_precision.part-002.tar.gz",
+          "bytes": 1342723114,
+          "sha256": "bfaae68b1bbbacaaf424dd373f4cd0dfaa892b6add93085da1f1dbd415de01b1"
+        },
+        {
+          "name": "rl_elite_precision.part-003.tar.gz",
+          "bytes": 485357913,
+          "sha256": "e3af30b149a90fe9dea92f4098d848f752fe192bbd8c9169f2cc76d4420a740e"
+        },
+        {
+          "name": "rl_elite_precision.manifest.tar.gz",
+          "bytes": 267211,
+          "sha256": "ea9ceb4ebf8bec836e407055bbff6ee243e9b7df3a410fb0b880bb5fb37430dd"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "rl_followup",
+      "source_files": 201,
+      "included_files": 201,
+      "assets": [
+        {
+          "name": "rl_followup.part-001.tar.gz",
+          "bytes": 1582113,
+          "sha256": "280d3a39cc2208aa908f07dacdab7df214d9e342b97bfdf0c9dfde0613623f78"
+        },
+        {
+          "name": "rl_followup.manifest.tar.gz",
+          "bytes": 9722,
+          "sha256": "1722a794c5a6e35da05b26d276c3816d653f68e363265b5d1d45a8589fd58e1b"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "rl_precision_compare_20261127",
+      "source_files": 235,
+      "included_files": 235,
+      "assets": [
+        {
+          "name": "rl_precision_compare_20261127.part-001.tar.gz",
+          "bytes": 3992877,
+          "sha256": "4644ab6cc59cd781f693188b047d2620022989acad6e0b1f622788dc75fcb4b3"
+        },
+        {
+          "name": "rl_precision_compare_20261127.manifest.tar.gz",
+          "bytes": 12126,
+          "sha256": "e8c44fa2605b2f300cecf04aa1cfd55be8e670e1b7189f1b935acdd1fcada4a3"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "rl_precision_pair_20261130",
+      "source_files": 70,
+      "included_files": 70,
+      "assets": [
+        {
+          "name": "rl_precision_pair_20261130.part-001.tar.gz",
+          "bytes": 485232906,
+          "sha256": "a3147206d77f4d51a7b869616985d5bef86e42625e763403116abe7938e92665"
+        },
+        {
+          "name": "rl_precision_pair_20261130.manifest.tar.gz",
+          "bytes": 4272,
+          "sha256": "cd73e2e93d51ac337f08a1faabefc4b377c251281fd63c2abc6471fe7c4e9b7a"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "rl_recovery_followup",
+      "source_files": 359,
+      "included_files": 359,
+      "assets": [
+        {
+          "name": "rl_recovery_followup.part-001.tar.gz",
+          "bytes": 10246398,
+          "sha256": "40c6c83bfe1c9dfd4ffaf2ca658d78f671c6de3c0a9b40dfdcc5950cab13fdf0"
+        },
+        {
+          "name": "rl_recovery_followup.manifest.tar.gz",
+          "bytes": 20609,
+          "sha256": "4a5b5f36516d8643bbbc0c39b91d11395de1b267cb394269755d65f59fb72484"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "rl_recovery_resume",
+      "source_files": 712,
+      "included_files": 712,
+      "assets": [
+        {
+          "name": "rl_recovery_resume.part-001.tar.gz",
+          "bytes": 18374077,
+          "sha256": "277ee0d2cc132c45a34aacc9f2b37955acd2a17975e471ec5d22f88f088c97f7"
+        },
+        {
+          "name": "rl_recovery_resume.manifest.tar.gz",
+          "bytes": 36696,
+          "sha256": "6913e75e7c15a6aafde3298f5db219cf4634218164486083bc2e2fbe9f6b4dba"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "rl_smoke",
+      "source_files": 926,
+      "included_files": 926,
+      "assets": [
+        {
+          "name": "rl_smoke.part-001.tar.gz",
+          "bytes": 264774760,
+          "sha256": "6111626ff72512db93fbacc4eabecce0236565484eb82fc66e88992b14afa251"
+        },
+        {
+          "name": "rl_smoke.manifest.tar.gz",
+          "bytes": 46813,
+          "sha256": "8397930ab924687b07e616c04ff6a9c59945d28a3e5e02ca7f120169076751ac"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "rl_tinker_audit_20261129",
+      "source_files": 67,
+      "included_files": 67,
+      "assets": [
+        {
+          "name": "rl_tinker_audit_20261129.part-001.tar.gz",
+          "bytes": 1351629703,
+          "sha256": "7ca63f440e1b65f97e35c10200e5f437289c5bc1fc396266ee2df142240ab5a2"
+        },
+        {
+          "name": "rl_tinker_audit_20261129.manifest.tar.gz",
+          "bytes": 3868,
+          "sha256": "d611418a73934f33db582cca5d54c135b107e1c4d6068bdce37b31841e036766"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "rl_tinker_budget_probe_20261128",
+      "source_files": 5165,
+      "included_files": 5165,
+      "assets": [
+        {
+          "name": "rl_tinker_budget_probe_20261128.part-001.tar.gz",
+          "bytes": 77249907,
+          "sha256": "161f18bd7bf0259566abe57df5e6de8d0923fbcf7d3a92c1e776c02f77d3fbc4"
+        },
+        {
+          "name": "rl_tinker_budget_probe_20261128.manifest.tar.gz",
+          "bytes": 250225,
+          "sha256": "857c6e3718e27f9cc759fff707ebeb227dfaad588d1e932ee7af8d255ad3eb95"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "rl_tinker_continue_20261128",
+      "source_files": 21273,
+      "included_files": 21273,
+      "assets": [
+        {
+          "name": "rl_tinker_continue_20261128.part-001.tar.gz",
+          "bytes": 479001832,
+          "sha256": "687b71609b807d80da2bcdfcfe574d5c3e2e67abb5f652e6645ef19046294efe"
+        },
+        {
+          "name": "rl_tinker_continue_20261128.part-002.tar.gz",
+          "bytes": 6563078,
+          "sha256": "b102ec97657d5ce819a2e418bcafa024a3f9cd3c3acf9faa2d788ceac8f19b88"
+        },
+        {
+          "name": "rl_tinker_continue_20261128.manifest.tar.gz",
+          "bytes": 1030519,
+          "sha256": "4591ac7922515913afe44994eb420e5d53e601dea9375209c24264c6aa27cf31"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "rl_tinker_curriculum_20261128",
+      "source_files": 35,
+      "included_files": 35,
+      "assets": [
+        {
+          "name": "rl_tinker_curriculum_20261128.part-001.tar.gz",
+          "bytes": 356862,
+          "sha256": "8cf90ebba5f22ca5a367bcd1b1287dd8b86fe172492e1f5146994467f8481312"
+        },
+        {
+          "name": "rl_tinker_curriculum_20261128.manifest.tar.gz",
+          "bytes": 2410,
+          "sha256": "4836387f4a0d464472aa8d59a0b57a9a7181f3b402a39ff810c52ec8a36787a1"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "rl_tinker_fixed10pct_20261128",
+      "source_files": 46299,
+      "included_files": 46299,
+      "assets": [
+        {
+          "name": "rl_tinker_fixed10pct_20261128.part-001.tar.gz",
+          "bytes": 450673331,
+          "sha256": "54ee775b1db0f707e56291fe7fbbdbde7cfd736f9ac17a92fc7ba670bbbdd784"
+        },
+        {
+          "name": "rl_tinker_fixed10pct_20261128.part-002.tar.gz",
+          "bytes": 457326552,
+          "sha256": "2a519601dc651c1538a7bb1a44dca5c2a8fa5e522b4fc0fa93daafc6e0df865a"
+        },
+        {
+          "name": "rl_tinker_fixed10pct_20261128.part-003.tar.gz",
+          "bytes": 272769880,
+          "sha256": "b3653594b909a5967e9fc67a0bb43c10112fe0fae63e9baa3879c9e29233a426"
+        },
+        {
+          "name": "rl_tinker_fixed10pct_20261128.manifest.tar.gz",
+          "bytes": 2241782,
+          "sha256": "af3e12068bf708b5d4a6b75adedda7fc8888c737e7cb06fe16ac422f13901d5d"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "rl_tinker_fixed20pct_20261129",
+      "source_files": 70843,
+      "included_files": 70843,
+      "assets": [
+        {
+          "name": "rl_tinker_fixed20pct_20261129.part-001.tar.gz",
+          "bytes": 415482888,
+          "sha256": "ac155c316e95c80d766501c070d3b41f09d8cd5957575064ee0f5ac8842c8b75"
+        },
+        {
+          "name": "rl_tinker_fixed20pct_20261129.part-002.tar.gz",
+          "bytes": 428337666,
+          "sha256": "575a83f59c8b97c573c61503548a4c6569fdbbe1fa6f7bed101b816337e2ec5e"
+        },
+        {
+          "name": "rl_tinker_fixed20pct_20261129.part-003.tar.gz",
+          "bytes": 427178834,
+          "sha256": "93ddf1d40932dec299e2051aeb3ca7194e8bba9798f87e78c8ad4857e56c8ec6"
+        },
+        {
+          "name": "rl_tinker_fixed20pct_20261129.part-004.tar.gz",
+          "bytes": 423943257,
+          "sha256": "51bf9fc278e4b34f94b840b9dbc74076d99b0599b93894ecc190253d33531096"
+        },
+        {
+          "name": "rl_tinker_fixed20pct_20261129.part-005.tar.gz",
+          "bytes": 435927551,
+          "sha256": "cd4ca392d1634c84146a86b5442e7d4f89ea80579be372e43d5adce683f667de"
+        },
+        {
+          "name": "rl_tinker_fixed20pct_20261129.part-006.tar.gz",
+          "bytes": 82028949,
+          "sha256": "50c1c36417e51a2f985a8c532d95850bc6a40926acd2f3734bb6bdcabffc464c"
+        },
+        {
+          "name": "rl_tinker_fixed20pct_20261129.manifest.tar.gz",
+          "bytes": 3428176,
+          "sha256": "f3c4875710e8581ef2b711116acf45edd6502aa6d263bbe0798425d2f8968bf7"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "rl_tinker_pilot_20261127",
+      "source_files": 46,
+      "included_files": 46,
+      "assets": [
+        {
+          "name": "rl_tinker_pilot_20261127.part-001.tar.gz",
+          "bytes": 386041,
+          "sha256": "db11840e1eecefc035f9ad98274dec85addf91a6dc9131583b8be44482c1407e"
+        },
+        {
+          "name": "rl_tinker_pilot_20261127.manifest.tar.gz",
+          "bytes": 2870,
+          "sha256": "d9f8f88fe504d959e473c329a369ff801bcb1089b979b4ad363baaf3fb49ef2d"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "rl_tinker_pilot_20261127_low",
+      "source_files": 1445,
+      "included_files": 1445,
+      "assets": [
+        {
+          "name": "rl_tinker_pilot_20261127_low.part-001.tar.gz",
+          "bytes": 939655946,
+          "sha256": "0cc524d8f53eb6226429e93f05275744e20e9b439aac82bb6a39670b1b4b2b60"
+        },
+        {
+          "name": "rl_tinker_pilot_20261127_low.manifest.tar.gz",
+          "bytes": 70679,
+          "sha256": "3d4f1cb32d68fa241e7437670c3cc52741e2986ad19f5de768b793ffd6fae20f"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "rl_tinker_pilot_20261127_v2",
+      "source_files": 144,
+      "included_files": 144,
+      "assets": [
+        {
+          "name": "rl_tinker_pilot_20261127_v2.part-001.tar.gz",
+          "bytes": 4855511,
+          "sha256": "96064dd7422462b2cb0ccacf5d3a12c5046b934fc450673c08435599f5b3e2c4"
+        },
+        {
+          "name": "rl_tinker_pilot_20261127_v2.manifest.tar.gz",
+          "bytes": 7693,
+          "sha256": "0e9501b028dad3fb5fd1d7ba8a60c7962ce2057f58cc0076c17fc3877467ea43"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "group": "root-files",
+      "source_files": 3,
+      "included_files": 3,
+      "assets": [
+        {
+          "name": "root-files.part-001.tar.gz",
+          "bytes": 3697,
+          "sha256": "388e89db69270ce583bd02a67d6cb8e6e3459dea7ffc7f28756947df039ccd22"
+        },
+        {
+          "name": "root-files.manifest.tar.gz",
+          "bytes": 475,
+          "sha256": "369d1a954e4ce38a20074e571fb1be7e5246c425333e04bf17c78cccb78b2623"
+        }
+      ],
+      "omitted": []
+    }
+  ]
+}

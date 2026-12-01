@@ -1,0 +1,13 @@
+{
+  "standalone_gzip_files_screened": 5647,
+  "findings": [
+    {
+      "path": "research/2026-10-27-halmos-ktkx438x/code-inventory/evidence/code-prefix.gz",
+      "reason": "unreadable_gzip"
+    },
+    {
+      "path": "research/2026-10-27-halmos-ktkx438x/code-inventory/evidence/raw-prefix.gz",
+      "reason": "openai_token"
+    }
+  ]
+}
