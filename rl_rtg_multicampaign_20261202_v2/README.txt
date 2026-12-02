@@ -51,6 +51,7 @@ See the prepared runner's README for dependency installation and manual recovery
 
 Transport revision v2 exports/caches sampling snapshots from the current trainer.
 The initial v1 was interrupted during validation-sampler initialization, before
-any sampling or optimizer update. Its source and evidence remain preserved.
+any optimizer update. A request entered sampling during shutdown; its full
+allowance is retained in the inherited counters. Source/evidence are preserved.
 The v2 smoke inherits the original usage counters and one-hour deadline.
 32 offline tests, including direct current/old-policy sampler reuse, passed.
