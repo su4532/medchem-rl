@@ -149,6 +149,16 @@ class TrainingTests(unittest.TestCase):
         async def slow(): await asyncio.sleep(.1)
         with self.assertRaises(Capped): asyncio.run(meter.wait(slow()))
 
+    def test_smoke_validation_limit_does_not_reduce_final_test(self):
+        self.config.update(validation_campaign_limit=1, eval_repeats=1, test_eval_repeats=2)
+        experiment = self.experiment()
+        experiment.splits['validation'] = ['val', 'train-b']
+        experiment.splits['test'] = ['test', 'train-a']
+        val = asyncio.run(experiment.evaluate('validation', 'smoke-val', 'fake://0'))
+        test = asyncio.run(experiment.evaluate('test', 'explicit-test', 'fake://0'))
+        self.assertEqual(val['episodes'], 1)
+        self.assertEqual(test['episodes'], 4)
+
     def test_schedule_reproducible_and_aggregate_equal_environment_weight(self):
         self.assertEqual(campaign_order(['a','b','c'], 3), campaign_order(['c','b','a'], 3))
         a = dict(environment_id='a', elite_recall_percent=100, starting_elite_recall_percent=0,

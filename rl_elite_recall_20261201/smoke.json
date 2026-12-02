@@ -39,5 +39,7 @@
   "skip_unreachable_training": true,
   "selection": "Fixed 100 train / 10 validation / 10 test, grouped by target, provenance and identical recorded SMILES",
   "evaluation": "Validation at base, every 8 sampled groups and final; strict recall improvement selects checkpoint; ties retain earlier checkpoint",
-  "caps_note": "Counts SDK sample invocations; reserves full output allowance before each call; no paid route fallback; separate explicit final-test cap"
+  "caps_note": "Counts SDK sample invocations; reserves full output allowance before each call; no paid route fallback; separate explicit final-test cap",
+  "validation_campaign_limit": 1,
+  "test_eval_repeats": 2
 }

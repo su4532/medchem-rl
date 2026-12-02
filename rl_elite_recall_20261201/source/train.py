@@ -61,7 +61,7 @@ def validate_config(c):
         raise ValueError('Frozen pilot requires free Inkling, elite recall, and 5% budget')
     for key in ['group_size', 'max_groups', 'target_updates', 'eval_repeats', 'eval_every_groups',
                 'max_sample_calls', 'max_completion_tokens', 'max_new_tokens', 'zero_signal_patience',
-                'baseline_repeats', 'test_max_sample_calls', 'test_max_completion_tokens']:
+                'baseline_repeats', 'test_max_sample_calls', 'test_max_completion_tokens', 'test_eval_repeats']:
         if not isinstance(c[key], int) or isinstance(c[key], bool) or c[key] <= 0:
             raise ValueError('Invalid positive bound: '+key)
     for key in ['wall_hours', 'test_wall_hours']:
@@ -71,6 +71,9 @@ def validate_config(c):
     if c['max_new_tokens'] != 4096 or c['max_sequence_tokens'] != 65536:
         raise ValueError('Renderer/response contract is pinned to 4096 / 65536 tokens')
     if c['clip'] != .2: raise ValueError('Audited loss callback uses a fixed 0.2 clip')
+    limit = c.get('validation_campaign_limit')
+    if limit is not None and (type(limit) is not int or not 1 <= limit <= 10):
+        raise ValueError('Invalid validation campaign limit')
 
 
 def campaign_order(ids, seed):
@@ -200,8 +203,12 @@ class Experiment:
         save(folder/'receipt.json', dict(split=split, checkpoint=checkpoint))
         client = await self.backend.sampler_at(checkpoint)
         results = []
-        for eid in self.splits[split]:
-            seeds = [self.c['seed']+2000000+i for i in range(self.c['eval_repeats'])]
+        ids = self.splits[split]
+        if split == 'validation' and self.c.get('validation_campaign_limit'):
+            ids = ids[:self.c['validation_campaign_limit']]
+        for eid in ids:
+            repeats = self.c['test_eval_repeats'] if split == 'test' else self.c['eval_repeats']
+            seeds = [self.c['seed']+2000000+i for i in range(repeats)]
             batch, _ = await self.backend.batch(client, folder/eid, seeds, checkpoint, self.rows[eid], self.pools[eid])
             results.extend(batch)
         summary = aggregate(results); save(path, summary); return summary

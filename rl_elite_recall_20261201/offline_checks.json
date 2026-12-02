@@ -2094,7 +2094,7 @@
     "validation-best_measured.json": "7c574d80f6316dbc8aefdafeaf604ebd880556511e74ce8c6b9b95244fbb8ba6"
   },
   "tests": {
-    "count": 25,
+    "count": 26,
     "skipped": 0,
     "scope": "Actual SDK/renderer scripted sampling and replay; CPU optimizer; fake-provider lifecycle/resume; real input hash/split checks; reward tests"
   },
@@ -2105,5 +2105,22 @@
     "torch": "2.15.0+cpu",
     "numpy": "2.4.3"
   },
-  "limits": "No live service call, account capability check, or server-side optimizer update performed. Baselines are legal cheap policies, not model results."
+  "limits": "No live service call, account capability check, or server-side optimizer update performed. Baselines are legal cheap policies, not model results.",
+  "pilot_caps": {
+    "max_groups": 24,
+    "target_updates": 12,
+    "max_sample_calls": 4000,
+    "max_completion_tokens": 2000000,
+    "wall_hours": 4,
+    "eval_repeats": 1,
+    "test_eval_repeats": 2
+  },
+  "budget_sizing": {
+    "historical_reference": "rl_tinker_fixed10pct_20261128/results/updates-200-new-07, 64 episodes",
+    "historical_mean_completion_tokens_per_turn": 619.6930803571429,
+    "estimated_base_validation_tokens": 285200,
+    "estimated_one_smoke_group_plus_base_and_final_smoke_validation_tokens": 47120,
+    "estimated_base_plus_selected_final_test_tokens": 684480,
+    "note": "Planning estimates from an older one-campaign policy, not guaranteed costs. Runtime hard caps remain authoritative."
+  }
 }

@@ -49,7 +49,8 @@ python -B rl_elite_recall_20261201/source/train.py train --config rl_elite_recal
 python -B rl_elite_recall_20261201/source/train.py train --run-dir "$HOME/medchem-runs/recall-pilot-20261201"
 
 The smoke configuration permits one training group of two attempts, at most one
-optimizer update, and one validation attempt per campaign. It verifies the live
+optimizer update, and one validation attempt on the first validation campaign.
+This reduced validation is only for the smoke run. It verifies the live
 path if it reaches those steps; a zero-advantage group causes no optimizer
 update. It has separate caps of 200 sample invocations, 64,000 completion tokens
 and one hour. Inspect progress.json, interruption.json and evaluations before
@@ -58,7 +59,7 @@ launching the pilot; a capped smoke is not a successful optimizer smoke.
 The pilot uses eight attempts on the same campaign per training group, then
 moves through a deterministic shuffled campaign order. It stops at the FIRST of:
 12 actual optimizer updates; 24 sampled groups; eight consecutive groups with
-no reward differences; 2,000 sample invocations; 500,000 completion tokens; or
+no reward differences; 4,000 sample invocations; 2,000,000 completion tokens; or
 four hours from its original start. This is a small pilot, not a pass through
 all 100 training campaigns. There are 98 eligible training campaigns after the
 reachability exclusion below. Caps are intentionally conservative.
@@ -75,8 +76,9 @@ is no fallback to another model. No historical remote checkpoints are touched.
 
 Baseline, validation, and final test
 ------------------------------------
-The base adapter is evaluated on validation before training. Validation repeats
-use identical seeds across checkpoints and are separate from training seeds.
+The base adapter is evaluated on validation before training. Validation attempts
+use identical seeds across checkpoints and are separate from training seeds;
+the pilot uses one attempt on each of ten validation campaigns.
 Validation runs every eight sampled groups and at the end, including groups
 that produced no optimizer update. Selection uses mean per-campaign elite
 recall. Strict improvements replace best.json; ties retain the earlier policy,
@@ -89,7 +91,7 @@ python -B rl_elite_recall_20261201/source/train.py test --run-dir "$HOME/medchem
 
 This evaluates the initial and validation-selected checkpoints with paired test
 seeds, and the two cheap controls, saving test-comparison.json. It has a separate
-fixed cap of 1,000 sample invocations, 250,000 completion tokens and two hours.
+fixed cap of 2,000 sample invocations, 1,000,000 completion tokens and two hours.
 Re-running a completed test returns its saved result. Partial tests resume from
 saved episodes under the same caps. Do not tune against test results or launch
 multiple split/seed searches and call them one held-out evaluation. With two
