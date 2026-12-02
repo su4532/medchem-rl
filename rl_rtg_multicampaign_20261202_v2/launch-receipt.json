@@ -1,0 +1,42 @@
+{
+  "started_at": 1796252444.2978923,
+  "supervisor_pid": 2280467,
+  "configs": {
+    "smoke.json": "b5b92185985d42c0472c990639742840a75fd46925063e70b94ded2fd01a4486",
+    "multicampaign.json": "8ea5e4fba4b944a9d22be3a2189816080e8142f006abfb44d392954f0606ace4"
+  },
+  "test_evaluation": false,
+  "authorization": "User requested integration, live smoke, bounded pilot, and proactive monitoring.",
+  "code_commit": "85a6d9c4d1f7ebf23809aaff2ae015d072e84de7",
+  "output_directory": "/home/adityashah/cluster-results/local/medchem-rl/rtg-20261202-v2",
+  "monitor_status_file": "/home/adityashah/cluster-results/local/medchem-rl/rtg-20261202-v2/monitor.json",
+  "offline_tests_passed": 32,
+  "smoke_gate": {
+    "passed": true,
+    "updates": 1,
+    "status": "target_updates",
+    "exit_code": 0
+  },
+  "smoke_audit": {
+    "checked_at": 1796252826.9420469,
+    "rollouts": 8,
+    "any_elite_rollouts": 1,
+    "normalized_rewards": [
+      0.0,
+      0.03125,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "likelihood_guard_passed": true,
+    "maximum_likelihood_discrepancy": 0.0,
+    "gradient_norm": 0.0013496661558747292,
+    "checkpoint_saved": true,
+    "test_policy_rollouts": 0,
+    "note": "Live smoke checks only; not evidence of held-out performance improvement."
+  },
+  "current_phase": "pilot started; results pending"
+}
