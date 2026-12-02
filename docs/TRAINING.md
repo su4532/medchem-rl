@@ -27,6 +27,7 @@ configured or that an archived remote resource is still available.
 | Tinker budget/curriculum controls | [budget probe](../rl_tinker_budget_probe_20261128/source), [curriculum/control](../rl_tinker_curriculum_20261128/source) | Separates budget effects, curriculum conditions and actual optimizer updates |
 | Fixed 10% continuation | [fixed_budget.py](../rl_tinker_fixed10pct_20261128/source/fixed_budget.py), [configuration](../rl_tinker_fixed10pct_20261128/configuration.json) | For N=80, 8 total potency measurements including the start; resumes parent update 100 |
 | Fixed 20% continuation | [fixed_budget.py](../rl_tinker_fixed20pct_20261129/source/fixed_budget.py), [configuration](../rl_tinker_fixed20pct_20261129/configuration.json) | For N=80, 16 total measurements including the start; restores fixed-10% update-200 weights and optimizer |
+| New elite-recall multi-campaign pilot | [handoff and commands](../rl_elite_recall_20261201/README.txt), [coordinator](../rl_elite_recall_20261201/source/train.py), [bounded configuration](../rl_elite_recall_20261201/multicampaign.json) | Prepared only: fresh Inkling LoRA; newly discovered exact elite fraction; frozen 100/10/10 split; validation selection and explicit final test; offline checks require no model calls |
 
 The Tinker budget continuations retain the parent's potency-gain-plus-five-times
 elite-hit reward; they are not joint multienv training or elite-recall training.
