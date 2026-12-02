@@ -1,0 +1,15 @@
+{
+  "started_at": 1796252008.8203266,
+  "supervisor_pid": 2275831,
+  "configs": {
+    "smoke.json": "b5b92185985d42c0472c990639742840a75fd46925063e70b94ded2fd01a4486",
+    "multicampaign.json": "8ea5e4fba4b944a9d22be3a2189816080e8142f006abfb44d392954f0606ace4"
+  },
+  "test_evaluation": false,
+  "authorization": "User requested integration, live smoke, bounded pilot, and proactive monitoring.",
+  "code_commit": "c26f418deb644c9cdb3181f9fe04ed2547afc3bb",
+  "output_directory": "/home/adityashah/cluster-results/local/medchem-rl/rtg-20261202",
+  "monitor_status_file": "/home/adityashah/cluster-results/local/medchem-rl/rtg-20261202/monitor.json",
+  "offline_tests_passed": 31,
+  "notes": "Local detached monitor launches bounded free-route smoke and gates a separate fresh pilot on its result. Test split remains unexecuted. Live artifacts stay outside Git."
+}
