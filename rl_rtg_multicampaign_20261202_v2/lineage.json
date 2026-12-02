@@ -1,0 +1,15 @@
+{
+  "terminal_runner_commit": "1876dd2",
+  "douglas_reward_to_go_commit": "48847f207cb8534973fa635a1d74a5fe11fee2f0",
+  "changes": [
+    "normalized per-campaign immediate rewards",
+    "per-assay turn-level leave-one-out return-to-go",
+    "audited response replay",
+    "training-only warmup",
+    "lower Inkling reasoning effort",
+    "group-size loss normalization",
+    "detached gated supervisor"
+  ],
+  "parent_revision": "rl_rtg_multicampaign_20261202",
+  "transport_revision": "Export and cache sampler snapshots directly from the current training client; never restore a second training client for validation. No reward/config/input changes."
+}

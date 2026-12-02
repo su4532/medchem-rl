@@ -1,0 +1,28 @@
+{
+  "smoke_environment": "bindingdb_patents_0e7f8ab29765a143__32b9c78a7432",
+  "training_warmup": [
+    "bindingdb_patents_0e7f8ab29765a143__32b9c78a7432",
+    "bindingdb_patents_4d72dfe160f98214__6040aed42b61",
+    "bindingdb_patents_6d7841f9c3a5dd31__123b23595673",
+    "bindingdb_patents_c80cf23dd239fa78__9df30d234739"
+  ],
+  "controls": {
+    "bindingdb_patents_4d72dfe160f98214__6040aed42b61": {
+      "attempts": 16,
+      "hits": 13
+    },
+    "bindingdb_patents_c80cf23dd239fa78__9df30d234739": {
+      "attempts": 16,
+      "hits": 11
+    },
+    "bindingdb_patents_0e7f8ab29765a143__32b9c78a7432": {
+      "attempts": 16,
+      "hits": 14
+    },
+    "bindingdb_patents_6d7841f9c3a5dd31__123b23595673": {
+      "attempts": 16,
+      "hits": 11
+    }
+  },
+  "selection_note": "Diagnostic/warmup chosen using pre-existing offline training controls only, not held-out or new model outcomes"
+}

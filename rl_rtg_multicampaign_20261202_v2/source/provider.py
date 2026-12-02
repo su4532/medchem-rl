@@ -1,0 +1,309 @@
+"""Inkling/Tinker adapter; imported only by explicit live commands.
+
+Renderer, token masks and likelihood guard retain the audited pilot mechanics.
+The coordinator owns campaign selection, budgets, checkpoints and split access.
+"""
+import asyncio
+import dataclasses
+import importlib.metadata
+import hashlib
+import math
+import numpy as np
+import time
+from pathlib import Path
+import tinker
+import torch
+from tml_renderers import chat, renderers
+from tml_renderers.tinker import token_spans_to_tinker_model_input
+from environment import Episode, InvalidAction, SYSTEM, canonical, parse, save
+from common import observation, read, seed_for, recall_score
+
+FREE_MODEL = 'thinkingmachines/Inkling-2-Mini:peft:65536:free'
+
+def json_value(value):
+    if dataclasses.is_dataclass(value):
+        return {f.name: json_value(getattr(value, f.name)) for f in dataclasses.fields(value)}
+    if hasattr(value, 'model_dump'):
+        return value.model_dump(mode='json')
+    if isinstance(value, np.ndarray):
+        return value.tolist()
+    if isinstance(value, np.generic):
+        return value.item()
+    if isinstance(value, dict):
+        return {k: json_value(v) for k, v in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [json_value(v) for v in value]
+    return value
+
+
+def sample_json(response):
+    raw = json_value(response)
+    for item, sequence in zip(raw['sequences'], response.sequences, strict=True):
+        item['tokens'] = sequence.tokens
+        item['logprobs'] = sequence.logprobs
+    return raw
+
+
+def render(renderer, obs, config):
+    messages = [dict(role='system', content=SYSTEM), dict(role='user', content=canonical(obs))]
+    native = chat.MessageList.from_openai_chat_dicts(messages)
+    assert native.to_openai_chat_dicts() == messages
+    spans, parser = renderer.render_for_completion(native)
+    prompt = token_spans_to_tinker_model_input(spans)
+    ids = prompt.to_ints()
+    decoded = renderer.tokenizer.decode(ids)
+    assert all(m['content'] in decoded for m in messages), 'Renderer dropped public content'
+    if len(ids) + config['max_new_tokens'] > config['max_sequence_tokens']:
+        raise RuntimeError('Context overflow is an infrastructure interruption')
+    return messages, prompt, parser
+
+
+def final_text(parser, tokens):
+    parsed = parser.parse_tokens(tokens)
+    native = chat.MessageList.from_messages(parsed.messages)
+    messages = native.to_openai_chat_dicts()
+    texts = [m['content'] for m in messages if m.get('role') == 'assistant' and isinstance(m.get('content'), str) and m['content'].strip()]
+    if len(texts) != 1:
+        raise InvalidAction('Expected one assistant final answer')
+    if any(m.get('tool_calls') for m in messages):
+        raise InvalidAction('Tool calls are not environment actions')
+    return texts[0], messages
+
+
+def make_datum(record, advantage):
+    p, c = record['input_ids'], record['output_ids']
+    assert c and len(c) == len(record['sampling_logps'])
+    ids = p + c
+    offset = len(p) - 1
+    return tinker.Datum(model_input=tinker.ModelInput.from_ints(ids[:-1]), loss_fn_inputs={
+        'target_tokens': ids[1:],
+        'weights': [0.] * offset + [1.] * len(c),
+        'logprobs': [0.] * offset + record['sampling_logps'],
+        'advantages': [0.] * offset + [advantage] * len(c),
+    })
+
+
+def loss_callback(audit_path, config):
+    def loss(data, logprobs):
+        total = None
+        audits = []
+        for datum, lp in zip(data, logprobs, strict=True):
+            mask = datum.loss_fn_inputs['weights'].to_torch().bool()
+            old = datum.loss_fn_inputs['logprobs'].to_torch()[mask]
+            adv = datum.loss_fn_inputs['advantages'].to_torch()[mask]
+            new = lp[mask]
+            error = (new.detach() - old).abs()
+            audit = dict(mean=float(error.mean()), max=float(error.max()), tokens=len(new))
+            audits.append(audit)
+            ratio = (new - old).exp()
+            term = -torch.minimum(ratio * adv, ratio.clamp(.8, 1.2) * adv).sum() / config['loss_divisor']
+            total = term if total is None else total + term
+        save(audit_path, dict(records=audits, pass_guard=all(a['mean'] <= .05 and a['max'] <= 1. for a in audits)))
+        if any(a['mean'] > .05 or a['max'] > 1. for a in audits):
+            raise RuntimeError('Sampling/training likelihood mismatch; no backward or optimizer step allowed')
+        assert total is not None and torch.isfinite(total)
+        return total, dict(pilot_loss=float(total.detach()), max_likelihood_error=max(a['max'] for a in audits),
+                           max_mean_likelihood_error=max(a['mean'] for a in audits), trained_tokens=sum(a['tokens'] for a in audits))
+    return loss
+
+
+def advance(ep, record, feedback, rejected):
+    before = len(ep.measured)
+    previous = ep.score()
+    if not record['ended_with_eos']:
+        record['error'] = 'output_limit'
+        ep.ending = 'output_limit'
+    else:
+        try:
+            if record.get('parse_error'):
+                raise InvalidAction(record['parse_error'])
+            action = parse(record['text'])
+            ep.step(action)
+            record['action'] = action
+            feedback, rejected = [], 0
+        except InvalidAction as exc:
+            rejected += 1
+            record['error'] = str(exc)
+            feedback.append(dict(error=str(exc), remaining_corrections=3-rejected))
+            if rejected == 3:
+                ep.ending = 'protocol_failure'
+    current = ep.score()
+    annotations = dict(assay_index=before-1, assay_committed=len(ep.measured)>before,
+        immediate_reward=(current['elite_recovered']-previous['elite_recovered'])/current['elite_count'])
+    for key, value in annotations.items():
+        if key in record and record[key] != value: raise ValueError('Reward replay mismatch: '+key)
+        record[key] = value
+    return feedback, rejected
+
+
+class Backend:
+    def __init__(self, config, meter):
+        self.config, self.meter = config, meter
+        self.renderer = renderers.Inkling2(effort=config['effort'])
+        self.semaphore = asyncio.Semaphore(config['group_size'])
+        self.service = None
+        self.current_checkpoint = None
+        self.sampler_map_path = meter.path.parent/'sampler-paths.json'
+        self.sampler_paths = read(self.sampler_map_path) if self.sampler_map_path.exists() else {}
+
+    def check_time(self):
+        self.meter.check()
+
+    async def connect(self, checkpoint=None):
+        self.meter.check()
+        versions = {name: importlib.metadata.version(name) for name in ['tinker', 'tml-renderers', 'torch', 'numpy']}
+        runtime = self.meter.path.parent/'runtime.json'
+        if runtime.exists() and read(runtime) != versions:
+            raise RuntimeError('Runtime dependency drift; restore recorded versions before resume')
+        save(runtime, versions)
+        if self.config['model'] != FREE_MODEL:
+            raise ValueError('Only the explicitly configured free Inkling route is supported')
+        caps = (await self.meter.wait(tinker.RestClient().get_server_capabilities())).model_dump(mode='json')
+        if FREE_MODEL not in str(caps):
+            raise RuntimeError('Configured free model is not advertised; no fallback model allowed')
+        usage = (await self.meter.wait(tinker.AdminClient().get_current_checkpoint_storage_usage())).model_dump(mode='json')
+        if usage['effective_rate_usd_per_gigabyte_month'] != 0:
+            raise RuntimeError('Checkpoint storage is not free; stopping')
+        if sum(x['checkpoint_count'] for x in usage['data']) + self.config['max_groups'] + 4 >= 90:
+            raise RuntimeError('Insufficient checkpoint headroom for this bounded run')
+        if sum(x['size_bytes'] for x in usage['data']) >= 80*1024**3:
+            raise RuntimeError('Insufficient free checkpoint storage headroom')
+        self.service = tinker.ServiceClient(display_name='Medchem multicampaign elite-recall pilot')
+        if checkpoint:
+            self.training = await self.meter.wait(self.service.create_training_client_from_state_with_optimizer(checkpoint))
+            self.current_checkpoint = checkpoint
+        else:
+            c = self.config
+            self.training = await self.meter.wait(self.service.create_lora_training_client(base_model=FREE_MODEL, rank=c['rank'],
+                seed=c['seed'], train_mlp=c['train_mlp'], train_attn=c['train_attn'], train_unembed=c['train_unembed']))
+        info = self.training.get_info().model_dump(mode='json')
+        if info['model_data']['model_name'] != FREE_MODEL or not info['is_lora'] or info['lora_rank'] != self.config['rank']:
+            raise RuntimeError('Returned training model does not match configuration')
+        return dict(model_info=info, capabilities=caps, storage=usage)
+
+    async def save_state(self, name):
+        path = (await self.meter.wait(self.training.save_state(name))).path
+        self.current_checkpoint = path
+        return path
+
+    async def sampler(self):
+        if self.current_checkpoint is None: raise RuntimeError('No committed policy snapshot')
+        return await self.sampler_at(self.current_checkpoint)
+
+    async def sampler_at(self, state_path):
+        if state_path not in self.sampler_paths:
+            if state_path != self.current_checkpoint:
+                raise RuntimeError('Missing sampler snapshot for noncurrent policy; never restore an extra training client implicitly')
+            name = 'policy-'+hashlib.sha256(state_path.encode()).hexdigest()[:16]
+            snapshot = await self.meter.wait(self.training.save_weights_for_sampler(name))
+            self.sampler_paths[state_path] = snapshot.path
+            save(self.sampler_map_path, self.sampler_paths)
+        return self.limit(await self.meter.wait(self.service.create_sampling_client(model_path=self.sampler_paths[state_path])))
+
+    def limit(self, client):
+        meter = self.meter
+        class Limited:
+            async def sample(self, **kwargs):
+                allowance = kwargs['sampling_params'].max_tokens
+                meter.reserve(allowance)
+                try:
+                    response = await meter.wait(client.sample(**kwargs))
+                except BaseException:
+                    meter.settle(allowance, allowance)
+                    raise
+                meter.settle(allowance, sum(len(s.tokens) for s in response.sequences))
+                return response
+        return Limited()
+
+    async def update(self, episodes, advantages, folder):
+        self.meter.check()
+        records = [make_datum(r, a) for episode, lane in zip(episodes, advantages, strict=True)
+                   for r, a in zip(episode, lane, strict=True)]
+        result = await self.meter.wait(self.training.forward_backward_custom(records, loss_callback(folder/'likelihood-audit.json', self.config)))
+        save(folder/'forward-backward.json', json_value(result))
+        c = self.config
+        optim = await self.meter.wait(self.training.optim_step(tinker.AdamParams(learning_rate=c['learning_rate'],
+            beta1=c['adam_beta1'], beta2=c['adam_beta2'], eps=c['adam_eps'],
+            weight_decay=c['weight_decay'], grad_clip_norm=c['grad_clip_norm'])))
+        save(folder/'optimizer.json', optim.model_dump(mode='json'))
+        grad = optim.metrics['unclipped_grad_l2:mean']
+        if not math.isfinite(grad) or grad <= 0:
+            raise RuntimeError('Mixed-reward update has no finite positive gradient')
+
+    async def close(self, success):
+        if self.service is not None:
+            await asyncio.wait_for(self.service.close('success' if success else 'errored'), timeout=30)
+
+    async def episode(self, client, folder, seed, version):
+        folder.mkdir(parents=True, exist_ok=True)
+        ep = Episode(self.row, self.data)
+        feedback, rejected, records = [], 0, []
+        while not ep.terminal:
+            self.check_time()
+            turn = len(records)
+            obs = observation(ep, feedback, self.config['contract'])
+            messages, prompt, parser = render(self.renderer, obs, self.config)
+            path = folder / f'turn-{turn:03d}.json'
+            params = tinker.SamplingParams(max_tokens=self.config['max_new_tokens'], temperature=self.config['temperature'], top_p=self.config['top_p'], top_k=self.config['top_k'],
+                                          stop=self.renderer.stop(), seed=seed_for(seed, turn) % (2**31-1))
+            if path.exists():
+                record = read(path)
+                assert record['observation'] == obs and record['messages'] == messages
+                assert record['input_ids'] == prompt.to_ints() and record['behavior_version'] == version
+                assert record['sampling_params'] == params.model_dump(mode='json')
+                old_record = canonical(record)
+                feedback, rejected = advance(ep, record, feedback, rejected)
+                assert old_record == canonical(record)
+            else:
+                request_path = folder / f'request-{turn:03d}.json'
+                request = dict(messages=messages, prompt=prompt.model_dump(mode='json'),
+                               sampling_params=params.model_dump(mode='json'), behavior_version=version)
+                if request_path.exists():
+                    assert read(request_path) == request
+                else:
+                    save(request_path, request)
+                raw_path = folder / f'raw-{turn:03d}.json'
+                if raw_path.exists():
+                    raw = read(raw_path)
+                else:
+                    async with self.semaphore:
+                        response = await client.sample(prompt=prompt, num_samples=1, sampling_params=params)
+                    raw = sample_json(response)
+                    save(raw_path, raw)
+                sequence = raw['sequences'][0]
+                tokens = sequence['tokens']
+                assert tokens and sequence['logprobs'] is not None and len(tokens) == len(sequence['logprobs'])
+                assert all(math.isfinite(x) for x in sequence['logprobs'])
+                record = dict(messages=messages, input_ids=prompt.to_ints(), output_ids=tokens,
+                              sampling_logps=sequence['logprobs'], raw_text=self.renderer.tokenizer.decode(tokens),
+                              observation=obs, turn=turn, seed=seed, sampling_params=params.model_dump(mode='json'),
+                              behavior_version=version, stop_reason=sequence['stop_reason'],
+                              ended_with_eos=sequence['stop_reason'] == 'stop', text='')
+                if record['ended_with_eos']:
+                    try:
+                        record['text'], record['parsed_messages'] = final_text(parser, tokens)
+                    except (ValueError, TypeError, InvalidAction) as exc:
+                        record['parse_error'] = str(exc)
+                feedback, rejected = advance(ep, record, feedback, rejected)
+                save(path, record)
+            records.append(record)
+        score = recall_score(ep)
+        immediate = [r['immediate_reward'] for r in records if r['assay_committed']]
+        if not math.isclose(sum(immediate), score['training_reward'], abs_tol=1e-10):
+            raise ValueError('Assay rewards do not sum to final newly recovered recall')
+        result = dict(environment_id=self.row['environment_id'], target=self.row['target'], seed=seed,
+                      behavior_version=version, **score, immediate_rewards=immediate, turns=len(records),
+                      output_tokens=sum(len(r['output_ids']) for r in records))
+        if (folder / 'result.json').exists():
+            assert read(folder / 'result.json') == result
+        else:
+            save(folder / 'result.json', result)
+        return result, records
+
+    async def batch(self, client, folder, seeds, version, row, data):
+        self.row, self.data = row, data
+        results = await asyncio.gather(*(self.episode(client, folder / f'sample-{i:02d}', seed, version)
+                                         for i, seed in enumerate(seeds)), return_exceptions=True)
+        for result in results:
+            if isinstance(result, BaseException): raise result
+        return [r[0] for r in results], [r[1] for r in results]
