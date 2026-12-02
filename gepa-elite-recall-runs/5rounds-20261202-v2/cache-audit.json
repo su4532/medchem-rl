@@ -1,0 +1,41 @@
+{
+  "status": "CONFIRMED_CACHE_COLLISION",
+  "scope": "Read-only audit; frozen source, candidate selection and ongoing test unchanged",
+  "cause": "Training and validation ListDataLoader IDs both start at zero; shared GEPA cache key omits split identity",
+  "selected_candidate": 2,
+  "selected_validation_slots_using_training_outputs": [
+    {
+      "validation_slot": 3,
+      "cached_source_split": "train",
+      "training_environment_id": "bindingdb_patents_1f5ed2867a4cd812__2ad86e890ca7",
+      "substituted_score": 0.15384615384615385
+    },
+    {
+      "validation_slot": 7,
+      "cached_source_split": "train",
+      "training_environment_id": "bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3",
+      "substituted_score": 0.4615384615384615
+    },
+    {
+      "validation_slot": 8,
+      "cached_source_split": "train",
+      "training_environment_id": "bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8",
+      "substituted_score": 1.0
+    },
+    {
+      "validation_slot": 17,
+      "cached_source_split": "train",
+      "training_environment_id": "bindingdb_patents_68eb518faeee0dfe__b85e0bdf9a9e",
+      "substituted_score": 0.4444444444444444
+    }
+  ],
+  "internal_selected_validation_recall_percent": 14.246513720197928,
+  "actual_base_validation_recall_percent": 11.932748538011696,
+  "actual_selected_validation_recall_percent": 6.637426900584795,
+  "actual_selected_minus_base_pp": -5.295321637426901,
+  "starting_elite_recall_percent": 0.0,
+  "assay_budget_percent": 10,
+  "base_validation_output_limit_or_protocol_failures": 8,
+  "selected_validation_output_limit_or_protocol_failures": 13,
+  "caution": "Internal validation gain is invalid. Current testing evaluates a prompt selected using contaminated scores; it is not a clean GEPA model-selection experiment."
+}

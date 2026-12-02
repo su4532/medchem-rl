@@ -1,0 +1,27 @@
+{
+  "protocol": "oracle-overfit-one-training-pool",
+  "environments": [
+    {
+      "environment_id": "bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8",
+      "provenance_group": "prov_6e01e80b75cbe85e28b0",
+      "target": "Arachidonate 5-lipoxygenase-activating protein",
+      "start_id": "mol_3aa284e9feac475882cc",
+      "id_key": "0540c8833da5c6bc924eded829153cd8f2558c5b49fdd98af260ca313591b6e7",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured Ki potency for Arachidonate 5-lipoxygenase-activating protein.",
+        "assay_description": "Experimental endpoint: Ki for Arachidonate 5-lipoxygenase-activating protein. Source assay label: Homogeneous Time Resolved Fluorescence Assay. Method excerpt: The assay below is used to test the modulatory activity of compounds against FLAP. Human and mouse FLAP-encoding DNA was amplified by polymerase chain reaction and cloned into pFastBacl (Invitrogen) with a NH2-terminal 6-His tag for expression in Spodoptera frugiperda (Sf-9) cells. The FLAP binding assay is performed in HTRF format (homogeneous time resolved fluorescence). FLAP-containing membranes (1 ug/well final for human) are incubated in the presence of the HTRF ligand, [5-[({[2-(2-{3-[3-(tert-butylsulfanyl)-1-(4-chlorobenzyl)-5-(quinolin-2-ylmethoxy)-1H-indol-2-yl]-2,2-dimethylpropanoyl}hydrazino)-2-oxoethyl]sulfanyl}acetyl)amino]-2-(6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid]."
+      },
+      "total_budget": 5,
+      "additional_budget": 4,
+      "file": "environments/bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8.json.gz",
+      "original_sha256": "967303f21411199992334c3289b3be21d6d49ad1f7e9b08549ce58920fa2ff3a",
+      "sha256": "8d23b6c9cf2ea195b762e07f48066a7556f6ced3d5b4ed0e838e8ff7b35fbfbd"
+    }
+  ],
+  "parent_manifest_sha256": "cdb3928e8a7dada5cc7507f6cd1cdba15a812dba3d5d00a447e7b785160b8e8d",
+  "parent_splits_sha256": "3ec958bac30e0e6c574872b2998a36dd81e4736236797666412b8f060d602f4a",
+  "selection_rule": "Smallest training environment with at least two elites and a legal full-recovery certificate; selected without model outcomes",
+  "budget_rule": "floor(0.10*N) including supplied starting measurement",
+  "evaluation_scope": "Deliberate same-pool overfit; no held-out environment claim"
+}

@@ -1,0 +1,19 @@
+{
+  "configuration_sha256": "c5060a34fd7c7df8f624cb4a73dfd520e1bdf2b0c76c959ece2dbfaf7b33df18",
+  "environment_sha256": "7eee3f8550f5d50ba4564dda0cc78553745d347af9f68a3177d8224e45ce3d4b",
+  "selection_sha256": "bfcb3792cf3c693f346f7da0873ac76fb86a116f932a11d6307654d645b00333",
+  "lineage_sha256": "7a5eb71a61ede9854d5e37275855aa42a2222b97b530295c910df0fea88582e2",
+  "sources": {
+    "run.py": "4ac152c3316b38c808e2ffeea9d5b003d14e00e994560a78e90ecb40309ab143",
+    "objective.py": "ecc1ff1e50c146bb64c63a8b71335c11121c4401eb7f4fc32cb89746a23b9cc7",
+    "audit.py": "6773b645c6b466b6c5699aad06d55b66e861c7015fb32e395d5475f4060c01b1",
+    "transport.py": "b276dfbd93d83e41a0392d5c1c31ebc8c0e480cd9801f275a7c63938292dedf4",
+    "test_contract.py": "6263b33a52e869c071ed4fa6a166460933aa2adf9d521c73f027ae2cd63e0575",
+    "legacy_environment.py": "9aa92b731b5572e1e91024b48928bc5d2db70deb860e8bfe1f7abb93ca26824d"
+  },
+  "versions": {
+    "tinker": "0.40.1",
+    "tml-renderers": "0.5.0",
+    "torch": "2.15.0"
+  }
+}

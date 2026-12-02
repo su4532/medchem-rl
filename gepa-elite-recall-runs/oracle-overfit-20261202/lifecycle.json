@@ -1,0 +1,9 @@
+{
+  "status": "running",
+  "phase": "test",
+  "started": 1796248161.7953012,
+  "driver_pid": 26728,
+  "max_gepa_proposals": 5,
+  "paired_test_after_search": true,
+  "phase_started": 1796248737.864161
+}

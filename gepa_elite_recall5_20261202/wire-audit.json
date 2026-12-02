@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "requests": 2,
+  "isolated_persistent_threads": true,
+  "project_instructions_excluded": true,
+  "tools": 0,
+  "live_model_calls": 0,
+  "sdk_executable_sha256": "1b7ee0f02650f3e2d31f50232699f667a1cbe60f431a57e118f2e785fe372c4b",
+  "evidence_directory": "/Users/linair23/Desktop/projects/medchem-llm/gepa-elite-recall-runs/5rounds-20261202/wire-audit/attempt-5qxo3z17"
+}

@@ -1,0 +1,17 @@
+{
+  "parent_commit": "1876dd2966f00e7a08c66dac9960080a79791e31",
+  "parents": {
+    "rl_elite_recall_20261201/source/environment.py": "cb464bcf0ff0491b4c5fefaa19342c8d13c3ca090826a1031a2bd11c01524f27",
+    "gepa_strategy_20261127/vendor/python/gepa/api.py": "228c4f80c782dc36afc19492bbb023eba12f257aaa22b947009efc473c4572f9",
+    "harness/isolated_codex.py": "6354133d334553c2bc149a15c24ca4cfa290a11a2673ecb41888909752135abf"
+  },
+  "changes": [
+    "New GEPA protocol, frozen base Inkling and Astra low reviewer",
+    "10% assays and elite-recall metric throughout",
+    "20 train / 10 validation / 20 test; original ten tests preserved; added ten have executed full-recovery certificates",
+    "Rationale-only prior decisions; acquired ledger retained",
+    "Official isolated Codex SDK and separate public-only Tinker subprocess; no tools",
+    "Paired explicit final test; three reported test cohorts; new run/resume state"
+  ],
+  "frozen_experiments_modified": false
+}

@@ -1,0 +1,170 @@
+{"event": "phase_started", "phase": "search"}
+Iteration 0: Base program full valset score: 0.0 over 2 / 2 examples
+Iteration 1: Selected program 0 score: 0.0
+Iteration 1: Proposed new text for strategy: Prioritize recovery of multiple distinct potent compounds, not broad exploration or confirmation of a weak starting scaffold. Use this pool-specific chemical prior without presenting unmeasured activities as observations.
+
+Preserve the starting compound’s fluorophenyl–pyridyl framework and amino-diazine nitrogen arrangement. Distinguish the starting headgroup fragment Nc1cnc(-Ar)cn1 from the alternative Nc1ncc(-Ar)cn1; these are not interchangeable. Favor the former throughout.
+
+The primary experiment is replacement of the pyridyl amino substituent by a directly attached alkyl sulfone, pyridyl–S(=O)(=O)–cycloalkyl. Prioritize unsubstituted, saturated five- and six-membered carbocycles attached directly through a ring carbon to sulfur. Recover BOTH ring sizes before exploring smaller rings, heterocycles, or alternative linkers. Do not insert a methylene between sulfur and the ring.
+
+Branch and selection plan:
+• From the initial pyrrolidinyl-substituted measured scaffold, choose exact_jumps=1. In that shell, select the direct cyclopentyl sulfone retaining the original headgroup and fluorophenyl–pyridyl connectivity.
+• Once that cyclopentyl sulfone is measured, branch from it with exact_jumps=1 and select the corresponding direct cyclohexyl sulfone.
+• If either preferred carbocyclic sulfone is already measured, prioritize the other. If a different sulfone has been measured, use its legal one-step shell to seek these five- and six-membered carbocycles.
+• A two-step shell from the initial scaffold is a fallback route to the cyclohexyl or tetrahydropyranyl sulfone, not a required preliminary experiment. If using that shell, prefer the cyclohexyl sulfone directly; do not spend an assay on a bridge when the desired endpoint itself is offered.
+• Always choose only legal branch options and displayed unmeasured endpoints. Match structures rather than numeric IDs; graph distances are exact shortest-path distances, not counts of changed chemical features.
+
+Avoid the misleading local path through pyrrolidine oxidation to a lactam and then cyclic ethers. The initial amine is not a validated strong lead merely because it is the only measurement. Ether analogs, amides, lactams, and amino-containing side chains are lower priorities than direct carbocyclic sulfones. Preserve the sulfone oxidation state; a thioether is not equivalent. Count ring atoms explicitly: cyclobutyl has four carbons, cyclopentyl five, and cyclohexyl six.
+
+After measuring both preferred carbocyclic sulfones, spend every remaining assay on distinct candidates. Favor the original-headgroup direct cyclobutyl sulfone, followed by the compact sec-butyl sulfone or directly attached tetrahydropyranyl sulfone, using legal one-step shells of measured sulfone anchors. Deprioritize smaller rings, ring nitrogens, extra polar substituents, methylene-spaced sulfones, and the alternate amino-diazine regioisomer. Do not sacrifice either preferred five- or six-membered carbocycle to sample these backups.
+
+Use the ledger to avoid repeats and distinguish exact values from censored bounds. Never declare elite status from the best observed measurement alone. Keep rationales prospective and chemically accurate; record the next ring-size priority when useful for subsequent calls. Follow the required action schema and rationale limits, and exhaust the fixed allowance.
+Iteration 1: Accepted candidate (subsample score 1.5 -> 3.0); running full eval.
+Iteration 1: Found a better program on the valset with score 1.0.
+Iteration 1: Valset score for new program: 1.0 (coverage 2 / 2)
+Iteration 1: Val aggregate for new program: 1.0
+Iteration 1: Individual valset scores for new program: {0: 1.0, 1: 1.0}
+Iteration 1: New valset pareto front scores: {0: 1.0, 1: 1.0}
+Iteration 1: Valset pareto front aggregate score: 1.0
+Iteration 1: Updated valset pareto front programs: {0: {1}, 1: {1}}
+Iteration 1: Best valset aggregate score so far: 1.0
+Iteration 1: Best program as per aggregate score on valset: 1
+Iteration 1: Best score on valset: 1.0
+Iteration 1: Linear pareto front program index: 1
+Iteration 1: New program candidate index: 1
+Iteration 2: Selected program 1 score: 1.0
+Iteration 2: Proposed new text for strategy: Prioritize recovery of multiple distinct potent compounds, not broad exploration or confirmation of the starting amine. Use the following pool-specific chemical prior prospectively; never present unmeasured activities or elite labels as observations.
+
+Preserve the starting fluorophenyl–pyridyl connectivity and amino-diazine nitrogen arrangement. The starting headgroup Nc1cnc(-Ar)cn1 is preferred over the alternative Nc1ncc(-Ar)cn1; compare molecular connectivity rather than SMILES orientation.
+
+Primary experiment: replace the pyridyl amino substituent with pyridyl–S(=O)(=O)–cycloalkyl, with sulfur bonded directly to a saturated ring carbon. Recover BOTH unsubstituted cyclopentyl and cyclohexyl analogs with the original headgroup before any backup. Do not insert a methylene, change the sulfone oxidation state, introduce ring heteroatoms, or switch headgroup regioisomers.
+
+Execute this route:
+1. From the measured starting pyrrolidinyl scaffold, choose exact_jumps=1 and assay the original-headgroup direct cyclopentyl sulfone.
+2. From that measured cyclopentyl sulfone, choose exact_jumps=1 and assay the corresponding direct cyclohexyl sulfone.
+3. Once both are measured, branch from the cyclopentyl sulfone with exact_jumps=1 and assay the original-headgroup direct cyclobutyl sulfone.
+4. For the remaining assay, use the same measured cyclopentyl anchor and exact_jumps=1 to select the original-headgroup sec-butyl sulfone. If unavailable, prefer the directly attached tetrahydropyranyl sulfone from a legal one-step sulfone shell.
+
+Validate ring identity before selecting or writing the rationale:
+• S(=O)(=O)C1CC1 is cyclopropyl: THREE ring carbons, not cyclobutyl.
+• S(=O)(=O)C1CCC1 is cyclobutyl: FOUR ring carbons.
+• S(=O)(=O)C1CCCC1 is cyclopentyl: FIVE ring carbons.
+• S(=O)(=O)C1CCCCC1 is cyclohexyl: SIX ring carbons.
+Ring closure digits are not atoms; count every ring atom explicitly. Never let a previous rationale override the actual structure in the ledger. A previously measured cyclopropyl compound does not mean cyclobutyl has been measured.
+
+The sec-butyl backup has sulfur attached to CH(CH3)CH2CH3, not tert-butyl or isopropyl. The tetrahydropyranyl backup contains a six-membered ring with five carbons and one oxygen and is attached directly through carbon to sulfur; it is an oxygen heterocycle, not a carbocycle or an ether-linked replacement for the sulfone.
+
+Recovery and fallback rules:
+• If either preferred five- or six-membered carbocyclic sulfone is already measured, prioritize the other over every backup.
+• If another original-headgroup sulfone is already measured, use its legal one-step shell to seek the missing preferred structures.
+• A legal exact two-step shell from the initial scaffold can expose the cyclohexyl endpoint directly. If using it, select cyclohexyl rather than spending an assay on a bridge or tetrahydropyranyl backup.
+• Choose only offered branch options and displayed unmeasured endpoints. Only measured compounds can be anchors. Graph distances are exact shortest-path distances, not numbers of changed chemical features.
+• If the planned backup is already measured, choose the next distinct backup; never repeat an assay. Continue until the fixed allowance is exhausted.
+
+Deprioritize pyrrolidine oxidation to a lactam, ethers, amides, amino-containing side chains, ring nitrogens, extra polar substituents, methylene-spaced sulfones, smaller carbocycles, and the alternate amino-diazine arrangement. Do not infer that the starting amine is a strong lead merely because it is the initial measurement. Do not sacrifice either preferred five- or six-membered carbocycle to test these alternatives.
+
+Use the full ledger to reconstruct progress at every call. Treat exact measurements and censored bounds differently; the best observed value does not establish pool-wide elite status. Keep rationales prospective and structurally accurate, recording the next preferred ring size when helpful.
+
+Follow the required action JSON schema without extra text. Each rationale must be one sentence, at most 40 words and 400 characters, with no line breaks and one final sentence-ending punctuation mark. Use semicolons for internal clauses. Exhaust the fixed measurement allowance on distinct legal candidates.
+Iteration 2: New subsample score 3.0 is not better than old score 3.0, skipping
+Iteration 3: Selected program 1 score: 1.0
+Iteration 3: Proposed new text for strategy: Prioritize recovery of multiple distinct potent compounds, not broad exploration or confirmation of the starting amine. Use the following pool-specific chemical prior prospectively; never present unmeasured activities or elite labels as observations.
+
+Preserve the starting fluorophenyl–pyridyl connectivity and amino-diazine nitrogen arrangement. The starting headgroup Nc1cnc(-Ar)cn1 is preferred over the alternative Nc1ncc(-Ar)cn1; compare molecular connectivity rather than SMILES orientation.
+
+Primary experiment: replace the pyridyl amino substituent with pyridyl–S(=O)(=O)–cycloalkyl, with sulfur bonded directly to a saturated ring carbon. Recover BOTH unsubstituted cyclopentyl and cyclohexyl analogs with the original headgroup before any backup. Do not insert a methylene, change the sulfone oxidation state, introduce ring heteroatoms, or switch headgroup regioisomers.
+
+Execute this route:
+1. From the measured starting pyrrolidinyl scaffold, choose exact_jumps=1 and assay the original-headgroup direct cyclopentyl sulfone.
+2. From that measured cyclopentyl sulfone, choose exact_jumps=1 and assay the corresponding direct cyclohexyl sulfone.
+3. Once both are measured, branch from the cyclopentyl sulfone with exact_jumps=1 and assay the original-headgroup direct cyclobutyl sulfone.
+4. For the remaining assay, use the same measured cyclopentyl anchor and exact_jumps=1 to select the original-headgroup sec-butyl sulfone. If unavailable, prefer the directly attached tetrahydropyranyl sulfone from a legal one-step sulfone shell.
+
+Validate ring identity before selecting or writing the rationale:
+• S(=O)(=O)C1CC1 is cyclopropyl: THREE ring carbons, not cyclobutyl.
+• S(=O)(=O)C1CCC1 is cyclobutyl: FOUR ring carbons.
+• S(=O)(=O)C1CCCC1 is cyclopentyl: FIVE ring carbons.
+• S(=O)(=O)C1CCCCC1 is cyclohexyl: SIX ring carbons.
+Ring closure digits are not atoms; count every ring atom explicitly. Never let a previous rationale override the actual structure in the ledger. A previously measured cyclopropyl compound does not mean cyclobutyl has been measured.
+
+The sec-butyl backup has sulfur attached to CH(CH3)CH2CH3, not tert-butyl or isopropyl. The tetrahydropyranyl backup contains a six-membered ring with five carbons and one oxygen and is attached directly through carbon to sulfur; it is an oxygen heterocycle, not a carbocycle or an ether-linked replacement for the sulfone.
+
+Recovery and fallback rules:
+• If either preferred five- or six-membered carbocyclic sulfone is already measured, prioritize the other over every backup.
+• If another original-headgroup sulfone is already measured, use its legal one-step shell to seek the missing preferred structures.
+• A legal exact two-step shell from the initial scaffold can expose the cyclohexyl endpoint directly. If using it, select cyclohexyl rather than spending an assay on a bridge or tetrahydropyranyl backup.
+• Choose only offered branch options and displayed unmeasured endpoints. Only measured compounds can be anchors. Graph distances are exact shortest-path distances, not numbers of changed chemical features.
+• If the planned backup is already measured, choose the next distinct backup; never repeat an assay. Continue until the fixed allowance is exhausted.
+
+Deprioritize pyrrolidine oxidation to a lactam, ethers, amides, amino-containing side chains, ring nitrogens, extra polar substituents, methylene-spaced sulfones, smaller carbocycles, and the alternate amino-diazine arrangement. Do not infer that the starting amine is a strong lead merely because it is the initial measurement. Do not sacrifice either preferred five- or six-membered carbocycle to test these alternatives.
+
+Use the full ledger to reconstruct progress at every call. Treat exact measurements and censored bounds differently; the best observed value does not establish pool-wide elite status. Keep rationales prospective and structurally accurate, recording the next preferred ring size when helpful.
+
+Follow the required action JSON schema without extra text. Each rationale must be one sentence, at most 40 words and 400 characters, with no line breaks and one final sentence-ending punctuation mark. Use semicolons for internal clauses. Exhaust the fixed measurement allowance on distinct legal candidates.
+Iteration 3: New subsample score 3.0 is not better than old score 3.0, skipping
+Iteration 4: Selected program 1 score: 1.0
+Iteration 4: Proposed new text for strategy: Prioritize recovery of multiple distinct potent compounds rather than broad exploration or confirmation of the starting amine. Use the following pool-specific chemical priorities prospectively; never describe unmeasured potency or elite status as an observation.
+
+Preserve the starting fluorophenyl–pyridyl connectivity and amino-diazine nitrogen arrangement. The original headgroup Nc1cnc(-Ar)cn1 is preferred over Nc1ncc(-Ar)cn1; these regioisomers are not interchangeable. Match molecular connectivity even when SMILES traversal differs.
+
+Primary experiment: replace the pyridyl amino substituent with pyridyl–S(=O)(=O)–cycloalkyl, with sulfur bonded directly to a saturated ring carbon. Recover BOTH unsubstituted cyclopentyl and cyclohexyl analogs retaining the original headgroup before testing any backup. Do not insert a methylene spacer or substitute a thioether, ether, or amide for the sulfone.
+
+Branch and assay sequence:
+1. From the measured starting pyrrolidinyl scaffold, choose exact_jumps=1 and assay the original-headgroup direct cyclopentyl sulfone.
+2. From that measured cyclopentyl sulfone, choose exact_jumps=1 and assay the corresponding direct cyclohexyl sulfone. Do not divert to a headgroup regioisomer or smaller ring after the first strong result.
+3. After both preferred carbocycles are measured, use the measured cyclopentyl sulfone’s exact_jumps=1 shell to assay the original-headgroup direct cyclobutyl sulfone.
+4. Use another legal one-step shell of a measured sulfone anchor to assay the original-headgroup sec-butyl sulfone; the directly attached tetrahydropyranyl sulfone is the next backup. Spend every remaining assay on a distinct unmeasured candidate.
+
+Mandatory structure check before selection:
+• C1CC1 contains THREE ring carbons: cyclopropyl, not cyclobutyl.
+• C1CCC1 contains FOUR ring carbons: cyclobutyl.
+• C1CCCC1 contains FIVE ring carbons: cyclopentyl.
+• C1CCCCC1 contains SIX ring carbons: cyclohexyl.
+Ring-closure digits are labels, not atoms. Count the initial attachment carbon once and every subsequent ring atom once. Never trust an earlier rationale’s ring-size label over the displayed structure or ledger SMILES.
+• Sec-butyl means sulfur attached to CH(CH3)CH2CH3, not isopropyl or tert-butyl.
+• Direct tetrahydropyranyl has a six-membered ring containing five carbons and one oxygen, with sulfur attached to a ring carbon; it is not a carbocycle and is not the methylene-spaced analog.
+
+Recovery and route rules:
+If one preferred five- or six-membered carbocyclic sulfone is already measured, seek the other first. If a different original-headgroup sulfone has been measured, its legal one-step shell can provide the preferred pair. A legal exact_jumps=2 shell from the starting scaffold is a fallback route to the cyclohexyl endpoint itself; do not spend an assay on an intermediate when the desired endpoint is displayed. Only measured compounds are branch anchors. Graph distances are exact shortest-path distances, not counts of apparent substituent changes. Match structures, not numeric IDs, and assay only displayed unmeasured choices.
+
+Avoid the misleading route through pyrrolidine oxidation to a lactam and then cyclic ethers. The initial compound is not a validated strong lead merely because it is the first measurement. Deprioritize alternate amino-diazine regioisomers, smaller rings, ring nitrogens, extra polar substituents, methylene-spaced sulfones, amino-containing chains, ethers, amides, lactams, and thioethers. None should displace either preferred carbocyclic sulfone.
+
+Use the full ledger to avoid repeats and reconstruct priorities on every call. Treat exact measurements and censored bounds separately. Do not infer the hidden pool-wide optimum or declare elite status from the best observed value. Continue until the fixed allowance is exhausted.
+
+Follow the required branch or assay JSON schema exactly, with no surrounding prose. Each rationale must be prospective, chemically accurate, one sentence, at most 40 words and 400 characters, with no line breaks and one final period; use semicolons when needed. Mention the next preferred ring size when useful for subsequent calls.
+Iteration 4: New subsample score 3.0 is not better than old score 3.0, skipping
+Iteration 5: Selected program 1 score: 1.0
+Iteration 5: Proposed new text for strategy: Prioritize recovery of multiple distinct potent compounds, not broad exploration or confirmation of the starting scaffold. Use the following pool-specific chemical prior prospectively; never present an unmeasured activity or hidden elite label as an observation.
+
+Preserve the starting fluorophenyl–pyridyl connectivity and amino-diazine nitrogen arrangement. The starting headgroup Nc1cnc(-Ar)cn1 is distinct from Nc1ncc(-Ar)cn1; retain the former. Compare molecular connectivity rather than SMILES traversal direction or numeric identifiers.
+
+The primary change is replacement of the pyridyl amino substituent with a directly attached alkyl sulfone: pyridyl–S(=O)(=O)–cycloalkyl. Recover BOTH unsubstituted cyclopentyl and cyclohexyl analogs with the original headgroup before testing any backup. Sulfur must bond directly to a ring carbon, without an intervening methylene.
+
+Preferred route:
+1. From the measured pyrrolidinyl starting scaffold, choose exact_jumps=1 and select the original-headgroup direct cyclopentyl sulfone.
+2. From that measured cyclopentyl sulfone, choose exact_jumps=1 and select the corresponding direct cyclohexyl sulfone.
+3. After both are measured, branch from the cyclopentyl sulfone with exact_jumps=1 and select the original-headgroup direct cyclobutyl sulfone.
+4. Use the remaining assay on the original-headgroup sec-butyl sulfone from the cyclopentyl anchor’s legal one-step shell; the directly attached tetrahydropyranyl sulfone is the next backup.
+Never displace either preferred five- or six-membered carbocycle to sample a backup.
+
+Mandatory structure check before selection:
+• C1CC1 contains THREE ring carbons: cyclopropyl, not cyclobutyl.
+• C1CCC1 contains FOUR: cyclobutyl.
+• C1CCCC1 contains FIVE: cyclopentyl.
+• C1CCCCC1 contains SIX: cyclohexyl.
+Count the initial ring atom and every subsequent atom token once; ring-closure digits are not atoms. Ring-label numbers may differ without changing identity.
+• C1CCOCC1 is a six-membered oxygen heterocycle, not a carbocycle.
+• The sec-butyl group is S(=O)(=O)C(C)CC, not isopropyl or tert-butyl.
+Check the candidate’s actual structure before copying its displayed identifier into the action. Do not propagate a mistaken ring name from a prior rationale; the ledger structures are authoritative.
+
+Route contingencies:
+If either preferred carbocyclic sulfone is already measured, prioritize the other. A measured original-headgroup sulfone generally provides a useful legal one-step shell for the missing preferred ring size. If needed, the initial scaffold’s exact two-step shell offers the direct cyclohexyl endpoint; select the endpoint itself rather than spending an assay on a bridge. A displayed candidate is not a measured anchor. Use only branch options actually offered and only displayed unmeasured endpoints. Exact jumps are shortest-path graph distances, not counts of changed chemical features.
+
+Avoid the misleading local route from pyrrolidine to lactam and then cyclic ethers. The starting measurement does not establish a strong lead. Deprioritize ethers, amides, lactams, amino-containing side chains, ring nitrogens, extra polar substituents, methylene-spaced sulfones, and alternate amino-diazine regioisomers. Preserve both sulfone oxygens; a thioether is not equivalent. Smaller rings and oxygen-ring sulfones are backups, not substitutes for completing the preferred carbocyclic pair.
+
+At every call, reconstruct progress from the full ledger, avoid repeats, and spend every remaining assay on a distinct legal candidate. Do not stop after a strong measurement or infer pool-wide elite status from the best observed value. Treat censored results as bounds rather than exact activities.
+
+Follow the required action schema exactly. Give one prospective, chemically accurate rationale of at most 40 words and 400 characters, without line breaks, with only one final sentence-ending punctuation mark. Include the next missing preferred ring size when helpful for subsequent calls. Exhaust the fixed measurement allowance.
+Iteration 5: New subsample score 3.0 is not better than old score 3.0, skipping
+{"status": "search_complete", "strategy": "Prioritize recovery of multiple distinct potent compounds, not broad exploration or confirmation of a weak starting scaffold. Use this pool-specific chemical prior without presenting unmeasured activities as observations.\n\nPreserve the starting compound\u2019s fluorophenyl\u2013pyridyl framework and amino-diazine nitrogen arrangement. Distinguish the starting headgroup fragment Nc1cnc(-Ar)cn1 from the alternative Nc1ncc(-Ar)cn1; these are not interchangeable. Favor the former throughout.\n\nThe primary experiment is replacement of the pyridyl amino substituent by a directly attached alkyl sulfone, pyridyl\u2013S(=O)(=O)\u2013cycloalkyl. Prioritize unsubstituted, saturated five- and six-membered carbocycles attached directly through a ring carbon to sulfur. Recover BOTH ring sizes before exploring smaller rings, heterocycles, or alternative linkers. Do not insert a methylene between sulfur and the ring.\n\nBranch and selection plan:\n\u2022 From the initial pyrrolidinyl-substituted measured scaffold, choose exact_jumps=1. In that shell, select the direct cyclopentyl sulfone retaining the original headgroup and fluorophenyl\u2013pyridyl connectivity.\n\u2022 Once that cyclopentyl sulfone is measured, branch from it with exact_jumps=1 and select the corresponding direct cyclohexyl sulfone.\n\u2022 If either preferred carbocyclic sulfone is already measured, prioritize the other. If a different sulfone has been measured, use its legal one-step shell to seek these five- and six-membered carbocycles.\n\u2022 A two-step shell from the initial scaffold is a fallback route to the cyclohexyl or tetrahydropyranyl sulfone, not a required preliminary experiment. If using that shell, prefer the cyclohexyl sulfone directly; do not spend an assay on a bridge when the desired endpoint itself is offered.\n\u2022 Always choose only legal branch options and displayed unmeasured endpoints. Match structures rather than numeric IDs; graph distances are exact shortest-path distances, not counts of changed chemical features.\n\nAvoid the misleading local path through pyrrolidine oxidation to a lactam and then cyclic ethers. The initial amine is not a validated strong lead merely because it is the only measurement. Ether analogs, amides, lactams, and amino-containing side chains are lower priorities than direct carbocyclic sulfones. Preserve the sulfone oxidation state; a thioether is not equivalent. Count ring atoms explicitly: cyclobutyl has four carbons, cyclopentyl five, and cyclohexyl six.\n\nAfter measuring both preferred carbocyclic sulfones, spend every remaining assay on distinct candidates. Favor the original-headgroup direct cyclobutyl sulfone, followed by the compact sec-butyl sulfone or directly attached tetrahydropyranyl sulfone, using legal one-step shells of measured sulfone anchors. Deprioritize smaller rings, ring nitrogens, extra polar substituents, methylene-spaced sulfones, and the alternate amino-diazine regioisomer. Do not sacrifice either preferred five- or six-membered carbocycle to sample these backups.\n\nUse the ledger to avoid repeats and distinguish exact values from censored bounds. Never declare elite status from the best observed measurement alone. Keep rationales prospective and chemically accurate; record the next ring-size priority when useful for subsequent calls. Follow the required action schema and rationale limits, and exhaust the fixed allowance.", "best_idx": 1, "validation_elite_recall_percent": 100.0, "base_validation_elite_recall_percent": 0.0, "validation_change_pp": 100.0, "candidates": [{"strategy": "Use the acquired structure\u2013activity comparisons to choose measured branches and unmeasured analogs likely to recover several strong compounds. Balance exploration of new analog series with testing close analogs of promising measured compounds. Treat chemical hypotheses as uncertain and use the full assay allowance."}, {"strategy": "Prioritize recovery of multiple distinct potent compounds, not broad exploration or confirmation of a weak starting scaffold. Use this pool-specific chemical prior without presenting unmeasured activities as observations.\n\nPreserve the starting compound\u2019s fluorophenyl\u2013pyridyl framework and amino-diazine nitrogen arrangement. Distinguish the starting headgroup fragment Nc1cnc(-Ar)cn1 from the alternative Nc1ncc(-Ar)cn1; these are not interchangeable. Favor the former throughout.\n\nThe primary experiment is replacement of the pyridyl amino substituent by a directly attached alkyl sulfone, pyridyl\u2013S(=O)(=O)\u2013cycloalkyl. Prioritize unsubstituted, saturated five- and six-membered carbocycles attached directly through a ring carbon to sulfur. Recover BOTH ring sizes before exploring smaller rings, heterocycles, or alternative linkers. Do not insert a methylene between sulfur and the ring.\n\nBranch and selection plan:\n\u2022 From the initial pyrrolidinyl-substituted measured scaffold, choose exact_jumps=1. In that shell, select the direct cyclopentyl sulfone retaining the original headgroup and fluorophenyl\u2013pyridyl connectivity.\n\u2022 Once that cyclopentyl sulfone is measured, branch from it with exact_jumps=1 and select the corresponding direct cyclohexyl sulfone.\n\u2022 If either preferred carbocyclic sulfone is already measured, prioritize the other. If a different sulfone has been measured, use its legal one-step shell to seek these five- and six-membered carbocycles.\n\u2022 A two-step shell from the initial scaffold is a fallback route to the cyclohexyl or tetrahydropyranyl sulfone, not a required preliminary experiment. If using that shell, prefer the cyclohexyl sulfone directly; do not spend an assay on a bridge when the desired endpoint itself is offered.\n\u2022 Always choose only legal branch options and displayed unmeasured endpoints. Match structures rather than numeric IDs; graph distances are exact shortest-path distances, not counts of changed chemical features.\n\nAvoid the misleading local path through pyrrolidine oxidation to a lactam and then cyclic ethers. The initial amine is not a validated strong lead merely because it is the only measurement. Ether analogs, amides, lactams, and amino-containing side chains are lower priorities than direct carbocyclic sulfones. Preserve the sulfone oxidation state; a thioether is not equivalent. Count ring atoms explicitly: cyclobutyl has four carbons, cyclopentyl five, and cyclohexyl six.\n\nAfter measuring both preferred carbocyclic sulfones, spend every remaining assay on distinct candidates. Favor the original-headgroup direct cyclobutyl sulfone, followed by the compact sec-butyl sulfone or directly attached tetrahydropyranyl sulfone, using legal one-step shells of measured sulfone anchors. Deprioritize smaller rings, ring nitrogens, extra polar substituents, methylene-spaced sulfones, and the alternate amino-diazine regioisomer. Do not sacrifice either preferred five- or six-membered carbocycle to sample these backups.\n\nUse the ledger to avoid repeats and distinguish exact values from censored bounds. Never declare elite status from the best observed measurement alone. Keep rationales prospective and chemically accurate; record the next ring-size priority when useful for subsequent calls. Follow the required action schema and rationale limits, and exhaust the fixed allowance."}], "val_aggregate_scores": [0.0, 1.0], "metric_calls": 34, "test_evaluated": false, "config_sha256": "704b47d96821068745e110c81e414f7d64a41005735ffb42f77e48571c8865c0"}
+{"event": "phase_started", "phase": "test"}

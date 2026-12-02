@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "split_sizes": {
+    "train": 20,
+    "validation": 10,
+    "test": 20
+  },
+  "original_test_retained": true,
+  "added_test_full_recovery_certificates": 10,
+  "target_provenance_identical_smiles_overlap_across_splits": 0,
+  "assay_budget_percent": 10,
+  "model_calls": 0,
+  "test_policy_rollouts": 0
+}

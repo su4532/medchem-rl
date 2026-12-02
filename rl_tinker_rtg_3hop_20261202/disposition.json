@@ -1,0 +1,15 @@
+{
+  "status": "stopped_for_user_requested_example_change",
+  "reason": "User requested a different example after sparse RORgamma rewards.",
+  "updates_at_stop": 0,
+  "last_status": {
+    "phase": "sampling",
+    "updated_at": 1796234073.497953,
+    "pid": 64796,
+    "updates": 0,
+    "completed_groups": 3,
+    "folder": "training/group-003/sample-04",
+    "turn": 2
+  },
+  "time": 1796234073.920319
+}

@@ -1,0 +1,357 @@
+{
+  "bindingdb_articles_e9335a0f93df3e7c__efe7e798db70": {
+    "environment_id": "bindingdb_articles_e9335a0f93df3e7c__efe7e798db70",
+    "method": "Executed legal constructive route; not minimum cost",
+    "total_budget": 9,
+    "new_assays": 2,
+    "route": [
+      {
+        "branch_node_id": "mol_dd6df4c05e763d81067e",
+        "exact_jumps": 3,
+        "node_id": "mol_942afb58fb2d664c4bff"
+      },
+      {
+        "branch_node_id": "mol_942afb58fb2d664c4bff",
+        "exact_jumps": 1,
+        "node_id": "mol_61d107593ddc95370ac9"
+      }
+    ],
+    "elite_count": 1,
+    "elite_recovered": 1,
+    "elite_recall_percent": 100.0
+  },
+  "bindingdb_patents_0b30d535e0cc6cc1__40b68a4dc1ba": {
+    "environment_id": "bindingdb_patents_0b30d535e0cc6cc1__40b68a4dc1ba",
+    "method": "Executed legal constructive route; not minimum cost",
+    "total_budget": 9,
+    "new_assays": 4,
+    "route": [
+      {
+        "branch_node_id": "mol_612e7beab2382fd09e78",
+        "exact_jumps": 1,
+        "node_id": "mol_199a5f2b15591c114731"
+      },
+      {
+        "branch_node_id": "mol_199a5f2b15591c114731",
+        "exact_jumps": 1,
+        "node_id": "mol_345d9db63eed6fd51471"
+      },
+      {
+        "branch_node_id": "mol_199a5f2b15591c114731",
+        "exact_jumps": 1,
+        "node_id": "mol_a6c9da27be6fd8a70f88"
+      },
+      {
+        "branch_node_id": "mol_199a5f2b15591c114731",
+        "exact_jumps": 1,
+        "node_id": "mol_d626866d56e10f5351b0"
+      }
+    ],
+    "elite_count": 4,
+    "elite_recovered": 4,
+    "elite_recall_percent": 100.0
+  },
+  "bindingdb_patents_148b070602b16f31__5587a6289dc6": {
+    "environment_id": "bindingdb_patents_148b070602b16f31__5587a6289dc6",
+    "method": "Executed legal constructive route; not minimum cost",
+    "total_budget": 27,
+    "new_assays": 6,
+    "route": [
+      {
+        "branch_node_id": "mol_f85d0c2c31f855c4f6b6",
+        "exact_jumps": 2,
+        "node_id": "mol_b079a2c15a5a7d0d0bc8"
+      },
+      {
+        "branch_node_id": "mol_b079a2c15a5a7d0d0bc8",
+        "exact_jumps": 2,
+        "node_id": "mol_c13f91371a3cd96f478c"
+      },
+      {
+        "branch_node_id": "mol_b079a2c15a5a7d0d0bc8",
+        "exact_jumps": 3,
+        "node_id": "mol_30da5fcc2907e1966b5f"
+      },
+      {
+        "branch_node_id": "mol_30da5fcc2907e1966b5f",
+        "exact_jumps": 1,
+        "node_id": "mol_c16aa3196ea8b3a77b89"
+      },
+      {
+        "branch_node_id": "mol_30da5fcc2907e1966b5f",
+        "exact_jumps": 3,
+        "node_id": "mol_5be1276f06eb2798f716"
+      },
+      {
+        "branch_node_id": "mol_5be1276f06eb2798f716",
+        "exact_jumps": 3,
+        "node_id": "mol_be5f8467c0c2efa3c5a6"
+      }
+    ],
+    "elite_count": 5,
+    "elite_recovered": 5,
+    "elite_recall_percent": 100.0
+  },
+  "bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5": {
+    "environment_id": "bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5",
+    "method": "Executed legal constructive route; not minimum cost",
+    "total_budget": 12,
+    "new_assays": 4,
+    "route": [
+      {
+        "branch_node_id": "mol_8a1ac9c7cd6a49b0958b",
+        "exact_jumps": 1,
+        "node_id": "mol_55fc57cb34604c982e62"
+      },
+      {
+        "branch_node_id": "mol_55fc57cb34604c982e62",
+        "exact_jumps": 1,
+        "node_id": "mol_d3f0b23f4f302511fdb2"
+      },
+      {
+        "branch_node_id": "mol_55fc57cb34604c982e62",
+        "exact_jumps": 1,
+        "node_id": "mol_e2f99f3349543aaf04cc"
+      },
+      {
+        "branch_node_id": "mol_55fc57cb34604c982e62",
+        "exact_jumps": 1,
+        "node_id": "mol_e9afdd13c6d17bcdc3b9"
+      }
+    ],
+    "elite_count": 4,
+    "elite_recovered": 4,
+    "elite_recall_percent": 100.0
+  },
+  "bindingdb_patents_30d4647716da6ea6__c4cc04980421": {
+    "environment_id": "bindingdb_patents_30d4647716da6ea6__c4cc04980421",
+    "method": "Executed legal constructive route; not minimum cost",
+    "total_budget": 6,
+    "new_assays": 2,
+    "route": [
+      {
+        "branch_node_id": "mol_70a60a692f823550f08c",
+        "exact_jumps": 3,
+        "node_id": "mol_caab5aea1e0e152bc9ec"
+      },
+      {
+        "branch_node_id": "mol_caab5aea1e0e152bc9ec",
+        "exact_jumps": 1,
+        "node_id": "mol_dfb939d1f91f21e1edbe"
+      }
+    ],
+    "elite_count": 1,
+    "elite_recovered": 1,
+    "elite_recall_percent": 100.0
+  },
+  "bindingdb_patents_3512a7e1a259179f__558f187e519b": {
+    "environment_id": "bindingdb_patents_3512a7e1a259179f__558f187e519b",
+    "method": "Executed legal constructive route; not minimum cost",
+    "total_budget": 27,
+    "new_assays": 8,
+    "route": [
+      {
+        "branch_node_id": "mol_7fd064f631f5dbb728f9",
+        "exact_jumps": 2,
+        "node_id": "mol_95d58463ca11dac0f3b2"
+      },
+      {
+        "branch_node_id": "mol_7fd064f631f5dbb728f9",
+        "exact_jumps": 2,
+        "node_id": "mol_c295b21d24ca205dd600"
+      },
+      {
+        "branch_node_id": "mol_c295b21d24ca205dd600",
+        "exact_jumps": 1,
+        "node_id": "mol_04636111823f7769c652"
+      },
+      {
+        "branch_node_id": "mol_04636111823f7769c652",
+        "exact_jumps": 1,
+        "node_id": "mol_ce57ba9c2c8067e6b1f3"
+      },
+      {
+        "branch_node_id": "mol_c295b21d24ca205dd600",
+        "exact_jumps": 1,
+        "node_id": "mol_3eb1784097a50f4f80dd"
+      },
+      {
+        "branch_node_id": "mol_04636111823f7769c652",
+        "exact_jumps": 2,
+        "node_id": "mol_35bffbbee16935c5e25b"
+      },
+      {
+        "branch_node_id": "mol_7fd064f631f5dbb728f9",
+        "exact_jumps": 2,
+        "node_id": "mol_58968f593e68086b5220"
+      },
+      {
+        "branch_node_id": "mol_58968f593e68086b5220",
+        "exact_jumps": 2,
+        "node_id": "mol_d7491bb16450a82f4791"
+      }
+    ],
+    "elite_count": 8,
+    "elite_recovered": 8,
+    "elite_recall_percent": 100.0
+  },
+  "bindingdb_patents_4aa7474cf8af0960__2f1e7bba4bc4": {
+    "environment_id": "bindingdb_patents_4aa7474cf8af0960__2f1e7bba4bc4",
+    "method": "Executed legal constructive route; not minimum cost",
+    "total_budget": 16,
+    "new_assays": 7,
+    "route": [
+      {
+        "branch_node_id": "mol_cfdcea8c43cc74a41bc4",
+        "exact_jumps": 3,
+        "node_id": "mol_27841bce353ec65586cf"
+      },
+      {
+        "branch_node_id": "mol_27841bce353ec65586cf",
+        "exact_jumps": 1,
+        "node_id": "mol_d94c9245a17eb2d80ff4"
+      },
+      {
+        "branch_node_id": "mol_27841bce353ec65586cf",
+        "exact_jumps": 1,
+        "node_id": "mol_f2dd8393c7ff0dae392b"
+      },
+      {
+        "branch_node_id": "mol_f2dd8393c7ff0dae392b",
+        "exact_jumps": 1,
+        "node_id": "mol_32d4d81228cad0ae7361"
+      },
+      {
+        "branch_node_id": "mol_cfdcea8c43cc74a41bc4",
+        "exact_jumps": 3,
+        "node_id": "mol_e544186ce8075275ca3e"
+      },
+      {
+        "branch_node_id": "mol_e544186ce8075275ca3e",
+        "exact_jumps": 2,
+        "node_id": "mol_a8c2e43b7aae34f2591a"
+      },
+      {
+        "branch_node_id": "mol_a8c2e43b7aae34f2591a",
+        "exact_jumps": 1,
+        "node_id": "mol_442553534bd1549771f8"
+      }
+    ],
+    "elite_count": 5,
+    "elite_recovered": 5,
+    "elite_recall_percent": 100.0
+  },
+  "bindingdb_patents_4ab058a7349f707a__1c33521ebf56": {
+    "environment_id": "bindingdb_patents_4ab058a7349f707a__1c33521ebf56",
+    "method": "Executed legal constructive route; not minimum cost",
+    "total_budget": 5,
+    "new_assays": 4,
+    "route": [
+      {
+        "branch_node_id": "mol_280ce541da0a1d00cdff",
+        "exact_jumps": 2,
+        "node_id": "mol_7ff9aabe46133fd2859a"
+      },
+      {
+        "branch_node_id": "mol_7ff9aabe46133fd2859a",
+        "exact_jumps": 1,
+        "node_id": "mol_0d1104be901114dec4c8"
+      },
+      {
+        "branch_node_id": "mol_7ff9aabe46133fd2859a",
+        "exact_jumps": 1,
+        "node_id": "mol_793f054b66e1702d2c8e"
+      },
+      {
+        "branch_node_id": "mol_793f054b66e1702d2c8e",
+        "exact_jumps": 1,
+        "node_id": "mol_896ec71870022aac9eac"
+      }
+    ],
+    "elite_count": 4,
+    "elite_recovered": 4,
+    "elite_recall_percent": 100.0
+  },
+  "bindingdb_patents_5512469076f7e0b1__f541ec327d83": {
+    "environment_id": "bindingdb_patents_5512469076f7e0b1__f541ec327d83",
+    "method": "Executed legal constructive route; not minimum cost",
+    "total_budget": 15,
+    "new_assays": 5,
+    "route": [
+      {
+        "branch_node_id": "mol_bb8708cfa44506e81186",
+        "exact_jumps": 2,
+        "node_id": "mol_218f014acd8fcc6da582"
+      },
+      {
+        "branch_node_id": "mol_218f014acd8fcc6da582",
+        "exact_jumps": 2,
+        "node_id": "mol_acc0586882618a7e5fa2"
+      },
+      {
+        "branch_node_id": "mol_218f014acd8fcc6da582",
+        "exact_jumps": 3,
+        "node_id": "mol_fd427c146f669b0e22af"
+      },
+      {
+        "branch_node_id": "mol_218f014acd8fcc6da582",
+        "exact_jumps": 3,
+        "node_id": "mol_1ed3ae58dead0d440b5b"
+      },
+      {
+        "branch_node_id": "mol_1ed3ae58dead0d440b5b",
+        "exact_jumps": 2,
+        "node_id": "mol_7ce0d88d5f384d481c0e"
+      }
+    ],
+    "elite_count": 4,
+    "elite_recovered": 4,
+    "elite_recall_percent": 100.0
+  },
+  "bindingdb_patents_6d58595b462765cc__376dbbcf6c36": {
+    "environment_id": "bindingdb_patents_6d58595b462765cc__376dbbcf6c36",
+    "method": "Executed legal constructive route; not minimum cost",
+    "total_budget": 30,
+    "new_assays": 7,
+    "route": [
+      {
+        "branch_node_id": "mol_8fca1bf71944263dd92e",
+        "exact_jumps": 2,
+        "node_id": "mol_7038c20e52296cf43c9e"
+      },
+      {
+        "branch_node_id": "mol_8fca1bf71944263dd92e",
+        "exact_jumps": 2,
+        "node_id": "mol_93e6739ddb250a8693a6"
+      },
+      {
+        "branch_node_id": "mol_8fca1bf71944263dd92e",
+        "exact_jumps": 3,
+        "node_id": "mol_3ed62ef6d8591804b75c"
+      },
+      {
+        "branch_node_id": "mol_8fca1bf71944263dd92e",
+        "exact_jumps": 3,
+        "node_id": "mol_f02ae9410c1217dfaa23"
+      },
+      {
+        "branch_node_id": "mol_8fca1bf71944263dd92e",
+        "exact_jumps": 3,
+        "node_id": "mol_ece321d1f434a20ed4e0"
+      },
+      {
+        "branch_node_id": "mol_ece321d1f434a20ed4e0",
+        "exact_jumps": 1,
+        "node_id": "mol_30d5469ed53fbf42f259"
+      },
+      {
+        "branch_node_id": "mol_30d5469ed53fbf42f259",
+        "exact_jumps": 1,
+        "node_id": "mol_f74ffc9f546c7375f980"
+      }
+    ],
+    "elite_count": 7,
+    "elite_recovered": 7,
+    "elite_recall_percent": 100.0
+  }
+}

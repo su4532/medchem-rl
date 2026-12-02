@@ -1,0 +1,62 @@
+ROCK2 three-hop elite reward-to-go pilot — December 2, 2026
+
+Completed 8 training groups, 64 training rollouts and 3 optimizer updates; stopped at the announced eight-group cap.
+Model: free Inkling 2 Mini, fresh rank16 adapter, reasoning effort0.05, LR1e-5.
+Three-hop interface retained: measured branch + exact distance1/2/3, then any
+unmeasured endpoint in that shell. One endpoint costs one assay; intermediates
+are not measured. Both model decisions share one assay-level return.
+
+Reward:1 per newly assayed distinct exact elite;0 otherwise. Chronological
+reward-to-go, gamma=1.0, with leave-one-out baselines at the same assay index.
+This initial run uses undiscounted future credit. Gamma<1 was not live-tested.
+No potency reward, assay penalty, early-stopping bonus or hidden-label feedback.
+
+Budget:4 total measurements INCLUDING supplied start;3 new assays (5% of80).
+Elite denominator:ALL4 exact elites in the full environment, not just reachable
+elites. Primary score:100 * distinct measured elites /4, averaged per rollout.
+Supplied starting compound recall:0%. Reachable ceiling with3 new assays:75%.
+
+Paired evaluation (same8 seeds, disjoint from training; same target/start):
+                            Initial policy    Final policy      Change
+Mean elite recall               0.00%             0.00%       +0.00 percentage points
+Recovered elites per rollout   [0, 0, 0, 0, 0, 0, 0, 0]
+Final elites per rollout       [0, 0, 0, 0, 0, 0, 0, 0]
+Mean new assays used              3.0               3.0
+Mean pActivity gain                1.5737            2.0873     +0.5136
+
+Training observations (different sampled policies; not final evaluation):
+3/64 rollouts recovered at least one elite;4 elite recoveries summed
+across rollouts, counting distinctly within each rollout. One rollout recovered
+2 distinct elites (50% recall), with rewards[0,1,1] and returns[2,2,1]. The first
+two assay decisions therefore got credit for both later discoveries, and the
+last for its own discovery. Five all-zero-advantage groups were correctly skipped.
+
+Validation:10 contract tests passed; all80 rollouts replayed;481 actual
+rendered model-request records verified. Every saved per-turn return/advantage
+matched replay. All3 likelihood guards passed with maximum mean/token error
+0.0/0.0; all optimizer gradients were finite and positive.
+One invalid answer was corrected; no terminal protocol or output-limit failures.
+Source, configuration, environment and selection hashes verified. Remote session
+finished successfully and the runner exited. Weights AND optimizer are saved at:
+tinker://528bbe0d-e1ac-577d-b55d-c977b1e0a44c:train:0/weights/group-005-update-003
+
+Interpretation:the new reward/credit implementation produced real optimizer
+updates and exercised different returns within a successful rollout. This small
+pilot showed no elite-recall improvement on the eight paired evaluations. It
+cannot establish generalization, equivalence, or superiority to terminal-credit
+RL. All eight observed recall changes are0; the saved bootstrap interval[0,0]
+is consequently degenerate and must not be read as certainty about the true effect.
+No matched terminal-credit training control was run.
+
+Example selection used exact offline random-policy controls, not new model
+outcomes:random any-hit probability14.53% for ROCK2 versus0.23% for RORgamma.
+These privileged evaluator controls were never included in model prompts. The
+stopped one-hop and RORgamma pilots remain separate and are excluded here.
+
+Evidence:report.json; training-summary.json; postrun-audit.json; tests.log;
+configuration.json; experiment.json; evaluation/; training/; checkpoints/;
+local-cleanup.json; session-terminal-status.json; billing-receipt.json.
+
+Billing:the free model and free storage plan were verified live. The session
+usage query returned no attributable events yet, so its receipt does not establish
+a final billed amount. No paid model fallback or storage-plan change was made.

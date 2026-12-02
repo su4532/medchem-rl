@@ -1,0 +1,24 @@
+{
+  "row": {
+    "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+    "target": "Nuclear receptor ROR-gamma",
+    "provenance_group": "prov_52755ae4544105758f6b",
+    "start_id": "mol_007f8ac8d648248ed96d",
+    "id_key": "fc4571ab65a2a665bbbbc4ce62351ea4c44a36d58ffce37e301ed7351bdba588",
+    "public_context": {
+      "program_goal": "Improve measured Kd potency for Nuclear receptor ROR-gamma.",
+      "assay_description": "Experimental endpoint: Kd for Nuclear receptor ROR-gamma. Source assay label: ThermoFluor Assay. Method excerpt: ThermoFluor experiments were carried out using instruments owned by Janssen Research and Development, L.L.C. through its acquisition of 3-Dimensional Pharmaceuticals, Inc. 1,8-ANS (Invitrogen) was used as a fluorescent dye. Bar-coded assay plates are robotically loaded onto a thermostatically controlled PCR-type thermal block and then heated at a typical ramp-rate of 1\u00b0 C./min for all experiments. Fluorescence was measured by continuous illumination with UV light (Hamamatsu LC6) supplied via fiber optic and filtered through a band-pass filter (380-400 nm; >6 OD cutoff). Fluorescence emission of the entire 384-well plate was detected by measuring light intensity using a CCD camera (Sensys, Roper Scientific) filtered to detect 500\u00b125 nm, resulting in simultaneous and independent readings of all 384 wells. Images were collected at each temperature, and the sum of the pixel intensity in a given area of the assay plate was recorded versus temperature."
+    },
+    "nodes": 80,
+    "total_budget": 4,
+    "additional_budget": 3,
+    "file": "environments/bindingdb_patents_2be92c1081f010a9__e81757f544af.json",
+    "sha256": "784b1e05ef757eeac9b6a247fe9a40bfba89d7e16124b6302b93f9372729e7bf",
+    "original_sha256": "784b1e05ef757eeac9b6a247fe9a40bfba89d7e16124b6302b93f9372729e7bf",
+    "gap_fold": 4.358974358974358,
+    "elite_count": 2,
+    "min_assays_to_elite": 2
+  },
+  "selection": "Restore original first-panel RORgamma target and exact three-hop staged interface; no model outcomes used for selection.",
+  "parent_manifest": "rl_tinker_pilot_20261127_v2/source/panel/manifest.json"
+}

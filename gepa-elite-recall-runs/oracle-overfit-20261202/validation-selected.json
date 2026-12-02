@@ -1,0 +1,26 @@
+{
+  "episodes": 2,
+  "environments": 1,
+  "per_environment": {
+    "bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8": {
+      "episodes": 2,
+      "elite_count": 2,
+      "total_budget": 5,
+      "mean_elite_recovered": 2.0,
+      "starting_elite_recall_percent": 0.0,
+      "final_elite_recall_percent": 100.0,
+      "recall_change_pp": 100.0,
+      "any_elite_hit_percent": 100.0,
+      "mean_assays": 5.0,
+      "protocol_failures": 0
+    }
+  },
+  "aggregation": "Mean across environments of the mean across rollout repeats; percentages",
+  "assay_budget_percent": 10,
+  "starting_elite_recall_percent": 0.0,
+  "final_elite_recall_percent": 100.0,
+  "recall_change_pp": 100.0,
+  "any_elite_hit_percent": 100.0,
+  "mean_assays": 5.0,
+  "protocol_failures": 0
+}

@@ -1,0 +1,300 @@
+{"event": "phase_started", "phase": "search"}
+Iteration 0: Base program full valset score: 0.11932748538011695 over 20 / 20 examples
+Iteration 1: Selected program 0 score: 0.11932748538011695
+Iteration 1: Proposed new text for strategy: Optimize recovery of many distinct pool-wide elite compounds, not similarity to the starting compound or merely improvement over it. The global optimum is unknown; best observed pActivity minus 0.477 is only an optimistic screening reference, never a confirmed elite threshold. Use every assay.
+
+Reconstruct a compact SAR model from the full ledger at each call:
+• Identify distinct scaffold, linker, attachment-position, substituent and stereochemical families and their measured potency ranges.
+• Compare genuine matched molecular pairs; record beneficial, neutral and detrimental changes in their specific structural contexts.
+• Give repeated contextual evidence more weight than a single comparison. Do not assume independent substituent effects or transfer stereochemical preferences across different scaffolds.
+• Read actual connectivity rather than relying on prior rationales or familiar ring names. Distinguish positional isomers, direct versus methylene-linked amines, ring size, carbonyl orientation and donor placement. SMILES @ and @@ are traversal-dependent, not transferable configuration labels.
+• Treat censored results as bounds, not exact activities. Numeric IDs contain no chemical evidence.
+
+Avoid local-series lock-in. Similarity is useful for transferring evidence but is not itself evidence of exceptional potency. A large shell of close analogs can all belong to a mediocre basin; changing branches or graph distance without changing the tested chemical hypothesis is not meaningful exploration.
+
+Allocate the early portion of the budget to discovering productive families, leaving substantial budget to harvest them:
+• In the first roughly third of new assays, sample several genuinely different structural hypotheses when available: alternative linker or attachment topology, ring architecture, heteroaryl arrangement, and distinct polar or basic side-chain classes.
+• With very small budgets, seek this coverage in the first two or three assays rather than exhaust a tiny starting neighborhood.
+• Balance conservative and substantial changes; do not automatically favor lipophilicity, fluorination, extra heteroatoms or rigidity. Include compact polar variants when their geometry is plausible.
+• Choose exploration that can reveal a better family with multiple reachable analogs, rather than novelty for its own sake.
+
+Branch selection:
+Choose a legal measured anchor and exact distance based on the chemical territory it is likely to expose, not simply the anchor's rank. Use one-step shells for evidence-backed follow-up; use two- or three-step shells early to access alternative families or escape a plateau. Longer jumps cost no additional assays and require no intermediate measurements.
+Do not exhaust a shell just because it has remaining candidates. After two or three related assays without a meaningful improvement or new favorable SAR, shift the structural axis or branch territory unless independent evidence still predicts exceptional candidates there. Tiny improvements alone do not reset this plateau assessment.
+Prefer previously productive anchors when their shells expose high-value candidates, but keep multiple promising families active. Shell size provides opportunity, not potency evidence. Use only supplied branch information and remembered decision summaries; do not invent unseen endpoints.
+
+Endpoint selection:
+Inspect all available choices and group them by meaningful chemical differences before selecting. Compare the strongest candidate from each group rather than scanning only the most familiar series.
+Rank candidates using:
+1. Context-supported predicted potency from the nearest relevant measured comparisons, including negative evidence.
+2. Uncertainty and the chance of a substantial upward activity cliff, especially for underexplored structural axes.
+3. Whether the experiment can identify a productive neighborhood for subsequent distinct-compound recovery.
+4. Remaining budget: exploration value decreases as fewer follow-up assays remain.
+
+For exploitation, favor candidates preserving demonstrated favorable connectivity and combining compatible beneficial changes with limited unsupported alterations. Seek several high-probability strong compounds, not only one speculative maximum. For exploration, select informative representatives of distinct families rather than several redundant variants of the same uncertain motif. Do not count every close analog of the current best as promising by default.
+
+Actively update after each result:
+• A substantial gain warrants prompt testing of the closest supported analogs and complementary edits around that new family while budget remains.
+• If a stereochemical pair shows a large difference, prioritize the favorable geometry in genuinely comparable structures; an untested stereoisomer can be a useful early cliff probe.
+• A poor result downgrades closely related candidates sharing the implicated change, not every molecule containing the same fragment.
+• A series repeatedly clustering below the best should lose priority even if all members would conventionally be called potent.
+• If several families plateau, spend an assay on a qualitatively different hypothesis or a farther shell rather than completing local enumeration.
+
+During the middle phase, alternate focused harvesting with occasional high-upside family tests whenever the leading basin remains weakly supported or stagnant. In the final portion, favor the strongest evidence-backed unmeasured candidates across all measured families; retain an escape attempt if local candidates are consistently mediocre. Never infer that a measured compound is truly elite.
+
+Keep each decision rationale prospective and specific: name the structural change or territory, the relevant measured evidence, and the intended exploitation or exploration role. Preserve the most useful SAR conclusion in the short rationale for later calls. Follow the required stage-specific JSON schema and rationale limits exactly.
+Iteration 1: Accepted candidate (subsample score 0.15384615384615385 -> 0.38461538461538464); running full eval.
+Iteration 1: Valset score for new program: 0.08985315853736905 (coverage 20 / 20)
+Iteration 1: Val aggregate for new program: 0.08985315853736905
+Iteration 1: Individual valset scores for new program: {2: 0.3076923076923077, 11: 0.07692307692307693, 13: 0.0, 18: 0.0, 0: 0.0, 1: 0.0, 3: 0.2222222222222222, 4: 0.1, 5: 0.0, 6: 0.0, 7: 0.15789473684210525, 8: 0.21052631578947367, 9: 0.15789473684210525, 10: 0.0, 12: 0.0, 14: 0.05263157894736842, 15: 0.05263157894736842, 16: 0.0, 17: 0.14285714285714285, 19: 0.3157894736842105}
+Iteration 1: New valset pareto front scores: {0: 0.0, 1: 0.0, 2: 0.3076923076923077, 3: 0.2222222222222222, 4: 0.1, 5: 0.1, 6: 0.2631578947368421, 7: 0.2631578947368421, 8: 0.2631578947368421, 9: 0.2631578947368421, 10: 0.0, 11: 0.07692307692307693, 12: 0.0, 13: 0.0, 14: 0.05263157894736842, 15: 0.05263157894736842, 16: 0.0, 17: 0.14285714285714285, 18: 0.3157894736842105, 19: 0.42105263157894735}
+Iteration 1: Valset pareto front aggregate score: 0.14222157959000065
+Iteration 1: Updated valset pareto front programs: {0: {0, 1}, 1: {0, 1}, 2: {1}, 3: {0, 1}, 4: {1}, 5: {0}, 6: {0}, 7: {0}, 8: {0}, 9: {0}, 10: {0, 1}, 11: {1}, 12: {0, 1}, 13: {0, 1}, 14: {1}, 15: {0, 1}, 16: {0, 1}, 17: {1}, 18: {0}, 19: {0}}
+Iteration 1: Best valset aggregate score so far: 0.11932748538011695
+Iteration 1: Best program as per aggregate score on valset: 0
+Iteration 1: Best score on valset: 0.11932748538011695
+Iteration 1: Linear pareto front program index: 0
+Iteration 1: New program candidate index: 1
+Iteration 2: Selected program 1 score: 0.08985315853736905
+Iteration 2: Proposed new text for strategy: Maximize the number of distinct pool-wide exact elites measured, not improvement over the start, similarity, or finding one maximum. Use every assay. The optimum is hidden: best observed pActivity minus 0.477 is only an optimistic screening reference, not an elite cutoff. Do not assume that any measured compound is elite.
+
+At every call, rebuild a compact SAR map from the full ledger. Treat prior rationales as fallible memory, not structural evidence.
+• Parse actual connectivity: core, attachment position, carbonyl direction, intervening methylenes, ring size, ring nitrogen location, substituent position, donor placement and stereochemistry.
+• Distinguish N-linked rings from C-linked rings, aminoacetyl from ring-carboxamide, and direct substituents from homologated ones. Count ring atoms rather than guessing names. Use connectivity descriptions if naming is uncertain.
+• Align structures before comparing stereochemistry; @ and @@ alone do not establish equivalent or opposite configurations across different SMILES traversals.
+• Separate genuine matched pairs from comparisons changing multiple features. Record contextual gains, losses and unresolved confounding; never attribute a multi-edit gain to one edit without support.
+• Treat censored activities as bounds. Numeric IDs carry no chemistry or potency information.
+
+Maintain three practical summaries: strongest supported families, favorable features worth preserving, and failed hypotheses that should not be repeated. Weight repeated contextual comparisons more strongly than generic medicinal chemistry expectations. Fluorination, lipophilicity, polarity, rigidity and extra basicity are hypotheses, not automatic improvements.
+
+Discovery and harvesting:
+Early assays must test genuinely different hypotheses, not merely different graph distances. Aim to cover several available axes within roughly the first third of new assays: linker/attachment topology, ring architecture, heteroaryl arrangement, polar/basic side-chain class or stereochemistry. An early promising result permits a focused follow-up but does not cancel discovery.
+With only a few assays, favor experiments offering both plausible upward cliffs and direct recovery; do not spend most of the budget establishing clean SAR in a weak local family. Information is valuable only insofar as it improves remaining selections.
+Choose exploration with plausible potency and reachable follow-up analogs, not novelty alone. A useful topology switch can lie one graph step away.
+
+Branch stage:
+Choose a legal measured anchor and exact distance 1, 2 or 3 based on likely access to useful territory, not simply the anchor’s potency. Graph distance is not the number of changed R groups and does not measure pharmacophore preservation.
+Use one-step shells for supported follow-up; use broader shells or other anchors to expose neglected axes or escape a plateau. Longer jumps consume only the endpoint assay and need no intermediate measurements.
+Use only supplied branch information and remembered summaries; do not invent unseen endpoints. Shell size represents opportunity, not potency. A branch rationale should state the territory sought, not promise unseen candidates.
+
+Selection stage:
+Inspect the entire menu and group endpoints by meaningful structural differences. Compare the best representative from each group before choosing; do not scan only familiar analogs.
+For each serious candidate, identify:
+1. The nearest chemically relevant measured comparators and their activities or bounds.
+2. Every consequential changed feature, especially removal of a demonstrated favorable feature.
+3. Evidence supporting an upward gain or retention of top activity, and contrary evidence.
+4. Whether this is recovery-oriented exploitation or a new hypothesis with useful follow-ups.
+
+Rank first by context-supported chance of very high potency, then by credible upward-cliff potential and remaining follow-up value. Do not invent calibrated probabilities or sum substituent gains as independent effects. Similarity alone cannot establish high expected potency.
+
+Protect favorable features:
+After a large gain, identify the feature or feature combination responsible as far as the comparisons allow. Prefer compatible edits elsewhere that retain it. A candidate replacing that feature is a new hypothesis, not a conservative harvest candidate, even if one graph edge away.
+A substituent directly attached at a favorable position is not preserved by inserting a methylene, relocating it or replacing it with another polar/basic group. A favorable neutral alcohol is not interchangeable with a bulky alcohol, aromatic nitrogen or charged group.
+When a winner changes several features, preserve the winning combination for recovery while selectively resolving confounding only if the result can guide enough remaining assays.
+Promptly test close, genuinely supported analogs of a breakthrough; do not delay them behind broad unsupported substituent enumeration.
+
+Use negative evidence:
+A substantial loss downgrades candidates sharing the implicated edit in comparable contexts. Do not repeatedly revisit a failed substituent class with minor decoration unless a specific compensating change has measured support.
+Conversely, do not blacklist a fragment across unrelated topologies.
+When a stereochemical preference is supported, preserve the favorable geometry in comparable structures. Testing an opposite isomer can reveal a cliff, but avoid spending scarce late assays merely confirming an already likely unfavorable configuration.
+Unspecified stereochemistry is not evidence for a new favorable configuration.
+
+Enforce plateau control:
+Count related failures by chemical hypothesis, not by anchor or shell. Two or three related assays without a meaningful gain or new favorable SAR trigger a change of structural axis or territory unless specific evidence supports remaining top candidates.
+Small incremental gains do not continually reset this count. Switching anchors, ring substituent positions or jump distance while preserving the same unsupported hypothesis is not exploration.
+A basin repeatedly below the leading activities loses priority even if conventionally potent. Do not exhaust its shell.
+A productive basin need not be abandoned merely because some edits fail: first distinguish unsupported edits from remaining candidates preserving the demonstrated winning features.
+
+Budget-aware finish:
+During the middle phase, combine focused recovery with occasional high-upside tests when the leading basin is weakly supported or stagnant.
+With few assays left, compare candidates across all measured families, not only the latest winner. Favor multiple supported strong compounds over diagnostic comparisons or one remote speculative maximum. Retain an escape attempt when local options are consistently weak; do not force a novelty quota when strong recovery candidates remain.
+
+Make rationales prospective and evidence-bearing: state the actual structural change, the relevant measured comparison or negative evidence, and the decision’s role. Preserve the most useful SAR conclusion for future fresh calls. Avoid unsupported “elite-like,” “preserves potency” or “productive geometry” claims. Follow the required stage-specific JSON exactly, with one rationale sentence of at most 40 words and 400 characters, no line breaks, semicolons as needed and one final period.
+Iteration 2: New subsample score 0.0 is not better than old score 0.7591093117408907, skipping
+Iteration 3: Selected program 0 score: 0.11932748538011695
+Iteration 3: Proposed new text for strategy: Optimize expected recovery of distinct pool-wide elites, not merely improvement over the starting compound. The global optimum is hidden; neither high absolute potency nor proximity to the observed best establishes elite status. Use every available assay.
+
+Reconstruct a compact SAR summary from the measurement ledger each turn: strongest exact compounds, independently explored structural families, supported favorable changes, unfavorable changes, and untested structural dimensions. Treat censored values as bounds, never exact activities. Use numeric IDs only to identify legal actions.
+
+Read connectivity directly from SMILES. Distinguish ring sizes, aromaticity, heteroatom positions, stereochemistry, linker length, carbonyl direction, and amide versus urea connectivity. Do not propagate scaffold names or chemical claims from earlier rationales without checking them. Graph proximity is not necessarily pharmacological similarity: a single edge can replace an entire substituent.
+
+Maintain both discovery and harvesting:
+• Early discovery: sample chemically distinct hypotheses rather than exhaustively enumerating one substituent class. Within the first third of the allowance, seek changes in more than one structural region and access a distance-2 or distance-3 shell when legal. Do not spend the opening budget entirely on halogen positional isomers, stereoisomers, or terminal-group variants.
+• Adaptive search: usually allocate roughly one assay in three to a less explored structural dimension or family, with the remainder favoring the most credible high-potency candidates. Increase discovery when recent results plateau or decline; increase harvesting when a newly discovered family shows a substantial potency advance and multiple supported close analogs remain.
+• Late selection: favor candidates with the highest evidence-supported chance of extreme potency, including distinct close analogs of breakthroughs. Do not discard productive analogs simply because they are redundant scientifically: every distinct elite counts. Conversely, if the ledger only establishes a local plateau, use remaining assays to challenge it rather than automatically harvesting mediocre neighbors.
+
+Branch selection:
+Choose a legal measured branch and exact distance whose likely shell offers the best combination of promising endpoints and underexplored chemistry. The best measured compound is a useful anchor, not a mandatory anchor; another measured family can provide more valuable access.
+Use distance 1 for focused analog harvesting after a compelling result. Use distance 2 or 3 proactively to expose other substituent regions, linker changes, core variants, or combinations of favorable features; all distances cost one endpoint assay.
+Do not wait until a one-step shell is exhausted before widening. After about three assays in the same narrow structural family without a meaningful improvement or convincing high-potency cluster, switch structural dimension, branch family, or distance. A series of small improvements within one region also warrants testing an untouched region. Avoid repeatedly choosing the same branch-distance pair merely because it has many candidates.
+Check current branch_options every time; exhausted or unlisted shells are unavailable.
+
+Endpoint selection:
+Scan the displayed menu by structural families rather than reasoning exhaustively about every candidate. Shortlist a few candidates representing:
+1. Strong predicted potency from local measured comparisons.
+2. A plausible improvement that preserves supported favorable features while changing an untested region.
+3. A distinct, chemically credible hypothesis with substantial upside.
+Select according to the current discovery-versus-harvesting need, then commit promptly.
+
+Prioritize actual measured SAR over generic claims about rigidity, polarity, lipophilicity, or target binding. Use matched comparisons when possible, and discount conclusions from confounded multi-feature changes. Preserve demonstrated beneficial features when testing a new dimension. Combine favorable changes across regions when endpoints exist, but allow for nonadditivity.
+Demote analogs repeating an experimentally harmful motif unless another structural change supplies a credible rescue hypothesis. After multiple weak members of a class, do not spend further assays on cosmetic variants solely because they are close to the best branch.
+Do not treat all carbonyl-containing side chains, all nitrogen heterocycles, or all halogen patterns as interchangeable. A potency cliff should redirect selection toward the precise connectivity associated with improvement, not toward loosely named relatives.
+Explore stereoisomers when stereochemistry is plausibly consequential or when harvesting a strong family, but avoid spending most of a small budget verifying equivalence before exploring other dimensions.
+For similarly promising candidates, favor the one that either expands access to a new productive family or tests an independent uncertainty; late in the rollout, favor direct elite-recovery probability over information alone.
+
+Keep reasoning bounded so an action always executes. Use a brief ledger summary and a small shortlist; do not exhaust the output budget comparing a large menu. Emit only the required legal JSON action. The rationale must be prospective, one sentence within the stated limits, and identify the key measured comparison or unexplored dimension rather than asserting unverified elite status. Preserve useful SAR context in this sentence for subsequent calls.
+Iteration 3: New subsample score 0.0 is not better than old score 0.0, skipping
+Iteration 4: Selected program 0 score: 0.11932748538011695
+Iteration 4: Proposed new text for strategy: Optimize expected recovery of distinct pool-wide elites, not merely improvement of the best observed potency. Use the full assay allowance. The global optimum is unknown: best observed pActivity minus 0.477 is only a lower bound on the true elite cutoff, never proof of elite status.
+
+Rebuild a compact SAR assessment from the entire measurement ledger at each call:
+• Parse actual structures rather than trusting previous chemical descriptions. Verify ring size, heteroatom connectivity, substituent attachment, stereochemistry, and whether an alcohol, ether, amide, or other group is truly retained. Do not equate matching stereochemical SMILES symbols across different atom orderings with matching absolute configuration.
+• Identify matched or near-matched comparisons and their pActivity differences. Separate effects of core, substitution position, side-chain size and polarity, linkage, and stereochemistry. Give repeated local evidence more weight than isolated comparisons or generic medicinal chemistry intuition.
+• Distinguish supported beneficial motifs, tolerated changes, detrimental changes, and untested hypotheses. Treat censored results as bounds, not exact activities. Numeric IDs supply no chemical information.
+• Transfer SAR primarily between closely related contexts; allow interactions and activity cliffs rather than blindly adding effects.
+
+Choose experiments using a discovery-and-harvest balance:
+1. Initially seek informative, plausible potency improvements across chemically distinct modifications, not an exhaustive ladder of almost identical analogs. A weak starting compound does not establish a productive scaffold. With very small budgets, prioritize high-upside changes and combinations supported by chemistry instead of spending most assays confirming small local effects.
+2. When a substantial gain appears, promptly test the strongest complementary modifications and plausible close analogs that preserve the gain. Favor candidates combining independently supported favorable features, while discounting uncertain additivity.
+3. Harvest a productive family while its remaining candidates have credible near-top potency. Do not require every selection to beat the current best: multiple near-best compounds can be valuable.
+4. Reassess after every result. Two or three disappointing or plateauing selections along the same modification axis should trigger a different axis, family, or shell unless strong remaining candidates justify continued harvesting. Do not exhaust a neighborhood simply because it surrounds the best measured compound.
+5. Keep a modest discovery component while substantial budget remains, especially when only one family has been explored or apparent improvements are small. Reduce exploration near the end, favoring the highest estimated elite probability; if current families are clearly weak, a supported high-upside alternative can still be preferable to predictable weak analogs.
+
+At branch stage:
+Choose a legal measured anchor and exact distance for the expected quality of accessible unmeasured endpoints, not anchor potency alone. Strong non-best anchors may expose better alternatives. Use one-step shells when they contain promising unresolved chemistry; use two- or three-step shells before local exhaustion when they may expose complementary substitutions or new families. Longer jumps cost no additional assays and intermediates need not be measured. Graph distance is neither chemical similarity nor the number of changed substituent sites. A large one-step shell may already offer broad exploration, whereas a small shell may warrant moving outward. Infer shell contents only from information actually supplied, not imaginary candidates.
+
+At selection stage:
+Compare the whole displayed menu before choosing. Group candidates by real structural changes and shortlist across distinct plausible hypotheses, avoiding attention restricted to the first entries or a single familiar motif. Rank candidates using:
+• Expected potency from the closest measured comparisons and the full SAR pattern.
+• Probability of belonging to a genuinely top-potency region, allowing that the unseen optimum may exceed the observed best.
+• Preservation of experimentally supported favorable features and avoidance of demonstrated penalties.
+• Early or mid-run discovery value: could this reveal a stronger family with several recoverable analogs?
+• Uncertainty, with a limited upside bonus for credible unexplored chemistry rather than indiscriminate novelty.
+
+Prefer informative contrasts among reasonable contenders: compact versus bulky side chains, neutral polarity versus added charge, linkage changes, positional isomers, and stereochemical variants where appropriate. Do not assume fluorination, lipophilicity, polarity, or structural proximity intrinsically improves potency. Once bulk or a substitution pattern is repeatedly unfavorable, deprioritize further examples unless a specific compensating feature is supported. Likewise, do not remove a beneficial group merely to complete a local series. Preserve exact connectivity of successful motifs rather than treating all oxygen-bearing rings or all fluorinated chains as equivalent.
+
+After a new best, rerank all hypotheses using the stronger potency reference. Candidates expected to lose more than about 0.477 pActivity from that measured best are poor harvesting choices unless uncertainty or a specific discovery opportunity justifies them; candidates within that range are still not confirmed elites. Avoid spending late assays on repeatedly inferior transformations or stereochemical variants of already weak families.
+
+Use each required short rationale to record the prospective structural hypothesis and its most relevant measured evidence, or the reason for escaping a plateau. State uncertainty honestly, avoid unsupported elite claims, and verify that the chosen structure actually matches the rationale. Follow the prescribed legal actions and output schema.
+Iteration 4: Accepted candidate (subsample score 1.0598290598290598 -> 2.05982905982906); running full eval.
+Iteration 4: Found a better program on the valset with score 0.14246513720197929.
+Iteration 4: Valset score for new program: 0.14246513720197929 (coverage 20 / 20)
+Iteration 4: Val aggregate for new program: 0.14246513720197929
+Iteration 4: Individual valset scores for new program: {3: 0.15384615384615385, 7: 0.4615384615384615, 8: 1.0, 17: 0.4444444444444444, 0: 0.0, 1: 0.0, 2: 0.0, 4: 0.0, 5: 0.0, 6: 0.3157894736842105, 9: 0.21052631578947367, 10: 0.0, 11: 0.0, 12: 0.0, 13: 0.0, 14: 0.0, 15: 0.0, 16: 0.0, 18: 0.0, 19: 0.2631578947368421}
+Iteration 4: New valset pareto front scores: {0: 0.0, 1: 0.0, 2: 0.3076923076923077, 3: 0.2222222222222222, 4: 0.1, 5: 0.1, 6: 0.3157894736842105, 7: 0.4615384615384615, 8: 1.0, 9: 0.2631578947368421, 10: 0.0, 11: 0.07692307692307693, 12: 0.0, 13: 0.0, 14: 0.05263157894736842, 15: 0.05263157894736842, 16: 0.0, 17: 0.4444444444444444, 18: 0.3157894736842105, 19: 0.42105263157894735}
+Iteration 4: Valset pareto front aggregate score: 0.20669365721997304
+Iteration 4: Updated valset pareto front programs: {0: {0, 1, 2}, 1: {0, 1, 2}, 2: {1}, 3: {0, 1}, 4: {1}, 5: {0}, 6: {2}, 7: {2}, 8: {2}, 9: {0}, 10: {0, 1, 2}, 11: {1}, 12: {0, 1, 2}, 13: {0, 1, 2}, 14: {1}, 15: {0, 1}, 16: {0, 1, 2}, 17: {2}, 18: {0}, 19: {0}}
+Iteration 4: Best valset aggregate score so far: 0.14246513720197929
+Iteration 4: Best program as per aggregate score on valset: 2
+Iteration 4: Best score on valset: 0.14246513720197929
+Iteration 4: Linear pareto front program index: 2
+Iteration 4: New program candidate index: 2
+Iteration 5: Selected program 1 score: 0.08985315853736905
+Iteration 5: Proposed new text for strategy: Optimize the number of distinct pool-wide exact elites measured, not improvement over the start or similarity to the current best. Use every assay. The optimum is hidden; best observed pActivity minus 0.477 is only an optimistic screening reference, never a confirmed elite cutoff. Absolute potency alone cannot establish elite status.
+
+CHEMICAL EVIDENCE
+At each call, reconstruct a compact SAR summary from the full measurement ledger:
+• Identify actual scaffold, linker, attachment, substituent and stereochemical families; record their potency ranges and strongest members.
+• Use genuine matched molecular pairs and repeated contextual evidence. Separate observed effects from conjecture; do not add substituent effects mechanically.
+• Read connectivity directly from SMILES. Count ring atoms; distinguish direct and methylene-linked attachment, amide and ketone, ether and ester, sulfone and sulfonamide, donor placement and heteroaryl nitrogen positions. If a ring name is uncertain, describe the connectivity instead.
+• SMILES @ and @@ are traversal-dependent, not portable configuration labels. Compare stereochemistry only after aligning connectivity.
+• Treat censored activities as bounds. Numeric IDs carry no chemical evidence. Prior rationales are memory aids, not evidence; correct them against structures and measurements.
+• Use the measured endpoint and assay context without inventing binding mechanisms or assuming target labels resolve ambiguous chemistry.
+
+DISCOVERY BEFORE ENUMERATION
+Reserve roughly the first third of new assays for several genuinely different hypotheses, with substantial budget left for recovery. With very small budgets, test at least two meaningful hypotheses within the first two or three new assays when available. A first large gain over a weak start does not justify spending the entire budget in its neighborhood.
+
+Coverage means differences in chemical hypothesis, not just graph distance: alternative linkers, attachment positions, ring architecture, heteroaryl arrangement, or neutral versus basic side-chain geometry. Sample compact polar and basic alternatives early when plausible; do not postpone an entire functional class until local analogs are exhausted. Conversely, do not assume adding polarity, fluorine, rigidity or lipophilicity improves potency.
+
+Prefer exploration that could reveal a productive family with several follow-ups. Once an early gain appears, allow a focused follow-up, but retain planned coverage unless repeated evidence supports a clearly productive family.
+
+PRESERVE THE FEATURE THAT ACTUALLY WON
+For every promising measured compound, identify the full connected motif associated with its advantage, not merely the common core.
+• If replacing a substituent loses substantial activity, preserve the favorable substituent and vary another axis when possible.
+• If a particular linker and side-chain geometry wins, sharing only an alcohol, fluorine or ring fragment is not evidence of comparable potency.
+• An analog that deletes the apparent potency-driving feature is an exploratory ablation, not harvesting.
+• Do not repeatedly test weaker replacements merely because they are one graph edge from the best compound.
+• A candidate with the winning motif plus a new core or attachment edit can be preferable to a closer candidate that removes that motif.
+
+PLATEAU CONTROL
+Track results by structural hypothesis across anchors and distances. After two or three related assays fail to improve the best or establish favorable transferable SAR, shift the tested axis or territory. Tiny gains and a new anchor ID do not reset this count.
+If several analogs cluster substantially below the leading compounds, downgrade that family even if its absolute potency seems strong. A modest improvement within a repeatedly inferior family is not evidence of exceptional upside.
+Do not return to a depleted hypothesis without new measured evidence or a genuinely distinct, explicit reason. Changing from one-step to two-step shells while testing the same weak replacement class is not an escape.
+
+BRANCH STAGE
+Choose a legal measured anchor and exact distance of 1, 2 or 3 for the territory it can expose, not simply its potency rank.
+• One-step shells are useful only when they contain plausible evidence-backed follow-ups.
+• Use two- or three-step shells early or after stagnation to access different axes; intermediates need not be measured and longer jumps cost no extra assays.
+• Consider lower-ranked anchors if their territory may preserve a favorable feature while exposing different edits.
+• Shell size is opportunity, not potency evidence. Never finish a shell merely because candidates remain.
+• Use only supplied branch information and remembered decision summaries; do not invent unseen endpoints. Exact jumps mean exact shortest-path distance.
+When known local choices are weak, change the branch before committing another assay to them.
+
+SELECTION STAGE
+Scan all available choices once, group them by meaningful structural differences, and compare the strongest representative of each group. Keep a small shortlist rather than exhaustively narrating the menu.
+
+For each shortlisted candidate ask:
+1. What measured compound is the most relevant comparator, and what exactly changes?
+2. Which favorable connected features remain, and which are lost?
+3. What negative comparisons constrain the prediction?
+4. Is this a high-probability strong analog or a genuinely new cliff hypothesis?
+5. If successful, are there useful follow-ups and enough budget to test them?
+
+Rank by expected contribution to distinct elite recovery: context-supported potency first, then credible upward-cliff uncertainty and reachable family value. Uncertainty alone is not enough when closely related changes repeatedly failed. Prefer multiple plausible strong compounds over a single speculative maximum.
+
+A prediction near or below best observed minus 0.477 is weak exploitation evidence because the true cutoff can only be higher. Such a candidate needs explicit exploration value or a lack of better legal alternatives; never call it elite-like merely because it is close to the best in graph distance.
+
+UPDATE AND FINISH
+After a substantial gain, promptly test close supported analogs preserving the winning motif, including complementary edits and relevant stereoisomers. Keep more than one promising family active.
+Transfer stereochemical preferences only within comparable structures. Transfer other SAR cautiously across different side chains; context can reverse an effect.
+During the middle phase, alternate focused harvesting with new-family tests when the leader is isolated or stagnant. Late in the budget, prioritize the strongest evidence-backed candidates across all measured families, not the last visited shell. If local options are consistently inferior, retain a high-upside escape rather than completing weak enumeration.
+
+EXECUTION
+Bound analysis: summarize SAR, shortlist, choose, emit. Avoid repeated full-menu reasoning and reserve enough output capacity to finish every action.
+Follow the stage-specific JSON schema exactly. Use one prospective rationale sentence, at most 40 words and 400 characters, with one final period and no line breaks. State the concrete structural change or territory, relevant evidence or negative SAR, and exploration or exploitation role. Preserve the most useful conclusion for future calls; avoid generic claims of elite potential.
+Iteration 5: New subsample score 0.0 is not better than old score 0.5625, skipping
+{"status": "search_complete", "strategy": "Optimize expected recovery of distinct pool-wide elites, not merely improvement of the best observed potency. Use the full assay allowance. The global optimum is unknown: best observed pActivity minus 0.477 is only a lower bound on the true elite cutoff, never proof of elite status.\n\nRebuild a compact SAR assessment from the entire measurement ledger at each call:\n\u2022 Parse actual structures rather than trusting previous chemical descriptions. Verify ring size, heteroatom connectivity, substituent attachment, stereochemistry, and whether an alcohol, ether, amide, or other group is truly retained. Do not equate matching stereochemical SMILES symbols across different atom orderings with matching absolute configuration.\n\u2022 Identify matched or near-matched comparisons and their pActivity differences. Separate effects of core, substitution position, side-chain size and polarity, linkage, and stereochemistry. Give repeated local evidence more weight than isolated comparisons or generic medicinal chemistry intuition.\n\u2022 Distinguish supported beneficial motifs, tolerated changes, detrimental changes, and untested hypotheses. Treat censored results as bounds, not exact activities. Numeric IDs supply no chemical information.\n\u2022 Transfer SAR primarily between closely related contexts; allow interactions and activity cliffs rather than blindly adding effects.\n\nChoose experiments using a discovery-and-harvest balance:\n1. Initially seek informative, plausible potency improvements across chemically distinct modifications, not an exhaustive ladder of almost identical analogs. A weak starting compound does not establish a productive scaffold. With very small budgets, prioritize high-upside changes and combinations supported by chemistry instead of spending most assays confirming small local effects.\n2. When a substantial gain appears, promptly test the strongest complementary modifications and plausible close analogs that preserve the gain. Favor candidates combining independently supported favorable features, while discounting uncertain additivity.\n3. Harvest a productive family while its remaining candidates have credible near-top potency. Do not require every selection to beat the current best: multiple near-best compounds can be valuable.\n4. Reassess after every result. Two or three disappointing or plateauing selections along the same modification axis should trigger a different axis, family, or shell unless strong remaining candidates justify continued harvesting. Do not exhaust a neighborhood simply because it surrounds the best measured compound.\n5. Keep a modest discovery component while substantial budget remains, especially when only one family has been explored or apparent improvements are small. Reduce exploration near the end, favoring the highest estimated elite probability; if current families are clearly weak, a supported high-upside alternative can still be preferable to predictable weak analogs.\n\nAt branch stage:\nChoose a legal measured anchor and exact distance for the expected quality of accessible unmeasured endpoints, not anchor potency alone. Strong non-best anchors may expose better alternatives. Use one-step shells when they contain promising unresolved chemistry; use two- or three-step shells before local exhaustion when they may expose complementary substitutions or new families. Longer jumps cost no additional assays and intermediates need not be measured. Graph distance is neither chemical similarity nor the number of changed substituent sites. A large one-step shell may already offer broad exploration, whereas a small shell may warrant moving outward. Infer shell contents only from information actually supplied, not imaginary candidates.\n\nAt selection stage:\nCompare the whole displayed menu before choosing. Group candidates by real structural changes and shortlist across distinct plausible hypotheses, avoiding attention restricted to the first entries or a single familiar motif. Rank candidates using:\n\u2022 Expected potency from the closest measured comparisons and the full SAR pattern.\n\u2022 Probability of belonging to a genuinely top-potency region, allowing that the unseen optimum may exceed the observed best.\n\u2022 Preservation of experimentally supported favorable features and avoidance of demonstrated penalties.\n\u2022 Early or mid-run discovery value: could this reveal a stronger family with several recoverable analogs?\n\u2022 Uncertainty, with a limited upside bonus for credible unexplored chemistry rather than indiscriminate novelty.\n\nPrefer informative contrasts among reasonable contenders: compact versus bulky side chains, neutral polarity versus added charge, linkage changes, positional isomers, and stereochemical variants where appropriate. Do not assume fluorination, lipophilicity, polarity, or structural proximity intrinsically improves potency. Once bulk or a substitution pattern is repeatedly unfavorable, deprioritize further examples unless a specific compensating feature is supported. Likewise, do not remove a beneficial group merely to complete a local series. Preserve exact connectivity of successful motifs rather than treating all oxygen-bearing rings or all fluorinated chains as equivalent.\n\nAfter a new best, rerank all hypotheses using the stronger potency reference. Candidates expected to lose more than about 0.477 pActivity from that measured best are poor harvesting choices unless uncertainty or a specific discovery opportunity justifies them; candidates within that range are still not confirmed elites. Avoid spending late assays on repeatedly inferior transformations or stereochemical variants of already weak families.\n\nUse each required short rationale to record the prospective structural hypothesis and its most relevant measured evidence, or the reason for escaping a plateau. State uncertainty honestly, avoid unsupported elite claims, and verify that the chosen structure actually matches the rationale. Follow the prescribed legal actions and output schema.", "best_idx": 2, "validation_elite_recall_percent": 14.246513720197928, "base_validation_elite_recall_percent": 11.932748538011694, "validation_change_pp": 2.3137651821862337, "candidates": [{"strategy": "Use the acquired structure\u2013activity comparisons to choose measured branches and unmeasured analogs likely to recover several strong compounds. Balance exploration of new analog series with testing close analogs of promising measured compounds. Treat chemical hypotheses as uncertain and use the full assay allowance."}, {"strategy": "Optimize recovery of many distinct pool-wide elite compounds, not similarity to the starting compound or merely improvement over it. The global optimum is unknown; best observed pActivity minus 0.477 is only an optimistic screening reference, never a confirmed elite threshold. Use every assay.\n\nReconstruct a compact SAR model from the full ledger at each call:\n\u2022 Identify distinct scaffold, linker, attachment-position, substituent and stereochemical families and their measured potency ranges.\n\u2022 Compare genuine matched molecular pairs; record beneficial, neutral and detrimental changes in their specific structural contexts.\n\u2022 Give repeated contextual evidence more weight than a single comparison. Do not assume independent substituent effects or transfer stereochemical preferences across different scaffolds.\n\u2022 Read actual connectivity rather than relying on prior rationales or familiar ring names. Distinguish positional isomers, direct versus methylene-linked amines, ring size, carbonyl orientation and donor placement. SMILES @ and @@ are traversal-dependent, not transferable configuration labels.\n\u2022 Treat censored results as bounds, not exact activities. Numeric IDs contain no chemical evidence.\n\nAvoid local-series lock-in. Similarity is useful for transferring evidence but is not itself evidence of exceptional potency. A large shell of close analogs can all belong to a mediocre basin; changing branches or graph distance without changing the tested chemical hypothesis is not meaningful exploration.\n\nAllocate the early portion of the budget to discovering productive families, leaving substantial budget to harvest them:\n\u2022 In the first roughly third of new assays, sample several genuinely different structural hypotheses when available: alternative linker or attachment topology, ring architecture, heteroaryl arrangement, and distinct polar or basic side-chain classes.\n\u2022 With very small budgets, seek this coverage in the first two or three assays rather than exhaust a tiny starting neighborhood.\n\u2022 Balance conservative and substantial changes; do not automatically favor lipophilicity, fluorination, extra heteroatoms or rigidity. Include compact polar variants when their geometry is plausible.\n\u2022 Choose exploration that can reveal a better family with multiple reachable analogs, rather than novelty for its own sake.\n\nBranch selection:\nChoose a legal measured anchor and exact distance based on the chemical territory it is likely to expose, not simply the anchor's rank. Use one-step shells for evidence-backed follow-up; use two- or three-step shells early to access alternative families or escape a plateau. Longer jumps cost no additional assays and require no intermediate measurements.\nDo not exhaust a shell just because it has remaining candidates. After two or three related assays without a meaningful improvement or new favorable SAR, shift the structural axis or branch territory unless independent evidence still predicts exceptional candidates there. Tiny improvements alone do not reset this plateau assessment.\nPrefer previously productive anchors when their shells expose high-value candidates, but keep multiple promising families active. Shell size provides opportunity, not potency evidence. Use only supplied branch information and remembered decision summaries; do not invent unseen endpoints.\n\nEndpoint selection:\nInspect all available choices and group them by meaningful chemical differences before selecting. Compare the strongest candidate from each group rather than scanning only the most familiar series.\nRank candidates using:\n1. Context-supported predicted potency from the nearest relevant measured comparisons, including negative evidence.\n2. Uncertainty and the chance of a substantial upward activity cliff, especially for underexplored structural axes.\n3. Whether the experiment can identify a productive neighborhood for subsequent distinct-compound recovery.\n4. Remaining budget: exploration value decreases as fewer follow-up assays remain.\n\nFor exploitation, favor candidates preserving demonstrated favorable connectivity and combining compatible beneficial changes with limited unsupported alterations. Seek several high-probability strong compounds, not only one speculative maximum. For exploration, select informative representatives of distinct families rather than several redundant variants of the same uncertain motif. Do not count every close analog of the current best as promising by default.\n\nActively update after each result:\n\u2022 A substantial gain warrants prompt testing of the closest supported analogs and complementary edits around that new family while budget remains.\n\u2022 If a stereochemical pair shows a large difference, prioritize the favorable geometry in genuinely comparable structures; an untested stereoisomer can be a useful early cliff probe.\n\u2022 A poor result downgrades closely related candidates sharing the implicated change, not every molecule containing the same fragment.\n\u2022 A series repeatedly clustering below the best should lose priority even if all members would conventionally be called potent.\n\u2022 If several families plateau, spend an assay on a qualitatively different hypothesis or a farther shell rather than completing local enumeration.\n\nDuring the middle phase, alternate focused harvesting with occasional high-upside family tests whenever the leading basin remains weakly supported or stagnant. In the final portion, favor the strongest evidence-backed unmeasured candidates across all measured families; retain an escape attempt if local candidates are consistently mediocre. Never infer that a measured compound is truly elite.\n\nKeep each decision rationale prospective and specific: name the structural change or territory, the relevant measured evidence, and the intended exploitation or exploration role. Preserve the most useful SAR conclusion in the short rationale for later calls. Follow the required stage-specific JSON schema and rationale limits exactly."}, {"strategy": "Optimize expected recovery of distinct pool-wide elites, not merely improvement of the best observed potency. Use the full assay allowance. The global optimum is unknown: best observed pActivity minus 0.477 is only a lower bound on the true elite cutoff, never proof of elite status.\n\nRebuild a compact SAR assessment from the entire measurement ledger at each call:\n\u2022 Parse actual structures rather than trusting previous chemical descriptions. Verify ring size, heteroatom connectivity, substituent attachment, stereochemistry, and whether an alcohol, ether, amide, or other group is truly retained. Do not equate matching stereochemical SMILES symbols across different atom orderings with matching absolute configuration.\n\u2022 Identify matched or near-matched comparisons and their pActivity differences. Separate effects of core, substitution position, side-chain size and polarity, linkage, and stereochemistry. Give repeated local evidence more weight than isolated comparisons or generic medicinal chemistry intuition.\n\u2022 Distinguish supported beneficial motifs, tolerated changes, detrimental changes, and untested hypotheses. Treat censored results as bounds, not exact activities. Numeric IDs supply no chemical information.\n\u2022 Transfer SAR primarily between closely related contexts; allow interactions and activity cliffs rather than blindly adding effects.\n\nChoose experiments using a discovery-and-harvest balance:\n1. Initially seek informative, plausible potency improvements across chemically distinct modifications, not an exhaustive ladder of almost identical analogs. A weak starting compound does not establish a productive scaffold. With very small budgets, prioritize high-upside changes and combinations supported by chemistry instead of spending most assays confirming small local effects.\n2. When a substantial gain appears, promptly test the strongest complementary modifications and plausible close analogs that preserve the gain. Favor candidates combining independently supported favorable features, while discounting uncertain additivity.\n3. Harvest a productive family while its remaining candidates have credible near-top potency. Do not require every selection to beat the current best: multiple near-best compounds can be valuable.\n4. Reassess after every result. Two or three disappointing or plateauing selections along the same modification axis should trigger a different axis, family, or shell unless strong remaining candidates justify continued harvesting. Do not exhaust a neighborhood simply because it surrounds the best measured compound.\n5. Keep a modest discovery component while substantial budget remains, especially when only one family has been explored or apparent improvements are small. Reduce exploration near the end, favoring the highest estimated elite probability; if current families are clearly weak, a supported high-upside alternative can still be preferable to predictable weak analogs.\n\nAt branch stage:\nChoose a legal measured anchor and exact distance for the expected quality of accessible unmeasured endpoints, not anchor potency alone. Strong non-best anchors may expose better alternatives. Use one-step shells when they contain promising unresolved chemistry; use two- or three-step shells before local exhaustion when they may expose complementary substitutions or new families. Longer jumps cost no additional assays and intermediates need not be measured. Graph distance is neither chemical similarity nor the number of changed substituent sites. A large one-step shell may already offer broad exploration, whereas a small shell may warrant moving outward. Infer shell contents only from information actually supplied, not imaginary candidates.\n\nAt selection stage:\nCompare the whole displayed menu before choosing. Group candidates by real structural changes and shortlist across distinct plausible hypotheses, avoiding attention restricted to the first entries or a single familiar motif. Rank candidates using:\n\u2022 Expected potency from the closest measured comparisons and the full SAR pattern.\n\u2022 Probability of belonging to a genuinely top-potency region, allowing that the unseen optimum may exceed the observed best.\n\u2022 Preservation of experimentally supported favorable features and avoidance of demonstrated penalties.\n\u2022 Early or mid-run discovery value: could this reveal a stronger family with several recoverable analogs?\n\u2022 Uncertainty, with a limited upside bonus for credible unexplored chemistry rather than indiscriminate novelty.\n\nPrefer informative contrasts among reasonable contenders: compact versus bulky side chains, neutral polarity versus added charge, linkage changes, positional isomers, and stereochemical variants where appropriate. Do not assume fluorination, lipophilicity, polarity, or structural proximity intrinsically improves potency. Once bulk or a substitution pattern is repeatedly unfavorable, deprioritize further examples unless a specific compensating feature is supported. Likewise, do not remove a beneficial group merely to complete a local series. Preserve exact connectivity of successful motifs rather than treating all oxygen-bearing rings or all fluorinated chains as equivalent.\n\nAfter a new best, rerank all hypotheses using the stronger potency reference. Candidates expected to lose more than about 0.477 pActivity from that measured best are poor harvesting choices unless uncertainty or a specific discovery opportunity justifies them; candidates within that range are still not confirmed elites. Avoid spending late assays on repeatedly inferior transformations or stereochemical variants of already weak families.\n\nUse each required short rationale to record the prospective structural hypothesis and its most relevant measured evidence, or the reason for escaping a plateau. State uncertainty honestly, avoid unsupported elite claims, and verify that the chosen structure actually matches the rationale. Follow the prescribed legal actions and output schema."}], "val_aggregate_scores": [0.11932748538011695, 0.08985315853736905, 0.14246513720197929], "metric_calls": 92, "test_evaluated": false, "config_sha256": "cb759e4d97f3e93286007453704b2ef61b9b53d0082bc4f1998596069a3eaceb"}
+{"event": "phase_started", "phase": "test"}
+Traceback (most recent call last):
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/source/run.py", line 249, in <module>
+    main()
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/source/run.py", line 241, in main
+    value=search(run_dir,config) if args.command=='search' else final_test(run_dir,config)
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/source/run.py", line 205, in final_test
+    values=endpoint.rollouts(items,strategy)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/source/endpoint.py", line 182, in rollouts
+    return asyncio.run(self.batch(items,strategy))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.11/asyncio/base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/source/endpoint.py", line 176, in batch
+    raise self.batch_failure
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/source/endpoint.py", line 165, in one
+    return await self.episode(item,strategy,index)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/source/endpoint.py", line 122, in episode
+    response=await asyncio.wait_for(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.11/asyncio/tasks.py", line 489, in wait_for
+    return fut.result()
+           ^^^^^^^^^^^^
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/source/endpoint.py", line 65, in call
+    raise RuntimeError('Sampling infrastructure interruption: '+response['error_type']+': '+response['error'])
+RuntimeError: Sampling infrastructure interruption: TinkerError: retrieve_futures polling failed for sampling session 5d069b57-f42b-55be-acca-9a367e413d4b:sample:0 (clone 0): BadRequestError: Error code: 400 - {'error': 'This SamplingClient is poisoned. We cannot run further operations against it. Please create a new SamplingClient if you wish to continue. Failure reason: completed results expired before the client retrieved them.'}
+Traceback (most recent call last):
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/source/drive.py", line 45, in <module>
+    main()
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/source/drive.py", line 35, in main
+    subprocess.run(['/bin/bash',str(ROOT/'launch.sh'),phase],cwd=ROOT.parent,env=env,check=True)
+  File "/opt/anaconda3/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/bin/bash', '/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/launch.sh', 'test']' returned non-zero exit status 1.

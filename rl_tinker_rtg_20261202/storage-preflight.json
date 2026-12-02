@@ -1,0 +1,15 @@
+{
+  "effective_rate_usd_per_gigabyte_month": 0.0,
+  "data": [
+    {
+      "project_id": null,
+      "org_user_urn": "tml:organization_user:42226be1-83b0-4c27-bb38-304854298ff5",
+      "user_email": "douglasglin3@gmail.com",
+      "user_name": "Douglas",
+      "checkpoint_count": 39,
+      "size_bytes": 67495589869,
+      "size_gigabytes": 62.86016653198749,
+      "estimated_monthly_cost_usd": 0.0
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "method": "Exact enumeration of original uniform branch-distance then endpoint random policy at the original 5% assay budget. Select remaining target with highest any-elite hit probability; no model outcomes used.",
+  "environments": [
+    {
+      "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+      "target": "Nuclear receptor ROR-gamma",
+      "elite_count": 2,
+      "first_distance_shell_sizes": [
+        14,
+        15,
+        19
+      ],
+      "random_any_hit_probability": 0.002334450372307142,
+      "random_mean_elite_recall_percent": 0.11824542309878801,
+      "maximum_recoverable_elites": 2,
+      "probability_mass": 1.0000000000000278
+    },
+    {
+      "environment_id": "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+      "target": "Rho-associated protein kinase 2",
+      "elite_count": 4,
+      "first_distance_shell_sizes": [
+        9,
+        25,
+        19
+      ],
+      "random_any_hit_probability": 0.14525829398082413,
+      "random_mean_elite_recall_percent": 3.757822782454999,
+      "maximum_recoverable_elites": 3,
+      "probability_mass": 1.0000000000000064
+    },
+    {
+      "environment_id": "bindingdb_patents_4fadf2b515d89119__5b11a0512f29",
+      "target": "WD repeat-containing protein 5",
+      "elite_count": 2,
+      "first_distance_shell_sizes": [
+        3,
+        8,
+        37
+      ],
+      "random_any_hit_probability": 0.1267409420020956,
+      "random_mean_elite_recall_percent": 6.379795475023299,
+      "maximum_recoverable_elites": 2,
+      "probability_mass": 1.0000000000000433
+    },
+    {
+      "environment_id": "bindingdb_patents_65258b647b3bcf35__2d8e000617f5",
+      "target": "Tyrosine-protein kinase JAK1",
+      "elite_count": 2,
+      "first_distance_shell_sizes": [
+        36,
+        42,
+        4
+      ],
+      "random_any_hit_probability": 0.05508847828812863,
+      "random_mean_elite_recall_percent": 2.78451099324557,
+      "maximum_recoverable_elites": 2,
+      "probability_mass": 1.0000000000000004
+    },
+    {
+      "environment_id": "bindingdb_patents_4c5af70a46a893a8__da3c9d1d8b9f",
+      "target": "Orexin/Hypocretin receptor type 1",
+      "elite_count": 4,
+      "first_distance_shell_sizes": [
+        1,
+        4,
+        13
+      ],
+      "random_any_hit_probability": 0.0026981250901724966,
+      "random_mean_elite_recall_percent": 0.06760531757744304,
+      "maximum_recoverable_elites": 2,
+      "probability_mass": 0.9999999999999805
+    }
+  ]
+}

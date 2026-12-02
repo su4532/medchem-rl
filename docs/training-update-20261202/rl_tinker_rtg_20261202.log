@@ -1,0 +1,15 @@
+test_advance_replay_stop_invalid_and_output_limit (test_contract.Contract.test_advance_replay_stop_invalid_and_output_limit) ... ok
+test_complete_one_hop_frontier_and_duplicate_rejection (test_contract.Contract.test_complete_one_hop_frontier_and_duplicate_rejection) ... ok
+test_exact_threshold_censoring_and_all_elites_count (test_contract.Contract.test_exact_threshold_censoring_and_all_elites_count) ... ok
+test_gradient_masks_turn_specific_credit_and_likelihood_guard (test_contract.Contract.test_gradient_masks_turn_specific_credit_and_likelihood_guard) ... ok
+test_per_turn_advantages_survive_equal_terminal_totals (test_contract.Contract.test_per_turn_advantages_survive_equal_terminal_totals) ... ok
+test_private_labels_never_enter_public_observation (test_contract.Contract.test_private_labels_never_enter_public_observation) ... ok
+test_renderer_preserves_input_and_replays_only_short_rationale (test_contract.Contract.test_renderer_preserves_input_and_replays_only_short_rationale) ... ok
+test_reward_to_go_against_direct_sum (test_contract.Contract.test_reward_to_go_against_direct_sum) ... ok
+test_serialization_and_malformed_json (test_contract.Contract.test_serialization_and_malformed_json) ... ok
+test_terminated_padding_and_correction_assay_clock (test_contract.Contract.test_terminated_padding_and_correction_assay_clock) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.754s
+
+OK

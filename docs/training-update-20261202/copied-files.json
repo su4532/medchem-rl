@@ -1,0 +1,1437 @@
+[
+  {
+    "path": "rl_tinker_rtg_20261202/README.txt",
+    "sha256": "349db34758436193c245f58ef7d603f4d386789be98b5bd9bfa9b2a037d045a1",
+    "size": 5027
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/capabilities.json",
+    "sha256": "3930ca65bd94beffaf42c45cf5bc5035b9c02d5acf8517d61cb027b2ba6e3742",
+    "size": 6499
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/checkpoints/initial.json",
+    "sha256": "1c3d816e4a551b229fb88811eadbf61a6f921d7df1169dbfdfadcd42c0fd3bed",
+    "size": 245
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/configuration.json",
+    "sha256": "6015a07966b54b6bbbb8ca5fc86f82a79b743303e45db817aeab1313c73205b2",
+    "size": 1884
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/disposition.json",
+    "sha256": "d4642e00d3e7800595bd8f085d5af346381b233c334f9df2c2909f1a4bf55cb2",
+    "size": 234
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/environment.json",
+    "sha256": "7eee3f8550f5d50ba4564dda0cc78553745d347af9f68a3177d8224e45ce3d4b",
+    "size": 543820
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/evaluation/baseline/summary.json",
+    "sha256": "10af3bd9fedd432894d694df61958cc83cca211870fbc4291a2eab427a69c6cd",
+    "size": 944
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/events.jsonl",
+    "sha256": "485bff3b822673a45b3e4404fe2a7535623f0bc122baf4897556f688387cf44e",
+    "size": 9304
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/experiment.json",
+    "sha256": "98c5194176d5ff7151846b704b21433ec377818ea1fa8c0cddd9fb6e3f5523af",
+    "size": 829
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/local-cleanup.json",
+    "sha256": "5ff0cf0f7adf3949b1a81ab6fb6800c3959abba6cf7ceaad5d43569a5d555bdd",
+    "size": 86
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/offline-preflight.json",
+    "sha256": "94d430beed944a7c54f6dbcabd33c5ebbb8fc1dedd8688dd81628a243071ff7e",
+    "size": 10543
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/progress.json",
+    "sha256": "f9dab0b679d8c6f62565df700bf052c807f1b2bf8ad4f935b7a816fa503c1004",
+    "size": 349
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/reward-preflight.json",
+    "sha256": "891e16e67b7eabd7ef79e2e7527de8abb538bbe1feb3fe5a784ed2fde9c0d921",
+    "size": 246
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/runner.log",
+    "sha256": "d982aff0bc47dbda617ddba6dd7b58e93d042fa75e186a0aa2aee58fbb516758",
+    "size": 11242
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/selection.json",
+    "sha256": "3e0c1e66c04d62eb1785ffd2346ff684629c988b10dfbee3cb0eeecda88f75a4",
+    "size": 2198
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/session-terminal-status.json",
+    "sha256": "e6a31f6ef5a26ef577c1ac990bf45a8a9d91b58085edd5409607a63012b87d81",
+    "size": 732
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/source/audit.py",
+    "sha256": "1eaad0cf32e20bbf46ef9dfbe7ef0c2e4854a7083566713b059f91ba713128b2",
+    "size": 6737
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/source/objective.py",
+    "sha256": "18aff35c2812d617de8ab7c4b9133beb30da683f6b37418c5ed88b838579e0f1",
+    "size": 12827
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/source/run.py",
+    "sha256": "ff4a887feeb39fba4d0080168cac78398376941ec09109d8e9f71fa20de3d4c7",
+    "size": 20037
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/source/test_contract.py",
+    "sha256": "4e6644a13c3ecc17d96d4494401756a126fe74dc5e19acf8ffa4d888c2b5b01b",
+    "size": 9823
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/source/transport.py",
+    "sha256": "b276dfbd93d83e41a0392d5c1c31ebc8c0e480cd9801f275a7c63938292dedf4",
+    "size": 2602
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/status.json",
+    "sha256": "99c1e2cedea9d6cfef150a57fa3c620d0749cad9b4d1173ab59ed6c91f0e1d0f",
+    "size": 151
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/storage-preflight.json",
+    "sha256": "4b1707dbe5cc7530bb8c43be56a7450e352bee2d76800deaa2fe73bd29e95594",
+    "size": 412
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/tests.log",
+    "sha256": "2aa2958a7d7cc5fb3eaac4f4a258a5a1d187b996daf652ac6e843294c254bc88",
+    "size": 1447
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-000/advantages.json",
+    "sha256": "52b7489be0a86cae231a1154b378da0e9904b40a19dc4416735f06580e24a5a6",
+    "size": 4317
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-000/sample-00/result.json",
+    "sha256": "e4807068186c3018a3c5ecdb8568b54f8bca83b7c48053ce2ce169ea31399749",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-000/sample-01/result.json",
+    "sha256": "2c903080965565c570e5a2c386da2fd10c2e440cee3d60abcc5e2e48714ef4a5",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-000/sample-02/result.json",
+    "sha256": "f8b4e406c4e29127b0bf346d90d3f83191d6a5936b9a22460b61441092731ea1",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-000/sample-03/result.json",
+    "sha256": "49aa7d765d3f393e351000c5a428912423bf21a9d06d05cb1134914471ec9ad1",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-000/sample-04/result.json",
+    "sha256": "2c639675faade7566d5faaad30c2da4c28542091767f18e34c148e908f2c4735",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-000/sample-05/result.json",
+    "sha256": "0a554912eaa465c4e6182c73acba68ade5287761755db455504ecb1f9fc10ed6",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-000/sample-06/result.json",
+    "sha256": "5fec601272378eebdf7d6c0d1da162314ed396d71f7f48b3fc7239614d50602f",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-000/sample-07/result.json",
+    "sha256": "d14c3581afdf4c9e15976af21a3c35c6d25442b5c1c0549ab8738c9e1e06a41d",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-000/update.json",
+    "sha256": "84db0a7d2a25bca9ea1e785a49b76373c77123832c0b197087be0ef6c1be8c09",
+    "size": 987
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-001/advantages.json",
+    "sha256": "52b7489be0a86cae231a1154b378da0e9904b40a19dc4416735f06580e24a5a6",
+    "size": 4317
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-001/sample-00/result.json",
+    "sha256": "c43d5e97723fb16e8d426bab3c231b8ffad5005c4f50f0eacec910230c1792c7",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-001/sample-01/result.json",
+    "sha256": "04df042984edb1dddacf0990c6b2eefeb77fd6db2de0ef404cdc16c3445a6b0b",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-001/sample-02/result.json",
+    "sha256": "4b0e0de60c1bc0e4ff7711fb01b95a94953856c22b0e0e7c3fd603074acb9026",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-001/sample-03/result.json",
+    "sha256": "9deee1066940067b0005ade8338e4ec01e3afb36fc791bc59a096fd12b14923d",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-001/sample-04/result.json",
+    "sha256": "cdb55dcd24c2dab7af50fd785e72f1ec71654b8873e14f03f97d124036862b40",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-001/sample-05/result.json",
+    "sha256": "e80ab043edb8122711e4c426964361d1519ed4e6a669cb06d5dc332d691648a3",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-001/sample-06/result.json",
+    "sha256": "30d5192530180a1d6ac1a3166da07c96ec0856c3ff0f876d4d73788c9bc2fd83",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-001/sample-07/result.json",
+    "sha256": "4bf3904d2ec100fbee7779efca947053e1b17bd9820976336e91f1f5a18c9101",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-001/update.json",
+    "sha256": "660cbfc7b4763ae92ac45831bf6234d2267b57243a1c176e332443da7765cbeb",
+    "size": 988
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-002/sample-00/result.json",
+    "sha256": "1e785f9f287bd6f3a463acc61f3045867a6475f3fa7bd0d51114093e060888cf",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-002/sample-02/result.json",
+    "sha256": "ada21c4e853d1933c238db475c11d3bb6469862426052eb27d3c5a503f5da84a",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-002/sample-03/result.json",
+    "sha256": "560052bdf7e58c921d293de218e2fa6a5bb10cf60818e30e443d86dd08b8309a",
+    "size": 850
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-002/sample-05/result.json",
+    "sha256": "0dba38788eb0644de9c95f0f12d2f34b275702549293047ca132e8b759eccf9f",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-002/sample-06/result.json",
+    "sha256": "105fcc7d168581b33d9d8dbb073ab9d98f024bf3fd8954df19c3ef7418ea04e5",
+    "size": 850
+  },
+  {
+    "path": "rl_tinker_rtg_20261202/training/group-002/sample-07/result.json",
+    "sha256": "d9728e2cca21ec4626c8617ecc2b67d2c029eab638422d1b9336c7e02797601c",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/README.txt",
+    "sha256": "ff08c7aa2289eb8425a9d493a429d0036c5950754d9f8d4f632c4bbe3653e451",
+    "size": 4697
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/capabilities.json",
+    "sha256": "3930ca65bd94beffaf42c45cf5bc5035b9c02d5acf8517d61cb027b2ba6e3742",
+    "size": 6499
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/checkpoints/initial.json",
+    "sha256": "ac78b203c2a3b2f526dd80f25f6cd597ad103c1f9d5ade9eb199e58fa847e710",
+    "size": 245
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/configuration.json",
+    "sha256": "42a2c881bf0b18ea82933ea40808cbca418225e3bb3008baef7b730c58beed21",
+    "size": 2146
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/disposition.json",
+    "sha256": "848ec2f9f1482d195b44fff025745703ef62e66887074f41650b329be1367e00",
+    "size": 403
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/environment.json",
+    "sha256": "784b1e05ef757eeac9b6a247fe9a40bfba89d7e16124b6302b93f9372729e7bf",
+    "size": 554604
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/evaluation/baseline/summary.json",
+    "sha256": "ed3e4263fedc4cedcb0b1b14dbb5e0f8a7fc03dce3d62f8668ab64dc2b54a0d1",
+    "size": 938
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/events.jsonl",
+    "sha256": "ad1f37458ffeb82f0e224b7a079c5b10b37d0e7c79025afa5d3eae00fc0cefdc",
+    "size": 10620
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/experiment.json",
+    "sha256": "84098cd1e11df9ffb10d7f4073a1dabf9c8daa9e8f8c35d163c8d77fa1593f86",
+    "size": 926
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/local-cleanup.json",
+    "sha256": "5ff0cf0f7adf3949b1a81ab6fb6800c3959abba6cf7ceaad5d43569a5d555bdd",
+    "size": 86
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/offline-preflight.json",
+    "sha256": "f1f78e17f225e8f9488d52d25a24820723eebe5ae152092552613a06736c8516",
+    "size": 10843
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/progress.json",
+    "sha256": "46f2fb1d6af47c25d59b9286ce1c02b8f45a239bdc4c5a10e91904f81cd57827",
+    "size": 349
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/random-exact-control.json",
+    "sha256": "77b37c062f18ed8515fa1c0aa164f777655bd238805e4faee1daae74e93e592e",
+    "size": 658
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/reward-preflight.json",
+    "sha256": "81f70ede4bbb2c227046d758b4dfe5c45f7b31400976396d2374a1c55e1a0b64",
+    "size": 230
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/runner.log",
+    "sha256": "adb96265e85fea448ee5285df829c976b4ab3e330c2e7ad0b62ecff65298b842",
+    "size": 12578
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/selection.json",
+    "sha256": "8c10c58a13ab0a792bd163cc4d8ff91bac49f1b32510ea893237ef1c1e96bed8",
+    "size": 2172
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/session-terminal-status.json",
+    "sha256": "a79a68a7cc9590d249227d8097899ab3f0c229ae73687f1889fab7f4dfaf6387",
+    "size": 732
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/source/audit.py",
+    "sha256": "70eff89292b5afc4f5e1762985562e14e273534073887f5af7ae7d7e6bb95969",
+    "size": 7563
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/source/legacy_environment.py",
+    "sha256": "9aa92b731b5572e1e91024b48928bc5d2db70deb860e8bfe1f7abb93ca26824d",
+    "size": 12237
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/source/objective.py",
+    "sha256": "78afbc3535865ead077e4b07d98a79123bab9ce79e79213a0f625e86a660d740",
+    "size": 7503
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/source/run.py",
+    "sha256": "ff4a887feeb39fba4d0080168cac78398376941ec09109d8e9f71fa20de3d4c7",
+    "size": 20037
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/source/test_contract.py",
+    "sha256": "9f54171b7538c206f62ce4dac4de6478b28388e367e0b2364105ba9e26cd9645",
+    "size": 9988
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/source/transport.py",
+    "sha256": "b276dfbd93d83e41a0392d5c1c31ebc8c0e480cd9801f275a7c63938292dedf4",
+    "size": 2602
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/status.json",
+    "sha256": "12e0a8e53684a9d29d31fc91b02ac14e83b35ac304be5d2dce96db52e70dad40",
+    "size": 152
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/tests.log",
+    "sha256": "240f2cdb1bfc81d3b0e23578b4acd430288297379479cb40764c594c144d287f",
+    "size": 1541
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-000/advantages.json",
+    "sha256": "77adaa0a5cfb8f7dea56309b26ebfddd853d81c5ad2384562198d509c57fa550",
+    "size": 8037
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-000/sample-00/result.json",
+    "sha256": "efd696076ebc0df6775dd30633d29f383192480bac83da40948e01c9b960538f",
+    "size": 846
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-000/sample-01/result.json",
+    "sha256": "80044c0d5517bed623f740f4e4af8e12055ec4a07bb4f3306e401fc63e52dc59",
+    "size": 846
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-000/sample-02/result.json",
+    "sha256": "29453ceec4fc170598bb1fbccbacad5f9bfb2cb115110999f08391275ca87e4e",
+    "size": 847
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-000/sample-03/result.json",
+    "sha256": "e6795af6c516794042d4819c969cc9bd5e97c470b14f0f80384a5ea1927c31c6",
+    "size": 847
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-000/sample-04/result.json",
+    "sha256": "de5840f75e766a06e690f5ca2cc53215ee32b0eedb34e2f87dd41c5bf1403b43",
+    "size": 847
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-000/sample-05/result.json",
+    "sha256": "0c5337f1416c9204fdfb5144f8773ff5de2b17134e39432c73dade1ebefec094",
+    "size": 847
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-000/sample-06/result.json",
+    "sha256": "d846980be63f78582583f9851735de7061f6ef2a4aeebd914c7d34e44ea09125",
+    "size": 847
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-000/sample-07/result.json",
+    "sha256": "86047511ff229d2c2f96ef9c705c22f1ff4c002b28201a0b3a57e139d9255a0f",
+    "size": 846
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-000/update.json",
+    "sha256": "9aff31dc25d7175fae55f50c83f2144b175ba4df6fb916509f74f1d2f0be17bf",
+    "size": 983
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-001/advantages.json",
+    "sha256": "77adaa0a5cfb8f7dea56309b26ebfddd853d81c5ad2384562198d509c57fa550",
+    "size": 8037
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-001/sample-00/result.json",
+    "sha256": "912fb4e405690d9173434e750ff153787205aeeecb828bc6eea6347948c19c49",
+    "size": 846
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-001/sample-01/result.json",
+    "sha256": "145d9a8223ce8abebb2534c397c707b84f7f585dcc6ce2059e8f745e9f773f21",
+    "size": 846
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-001/sample-02/result.json",
+    "sha256": "76e9e706fe616ebe5a0dc9eb6f6d99c428cd1285f0dc27f2317c99ed8ec8f423",
+    "size": 847
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-001/sample-03/result.json",
+    "sha256": "d813d412067c77e104d7eb65988fd5869cee63616f26758ec6f71228ff3fc7ac",
+    "size": 846
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-001/sample-04/result.json",
+    "sha256": "a31b5d128b2da81f73f2098574914b10c4ccab4ceb0f18d50b34bc3b9a9f9dc6",
+    "size": 847
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-001/sample-05/result.json",
+    "sha256": "bd40004e45289f43b6e17a86a08aaf1834d4536b99156cd2f82519f28ea04e7f",
+    "size": 847
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-001/sample-06/result.json",
+    "sha256": "eead56a9087859792b1ed0d7537143214e5a622c4f5728f5188260a49b55bd25",
+    "size": 847
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-001/sample-07/result.json",
+    "sha256": "920824e1056f780994a66a248c4ea27cfb354897886b569c96bd20f48608792e",
+    "size": 847
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-001/update.json",
+    "sha256": "eacbfdf0f141edc654175055b56813b3c745f9e1983e5f91f9cba60119b514ec",
+    "size": 983
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-002/advantages.json",
+    "sha256": "77adaa0a5cfb8f7dea56309b26ebfddd853d81c5ad2384562198d509c57fa550",
+    "size": 8037
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-002/sample-00/result.json",
+    "sha256": "c555e7aeac43fcafd5913ce5c53f2da83302131ad729c2bcab9e2125ae4f1403",
+    "size": 846
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-002/sample-01/result.json",
+    "sha256": "d5d58dbd1612b94dbeeeddde934fd400ad28ad5a2712424a5109dd563cae3754",
+    "size": 847
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-002/sample-02/result.json",
+    "sha256": "11b93fbeb48fa19b80e329fcde08f8657e627f5f2efa433c8c4740c7a708c556",
+    "size": 847
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-002/sample-03/result.json",
+    "sha256": "b25d5ada380de35cb0ef87abfb8b240838d4a3d991a4e5d138907dd366bed161",
+    "size": 847
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-002/sample-04/result.json",
+    "sha256": "bd279c6dba3381e1f01c5122130b14c5c6c323926e4c19a47159639d8e3266e1",
+    "size": 846
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-002/sample-05/result.json",
+    "sha256": "27138946f02b8df26ab3e3de6c0e6e5ecb772158c01c74a50b79e2fcbbffeff2",
+    "size": 847
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-002/sample-06/result.json",
+    "sha256": "4d8d084f048069971440bf245fa51570dcf8e6471d19d730be1d5b919dcce2f9",
+    "size": 847
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-002/sample-07/result.json",
+    "sha256": "e56a40dfd0307623fca144f0de60b4a1b074599d7fca10e911142ab6fbec7032",
+    "size": 847
+  },
+  {
+    "path": "rl_tinker_rtg_3hop_20261202/training/group-002/update.json",
+    "sha256": "60a11d0f367121dec7a138fd73c3cc5097df0e8585206bcac5390b681e5412e3",
+    "size": 983
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/README.txt",
+    "sha256": "e5c7bd86e05c5d4762f117bd673a6423e818e1ab8662d5951544fb3a5e2811f9",
+    "size": 5032
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/REPORT.txt",
+    "sha256": "0ab9a030582d9e1b71e213a8a07ed6fdceb910beaedb897a29d2f59e4df0b2e7",
+    "size": 3969
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/billing-receipt.json",
+    "sha256": "0a9c9933f26bf41939ee2e3c9a5359e545d9e63c3616c30b80ec8264d9f9f544",
+    "size": 374
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/capabilities.json",
+    "sha256": "3930ca65bd94beffaf42c45cf5bc5035b9c02d5acf8517d61cb027b2ba6e3742",
+    "size": 6499
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/checkpoints/group-001-update-001.json",
+    "sha256": "cfa9b95f2f540c51fac4d1380d02d2375ac07af9f322e6bc90989430848c643b",
+    "size": 258
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/checkpoints/group-003-update-002.json",
+    "sha256": "a27adccfff39ec258d3099dfe6ee6a27ff667bd570b6c17fa55f7b3be0d8c3d0",
+    "size": 258
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/checkpoints/group-005-update-003.json",
+    "sha256": "a0145e52ee039eb9b3ec43b7c2f76bfdb06a48124cf1089b28af70b0c4b4a357",
+    "size": 258
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/checkpoints/initial.json",
+    "sha256": "a4fb81406d357bb6015a0f79c745834b1f3abb52269adff453c4d97f24f24ff3",
+    "size": 245
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/configuration.json",
+    "sha256": "c7e79a2af61cc574e0722dc0dafab0e16b557d00d5c67fd17e8cd079d4f707db",
+    "size": 2341
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/environment.json",
+    "sha256": "7eee3f8550f5d50ba4564dda0cc78553745d347af9f68a3177d8224e45ce3d4b",
+    "size": 543820
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/evaluation/baseline/summary.json",
+    "sha256": "5f4d88cee825439b36ea347aacd0efc6610f376e17ec9be10eb26895c1b2177d",
+    "size": 944
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/evaluation/final-update-003/summary.json",
+    "sha256": "deaf7ae80a58f25608d7b36775b45b6622ede69d8e266b21447e59f052f289b9",
+    "size": 952
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/events.jsonl",
+    "sha256": "775f2b580fc5edcca57b0654a686054d22d03b4f33b94c5dc5b89a9a815eb32c",
+    "size": 29036
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/example-selection-controls.json",
+    "sha256": "cec108351eca8575bddc9915334368f29165a6ae4bd878cbd9d4ee8f035dc50c",
+    "size": 2477
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/experiment.json",
+    "sha256": "820fd315e59ef90add7f63235c8e31c9f9162ce204dd499ad6558aa05b722b09",
+    "size": 926
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/local-cleanup.json",
+    "sha256": "c316abc29c316b34b79f54e2621cca961bef2263ef4c99c8cefb772005c55834",
+    "size": 86
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/offline-preflight.json",
+    "sha256": "a0c542399fe6cff8265c42214e1f4c397cdb4d5fe2b585381b16c07528eef189",
+    "size": 10889
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/postrun-audit.json",
+    "sha256": "255ad4a06bbb591d44fddac9ed2acd5b27eb976cdacd3490d3320fa5370aa617",
+    "size": 257
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/progress.json",
+    "sha256": "4ae57b58aa92f53d9c7afec738c679df3afbd9f75e8254d1e73687f39c421b05",
+    "size": 690
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/report.json",
+    "sha256": "6f20b22333029d28a68d289878ae480a94e35376c6c400167fa5a7721b0207ed",
+    "size": 2726
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/runner.log",
+    "sha256": "3a58602b02f27cc39f0f551a1685bf6097cdf202e86d548956c781f3a6d3cb05",
+    "size": 29392
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/selection.json",
+    "sha256": "ee1e907cd8f3ee4b10e7b134ab8fc5a9edc41ee25dcd92c9d5737498eb323d40",
+    "size": 2534
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/session-terminal-status.json",
+    "sha256": "890ba36450dea8b3b85013a1ea02e23b1c4336dad5a8354b8a4793809ffaa69d",
+    "size": 732
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/source/audit.py",
+    "sha256": "70eff89292b5afc4f5e1762985562e14e273534073887f5af7ae7d7e6bb95969",
+    "size": 7563
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/source/legacy_environment.py",
+    "sha256": "9aa92b731b5572e1e91024b48928bc5d2db70deb860e8bfe1f7abb93ca26824d",
+    "size": 12237
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/source/objective.py",
+    "sha256": "78afbc3535865ead077e4b07d98a79123bab9ce79e79213a0f625e86a660d740",
+    "size": 7503
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/source/run.py",
+    "sha256": "ff4a887feeb39fba4d0080168cac78398376941ec09109d8e9f71fa20de3d4c7",
+    "size": 20037
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/source/test_contract.py",
+    "sha256": "9f54171b7538c206f62ce4dac4de6478b28388e367e0b2364105ba9e26cd9645",
+    "size": 9988
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/source/transport.py",
+    "sha256": "b276dfbd93d83e41a0392d5c1c31ebc8c0e480cd9801f275a7c63938292dedf4",
+    "size": 2602
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/status.json",
+    "sha256": "ad7cf3e417e75fe068ba0ab6fa2286db5a4fada4777c29752e6b60e42fade646",
+    "size": 148
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/tests.log",
+    "sha256": "1b93080fa5609e5a8430f02ace94bb70d813061fa3c737526477de3b1f996528",
+    "size": 1541
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-000/advantages.json",
+    "sha256": "77adaa0a5cfb8f7dea56309b26ebfddd853d81c5ad2384562198d509c57fa550",
+    "size": 8037
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-000/sample-00/result.json",
+    "sha256": "77cc32f19d0d3731db035f381256121f12ff1c6743c82fda7f1048cba71c36d1",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-000/sample-01/result.json",
+    "sha256": "d04adde43e40a948c7ca00c14da58ff1c9b5b5ba530eda0aa5e3fb4cbb94c71c",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-000/sample-02/result.json",
+    "sha256": "e7b56ae9a0c0e6f53bdbe451559f32a8c4747bc3466a9435d71c16a70091b04b",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-000/sample-03/result.json",
+    "sha256": "3a41e2f89bd9d9a8fb5e782f51471515d5dab48544b75541b9cfced0d304a023",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-000/sample-04/result.json",
+    "sha256": "c1781feaacf9df34a3ff3b48183640f5c758af47c011d9178b698d35026dd285",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-000/sample-05/result.json",
+    "sha256": "ec978885bbbabb9cfb544eba6cb519d52be1deaabb131d2f84351dcc56988ed4",
+    "size": 850
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-000/sample-06/result.json",
+    "sha256": "8df69f07e4e7fb2177af46efe8721cf040a29a6f58f5961ed6a9d7094b403136",
+    "size": 850
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-000/sample-07/result.json",
+    "sha256": "519d669fa46cf0ac3f7acf21fbf42431c47250345aa171a90d48d62d8899c989",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-000/update.json",
+    "sha256": "8b2653e66cadb2693dc8ae5ffbabb708788cc427070ef84e85562619097cbe55",
+    "size": 988
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-001/advantages.json",
+    "sha256": "c45ab85bada531d65c51cc646067aa895ab7d678887e6d31f1e1f9aa997dcc1e",
+    "size": 9423
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-001/sample-00/result.json",
+    "sha256": "7cf7a648287259f863ee9304b2a19acb3ec3275ee8dee7685e9c289d88bc7c5c",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-001/sample-01/result.json",
+    "sha256": "613d736e7532c94ae657bef7b012b9b6f12d359ef31e7a0fcdc3e1dcb3e05b0c",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-001/sample-02/result.json",
+    "sha256": "74745effa806c755624a58bfd4af427ca44bf194254b2a50f5c5d8bd98a62100",
+    "size": 886
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-001/sample-03/result.json",
+    "sha256": "902481ae9150a7954d14b06e51e13de0599431abf4e10472442e02e96114c6a9",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-001/sample-04/result.json",
+    "sha256": "8f4ac4941191a2b030b22b04daa727d0e71f518dcaaab330a1337fd4f9037381",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-001/sample-05/result.json",
+    "sha256": "1d44631939340c63d6342234e49b53dd678ca24d0bd591c11becddb8a408ccb6",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-001/sample-06/result.json",
+    "sha256": "ca4423dbd0b25f7f1f7db0f1ff9592d0b87f78a178394f872e7b80480a39d1d8",
+    "size": 850
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-001/sample-07/result.json",
+    "sha256": "31a1eab26fbe647a1f8536124c5fc3f1e03698291d03b4921c0d579f01806413",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-001/update.json",
+    "sha256": "73101706925cdee1cfc45ff56ce35665aeb4803dd3bcfb92ba555268b4606ed8",
+    "size": 1014
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-002/advantages.json",
+    "sha256": "77adaa0a5cfb8f7dea56309b26ebfddd853d81c5ad2384562198d509c57fa550",
+    "size": 8037
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-002/sample-00/result.json",
+    "sha256": "8b85824a42abcfa7d8d9d56828b12ce457524f6d42675d1bc1a580b0427d3381",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-002/sample-01/result.json",
+    "sha256": "5b095e9b01aab4491038c130d69d6de564ef5847d764d1833d3be6bfe6645d30",
+    "size": 850
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-002/sample-02/result.json",
+    "sha256": "7f88012f3415206b7c7f26b26ec837ec34eb1ecbe0fc065fb310f9ce57fae9ff",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-002/sample-03/result.json",
+    "sha256": "b8546a4070e3ada66f42ec262f6ce771fe11bbb436ce02d0605b22699c7f8bc7",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-002/sample-04/result.json",
+    "sha256": "26b678ef5446afbed349062a95ce0d89182839917db11cd38d921aaf5a6b15d5",
+    "size": 850
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-002/sample-05/result.json",
+    "sha256": "2752382b834cfb1aabddded716017f125b554a88ad812fcbb36622c7c8303fdb",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-002/sample-06/result.json",
+    "sha256": "d4f3e29125c25df47370e783319a68ab852663536da3f3ea6a2b912a76a67cbd",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-002/sample-07/result.json",
+    "sha256": "56661685a3ccf5061bf9cae1bfdb86823d59608934c48fb7ef6f1636067cf924",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-002/update.json",
+    "sha256": "ee1b0c4ba171faaefce97c6606c16e1bfb79628bae22b0616e267f859b921637",
+    "size": 988
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-003/advantages.json",
+    "sha256": "546499ece94fcf8e26ed864cd88c251fbfffd36142be912a675dd77744f0898b",
+    "size": 9423
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-003/sample-00/result.json",
+    "sha256": "20050ac3eb54a578d24dee60045396dc863120e3efa17573ca1c72d74eb4abe0",
+    "size": 850
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-003/sample-01/result.json",
+    "sha256": "c5c8576479057ab73777045a364eb022a1bc8ec20bc3bac820dff53023e0b59a",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-003/sample-02/result.json",
+    "sha256": "d1495c3df9042085a9815189c747c31332869a6e8b7dec56c114b697609b6828",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-003/sample-03/result.json",
+    "sha256": "f39bd84195bc1a5358b23a2320d362502349a12663e3dc23ee4ec7beca7ceac3",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-003/sample-04/result.json",
+    "sha256": "c4389dd5eb0b55221231a7d96d31f29018849c3df0cb2eaea21eb2dc971b5aed",
+    "size": 885
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-003/sample-05/result.json",
+    "sha256": "f457b1f4aa539c83f7847c58980626a18c662dafac06bae0c7c5417b1812e581",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-003/sample-06/result.json",
+    "sha256": "87ffd555f23912fec7390f78afe7f1ddfe1376ab8fdc75b0b1b6c2c3c16a3e45",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-003/sample-07/result.json",
+    "sha256": "c30e04872a60b520f747412f7bdcece7252473fac0f9f9bd634d1bcc13a1042e",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-003/update.json",
+    "sha256": "cd3cf39a59199cf074fad2fd207cfd4abcea05e054f3b03c6523700b4cc643d1",
+    "size": 1015
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-004/advantages.json",
+    "sha256": "741f2c830d34841fd0d6e6c0377902fb1f97559b09931a38d75b8464d4551a2c",
+    "size": 8192
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-004/sample-00/result.json",
+    "sha256": "71772a474180a0ef4e235a4a38719865232e00e509592e732bed7675a381bfa5",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-004/sample-01/result.json",
+    "sha256": "40c0a4e801dc418ae538dd6adbe33b74a995fdfa018f16bd164dc55a613cf374",
+    "size": 850
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-004/sample-02/result.json",
+    "sha256": "709889a70da28154f024ccdc105cb3f2bedc651310ae22f24f637ce68fb6f25f",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-004/sample-03/result.json",
+    "sha256": "6d2529f31021b7bc6758eaebb903f040c0c3d039b7b35f26a3ead4c6aa484af0",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-004/sample-04/result.json",
+    "sha256": "7b8bef20fcea3cb65c0ac29e67f7d7df98a3f244c377ba9418ebf3510faf28d1",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-004/sample-05/result.json",
+    "sha256": "a5b68b77851eeadc4bbff689bb3fb91cb7eed96dc39a5a7e42d12eaf6eec368e",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-004/sample-06/result.json",
+    "sha256": "008d4fc0faade57c93e732cc51e6863440a6ae9e6d7e85d303742bb61c58e5af",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-004/sample-07/result.json",
+    "sha256": "fae36d6153048d944b5a330a454881b6cc2d707219ed24d0f132f808cca087ae",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-004/update.json",
+    "sha256": "7e3658050c391b1eaf08c2686f9f27317ce1feb6e768c248cb087fd740d4902a",
+    "size": 988
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-005/advantages.json",
+    "sha256": "badea35111ebe072394a8392669e6f2a6bbcdb1a5da73de94a680bb2abe80ec0",
+    "size": 9367
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-005/sample-00/result.json",
+    "sha256": "c2510227b0e6a57433d09e15612b38a94c7adca1c9b462ecc562d3e4e662c029",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-005/sample-01/result.json",
+    "sha256": "fbc67a6315660b1224c898f36df1e6bee0f77182f4e3dbcb4728cceee4d46da2",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-005/sample-02/result.json",
+    "sha256": "347cc236d5799cf3ea09e33215d947be530f2ab63b278cbd6dbf5c769f3c9fc5",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-005/sample-03/result.json",
+    "sha256": "468b6fc177a96e11c4e9d4a965392b2efa702234d6a634e558f34cac76552e0f",
+    "size": 850
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-005/sample-04/result.json",
+    "sha256": "80fdfbf68e5b9959ad0cd7591189fc234e4f4681868132b52be820fa61fa21f0",
+    "size": 850
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-005/sample-05/result.json",
+    "sha256": "18baae2c9b5c4c291f47705c3bdb4adc83749a46aa7429955bf4fc54fd1338bd",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-005/sample-06/result.json",
+    "sha256": "c7e1c48c7a7e85c21badcfb0faeeb08895843fa69e06a1879e6f1fb7ff441a7f",
+    "size": 917
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-005/sample-07/result.json",
+    "sha256": "2e2809ef9706936521f37a66db7ce87477610cc669feca628008d469306546ea",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-005/update.json",
+    "sha256": "9bf9e3f947b3c740340adea2b48e6085755008da62deaf11806e2048f8dda0a6",
+    "size": 1012
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-006/advantages.json",
+    "sha256": "77adaa0a5cfb8f7dea56309b26ebfddd853d81c5ad2384562198d509c57fa550",
+    "size": 8037
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-006/sample-00/result.json",
+    "sha256": "8c13556a419b05a9550ffac9a151c82c976349d4250782ae9b730fe1f118629b",
+    "size": 850
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-006/sample-01/result.json",
+    "sha256": "01dce40019f1e23527ca9536e1a7bebb9b9c27a59dc8d50478923ef77c1ed572",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-006/sample-02/result.json",
+    "sha256": "4abf5a2be7f51dc2928aee48ac441b61477e833867f5d37a67db20232bca7f04",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-006/sample-03/result.json",
+    "sha256": "5726a8a0e48b04bd87a616ad1e388ed823855c3525b63a112b31733bafc326dd",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-006/sample-04/result.json",
+    "sha256": "be04fbec7e19ab9629618c3cf9470d71e47d14550bab20de63191065155c0b39",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-006/sample-05/result.json",
+    "sha256": "de0a9a116b03ad3bf2e6335bc2b20b50d267e267e1568a9fdecff23205e7ce15",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-006/sample-06/result.json",
+    "sha256": "da3ceb157c424e318848f7fac4640d1ede2ef656ac90f383dcd323b2012d355f",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-006/sample-07/result.json",
+    "sha256": "6554ca3982045a523b6c1454bf46eb85914b702d165c2bcc9c08d5cc0b93bbfb",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-006/update.json",
+    "sha256": "cb221d9fb628b278f5be0e4ae25025b0f280c2d265f683423328676e3d76ca0d",
+    "size": 987
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-007/advantages.json",
+    "sha256": "77adaa0a5cfb8f7dea56309b26ebfddd853d81c5ad2384562198d509c57fa550",
+    "size": 8037
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-007/sample-00/result.json",
+    "sha256": "1cb4c1c77afa7649d9bba2aa1cb87249d204d5f4674167392ab9c722ab00663d",
+    "size": 851
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-007/sample-01/result.json",
+    "sha256": "f7430b6a11908b7441d51feafd567cf7ad07bc5b6f410d7c7bcdb503cdd5c2cd",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-007/sample-02/result.json",
+    "sha256": "0ab3200b585b708ba20bbc4b3060fe3a5c4ea9e32fe9341f1b5b24953f40e036",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-007/sample-03/result.json",
+    "sha256": "a2da786b2cf68563146ad04dc62086d07585c99e328f1728b9a430448ae6507f",
+    "size": 850
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-007/sample-04/result.json",
+    "sha256": "1d47a46c1cfa5b27484213bf5b6f381eda5b16afefe6dc323f3c2becd54f2a72",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-007/sample-05/result.json",
+    "sha256": "2b6f35f3220ae6b9d0d9228f3097c3ea13cba88d248847706fbd842aa90e1784",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-007/sample-06/result.json",
+    "sha256": "67142b53c2dd941dcafb441cfd4b94f7a0e585c9fa92bf382bc348136a0ca8a5",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-007/sample-07/result.json",
+    "sha256": "eb856c48a69554d670d18242c7180d0b0b83bc1c84a5fd3c9363eb4ec87543d7",
+    "size": 852
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training/group-007/update.json",
+    "sha256": "64e89484a5d1bc4c7a95956d951f95fd5e99407277c842793752cd538d6cd1e0",
+    "size": 988
+  },
+  {
+    "path": "rl_tinker_rtg_example_20261202/training-summary.json",
+    "sha256": "505cae52fbfdb1b4a234cdbd8094cb3a5da196a8908c70ff0b87984d1531d74f",
+    "size": 630
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/README.txt",
+    "sha256": "116640cb916b9b02f0c55d1c93f39400feadcae961414caf75a184944e2079e1",
+    "size": 4705
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/analyze.py",
+    "sha256": "5a95dacc20231fe62980498d33c0f8f92e65a07a18754b21071ee74445172a62",
+    "size": 8211
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/capabilities.json",
+    "sha256": "3930ca65bd94beffaf42c45cf5bc5035b9c02d5acf8517d61cb027b2ba6e3742",
+    "size": 6499
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/checkpoints/group-000-update-001.json",
+    "sha256": "7d5cd50e233e708f0518d5adb2d59e725aba4d5e1422884e74f06170377c7d30",
+    "size": 258
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/checkpoints/group-001-update-002.json",
+    "sha256": "df7437b5b73c18cf0f54a4041b78c68272e05f2e6df183c9312a918fcc7b62ad",
+    "size": 258
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/checkpoints/initial.json",
+    "sha256": "0e9aa9ab9fee6b9170ecb759952df61393befd432be067930d4a56d4518a81bb",
+    "size": 245
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/configuration.json",
+    "sha256": "c5060a34fd7c7df8f624cb4a73dfd520e1bdf2b0c76c959ece2dbfaf7b33df18",
+    "size": 2638
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/environment.json",
+    "sha256": "7eee3f8550f5d50ba4564dda0cc78553745d347af9f68a3177d8224e45ce3d4b",
+    "size": 543820
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/evaluation/baseline/summary.json",
+    "sha256": "db69653cbb31bcb977ae090b7d9256c85d329b47a708b0803a0d406e6b3e70cd",
+    "size": 950
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/events.jsonl",
+    "sha256": "74144b1679f178a2c34c903a38267148edb0e67d3a8330f1e885581be61487cc",
+    "size": 8968
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/experiment.json",
+    "sha256": "0d714cf60574a4c8932bd283837ebcbd27df8f54cb642ea34f3fcd5883663ef9",
+    "size": 1014
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/lineage.json",
+    "sha256": "7a5eb71a61ede9854d5e37275855aa42a2222b97b530295c910df0fea88582e2",
+    "size": 618
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/offline-preflight.json",
+    "sha256": "566336a48974ba9ceddb26d84960085fb4a7c28ddb5bafe25b5c01fb65f320ef",
+    "size": 12619
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/progress.json",
+    "sha256": "8b1288ad3e2e417247acca93c41776ed8b145211f6d9bc874cc5781ab29e4a6c",
+    "size": 541
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/runner.log",
+    "sha256": "74144b1679f178a2c34c903a38267148edb0e67d3a8330f1e885581be61487cc",
+    "size": 8968
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/runtime-preflight.json",
+    "sha256": "2a2ba1695fe9b221ff725fecfa5eb494fb9c3377f2d35cf775918da1d39c756a",
+    "size": 205
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/selection.json",
+    "sha256": "bfcb3792cf3c693f346f7da0873ac76fb86a116f932a11d6307654d645b00333",
+    "size": 2458
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/source/audit.py",
+    "sha256": "6773b645c6b466b6c5699aad06d55b66e861c7015fb32e395d5475f4060c01b1",
+    "size": 8151
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/source/legacy_environment.py",
+    "sha256": "9aa92b731b5572e1e91024b48928bc5d2db70deb860e8bfe1f7abb93ca26824d",
+    "size": 12237
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/source/objective.py",
+    "sha256": "ecc1ff1e50c146bb64c63a8b71335c11121c4401eb7f4fc32cb89746a23b9cc7",
+    "size": 7958
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/source/run.py",
+    "sha256": "4ac152c3316b38c808e2ffeea9d5b003d14e00e994560a78e90ecb40309ab143",
+    "size": 20985
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/source/test_contract.py",
+    "sha256": "6263b33a52e869c071ed4fa6a166460933aa2adf9d521c73f027ae2cd63e0575",
+    "size": 12032
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/source/transport.py",
+    "sha256": "b276dfbd93d83e41a0392d5c1c31ebc8c0e480cd9801f275a7c63938292dedf4",
+    "size": 2602
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/status.json",
+    "sha256": "0f410cc9f06ea4569a28a7174b1febfc0835cd95ba9e33445531a2a7e1060c83",
+    "size": 176
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/tests.log",
+    "sha256": "dfbd2e3307f2f46a04c3795d884eb5380ad157b9283cd915303292e044786fa4",
+    "size": 1795
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-000/advantages.json",
+    "sha256": "3851402dee28db8aa67f658054488f5be8cc8334fe956f8a2c6deb552896a9e1",
+    "size": 45535
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-000/sample-00/result.json",
+    "sha256": "04e15ed63cf1b26657908580626e4bfbd3e2f43ec888af8f2a9829a7779a7067",
+    "size": 1390
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-000/sample-01/result.json",
+    "sha256": "250df3567468baeb2a524fae3945cc2339c34f86f88f014bfe6cc31dd8f8a801",
+    "size": 1359
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-000/sample-02/result.json",
+    "sha256": "51eecaeb717ef45d8e70030edbacac3b3b555b9791ded893312ac30e90805d4f",
+    "size": 1359
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-000/sample-03/result.json",
+    "sha256": "5a5edc8b432aa7ae21a0bdc175f0a15773c384ee09985801575662be525949ce",
+    "size": 1390
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-000/sample-04/result.json",
+    "sha256": "1e91782a93ecbd6066d5f1bd9634afee7d1786e2f7b6cc7b24bd3185f1e9edca",
+    "size": 1359
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-000/sample-05/result.json",
+    "sha256": "c36641ff87c4f58de2e9e72bdc52c5961eaeac13160c8250ec4322cb1b20361c",
+    "size": 1324
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-000/sample-06/result.json",
+    "sha256": "32d5a6080e0d90151f3200fcb9034cb90a9d4b25210aabd0b83561a8e515e56b",
+    "size": 1359
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-000/sample-07/result.json",
+    "sha256": "482b0b6d89626eb13a2b2853da184e2c882eacad387778ea7f4ed370b38159e1",
+    "size": 1359
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-000/update.json",
+    "sha256": "101c738393728dd103dedaf962e87cca955a5ab7eb9a058e53cbd617825627b5",
+    "size": 1032
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-001/advantages.json",
+    "sha256": "3df78288543ce9b6d6c23585d2f85983b9bc67ceef1ea8d7a922279fd7cdd051",
+    "size": 46189
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-001/sample-00/result.json",
+    "sha256": "a6c5ed0f2e97c050f8782621a1b2ee9293f403ceee2ef6a675f555f6f57bf6ab",
+    "size": 1359
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-001/sample-01/result.json",
+    "sha256": "693a1c76d79aaf1ceec1883048adf4a6dba8d19cba511afb3c7af7c5383f6371",
+    "size": 1390
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-001/sample-02/result.json",
+    "sha256": "21ad51175fbdd52462351ac17fa422e59e1cbbc19eac239c19ff481c9509fe1c",
+    "size": 1390
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-001/sample-03/result.json",
+    "sha256": "5c47479ea71ef586f182b4c310b8116348025f16f9c82a07ea6cfffc7e46cd82",
+    "size": 1359
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-001/sample-04/result.json",
+    "sha256": "def00397535d34479dd82d6eb0ee90c23da14f403465dcf8f32a270ca2a84b8c",
+    "size": 1390
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-001/sample-05/result.json",
+    "sha256": "fa8d18e541d7d9df06196b89f490354efddf8b8d84ad0223c86bb5b2687c92af",
+    "size": 1359
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-001/sample-06/result.json",
+    "sha256": "ffc8e1bfef63f6a40e9ee2ea7326545b2a35cd780fc19e0c1ef78d4389e5ffd9",
+    "size": 1358
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-001/sample-07/result.json",
+    "sha256": "481953dcca6eff9491dd8440ad95e924969e84ed9bc9c16a7c487c7d7453f435",
+    "size": 1390
+  },
+  {
+    "path": "rl_tinker_rtg20_20261202/training/group-001/update.json",
+    "sha256": "51d7c177944deac0a936a419a253f799442c20bae73cb3e8f306e8a5aeff29db",
+    "size": 1025
+  },
+  {
+    "path": "gepa-elite-recall-runs/5rounds-20261202/experiment.json",
+    "sha256": "df388edb3bd52d17502735eed65f3d4c82a7230606e44b4bc1d45cf617e865e2",
+    "size": 27674
+  },
+  {
+    "path": "gepa-elite-recall-runs/5rounds-20261202/interruption.json",
+    "sha256": "8920d29f270644b81a32d3fc2df80861ad582317315d39debb181f8261088830",
+    "size": 3956
+  },
+  {
+    "path": "gepa-elite-recall-runs/5rounds-20261202/launch.json",
+    "sha256": "80968c9c029d897b4b60a7116892dd43dbbaf1458a60739132155250f882a11a",
+    "size": 886
+  },
+  {
+    "path": "gepa-elite-recall-runs/5rounds-20261202/lifecycle.json",
+    "sha256": "6eda9bf80c617189f415a43a265726228506835a65f47e1a2d493793b98a0ede",
+    "size": 455
+  },
+  {
+    "path": "gepa-elite-recall-runs/5rounds-20261202/run.log",
+    "sha256": "cd94697e36b17fc01edc2fc242ac729a757553247870d6e7b9fc488a452fa002",
+    "size": 4610
+  },
+  {
+    "path": "gepa-elite-recall-runs/5rounds-20261202-v2/cache-audit.json",
+    "sha256": "54bb22ef045017373a4f40612a5a273eeb318569d36ff46246116c8c2ba50207",
+    "size": 1790
+  },
+  {
+    "path": "gepa-elite-recall-runs/5rounds-20261202-v2/carry-forward.json",
+    "sha256": "bfc9bb2e8d52bf463ea04cd98f4923b1e94c0a5ff0ea8a116acb01ebc3dd0cea",
+    "size": 907
+  },
+  {
+    "path": "gepa-elite-recall-runs/5rounds-20261202-v2/experiment.json",
+    "sha256": "13bc563e5d461b496c051c4ce3cc9736307d7d4d858b1190b6a74e6794a80ec9",
+    "size": 27900
+  },
+  {
+    "path": "gepa-elite-recall-runs/5rounds-20261202-v2/interruption.json",
+    "sha256": "711ba8211fd993d30473e8c41c3a12a454368dfae9b64f97b26cc37f101334bb",
+    "size": 3222
+  },
+  {
+    "path": "gepa-elite-recall-runs/5rounds-20261202-v2/launch.json",
+    "sha256": "79582cb9f9847e8c0b9eadf9e82f3450771e743e6465761ce71cdf1b690de1d9",
+    "size": 1586
+  },
+  {
+    "path": "gepa-elite-recall-runs/5rounds-20261202-v2/lifecycle.json",
+    "sha256": "2e7d87422d12e979b1738571ddfa70a2f821451083f41870f6ae6b33945e7a4e",
+    "size": 455
+  },
+  {
+    "path": "gepa-elite-recall-runs/5rounds-20261202-v2/run.log",
+    "sha256": "1e90cffbabeea8f4ef2ad45ce80e22977b7cd367e3cf0147a925cf3f90415d25",
+    "size": 59335
+  },
+  {
+    "path": "gepa-elite-recall-runs/5rounds-20261202-v2/selected.json",
+    "sha256": "35ca9b1ea3562b1df9ad847382b78de79ae4f5a66fd028164250c918a99e9a2e",
+    "size": 19037
+  },
+  {
+    "path": "gepa-elite-recall-runs/5rounds-20261202-v2/test-base.json",
+    "sha256": "a80fbe60357b1bf743c2159f6e61f7a76e8ea0e120fb231ba2baf6ed7ce85067",
+    "size": 138013
+  },
+  {
+    "path": "gepa-elite-recall-runs/5rounds-20261202-v2/validation-base.json",
+    "sha256": "b083617cc63fb14c80d9fc57fd3a89bb828162d6c6c28f01ad15028b4b5c9f63",
+    "size": 4351
+  },
+  {
+    "path": "gepa-elite-recall-runs/5rounds-20261202-v2/validation-selected.json",
+    "sha256": "4495e17ae209f2edbcdae31d15512a144aa70fc7b71187e346c54c866a04a8d3",
+    "size": 4323
+  },
+  {
+    "path": "gepa-elite-recall-runs/oracle-overfit-20261202/experiment.json",
+    "sha256": "f517a69cc50e2720b21ed22f889eaad6740eeda18bd380664320de172baf294e",
+    "size": 19403
+  },
+  {
+    "path": "gepa-elite-recall-runs/oracle-overfit-20261202/launch-receipt.json",
+    "sha256": "f10aafc2ea6d301a6d54db48ea15430ac6e1b9b56215238b26b485a2577723d1",
+    "size": 241
+  },
+  {
+    "path": "gepa-elite-recall-runs/oracle-overfit-20261202/lifecycle.json",
+    "sha256": "ce97d0a675a2643969dd8c16045fc6db28fdd6bb619e8052446efea33e0ffb8e",
+    "size": 202
+  },
+  {
+    "path": "gepa-elite-recall-runs/oracle-overfit-20261202/offline-check.log",
+    "sha256": "18cccff63a2cda47fcd1a3f61cba557962b8ad7d52b1a43752927726b5ac2ed5",
+    "size": 4919
+  },
+  {
+    "path": "gepa-elite-recall-runs/oracle-overfit-20261202/pipeline.log",
+    "sha256": "dbd40ca87af7f64e5906a571a54f0d242f9771239587f00e9a1c00860c4c76bc",
+    "size": 29473
+  },
+  {
+    "path": "gepa-elite-recall-runs/oracle-overfit-20261202/selected.json",
+    "sha256": "4284c282151dc24998a387094a981f8f8f83a910ae221b657f247d90de2283d2",
+    "size": 7579
+  },
+  {
+    "path": "gepa-elite-recall-runs/oracle-overfit-20261202/validation-base.json",
+    "sha256": "b5e14648d0258dc82e16a7434504c5fcb01ef217cacf98e99d1ce666aa8a1d43",
+    "size": 752
+  },
+  {
+    "path": "gepa-elite-recall-runs/oracle-overfit-20261202/validation-selected.json",
+    "sha256": "792f843f2245c0db5036cfc5eee98e6b0564aa738edf002f8b675ad7d75ab90c",
+    "size": 764
+  },
+  {
+    "path": "gepa-elite-recall-runs/preparation-20261202/checks.log",
+    "sha256": "1603aea6768579878a89c3d5cd2a0959ed6aa26eb010c5f970c089a1d38c1c27",
+    "size": 4055
+  }
+]

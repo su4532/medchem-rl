@@ -12,6 +12,10 @@ paths, sizes and original SHA-256 digests for the copied sources, panels and
 configuration files. This is provenance, not evidence that a new machine is
 configured or that an archived remote resource is still available.
 
+The [December 2 source update](TRAINING_UPDATE_20261202.md) adds the latest
+elite-recall GEPA variants and per-assay reward-to-go RL implementations, with
+compact execution records and separately labeled in-progress runs.
+
 ## Families and starting points
 
 | Family | Main implementation | What it tests / how it differs |

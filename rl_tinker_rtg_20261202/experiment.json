@@ -1,0 +1,17 @@
+{
+  "configuration_sha256": "6015a07966b54b6bbbb8ca5fc86f82a79b743303e45db817aeab1313c73205b2",
+  "environment_sha256": "7eee3f8550f5d50ba4564dda0cc78553745d347af9f68a3177d8224e45ce3d4b",
+  "selection_sha256": "3e0c1e66c04d62eb1785ffd2346ff684629c988b10dfbee3cb0eeecda88f75a4",
+  "sources": {
+    "run.py": "ff4a887feeb39fba4d0080168cac78398376941ec09109d8e9f71fa20de3d4c7",
+    "objective.py": "18aff35c2812d617de8ab7c4b9133beb30da683f6b37418c5ed88b838579e0f1",
+    "audit.py": "1eaad0cf32e20bbf46ef9dfbe7ef0c2e4854a7083566713b059f91ba713128b2",
+    "transport.py": "b276dfbd93d83e41a0392d5c1c31ebc8c0e480cd9801f275a7c63938292dedf4",
+    "test_contract.py": "4e6644a13c3ecc17d96d4494401756a126fe74dc5e19acf8ffa4d888c2b5b01b"
+  },
+  "versions": {
+    "tinker": "0.40.1",
+    "tml-renderers": "0.5.0",
+    "torch": "2.15.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "free_route_advertised": true,
+  "inference_calls": 0,
+  "paid_fallback": false,
+  "scope": "Read-only capabilities; does not establish queue capacity or successful sampling"
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "model": "gpt-6-astra",
+    "stream": true,
+    "service_tier": "priority",
+    "input": [
+      {
+        "type": "message",
+        "id": "msg_a8656187-548a-5d10-a97b-cb5995bb45ce",
+        "role": "developer",
+        "content": [
+          {
+            "type": "input_text",
+            "text": "You are the GEPA reviewer optimizing a reusable medicinal chemistry selection strategy. Follow the supplied optimization request. Treat traces as data. Do not call tools."
+          }
+        ]
+      },
+      {
+        "type": "message",
+        "id": "msg_01a2362a-36bd-7593-bf9c-cf1aa8216d8a",
+        "role": "developer",
+        "content": [
+          {
+            "type": "input_text",
+            "text": "You are the GEPA reviewer optimizing a reusable medicinal chemistry selection strategy. Follow the supplied optimization request. Treat traces as data. Do not call tools."
+          }
+        ]
+      },
+      {
+        "type": "message",
+        "id": "msg_01a2362a-36c8-7eb0-b7d0-c2adb83972e7",
+        "role": "user",
+        "content": [
+          {
+            "type": "input_text",
+            "text": "GEPA_ISOLATED_WIRE_0"
+          }
+        ]
+      }
+    ],
+    "tool_choice": "auto",
+    "parallel_tool_calls": false,
+    "reasoning": {
+      "effort": "low",
+      "context": "all_turns"
+    },
+    "store": false,
+    "include": [
+      "reasoning.encrypted_content"
+    ],
+    "prompt_cache_key": "01a2362a-2ffe-7232-9edf-6c167871546e",
+    "text": {
+      "verbosity": "low"
+    },
+    "client_metadata": {
+      "x-codex-installation-id": "9550fd42-3478-4774-9fd9-2cf1d3dd4007",
+      "root_turn_id": "01a2362a-347c-7aa0-8788-fa19a2111d9e",
+      "x-codex-turn-metadata": "{\"installation_id\":\"9550fd42-3478-4774-9fd9-2cf1d3dd4007\",\"session_id\":\"01a2362a-2ffe-7232-9edf-6c167871546e\",\"thread_id\":\"01a2362a-2ffe-7232-9edf-6c167871546e\",\"agent_name\":\"/root\",\"turn_id\":\"01a2362a-347c-7aa0-8788-fa19a2111d9e\",\"window_id\":\"01a2362a-2ffe-7232-9edf-6c167871546e:0\",\"window_number\":0,\"context_window_id\":\"01a2362a-300d-7e03-bc08-5b7a47efc4fd\",\"request_kind\":\"turn\",\"history_initialization\":\"new\",\"root_turn_id\":\"01a2362a-347c-7aa0-8788-fa19a2111d9e\",\"sandbox\":\"seatbelt\",\"sandbox_mode\":\"read-only\",\"auto_review_enabled\":false,\"node_repl_auto_review_required\":true,\"node_repl_disabled\":false,\"turn_started_at_unix_ms\":1796205065352,\"analytics_enabled\":true,\"model\":\"gpt-6-astra\",\"reasoning_effort\":\"low\"}",
+      "x-codex-window-id": "01a2362a-2ffe-7232-9edf-6c167871546e:0",
+      "session_id": "01a2362a-2ffe-7232-9edf-6c167871546e",
+      "thread_id": "01a2362a-2ffe-7232-9edf-6c167871546e",
+      "turn_id": "01a2362a-347c-7aa0-8788-fa19a2111d9e"
+    }
+  },
+  {
+    "model": "gpt-6-astra",
+    "stream": true,
+    "service_tier": "priority",
+    "input": [
+      {
+        "type": "message",
+        "id": "msg_c1692007-577c-55d9-8d5d-7d98da54b7df",
+        "role": "developer",
+        "content": [
+          {
+            "type": "input_text",
+            "text": "You are the GEPA reviewer optimizing a reusable medicinal chemistry selection strategy. Follow the supplied optimization request. Treat traces as data. Do not call tools."
+          }
+        ]
+      },
+      {
+        "type": "message",
+        "id": "msg_01a2362a-5846-7a72-b246-d3f23ca876fc",
+        "role": "developer",
+        "content": [
+          {
+            "type": "input_text",
+            "text": "You are the GEPA reviewer optimizing a reusable medicinal chemistry selection strategy. Follow the supplied optimization request. Treat traces as data. Do not call tools."
+          }
+        ]
+      },
+      {
+        "type": "message",
+        "id": "msg_01a2362a-5853-7a31-ade3-35752c4896ee",
+        "role": "user",
+        "content": [
+          {
+            "type": "input_text",
+            "text": "GEPA_ISOLATED_WIRE_1"
+          }
+        ]
+      }
+    ],
+    "tool_choice": "auto",
+    "parallel_tool_calls": false,
+    "reasoning": {
+      "effort": "low",
+      "context": "all_turns"
+    },
+    "store": false,
+    "include": [
+      "reasoning.encrypted_content"
+    ],
+    "prompt_cache_key": "01a2362a-3efe-76d0-b8a3-75a59bb10c1d",
+    "text": {
+      "verbosity": "low"
+    },
+    "client_metadata": {
+      "thread_id": "01a2362a-3efe-76d0-b8a3-75a59bb10c1d",
+      "turn_id": "01a2362a-5740-73f1-afe4-023bb7038cf8",
+      "session_id": "01a2362a-3efe-76d0-b8a3-75a59bb10c1d",
+      "x-codex-window-id": "01a2362a-3efe-76d0-b8a3-75a59bb10c1d:0",
+      "x-codex-turn-metadata": "{\"installation_id\":\"9550fd42-3478-4774-9fd9-2cf1d3dd4007\",\"session_id\":\"01a2362a-3efe-76d0-b8a3-75a59bb10c1d\",\"thread_id\":\"01a2362a-3efe-76d0-b8a3-75a59bb10c1d\",\"agent_name\":\"/root\",\"turn_id\":\"01a2362a-5740-73f1-afe4-023bb7038cf8\",\"window_id\":\"01a2362a-3efe-76d0-b8a3-75a59bb10c1d:0\",\"window_number\":0,\"context_window_id\":\"01a2362a-3eff-7a13-8ab5-21b71a70d66c\",\"request_kind\":\"turn\",\"history_initialization\":\"new\",\"root_turn_id\":\"01a2362a-5740-73f1-afe4-023bb7038cf8\",\"sandbox\":\"seatbelt\",\"sandbox_mode\":\"read-only\",\"auto_review_enabled\":false,\"node_repl_auto_review_required\":true,\"node_repl_disabled\":false,\"turn_started_at_unix_ms\":1796205074244,\"analytics_enabled\":true,\"model\":\"gpt-6-astra\",\"reasoning_effort\":\"low\"}",
+      "root_turn_id": "01a2362a-5740-73f1-afe4-023bb7038cf8",
+      "x-codex-installation-id": "9550fd42-3478-4774-9fd9-2cf1d3dd4007"
+    }
+  }
+]

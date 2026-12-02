@@ -1,0 +1,860 @@
+{
+  "protocol": "gepa-elite-recall-10pct-20train-20test-v1",
+  "environments": [
+    {
+      "environment_id": "GC4_CatS_f2046a8fb04a__693632996641",
+      "provenance_group": "prov_62bee6a66ed6fc4beeb5",
+      "target": "Cathepsin S C25S",
+      "start_id": "mol_114fd435e247157834e6",
+      "id_key": "6cdc3f731008e91f61f655d9130f1aad77f85fab8a7f7966af397f5421042833",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Cathepsin S C25S.",
+        "assay_description": "Experimental endpoint: IC50 for Cathepsin S C25S. Source assay label: D3R experimental IC50. A detailed method description is not available in this context."
+      },
+      "total_budget": 12,
+      "additional_budget": 11,
+      "file": "environments/GC4_CatS_f2046a8fb04a__693632996641.json.gz",
+      "original_sha256": "182ecdada3bc57b4133cd70abdbaf8b4d6a03b6aa35503022635bc87a44e7bf8",
+      "sha256": "8dd5dc761cde6357991100188213ab005324efddc0808374b1807e8a0399f4a2"
+    },
+    {
+      "environment_id": "bindingdb_articles_e9335a0f93df3e7c__efe7e798db70",
+      "provenance_group": "prov_f292b63821e9ecfc847b",
+      "target": "cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A",
+      "start_id": "mol_dd6df4c05e763d81067e",
+      "id_key": "bb9e2582147c6375b41bc12d53eb3582b0ecfdabbc10d2944016f17085f1029a",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A.",
+        "assay_description": "Experimental endpoint: IC50 for cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A. Source assay label: PDE10A assay. Method excerpt: Human PDE10A IC50 values were determined by using purified enzyme (Biomol cat. # SE-534) in a scintillation proximity assay (SPA) in 96 well plates (OptiPlate white, Perkin Elmer) and using Yttrium silicate microsphere beads (Y-Si beads, Perkin Elmer). A fixed amount of 2 ng/well human PDE10A enzyme was added and incubated at room temperature for 15 min under agitation. The reaction was started by the addition of the substrate cocktail [3H]cGMP (Perkin Elmer NET337001MC, S.A. 13.5 Ci/mmol) / cGMP at a final concentration of 50 nM and incubated for an additional 15 min. The reaction was stopped by the addition of 0.5 mg/well of Y-Si SPA beads. The plates were shaken for 1 h, followed by a brief centrifugation (170 g for 1 min)."
+      },
+      "total_budget": 9,
+      "additional_budget": 8,
+      "file": "environments/bindingdb_articles_e9335a0f93df3e7c__efe7e798db70.json.gz",
+      "original_sha256": "ca752d71a62957c0e33fa4e8103ef4e2e3b374b079a2a22072653da157e3ce79",
+      "sha256": "f90d7b9bd7a72e8bf845c2dc4634c1c83324b0e0fb012dbc060a7caf163e3afe"
+    },
+    {
+      "environment_id": "bindingdb_patents_07f522c6093ab33e__c1c14ce1d6b2",
+      "provenance_group": "prov_5363b402de2c08b4559e",
+      "target": "Mitogen-activated protein kinase kinase kinase kinase 3",
+      "start_id": "mol_3b5c5e8e572a3406cd86",
+      "id_key": "65c4153d8156e539111429478195043e9a4c282b0c4172e8ae3f0710834d0ab7",
+      "stratum": "random",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Mitogen-activated protein kinase kinase kinase kinase 3.",
+        "assay_description": "Experimental endpoint: IC50 for Mitogen-activated protein kinase kinase kinase kinase 3. Source assay label: Pharmacological Activity Assay. Method excerpt: The luminescent signal generated is proportional to the ADP concentration produced in a kinase assay in the presence and absence of the compound(s) and is correlated with the kinase activity. Two microlitres (μl) of enzyme mix consisting of 10 nM HPK1, 30 nM GLK, or 2 nM LCK in 1× reaction buffer (50 mM HEPES (pH7.2), 1 mM DL-Dithiothreitol (DTT), 0.005% (vol/vol) Brij35, 20 mM MgCl2) was spotted into Greiner 384-well low volume plate is with 0.1 μl of compound, which was dosed at 100, 31.25, 12.5, 3.19, 1, 0.32, 0.1, 0.032, 0.01 and 0.003 μM of final test concentrations and preincubated for 30 minutes at room temperature. Enzymatic reactions were initiated with 2 μl of peptide substrate/ATP mix (for HPK1: 10 μM LRRKtide (RLGRDKYKTLRQIRQ-amide; Cambridge Research Biochemicals, Billingham, UK), 30 μM ATP; for GLK: 14 μM LRRKtide, 60 μM ATP; for LCK: 100 μM LCKtide (EQEDEDEPEGIYGVLE-amide; Intonation, Boston, MA), 50 μM ATP) in 1× reaction buffer and incubated at room temperature for 60 minutes. 4 μl ADP-Glo Reagent was added to terminate the reactions and deplete the remaining ATP and incubated at room temperature for 60 minutes. Finally, 8 μl ADP-Glo Max Detection Reagent was added to simultaneously convert ADP to ATP and incubated at room temperature for 60 minutes. The newly synthesized ATP is converted to light using a luciferase/luciferin reaction. Luminescence was read by PHERAstar FSX plate reader (BMG LABTECH, Cary, NC) and the data was captured by PHERAstar FSX MARS data analysis software."
+      },
+      "total_budget": 15,
+      "additional_budget": 14,
+      "file": "environments/bindingdb_patents_07f522c6093ab33e__c1c14ce1d6b2.json.gz",
+      "original_sha256": "e4ee4e14396d5334776e1ed3814c5fe1777bf0cdc3367bbb8aaaed1158540932",
+      "sha256": "bcdf8b9923aad58cfd6bc39fb857b0f4672888e794a7a4c7de808237f4e87434"
+    },
+    {
+      "environment_id": "bindingdb_patents_09782a99b6a7445d__19ae41d50642",
+      "provenance_group": "prov_3020c6dace12a5867df3",
+      "target": "Flap endonuclease 1",
+      "start_id": "mol_909418319179fb3e65d0",
+      "id_key": "9a9ea57e01f35d3e778719b0589f3763a4da62dd3a95557bc559b076889dc6f0",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured Ki potency for Flap endonuclease 1.",
+        "assay_description": "Experimental endpoint: Ki for Flap endonuclease 1. Source assay label: Binding Assay. Method excerpt: The FLAP binding assay is performed in HTRF format (homogeneous time resolved fluorescence). FLAP-containing membranes (1 μg/well final for human) are incubated in the presence of the HTRF ligand. [5-[({[2-(2-{3-[3-(tert-butylsulfanyl)-1-(4-chlorobenzyl)-5-(quinolin-2-ylmethoxy)-1H-indol-2-yl]-2,2-dimethylpropanoyl}hydrazino)-2-oxoethyl]sulfanyl}acetyl)amino]-2-(6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid] (25 nM final), a terbium labeled anti-His tag antibody (0.5 ng/well final, from Cisbio) and compounds. The reaction is allowed to proceed for two hours after which the plate is read on an Envision plate reader in HTRF mode. Data are expressed as a HTRF ratio. Each run comprises two plates and each plate includes duplicates. Data from each plate is averaged and data are imported into 3DX."
+      },
+      "total_budget": 7,
+      "additional_budget": 6,
+      "file": "environments/bindingdb_patents_09782a99b6a7445d__19ae41d50642.json.gz",
+      "original_sha256": "94d6ae7127372029e6418903c1673c68f11edac4098983bcd7696f4080d8672a",
+      "sha256": "058c63c50bfb586d5dcded382c013e76312d85c9b316550f9f2b88c30a5caacb"
+    },
+    {
+      "environment_id": "bindingdb_patents_0b30d535e0cc6cc1__40b68a4dc1ba",
+      "provenance_group": "prov_da9c2fbff6d4bb5515c7",
+      "target": "cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A",
+      "start_id": "mol_612e7beab2382fd09e78",
+      "id_key": "eec413b32d4aa33be7d3e431155e7fe176abe6a0e748241b95ea65d152e19327",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A.",
+        "assay_description": "Experimental endpoint: IC50 for cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A. Source assay label: IMAP TR-FRET assay. Method excerpt: An IMAP TR-FRET assay was used to analyze the enzyme activity (Molecular Devices Corp., Sunnyvale Calif.). 5 uL of serial diluted PDE10A (BPS Bioscience, San Diego, Calif.) or tissue homogenate was incubated with equal volumes of diluted fluorescein labeled cAMP or cGMP for 60 min in 384-well polystyrene assay plates (Corning, Corning, N.Y.) at room temperature. After incubation, the reaction was stopped by adding 60 uL of diluted binding reagents and was incubated for 3 hours to overnight at room temperature. The plates were read on an Envision (Perkin Elmer, Waltham, Mass.) for time resolved fluorescence resonance energy transfer. The data were analyzed with GraphPad Prism (La Jolla, Calif.).Enzyme Inhibition. To check the inhibition profile, 5 uL of serial diluted compounds were incubated with 5 uL of diluted PDE10 enzyme (BPS Bioscience, San Diego, Calif.) or tissue homogenate in a 384-well polystyrene assay plate (Corning, Corning, N.Y.)."
+      },
+      "total_budget": 9,
+      "additional_budget": 8,
+      "file": "environments/bindingdb_patents_0b30d535e0cc6cc1__40b68a4dc1ba.json.gz",
+      "original_sha256": "fdba206c385c5a59b5015f0ec03c947b20cb1a7cc9de86f28f4a842b624dce41",
+      "sha256": "847acead3a5b438d90f350683845c0f3503955616d676b75a94826bd5ab2d398"
+    },
+    {
+      "environment_id": "bindingdb_patents_0b52ad04d0f7bbbe__8969df439a27",
+      "provenance_group": "prov_b00a52efa6f9d1a70843",
+      "target": "Trace amine-associated receptor 1",
+      "start_id": "mol_6d181ff18531f6168feb",
+      "id_key": "226e47d0143b6f6736dcd2b6425bd6484b40fc298da1ac85bec4d6bb2980db4b",
+      "stratum": "random",
+      "public_context": {
+        "program_goal": "Improve measured Ki potency for Trace amine-associated receptor 1.",
+        "assay_description": "Experimental endpoint: Ki for Trace amine-associated receptor 1. Source assay label: Radioligand Binding Assay on Mouse TAAR1. Method excerpt: The TAAR1 radioligand 3[H] (S)-4-[(ethyl-phenyl-amino)-methyl]-4,5-dihydro-oxazol-2-ylamine (described in WO 2008/098857) was used at a concentration equal to the calculated Kd value, that was usually around 0.7 nM, resulting in the binding of approximately 0.5% of the radioligand and a specific binding representing approximately 70% of the total binding. The test compounds (200 μl/well) were transferred into a 96 deep well plate (TreffLab), and 180 μl of HEPES-NaOH (20 mM, pH 7.4) containing MgCl2(10 mM) and CaCl2) (2 mM) (binding buffer), 300 μl of the radioligand 3[H] (S)-4-[(ethyl-phenyl-amino)-methyl]-4,5-dihydro-oxazol-2-ylamine at a concentration of 3.3×Kd in nM and 500 μl of the membranes (resuspended at 60 μg protein per ml) added. The 96 deep well plates were incubated for 1 hr at 4° C. Incubations were terminated by rapid filtration through Unifilter-96 plates (Packard Instrument Company) and glass filters GF/C (Perkin Elmer) presoaked for 1 hr in polyethylenimine (0.3%) and washed 3 times with 1 ml of cold binding buffer. After addition of 45 si of Microscint 40 (PerkinElmer) the Unifilter-96 plate was sealed and after 1 hr the ratioactivity counted using a TopCount Microplate Scintillation Counter (Packard Instrument Company)."
+      },
+      "total_budget": 21,
+      "additional_budget": 20,
+      "file": "environments/bindingdb_patents_0b52ad04d0f7bbbe__8969df439a27.json.gz",
+      "original_sha256": "74c3694b4c1bb8587af338f77d964cca8ff2d9342cfa5a97b4b17ca5ed5e2d0b",
+      "sha256": "d9747d20e9ded86dc0eedf3dfd7c3e9d7ed3a045464513ee58bd848239fccf6b"
+    },
+    {
+      "environment_id": "bindingdb_patents_11e9681a4a8ebe9e__b03db44cc7fb",
+      "provenance_group": "prov_ea2ba6f4a4c948d3df40",
+      "target": "Diacylglycerol kinase zeta",
+      "start_id": "mol_a125c36fef7438da2108",
+      "id_key": "536f6cb21dc68841fdfa7055f0c469afe48560b1b350398889a7e995190a9ca2",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Diacylglycerol kinase zeta.",
+        "assay_description": "Experimental endpoint: IC50 for Diacylglycerol kinase zeta. Source assay label: Biochemical DGK IC50 Assays. Method excerpt: Enzymatic reactions of DGKζ, DGKα and DGKδ were performed using ADP-Glo assay with lipid micelle substrate. The resulted product was resuspended in buffer containing 25 mM HEPES pH 7.0, 0.5 mM EDTA and 160 mM Octyl P-D glucopyranoside by vigorous mixing and ultrasonic (IID, Scientz). Final concentration in reaction. Enzyme (nM)ATP (μM)DAG (μM)DGKα 7.5 140 80DGKδ 10 140 80DGKζ 0.5 140 80[1096]. The inhibition activities testing for the compound disclosed herein were carried out at room temperature in assay buffer containing 50 mM HEPES, 10 mM MgCl2, 0.01% BSA, 0.1 mM Na3VO4, 0.005% Tween-20 and 0.01 mM CaCl2. Compounds in DMSO were dispensed into wells of a black 384 well plate (Corning 4514) using D300e digital dispenser (Tecan). The ranges of compounds final concentration were 1.55-10000 nM or 23.3-150000 nM. 3 μL 2× enzyme solution was added to wells. After incubation for 1 hour, 3 μL 2× substates solution containing 160 μM DAG and 280 μM ATP was added to the wells to initiate reaction. After 1 hour reaction, 5 μL ADP-Glo reagent (Promga V9101) was added and incubated for 40 minutes. 10 μL Kinase Detection reagent was added and incubated for 30 minutes. Luminescence was measured on a microplate reader (PHERAstar FSX, BMG labtech). The IC50s are calculated based on inhibition of enzyme activity in the presence of increasing concentrations of compounds."
+      },
+      "total_budget": 5,
+      "additional_budget": 4,
+      "file": "environments/bindingdb_patents_11e9681a4a8ebe9e__b03db44cc7fb.json.gz",
+      "original_sha256": "7f636cc2e8c38f911007dede1c28c04bae9e1b87f744545906714b8196399fcb",
+      "sha256": "b94e9882231c012343f05387043d0a3971c88fc1aa5cec9515e39e2c7a884eb7"
+    },
+    {
+      "environment_id": "bindingdb_patents_148b070602b16f31__5587a6289dc6",
+      "provenance_group": "prov_2c9208009238800e0f11",
+      "target": "Lysophosphatidic acid receptor 1",
+      "start_id": "mol_f85d0c2c31f855c4f6b6",
+      "id_key": "524015cb44e5c8da14be3b52f47f5f8d43f413adb8835c085127cedcf0ad2334",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured EC50 potency for Lysophosphatidic acid receptor 1.",
+        "assay_description": "Experimental endpoint: EC50 for Lysophosphatidic acid receptor 1. Source assay label: Calcium Mobilization Assay. Method excerpt: CHO-K1 EDG2 cells (DiscoverX cat #93-0644C2) expressing human LPAR1 (NM_001401.3) were seeded in a total volume of 25 μL of Dulbecco's Modification of Eagle's Medium (DMEM) with 10% Fetal Bovine Serum, 1× PenStrepGlutamine, 300 μg/ml Hygromycin, and 800 μg/ml G418 into 384-well tissue culture plate (Grenier #781091) at 15,000 cells/well and incubated at 37° C. overnight. Prior to testing, 25 μL Calcium Loading Dye Component A (FLIPR Calcium 6 Assay Kit Molecular Device #R8190) and 2.5 mM Probenecid (Invitrogen #P36400, prepared fresh) in Hank's Balanced Salt Solution (Corning #21-023-CV), 20 mM HEPES (Corning #25-060-CI), 0.1% Bovine Serum Albumin (Sigma-Aldrich #A7906-500G) was add to the cells for 60 minutes at 37° C.Agonist dose curves of LPA 18:2 (Avanti Polar Lipids cat #857138, 0.5 nM to 10 μM) were recorded to determine the LPA 18:2 EC80 for subsequent antagonist assays. For agonist dose curves, cells were removed from the incubator 2 hours after dye loading and transferred to the FLIPR Tetra instrument (Molecular Devices, San Jose, CA). Calcium mobilization was monitored for 5 min and 10 μL 6×LPA in HBSS/20 mM Hepes/0.1% bovine serum albumin (BSA) was added to the cells 5 seconds into the assay.To determine the LPAR1 antagonist activity of test compounds, cells were pre-incubated with test compound at a dose range of 0.5 nM to 10 μM, followed by LPA at EC80 concentration (100 nM). After dye loading, cells were removed from the incubator and 0.3 μL of 200× antagonist was added. Cells were incubated for 60 minutes at 37° C. Calcium mobilization was monitored for 3.5 minutes and 10 μL 6× EC80 LPA in HBSS, 20 mM HEPES, and 0.1% BSA was added to the cells 5 seconds into the assay."
+      },
+      "total_budget": 27,
+      "additional_budget": 26,
+      "file": "environments/bindingdb_patents_148b070602b16f31__5587a6289dc6.json.gz",
+      "original_sha256": "32ac49cef75e0f57adbcd54d3012f82ce88bd944f5d1893b67d2971409167e7b",
+      "sha256": "df1429e201529b392bae6c61a6a4f60cd3e06ede279ad89402831abc74b17519"
+    },
+    {
+      "environment_id": "bindingdb_patents_1a59bae56bc67353__29464ddd6d08",
+      "provenance_group": "prov_b66e42802f71f2ff818a",
+      "target": "Tyrosine-protein kinase BTK",
+      "start_id": "mol_c3e0e6abe8f76b61f69e",
+      "id_key": "4144f176a483add278153d35ceb7b611a3fe6c80fb3f5686023e22a9bbb40953",
+      "stratum": "random",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Tyrosine-protein kinase BTK.",
+        "assay_description": "Experimental endpoint: IC50 for Tyrosine-protein kinase BTK. Source assay label: Kinase Lanthascreen Binding Assay. Method excerpt: A BTK kinase lanthascreen binding assay monitors compound binding to unphosphorylated-BTK kinase domain (UP-BTK), by competing with a fluorescent labeled tracer. UP-BTK, consisting of the kinase domain of non-phosphorylated BTK protein (389-659aa), was produced in a Baculovirus/insect cell expression system. Into a 384-well plate, 2 ng of GST-tagged human BTK (389-659aa) was incubated with compound, 50 nM of Tracer 236 and 2 nM anti-GST antibody for 60 minutes using an optimized Lanthascreen assay. After 60 minutes, plates were read at 340 nM and 615/665 nM in an Infinite F500 (Tecan)."
+      },
+      "total_budget": 16,
+      "additional_budget": 15,
+      "file": "environments/bindingdb_patents_1a59bae56bc67353__29464ddd6d08.json.gz",
+      "original_sha256": "77c4cf565c2733500e35bb3ee92736d21d6e484933d9965172b6f29de60a95c5",
+      "sha256": "688d32d3ed178f0ea0dde8803f93c02072fd940fec0df63e1201260728099a74"
+    },
+    {
+      "environment_id": "bindingdb_patents_1b51bd832d1bf058__ccbc10ea04da",
+      "provenance_group": "prov_b1fb4b2532bce917d473",
+      "target": "Proto-oncogene tyrosine-protein kinase receptor Ret",
+      "start_id": "mol_0899c31951fa8c282df2",
+      "id_key": "a9653a095d74dfb64510d1d6491e1ca0a43888552c30ddb7ba0706aac0a58d0f",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Proto-oncogene tyrosine-protein kinase receptor Ret.",
+        "assay_description": "Experimental endpoint: IC50 for Proto-oncogene tyrosine-protein kinase receptor Ret. Source assay label: Enzyme Assay. Method excerpt: Wildtype and V804M mutant: Compounds of Formula I were screened for their ability to inhibit wildtype and V804M mutant RET kinase using CisBio's HTRF KinEASE -TK assay technology. Briefly, N-terminal GST tagged recombinant human RET cytoplasmic domain (aa 658-end) from Eurofins (0.25 nM RET; Catalog No. 14-570M) or N-terminal GST tagged recombinant human V804M mutant RET cytoplasmic domain (aa 658-end) from Millipore (0.25 nM enzyme; Catalog No. 14-760) was incubated with 250 nM TK-substrate biotin (CisBio, part of Catalog No. 62TK0PEC) and 1 mM ATP along with test compound in a buffer consisting of 25 mM HEPES pH 7.4, 10 mM MgCl2, 0.01% Triton X-100, and 2% DMSO in a volume of 8 μL. Compounds were typically prepared in a threefold serial dilution in DMSO and added to the assay to give the appropriate final concentration. After a 30-minute incubation at 22° C., the reaction was quenched by adding 8 μL of quench solution containing 31.25 nM Sa-XL665 and 1×TK-ab-Cryptate in HTRF detection buffer (all from CisBio, part of Cat. After a 1 hour incubation at 22° C., the extent of reaction was determined using a PerkinElmer EnVision multimode plate reader via HTRF dual wavelength detection, and the percent of control (POC) was calculated using a ratiometric emission factor. 100 POC was determined using no test compounds and 0 POC was determined using pre-quenched control reactions."
+      },
+      "total_budget": 64,
+      "additional_budget": 63,
+      "file": "environments/bindingdb_patents_1b51bd832d1bf058__ccbc10ea04da.json.gz",
+      "original_sha256": "6b1d00c855d9e5e25085f6e491a65f6a9d3c0afac3e7fa6c3ca19bd266548de8",
+      "sha256": "f578ed185e9906f5d2421308497a550de4ae3e239abef6e3a769c9aedde71584"
+    },
+    {
+      "environment_id": "bindingdb_patents_1b809c1d124b4225__8917884a3726",
+      "provenance_group": "prov_5484d5756af39e290c53",
+      "target": "Coagulation factor IX",
+      "start_id": "mol_0922bd75ff049a37c610",
+      "id_key": "19f81715abe1c2e83540c6c1b37666a1d9908afb3286f5fc83d8fa9b0a471eca",
+      "stratum": "random",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Coagulation factor IX.",
+        "assay_description": "Experimental endpoint: IC50 for Coagulation factor IX. Source assay label: Not found. A detailed method description is not available in this context."
+      },
+      "total_budget": 8,
+      "additional_budget": 7,
+      "file": "environments/bindingdb_patents_1b809c1d124b4225__8917884a3726.json.gz",
+      "original_sha256": "d7576c804d56723a0b1ca46f0a59bd41b5bcf73ee9e5c92b0fc7e84fc3cbdbfc",
+      "sha256": "f2e53a46c269ec7d3965ac460333f1506fc1c36647d3a98ae967c9c8cb542c45"
+    },
+    {
+      "environment_id": "bindingdb_patents_1d09464dda1574c7__d67a00369083",
+      "provenance_group": "prov_d70df9b95284d53cfd2c",
+      "target": "Prostaglandin E synthase",
+      "start_id": "mol_118368171f8a26e6ace1",
+      "id_key": "7d1589f1bb2a1c5e820de65b92a2e720039be900f8d80c09f25ff7fa941e7ba2",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Prostaglandin E synthase.",
+        "assay_description": "Experimental endpoint: IC50 for Prostaglandin E synthase. Source assay label: Inhibition Assay. Method excerpt: mPGES-1 microsome fractions were prepared from CHO-K1 cells transiently transfected with plasmid encoding the human mPGES-1cDNA. Microsomes were diluted with potassium phosphate buffer containing reduced glutathione (pH7.4), and DMSO containing test compound or DMSO alone was added (such that DMSO final concentration would be 1% in each) and incubated at 4° C. for 20 minutes. Then, the enzymatic reactions were initiated by the addition of PGH2 substrate (final concentration 1 μM) and incubated at 4° C. for 60 seconds. The reaction was terminated by the addition of a citrate solution (final citrate concentration 50 mM) containing ferric chloride (final concentration 1 mg/mL). PGE2 production in the enzyme reaction aliquot was measured using HTRF kit (Cisbio International, catalogue #62P2APEC)."
+      },
+      "total_budget": 21,
+      "additional_budget": 20,
+      "file": "environments/bindingdb_patents_1d09464dda1574c7__d67a00369083.json.gz",
+      "original_sha256": "75732e67738bf6c7f0d42efd11f5f8adeb2d8759c5d91e0ef716ff02d1b268d0",
+      "sha256": "db9239100314c4c6268409701e47a9535a9e8b080c45dfb942beffa60f2b1643"
+    },
+    {
+      "environment_id": "bindingdb_patents_1f43878841238246__2fef7a243800",
+      "provenance_group": "prov_17740120e1c973a22836",
+      "target": "Toll-like receptor 9",
+      "start_id": "mol_47d91d8e5176d4e02c23",
+      "id_key": "ace2d3221d4065823cfe7016cbb5d1e813170041d546a111837c49ddcc504232",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Toll-like receptor 9.",
+        "assay_description": "Experimental endpoint: IC50 for Toll-like receptor 9. Source assay label: Inhibition Reporter Assay. Method excerpt: HEK-Blue-cells (Invivogen) overexpressing human TLR7, TLR8 or TLR9 receptors were used for screening inhibitors of these receptors using an inducible SEAP (secreted embryonic alkaline phosphatase) reporter gene under the control of the IFN-β minimal promoter fused to five NF-κB and AP-1-binding sites. Briefly, cells are seeded into Greiner 384 well plates (15000 cells per well for TLR7, 20,000 for TLR8 and 25,000 for TLR9) and then treated with test compounds in DMSO to yield a final dose response concentration range of 0.05 nM-50 μM. After a 30 minute compound pre-treatment at room temperature, the cells are then stimulated with a TLR7 ligand (gardiquimod at a final concentration of 7.5 μM), TLR8 ligand (R848 at a final concentration of 15.9 μM) or TLR9 ligand (ODN2006 at a final concentration of 5 nM) to activate NF-κB and AP-1 which induce the production of SEAP. After a 22 hour incubation at 37° C., 5% CO2, SEAP levels are determined with the addition of HEK-Blue Detection reagent (Invivogen), a cell culture medium that allows for detection of SEAP, according to manufacturer's specifications."
+      },
+      "total_budget": 76,
+      "additional_budget": 75,
+      "file": "environments/bindingdb_patents_1f43878841238246__2fef7a243800.json.gz",
+      "original_sha256": "cb46338f8d32065fb7e6db5fe5ffd298c03cf9563420e127d41bdc81c6ea6047",
+      "sha256": "df94431c8095632c37b1bced672f9c6e40c1221634a09ebe5f0cf0824f33f3fe"
+    },
+    {
+      "environment_id": "bindingdb_patents_1f478f191dd6df5f__1b7febc66680",
+      "provenance_group": "prov_574b1b0b58cd1d94d370",
+      "target": "Dual specificity tyrosine-phosphorylation-regulated kinase 1A",
+      "start_id": "mol_346193c5b8aebb25c8c7",
+      "id_key": "1c56ab27a3aedf6606b658edefe42bb45656f6de839109de45ba7b81b5a0c64e",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured EC50 potency for Dual specificity tyrosine-phosphorylation-regulated kinase 1A.",
+        "assay_description": "Experimental endpoint: EC50 for Dual specificity tyrosine-phosphorylation-regulated kinase 1A. Source assay label: The screening assay for DYRK1A kinase activity. Method excerpt: Each compound was dissolved in DMSO as a 10 mM stock and used to prepare compound source plates. This is a non-radioactive assay using fluorescence resonance energy transfer (FRET) between coumarin and fluorescein to detect kinase activity which is represented as a ratio of coumarin emission/fluorescein emission.Briefly, recombinant DYRK1A kinase, ATP and Ser/Thr peptide 18 were prepared in 1× Kinase buffer to final concentrations of 0.19 μg/mL, 30 μM, and 4 μM respectively. The mixture was allowed to incubate with the representative compounds for one hour at room temperature. Unphosphorylated ( 0% Control ) and phosphorylated ( 100% control ) forms of Ser/Thr 18 served as control reactions. Additionally, an 11-point dose-response curve of Staurosporine (1 uM top) was run to serve as a positive compound control.After incubation, Development Reagent A was diluted in Development Buffer then added to the reaction and allowed to further incubate for one hour at room temperature. The plate was read at Ex 400 Em 455 to detect the coumarin signal and Ex 400 Em 520 to measure the signal (EnVision Multilabel Plate Reader, PerkinElmer).The Emission ratio (Em) was calculated as a ratio of the coumarin (C) emission signal (at 445 nm)/Fluorescein (F) emission signal (at 520 nm). The percent phosphorylation was then calculated using the following formula: [1−((Em ratio×F100%)−C100%)/((C0%−C100%)+(Em ratio×(F100%−F0%)))]."
+      },
+      "total_budget": 27,
+      "additional_budget": 26,
+      "file": "environments/bindingdb_patents_1f478f191dd6df5f__1b7febc66680.json.gz",
+      "original_sha256": "c3375761f98f648e6776553183e58b5486d05c2396a9b9bc91c1826063d4938e",
+      "sha256": "93e9833d5c76ce0d59f0181a073b03c177bc4b41c256a537df3f6d54c43dea53"
+    },
+    {
+      "environment_id": "bindingdb_patents_1f5ed2867a4cd812__2ad86e890ca7",
+      "provenance_group": "prov_1f29a8e99381abbcd95f",
+      "target": "Dual specificity tyrosine-phosphorylation-regulated kinase 1A",
+      "start_id": "mol_a7ee2abffdcbad04b033",
+      "id_key": "df1cb631dd3c238731a4f228a095866273497010647ba0eaed45aeadb93bb459",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured EC50 potency for Dual specificity tyrosine-phosphorylation-regulated kinase 1A.",
+        "assay_description": "Experimental endpoint: EC50 for Dual specificity tyrosine-phosphorylation-regulated kinase 1A. Source assay label: Z-lyte Assay. Method excerpt: This is a non-radioactive assay using fluorescence resonance energy transfer (FRET) between coumarin and fluorescein to detect kinase activity which is represented as a ratio of coumarin emission/fluorescein emission.Briefly, recombinant DYRK1A kinase, ATP and Ser/Thr peptide 18 were prepared in 1x Kinase buffer to final concentrations of 0.19 uMg/mL, 30 uM, and 4 uM respectively. The mixture was allowed to incubate with the representative compounds for one hour at room temperature. Additionally, an 11-point dose-response curve of Staurosporine (1 M top) was run to serve as a positive compound control.After incubation, Development Reagent A was diluted in Development Buffer then added to the reaction and allowed to further incubate for one hour at room temperature. The plate was read at Ex 400 Em 455 to detect the coumarin signal and Ex 400 Em 520 to measure the signal (EnVision Multilabel Plate Reader, PerkinElmer)."
+      },
+      "total_budget": 27,
+      "additional_budget": 26,
+      "file": "environments/bindingdb_patents_1f5ed2867a4cd812__2ad86e890ca7.json.gz",
+      "original_sha256": "e394a8c126672b0f6d7a4312640bfa15e14b07c90d194529cf24c9da24d384e0",
+      "sha256": "eeae297901c2176e75bcf789d72fb13fad00648cda3790603259e97cd4b5b3dc"
+    },
+    {
+      "environment_id": "bindingdb_patents_23be7c8f85892cab__edb3130a391b",
+      "provenance_group": "prov_3a8b93d7b161b0fbcbc0",
+      "target": "Flap endonuclease 1",
+      "start_id": "mol_59a836e50f229e494aa4",
+      "id_key": "b5eb7cc1580255731cd0f86f55542d6d03326174e626d63b0432ef2c73c98515",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured Ki potency for Flap endonuclease 1.",
+        "assay_description": "Experimental endpoint: Ki for Flap endonuclease 1. Source assay label: Binding Assay. Method excerpt: The assay below is used to test the modulatory activity of compounds against FLAP. Human and mouse FLAP-encoding DNA was amplified by polymerase chain reaction and cloned into pFastBac1 (Invitrogen) with a NH2-terminal 6-His tag for expression in Spodoptera frugiperda (Sf-9) cells. The FLAP binding assay is performed in HTRF format (homogeneous time resolved fluorescence). FLAP-containing membranes (1 μg/well final for human) are incubated in the presence of the HTRF ligand, [5-[({[2-(2-{3-[3-(tert-butylsulfanyl)-1-(4-chlorobenzyl)-5-(quinolin-2-ylmethoxy)-1H-indol-2-yl]-2,2-dimethylpropanoyl}hydrazino)-2-oxoethyl]sulfanyl}acetyl)amino]-2-(6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid] (25 nM final), a terbium labeled anti-His tag antibody (0.5 ng/well final, from Cisbio) and compounds. The reaction is allowed to proceed for two hours after which the plate is read on an Envision plate reader in HTRF mode. Data are expressed as a HTRF ratio.For human FLAP binding assays, data are analyzed with 3DX Explorer software. Each run comprises two plates and each plate includes duplicates. Data from each plate is averaged and data are imported into 3DX."
+      },
+      "total_budget": 27,
+      "additional_budget": 26,
+      "file": "environments/bindingdb_patents_23be7c8f85892cab__edb3130a391b.json.gz",
+      "original_sha256": "633309e8cd1b2da4f98c03ad955a2bff4b840d49821c06c66d433d40c9f2bed8",
+      "sha256": "0cbbc649a99516194fc78c7fe501bb067d45247488f92dd82aad62d578d8fdc8"
+    },
+    {
+      "environment_id": "bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5",
+      "provenance_group": "prov_504afef528d520d30d12",
+      "target": "cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A",
+      "start_id": "mol_8a1ac9c7cd6a49b0958b",
+      "id_key": "08e27f1c7da85826d530bc744689cb7b9505beb2103bae37bf0995765b4fa95f",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A.",
+        "assay_description": "Experimental endpoint: IC50 for cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A. Source assay label: Enzyme Inhibition Assay. Method excerpt: To check the inhibition profile, 5 μL of serial diluted compounds were incubated with 5 μL of diluted PDE10 enzyme (BPS Bioscience, San Diego, Calif.) or tissue homogenate in a 384-well polystyrene assay plate (Corning, Corning, N.Y.) for 30 min at room temperature. After incubation, 10 μL of diluted fluorescein labeled cAMP or cGMP substrate were added and incubated for 60 min at room temperature. The reaction was stopped by adding 60 μL of diluted binding reagents and plates were read on an Envision (Perkin Elmer, Waltham, Mass.) for time resolved fluorescence resonance energy transfer."
+      },
+      "total_budget": 12,
+      "additional_budget": 11,
+      "file": "environments/bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5.json.gz",
+      "original_sha256": "d860e0e2bf7ba09097609640204de764fbe0dbc11b31956b04ece22f9213164c",
+      "sha256": "e20e5c8984b35b75fa86dc3c48a58b924670caa68fad2d044a9f28b4681ed83b"
+    },
+    {
+      "environment_id": "bindingdb_patents_2d94a70cec9e2abd__0f655717c59f",
+      "provenance_group": "prov_61cd574cf47cee68fca7",
+      "target": "Toll-like receptor 8",
+      "start_id": "mol_9003083891f02f3b93b0",
+      "id_key": "374ec6cd1301eee7243e4f0759f0313bdfdf30fbec14392b7227a280817232b4",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Toll-like receptor 8.",
+        "assay_description": "Experimental endpoint: IC50 for Toll-like receptor 8. Source assay label: TLR7/8/9 Inhibition Reporter Assays. Method excerpt: HEK-Blue-cells (Invivogen) overexpressing human TLR7, TLR8 or TLR9 receptors were used for screening inhibitors of these receptors using an inducible SEAP (secreted embryonic alkaline phosphatase) reporter gene under the control of the IFN-β minimal promoter fused to five NF-κB and AP-1-binding sites. Briefly, cells are seeded into Greiner 384 well plates (15000 cells per well for TLR7, 20,000 for TLR8 and 25,000 for TLR9) and then treated with test compounds in DMSO to yield a final dose response concentration range of 0.05 nM-50 μM. After a 30 minute compound pre-treatment at room temperature, the cells are then stimulated with a TLR7 ligand (gardiquimod at a final concentration of 7.5 μM), TLR8 ligand (R848 at a final concentration of 15.9 μM) or TLR9 ligand (ODN2006 at a final concentration of 5 nM) to activate NF-κB and AP-1 which induce the production of SEAP. After a 22 hour incubation at 37° C., 5% CO2, SEAP levels are determined with the addition of HEK-Blue Detection reagent (Invivogen), a cell culture medium that allows for detection of SEAP, according to manufacturer's specifications. The percent inhibition is determined as the % reduction in the HEK-Blue signal present in wells treated with agonist plus DMSO alone compared to wells treated with a known inhibitor."
+      },
+      "total_budget": 63,
+      "additional_budget": 62,
+      "file": "environments/bindingdb_patents_2d94a70cec9e2abd__0f655717c59f.json.gz",
+      "original_sha256": "b71d7a8b3d3d06a2c2e4205512ac552de50165ab651486db6a3015aaa5b20b35",
+      "sha256": "16dacfcde3215b0d99e62af2f6a8755b2f26e0667c8c89180a594975fdd70c96"
+    },
+    {
+      "environment_id": "bindingdb_patents_30d4647716da6ea6__c4cc04980421",
+      "provenance_group": "prov_89df0c2ced7d0a5185a0",
+      "target": "Lysine-specific histone demethylase 1A",
+      "start_id": "mol_70a60a692f823550f08c",
+      "id_key": "168ee242910f286ce1fbdf80f9328b9ca989b218734b11ec3bff4a87d51685f3",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Lysine-specific histone demethylase 1A.",
+        "assay_description": "Experimental endpoint: IC50 for Lysine-specific histone demethylase 1A. Source assay label: Inhibitory Activity (In Vitro). Method excerpt: Tranylcypromine (final concentration: 3 mM) was then added thereto to terminate the reaction. Finally, the intensity of fluorescence under the excitation light with a wavelength of 337 nm was measured with a PHERAstar FS (BMG Labtech) at two wavelengths: 620 nm and 665 nm. The demethylation level was calculated from the ratio of the fluorescence intensity at the two wavelengths, and the compound concentration at which demethylation was inhibited by 50% was defined as IC50 (nM)."
+      },
+      "total_budget": 6,
+      "additional_budget": 5,
+      "file": "environments/bindingdb_patents_30d4647716da6ea6__c4cc04980421.json.gz",
+      "original_sha256": "38de52987fa2eeec98f45d53b092f960ec9b774d97b1a9c2da5a300b58951200",
+      "sha256": "83dd0194e72b036237995b9469a9a178f5a518a39a9bf5e6bfc52fd1cb209493"
+    },
+    {
+      "environment_id": "bindingdb_patents_3108975f63ee1199__0150c5167487",
+      "provenance_group": "prov_c1d92c92222fe5757497",
+      "target": "Proto-oncogene tyrosine-protein kinase receptor Ret [G810R]",
+      "start_id": "mol_1135a9e62f15be999144",
+      "id_key": "87cb4d16ae4288e1cda5fdf51895b306ae5152bae6e2a190b4006ee1369a4063",
+      "stratum": "random",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Proto-oncogene tyrosine-protein kinase receptor Ret [G810R].",
+        "assay_description": "Experimental endpoint: IC50 for Proto-oncogene tyrosine-protein kinase receptor Ret [G810R]. Source assay label: HTRF Kinease-TK Assay. Method excerpt: The potency of a compound inhibiting G810R mutant RET kinase was determined using CisBio's HTRF Kinease-TK assay technology. The assays contained G810R mutant RET produced at Array Biopharma, Inc. (1 nM enzyme p1982 Lot. The kinase was incubated with 250 nM TK-substrate biotin (CisBio, part of Catalog #62TK0PEC) and 1 mM ATP along with test compound in a buffer consisting of 25 mM HEPES, pH 7.4, 10 mM MgCl2, 0.01% Triton X-100, and 2% DMSO in a volume of 8 μL. Compounds were typically prepared as a three-fold serial dilution in DMSO and added to the assay to give the appropriate final concentration. After a 60-min incubation at 22° C., the reaction was quenched by adding 8 μL of quench solution containing 31.25 nM Sa-XL665 and 1×TK-Ab-Cryptate in HTRF detection buffer (all from CisBio, part of cat #62TK0PEC). After a 1-h incubation at 22° C., the extent of reaction was determined using a PerkinElmer EnVision multimode plate reader via HTRF dual wavelength detection, and the percent of control (POC) was calculated using a ratiometric emission factor."
+      },
+      "total_budget": 50,
+      "additional_budget": 49,
+      "file": "environments/bindingdb_patents_3108975f63ee1199__0150c5167487.json.gz",
+      "original_sha256": "aa0f5a93c8d722259503d0b0d8239007e757311838530b035df8f38c92330d67",
+      "sha256": "d86e4754152d8a5bc16f2e1a4bd7d4b6a2269d3adbeb3e9f023e3bf186d95c16"
+    },
+    {
+      "environment_id": "bindingdb_patents_3198dfe43f2aa264__c179877a8288",
+      "provenance_group": "prov_54e068320e20e8fe9761",
+      "target": "Tyrosine-protein kinase BTK",
+      "start_id": "mol_d7f4c5382f00d59596d0",
+      "id_key": "1cf8cdd2fdfe701220b684575450bb879613fd891b8ecd556d00b649d7779f9a",
+      "stratum": "random",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Tyrosine-protein kinase BTK.",
+        "assay_description": "Experimental endpoint: IC50 for Tyrosine-protein kinase BTK. Source assay label: LANCE (Lanthanide Chelate Excite) TR-FRET (Time-resolved fluorescence resonance energy transfer) Assay. Method excerpt: BTK enzymatic activity was determined with the LANCE (Lanthanide Chelate Excite) TR-FRET (Time-resolved fluorescence resonance energy transfer) assay. In this assay, the potency (IC50) of each compound was determined from an eleven point (1:3 serial dilution; final compound concentration range in assay from 1 uM to 0.017 nM) titration curve using the following outlined procedure. To each well of a black non-binding surface Corning 384-well microplate (Corning Catalog #3820), 5 nL of compound (2000 fold dilution in final assay volume of 10 uL) was dispensed, followed by the addition of 7.5 uL of 1x kinase buffer (50 mM Hepes 7.5, 10 mM MgCl2, 0.01% Brij-35, 1 mM EGTA, 0.05% BSA & 1 mM DTT) containing 5.09 pg/uL (66.67 pM) of BTK enzyme (recombinant protein from baculovirus-transfected Sf9 cells: full-length BTK, 6HIS-tag cleaved). Following a 60 minute compound & enzyme incubation, each reaction was initiated by the addition of 2.5 uL 1x kinase buffer containing 8 uM biotinylated \"A5\" peptide (Biotin-EQEDEPEGDYFEWLE-NH2) (SEQ ID NO: 1), and 100 uM ATP. The final reaction in each well of 10 uL consists of 100 pM hBTK, 2 uM biotin-A5-peptide, and 25 uM ATP. Phosphorylation reactions were allowed to proceed for 120 minutes. Reactions were immediately quenched by the addition of 20 uL of 1x quench buffer (15 mM EDTA, 25 mM Hepes 7.3, and 0.1% Triton X-100) containing detection reagents (0.626 nM of LANCE-Eu-W1024-anti-phosphoTyrosine antibody, PerkinElmer and 86.8 nM of Streptavidin-conjugated Dylight 650, Dyomics/ThermoFisher Scientific). After 60 minutes incubation with detection reagents, reaction plates were read on a PerkinElmer EnVision plate reader using standard TR-FRET protocol."
+      },
+      "total_budget": 14,
+      "additional_budget": 13,
+      "file": "environments/bindingdb_patents_3198dfe43f2aa264__c179877a8288.json.gz",
+      "original_sha256": "46425ed542b40a913d95f5e16bf47240df1f95e4d311b14e0e1774700cd16709",
+      "sha256": "7ffc54a1b0ed0639d33f34c29b23628edac142c76dbe689ccedb8149a1b508bb"
+    },
+    {
+      "environment_id": "bindingdb_patents_324aa3b0f31f665c__6c65cb677d3b",
+      "provenance_group": "prov_ea7a94f6f2ff4c9ed275",
+      "target": "VIM-1 metallo-beta-lactamase",
+      "start_id": "mol_14b217d3d3849ac278d5",
+      "id_key": "a01bdb13df6323dc57ea5d908e8073e71f70b6831a534dab36606d7481d0319f",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for VIM-1 metallo-beta-lactamase.",
+        "assay_description": "Experimental endpoint: IC50 for VIM-1 metallo-beta-lactamase. Source assay label: Class B Enzyme Assay. Method excerpt: The Class B enzyme activities were measured in the presence of the test inhibitor in a fluorescence assay against a commercially available substrate consisting of a cephalosporin core linking 7-hydroxycoumarin to fluorescein (CCF2-FA). The enzyme (NDM-1, IMP-1 or VIM-1) and the substrate were diluted in 100 mM KH2PO4 buffer (pH 7) containing 0.005% Tween-20 and 10 μM ZnSO4. In the assay, the final concentration of enzyme was 1 pM, 2 pM and 30 pM for NDM-1, IMP-1 and VIM-1, respectively, and the final concentration of CCF2-FA was 1.25 μM. The test inhibitor was dissolved in dimethylsulfoxide and diluted 1:50 in the assay, resulting in a final concentration range of 20 uM to 0.00063 uM. In a 384-well microplate, the test inhibitor was incubated with the metallo-β-lactamase enzyme and the substrate for 2 hours at 25° C. Fluorescence at 460 nm following excitation at 405 nm was measured. The IC50 value was determined from semi-logarithmic plots of enzyme inhibition versus inhibitor concentration, with a curve generated using a 4-parameter fit."
+      },
+      "total_budget": 16,
+      "additional_budget": 15,
+      "file": "environments/bindingdb_patents_324aa3b0f31f665c__6c65cb677d3b.json.gz",
+      "original_sha256": "ca52c364c8f684b3c56c2372474300201bdad25d56e8fec8ad599c9fb8008096",
+      "sha256": "d63e13071ba0633d2a275a280ce91dc3f175c0fec3c414e3971b4901e2bee756"
+    },
+    {
+      "environment_id": "bindingdb_patents_3512a7e1a259179f__558f187e519b",
+      "provenance_group": "prov_09077fd4f4053e5919fb",
+      "target": "Bromodomain-containing protein 4 [352-457]",
+      "start_id": "mol_7fd064f631f5dbb728f9",
+      "id_key": "3e6268e1b616c07d596345127aee14d5e307e99885955b183c36277b4db761d6",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured Ki potency for Bromodomain-containing protein 4 [352-457].",
+        "assay_description": "Experimental endpoint: Ki for Bromodomain-containing protein 4 [352-457]. Source assay label: Bromodomain Domain Binding Assay. Method excerpt: An Alexa647-labeled BET-inhibitor was used as the fluorescent probe in the assay. Compound dilution series were prepared in DMSO via a 3-fold serial dilution from 2.5 mM to 42 nM. Compounds were then diluted 6:100 in assay buffer (20 mM Sodium Phosphate, pH 6.0, 50 mM NaCl, 1 mM Ethylenediaminetetraacetic acid disodium salt dihydrate, 0.01% Triton X-100, 1 mM DL-Dithiothreitol) to yield 3× working solutions. Six microliters (L) of the working solution was then transferred to white, low-volume assay plates (Costar #3673). A 1.5× assay mixture containing His-tagged bromodomain, Europium-conjugated anti-His antibody (Invitrogen PV5596) and the Alexa-647-conjugated probe molecule was also prepared. Twelve L of this solution were added to the assay plate to reach a final volume of 18 L. The final concentration of 1× assay buffer contains 2% DMSO, 50 M-0.85 nM compound, 8 nM His-tagged bromodomain, 1 nM Europium-conjugated anti-His-tag antibody and 100 nM or 30 nM probe (for BDI or BDII, respectively). After a one-hour incubation at room temperature, TR-FRET ratios were determined using an Envision multilabel plate reader (Ex 340, Em 495/520)."
+      },
+      "total_budget": 27,
+      "additional_budget": 26,
+      "file": "environments/bindingdb_patents_3512a7e1a259179f__558f187e519b.json.gz",
+      "original_sha256": "87ae3fb80840068782b6e24394cb427231aaed965aace1765f99fc398ecdcc1b",
+      "sha256": "8ef3f2f81e4c5ccb80d22b58bd15bd4d996b02bc3bf64853f95f038b51bb6222"
+    },
+    {
+      "environment_id": "bindingdb_patents_370b07345ce3937e__98e495200f83",
+      "provenance_group": "prov_447330957c0130e387e9",
+      "target": "Dual specificity tyrosine-phosphorylation-regulated kinase 1A",
+      "start_id": "mol_0047b58a34a82bb985cb",
+      "id_key": "a16d2f009366afb9f362228a1695939f9900ea7bbadeee262e2d71bb425b4d47",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured EC50 potency for Dual specificity tyrosine-phosphorylation-regulated kinase 1A.",
+        "assay_description": "Experimental endpoint: EC50 for Dual specificity tyrosine-phosphorylation-regulated kinase 1A. Source assay label: Kinase Assay. Method excerpt: This is a non-radioactive assay using fluorescence resonance energy transfer (FRET) between coumarin and fluorescein to detect kinase activity which is represented as a ratio of coumarin emission/fluorescein emission.Briefly, recombinant DYRK1A kinase, ATP and Ser/Thr peptide 18 were prepared in 1× Kinase buffer to final concentrations of 0.19 μg/mL, 30 μM, and 4 μM respectively. The mixture was allowed to incubate with the representative compounds for one hour at room temperature. Unphosphorylated ( 0% Control ) and phosphorylated ( 100% control ) forms of Ser/Thr 18 served as control reactions. Additionally, an 11-point dose-response curve of Staurosporine (1 uM top) was run to serve as a positive compound control.After incubation, Development Reagent A was diluted in Development Buffer then added to the reaction and allowed to further incubate for one hour at room temperature. The plate was read at Ex 400 Em 455 to detect the coumarin signal and Ex 400 Em 520 to measure the signal (EnVision Multilabel Plate Reader, PerkinElmer)."
+      },
+      "total_budget": 27,
+      "additional_budget": 26,
+      "file": "environments/bindingdb_patents_370b07345ce3937e__98e495200f83.json.gz",
+      "original_sha256": "85ff613558b609531bd027d32f0f59f1aff3284704d1fce06f3c8318266c1106",
+      "sha256": "1cfc57f3cee830eca9f98013277be6056475c18f9ed48e75bfdcff23cfb1e91e"
+    },
+    {
+      "environment_id": "bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3",
+      "provenance_group": "prov_7b3def4bccecbf7d4111",
+      "target": "Receptor tyrosine-protein kinase erbB-2",
+      "start_id": "mol_6407faff7c238fb071ba",
+      "id_key": "9b55d624b1b67b897bb5c5e592194c8780b0dd8bae2bfea9a6219e3832e9376c",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Receptor tyrosine-protein kinase erbB-2.",
+        "assay_description": "Experimental endpoint: IC50 for Receptor tyrosine-protein kinase erbB-2. Source assay label: ErbB Enzyme Assay. Method excerpt: The kinases were incubated with 250 nM TK-substrate biotin (CisBio, part of cat #62TK0PEC) at 1 mM ATP along with test compounds in a buffer consisting of 25 mM HEPES, pH 7.4, 10 mM MgCl2, 0.01% Triton X-100, and 2% DMSO in a volume of 8 uL. Compounds were prepared as a three-fold serial dilution in DMSO and added to the assay to give the appropriate final concentration. After 30-minute incubation at 22 C., the reaction was quenched by adding 8 uL of quench solution containing 62.5 nM Sa-XL665 and 0.25x TK-Ab-Cryptate in HTRF detection buffer (all from CisBio, part of cat #62TK0PEC). After a 1-hour incubation at 22 C., the extent of reaction was determined using a PerkinElmer EnVision multimode plate reader via HTRF dual wavelength detection, and the percent of control (POC) was calculated using a ratiometric emission factor."
+      },
+      "total_budget": 32,
+      "additional_budget": 31,
+      "file": "environments/bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3.json.gz",
+      "original_sha256": "419504254571fcec2710cc52abd6b8c0758aab9c258072e5faf1d3cabb132555",
+      "sha256": "a7149b76196d4346d8213ffc19a06f0f76a23b3079115b6d390287b28129d2b1"
+    },
+    {
+      "environment_id": "bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8",
+      "provenance_group": "prov_6e01e80b75cbe85e28b0",
+      "target": "Arachidonate 5-lipoxygenase-activating protein",
+      "start_id": "mol_3aa284e9feac475882cc",
+      "id_key": "0540c8833da5c6bc924eded829153cd8f2558c5b49fdd98af260ca313591b6e7",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured Ki potency for Arachidonate 5-lipoxygenase-activating protein.",
+        "assay_description": "Experimental endpoint: Ki for Arachidonate 5-lipoxygenase-activating protein. Source assay label: Homogeneous Time Resolved Fluorescence Assay. Method excerpt: The assay below is used to test the modulatory activity of compounds against FLAP. Human and mouse FLAP-encoding DNA was amplified by polymerase chain reaction and cloned into pFastBacl (Invitrogen) with a NH2-terminal 6-His tag for expression in Spodoptera frugiperda (Sf-9) cells. The FLAP binding assay is performed in HTRF format (homogeneous time resolved fluorescence). FLAP-containing membranes (1 ug/well final for human) are incubated in the presence of the HTRF ligand, [5-[({[2-(2-{3-[3-(tert-butylsulfanyl)-1-(4-chlorobenzyl)-5-(quinolin-2-ylmethoxy)-1H-indol-2-yl]-2,2-dimethylpropanoyl}hydrazino)-2-oxoethyl]sulfanyl}acetyl)amino]-2-(6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid]."
+      },
+      "total_budget": 5,
+      "additional_budget": 4,
+      "file": "environments/bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8.json.gz",
+      "original_sha256": "967303f21411199992334c3289b3be21d6d49ad1f7e9b08549ce58920fa2ff3a",
+      "sha256": "8d23b6c9cf2ea195b762e07f48066a7556f6ced3d5b4ed0e838e8ff7b35fbfbd"
+    },
+    {
+      "environment_id": "bindingdb_patents_40ae4ef199e5dbe4__13193ab9d943",
+      "provenance_group": "prov_3bc3ce9cce064409e4ad",
+      "target": "Isoform A of Ketohexokinase (Peripheral)",
+      "start_id": "mol_36261f616ac9fc0eb428",
+      "id_key": "577ae636e1a50c5359cf0d611a4073863ab52f69a9f145c16fa45445d54f72fb",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Isoform A of Ketohexokinase (Peripheral).",
+        "assay_description": "Experimental endpoint: IC50 for Isoform A of Ketohexokinase (Peripheral). Source assay label: KHK Biochemical Assay. Method excerpt: Compounds were tested for KHK enzyme inhibition in a high-throughput 384-well assay format using the ADP-Glo assay (Promega) in buffer consisting of 50 mM Hepes (pH 7.4), 140 mM KCl, 5 mM MgCl2 and 0.01% Triton-X. 0.2 nM. KHK-C or KHK-A enzyme was used in this assay with 0.5 mM (2×Km) ATP and 1.5 mM or 10 mM fructose (5×Km) for KHK-C and KHK-A, respectively. Compounds were serially diluted (1:3) in DMSO. The LabCyte ECHO Acoustic dispenser system was used to pre-spot the assay plates (384-well Non-Binding Surface plates, Corning, Catalog #3824) with 50 nL (200-fold final dilution) of compound.The compounds were pre-incubated with 5 μL of 2× final enzyme concentration for 30 minutes before adding 5 μL of 2× final concentration of ATP and fructose. The plates were incubated at room temperature for 4 hours before adding ADP-Glo reagent to quench the enzyme reaction, followed by incubation at room temperature for 1 hour. The ADP-Glo detection reagent was then added to the plates and luminescence was measured on the Envision plate reader after 1 hour. The addition of enzyme, substrates and ADP-Glo reagents to the plates was performed using the BioTEK EL406 liquid dispenser using the 5 μL dispensing cassette (BioTek 7170011). IC50 values were defined as the compound concentration that causes a 50% decrease in luminescence signal and were calculated using a sigmoidal dose-response model to generate curve fits."
+      },
+      "total_budget": 25,
+      "additional_budget": 24,
+      "file": "environments/bindingdb_patents_40ae4ef199e5dbe4__13193ab9d943.json.gz",
+      "original_sha256": "138eb963ccb7fa8de54aee6bc7d4f0dee11f3f28dbf7066790967d8749566063",
+      "sha256": "db28f853835bd1698a52038e15703f049cae5fa46191b2cb39e19b0b415faf82"
+    },
+    {
+      "environment_id": "bindingdb_patents_4766f12a6d4cb433__f32f74082730",
+      "provenance_group": "prov_cf601de770d9955cdd00",
+      "target": "Acetyl-CoA carboxylase 2",
+      "start_id": "mol_1ad1f8886b12c0b91836",
+      "id_key": "83710bab555d8d264404aaa4cae6da428c21494143be78e10d0ec9b6f94b570c",
+      "stratum": "random",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Acetyl-CoA carboxylase 2.",
+        "assay_description": "Experimental endpoint: IC50 for Acetyl-CoA carboxylase 2. Source assay label: Spectrophotometric 384 Well Assay. Method excerpt: Malonyl CoA formation by acetyl CoA carboxylases is stoichometrically linked to the consumption of ATP. ACC2 activity is measured in a NADH-linked kinetic method measuring ADP generated during the ACC reaction using a coupled lactate dehydrogenase/pyruvate kinase reaction.For biological testing, a human ACC2 construct which lacks the 128 amino acids at the N-terminus for increased solubility (nt 385-6966 in Genbank entry AJ575592) is cloned. The protein is then expressed in insect cells using a baculoviral expression system. Protein purification is performed by anion exchange.All compounds are dissolved in dimethyl sulfoxide (DMSO) to a concentration of 10 mM.Assay reactions are then carried out in 384-well plates, with hACC2 in an appropriate dilution and at final assay concentrations (f.c.) of 100 mM Tris (pH 7.5), 10 mM trisodium citrate, 25 mM KHCO3, 10 mM MgCl2, 0.5 mg/ml BSA, 3.75 mM reduced L-glutathione, 15 U/ml lactate dehydrogenase, 0.5 mM phosphoenolpyruvate."
+      },
+      "total_budget": 14,
+      "additional_budget": 13,
+      "file": "environments/bindingdb_patents_4766f12a6d4cb433__f32f74082730.json.gz",
+      "original_sha256": "cf0d2db6419ce9a9e3bd52b3a4cffb749a14f0492bfc7a4b735b13df00a5fd46",
+      "sha256": "f681c1a4b97b942f4b054a72f765c6df88f5fa6cd9ab447b02aa4ff474d31db1"
+    },
+    {
+      "environment_id": "bindingdb_patents_490e81e530b2dc42__4592c5a1bd72",
+      "provenance_group": "prov_b8379299b3acc21622c9",
+      "target": "Dual specificity tyrosine-phosphorylation-regulated kinase 1A",
+      "start_id": "mol_91a4d2b2c19416d32110",
+      "id_key": "3afb7d7b766544c720451892f4d828014fcc35708d4052e99672575865dfc655",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured EC50 potency for Dual specificity tyrosine-phosphorylation-regulated kinase 1A.",
+        "assay_description": "Experimental endpoint: EC50 for Dual specificity tyrosine-phosphorylation-regulated kinase 1A. Source assay label: The screening assay for DYRK1A kinase activity. Method excerpt: Each compound was dissolved in DMSO as a 10 mM stock and used to prepare compound source plates. This is a non-radioactive assay using fluorescence resonance energy transfer (FRET) between coumarin and fluorescein to detect kinase activity which is represented as a ratio of coumarin emission/fluorescein emission.Briefly, recombinant DYRK1A kinase, ATP and Ser/Thr peptide 18 were prepared in 1× Kinase buffer to final concentrations of 0.19 μg/mL, 30 μM, and 4 μM respectively. The mixture was allowed to incubate with the representative compounds for one hour at room temperature. Unphosphorylated ( 0% Control ) and phosphorylated ( 100% control ) forms of Ser/Thr 18 served as control reactions. Additionally, an 11-point dose-response curve of Staurosporine (1 uM top) was run to serve as a positive compound control.After incubation, Development Reagent A was diluted in Development Buffer then added to the reaction and allowed to further incubate for one hour at room temperature. The plate was read at Ex 400 Em 455 to detect the coumarin signal and Ex 400 Em 520 to measure the signal (EnVision Multilabel Plate Reader, PerkinElmer).The Emission ratio (Em) was calculated as a ratio of the coumarin (C) emission signal (at 445 nm)/Fluorescein (F) emission signal (at 520 nm). The percent phosphorylation was then calculated using the following formula: [1−((Em ratio×F100%)−C100%)/((C0%−C100%)+(Em ratio×(F100%−F0%)))]."
+      },
+      "total_budget": 27,
+      "additional_budget": 26,
+      "file": "environments/bindingdb_patents_490e81e530b2dc42__4592c5a1bd72.json.gz",
+      "original_sha256": "b414d3a2ad9c397b581ed847afba8121384f1289cd6c081285dcc3cccef8a0c6",
+      "sha256": "2ec479bb4cdc97ff857a707e4e96a71ab7a518cdd5a98e32499e27977043ffb5"
+    },
+    {
+      "environment_id": "bindingdb_patents_4a1e2f2b656229f7__c16b823d47d5",
+      "provenance_group": "prov_520fa1dffbd196c716c8",
+      "target": "Proto-oncogene tyrosine-protein kinase receptor Ret (aa658-end)",
+      "start_id": "mol_b0b15110868884087300",
+      "id_key": "51ce0df2e25dd4bb2f27cff2b0219faf6c0d5509eea0bf129975b353aa711a5c",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Proto-oncogene tyrosine-protein kinase receptor Ret (aa658-end).",
+        "assay_description": "Experimental endpoint: IC50 for Proto-oncogene tyrosine-protein kinase receptor Ret (aa658-end). Source assay label: RET Enzyme Assay. Method excerpt: Compounds of Formula I were screened for their ability to inhibit wildtype and V804M mutant RET kinase using CisBio's HTRF KinEASE -TK assay technology. Briefly, N-terminal GST tagged recombinant human RET cytoplasmic domain (aa 658-end) from Eurofins (0.25 nM RET; Catalog No. 14-570M) or N-terminal GST tagged recombinant human V804M mutant RET cytoplasmic domain (aa 658-end) from Millipore (0.25 nM enzyme; Catalog No. 14-760) was incubated with 250 nM TK-substrate biotin (CisBio, part of Catalog No. 62TK0PEC) and 1 mM ATP along with test compound in a buffer consisting of 25 mM HEPES pH 7.4, 10 mM MgCl2, 0.01% Triton X-100, and 2% DMSO in a volume of 8 μL. Compounds were typically prepared in a threefold serial dilution in DMSO and added to the assay to give the appropriate final concentration. After a 30-minute incubation at 22° C., the reaction was quenched by adding 8 μL of quench solution containing 31.25 nM Sa-XL665 and 1× TK-ab-Cryptate in HTRF detection buffer (all from CisBio, part of Cat. After a 1 hour incubation at 22° C., the extent of reaction was determined using a PerkinElmer EnVision multimode plate reader via HTRF dual wavelength detection, and the percent of control (POC) was calculated using a ratiometric emission factor. 100 POC was determined using no test compounds and 0 POC was determined using pre-quenched control reactions."
+      },
+      "total_budget": 63,
+      "additional_budget": 62,
+      "file": "environments/bindingdb_patents_4a1e2f2b656229f7__c16b823d47d5.json.gz",
+      "original_sha256": "23efa37591625eb285c71b54461e12e24cbf48dada732fb0c6e532dab7b870a6",
+      "sha256": "f39ba6919ec1e21cda58ce4177f0e6200463ae4e9b8b3fcfa46fd378cf27969a"
+    },
+    {
+      "environment_id": "bindingdb_patents_4aa7474cf8af0960__2f1e7bba4bc4",
+      "provenance_group": "prov_37d0413c03e587bd902b",
+      "target": "Sodium channel protein type 8 subunit alpha",
+      "start_id": "mol_cfdcea8c43cc74a41bc4",
+      "id_key": "f9a11ed11c90ed65c9b32b2f93cb1f3ea0059b9c6c78bc2ed3f28425dcf076b4",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Sodium channel protein type 8 subunit alpha.",
+        "assay_description": "Experimental endpoint: IC50 for Sodium channel protein type 8 subunit alpha. Source assay label: Sodium Influx Assay (In Vitro Assay). Method excerpt: This sodium influx assay employs the use of the cell permeable, sodium sensitive dye ANG2 to quantify sodium ion influx through sodium channels which are maintained in an open state by use of sodium channel modulators. This high throughput sodium influx assay allows for rapid profiling and characterization of sodium channel blockers.In general, Trex HEK293 cells were stably transfected with an inducible expression vector containing the full-length cDNA coding for the desired human sodium channel α-subunit and with an expression vector containing full length cDNA coding for the β1-subunit. Sodium channel expressing cell lines were induced with tetracycline (1 μg/mL) and plated on 384-well PDL-coated plates at a density of 25K-30K cells/well in culture media (DMEM, containing 10% FBS and 1% L-glutamine). After overnight incubation (37° C., 5% CO2), culture media was removed and cells were loaded with 5 uM ANG2 dye for 1-1.5 h in Buffer 1 (155 mM NMDG, 5 mM KCl, 2 mM CaCl2, 1 mM MgCl2, 10 mM HEPES, 10 mM glucose, adjusted with Tris to pH 7.4). Access dye was removed and cells were incubated with test compounds for 1 hr in buffer 1 containing sodium channel modulator(s) at room temperature. Hamamatsu FDSS ρCell was used to perform a 1:1 addition of Na/K challenge buffer (140 mM NaCl, 20 mM HEPES, 1 mM CaCl2, 15 mM KCl, 1 mM MgCl2, 10 mM glucose, adjusted with Tris to pH 7.4) and simultaneously read plates at excitation wavelength of 530 nm and emission wavelength set at 558 nm."
+      },
+      "total_budget": 16,
+      "additional_budget": 15,
+      "file": "environments/bindingdb_patents_4aa7474cf8af0960__2f1e7bba4bc4.json.gz",
+      "original_sha256": "d986583c7068a06a2098f366d6913d8370015b5b6db1eb81e0a212c3ce8920fb",
+      "sha256": "e41cc276731c739e7982d777f9e3f170e3a40559b650a887125ba1185164e210"
+    },
+    {
+      "environment_id": "bindingdb_patents_4ab058a7349f707a__1c33521ebf56",
+      "provenance_group": "prov_d86b7ff48d92a47bcf21",
+      "target": "Lysine-specific histone demethylase 1A",
+      "start_id": "mol_280ce541da0a1d00cdff",
+      "id_key": "16fc80fd1357c4cf3dffd8c3b946412448386d923a9066eff957ce916bc8be81",
+      "stratum": "random",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Lysine-specific histone demethylase 1A.",
+        "assay_description": "Experimental endpoint: IC50 for Lysine-specific histone demethylase 1A. Source assay label: LSD1 Enzyme Activity Assay. Method excerpt: The effects of compounds on LSD1 enzyme activity are detected by an HTRF technology to evaluate their inhibition levels on LSD1 enzyme activity. First, 90PM test compound mother solution (dissolved in DMSO) is diluted for a 5-fold concentration gradient with DMSO successively to obtain a total of 8 concentrations of compound working solution 1 (90×). Then, 8 concentrations of working solution 1 are diluted for a 30-fold concentration gradient, i.e, 2 μL of working solution 1 is sucked and added to 58 μL of Buffer, and fully shaken and mixed well on a vortex mixer to obtain a total of 8 concentrations of screening compound working solution 2 (3×). In a 384-well shallow white plate, 2 μL of 3×LSD1 (Activemotif, 31426) enzyme solution and 2 μL of compound working solution 2 (3×) are sequentially added to each well, mixed well, and incubated at room temperature for 15 min; 2 μL of 3×H3K4mel (Anaspec, AS-64355-025) substrate solution is sequentially added to each well, mixed well, and incubated at room temperature for 60 min; 2 μL of stop solution (containing 5.4 mM 2-PCPA) is sequentially added to each well, mixed well, and incubated for 15 min at room temperature; and 4 μL of Eu-anti H3K4 (PerkinElmer, TRF0404-D) and allophycocyanin (Prozyme, PJ27S) premixed antibody (1:1) solution is sequentially added to each well, mixed well, and incubated at room temperature for 60 min. The 384-well plate is placed on a multifunctional microplate reader for reading values, an excitation light wavelength is set to 337 nm, and values at 620 nm and 665 nm are recorded."
+      },
+      "total_budget": 5,
+      "additional_budget": 4,
+      "file": "environments/bindingdb_patents_4ab058a7349f707a__1c33521ebf56.json.gz",
+      "original_sha256": "38695be2327582b3278b40b9848acba29d25619257db8a7fa7b05a116b80cdd1",
+      "sha256": "adb91c5b9a90facd334aae72460952abbc3beccbbdb1bbb9d452578d104d0950"
+    },
+    {
+      "environment_id": "bindingdb_patents_4ba51e6480b29267__fc5e0317e3ad",
+      "provenance_group": "prov_d22b24639e7ef1df9537",
+      "target": "Poly [ADP-ribose] polymerase 1",
+      "start_id": "mol_0bda995d2e2aefbe7e32",
+      "id_key": "3a7fd30743da14a221321272e49d6e56937e02f4e876b8520aa6851c7a09fceb",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured Ki potency for Poly [ADP-ribose] polymerase 1.",
+        "assay_description": "Experimental endpoint: Ki for Poly [ADP-ribose] polymerase 1. Source assay label: PARP Enzyme Inhibition Assay. Method excerpt: PARP1 assay was conducted in PARP assay buffer containing 50 mM Tris pH 8.0, 1 mM DTT, 4 mM MgCl2. PARP reactions contained 1.5 uM [3H]-NAD+ (1.6 uCi/mmol), 200 nM biotinylated histone H1, 200 nM sIDNA, and 1 nM PARP enzyme. Auto reactions utilizing SPA bead-based detection were carried out in 100 uL volumes in white 96 well plates. Reactions were initiated by adding 50 ul of 2xNAD+ substrate mixture to 50 uL of 2x enzyme mixture containing PARP and DNA. These reactions were terminated by the addition of 150 uL of 1.5 mM benzamide (~1000-fold over its IC50). 170 uL of the stopped reaction mixtures were transferred to streptavidin Flash Plates, incubated for 1 hour, and counted using a TopCount microplate scintillation counter."
+      },
+      "total_budget": 38,
+      "additional_budget": 37,
+      "file": "environments/bindingdb_patents_4ba51e6480b29267__fc5e0317e3ad.json.gz",
+      "original_sha256": "a3a8a2e5eb844dd1b296e6bdfc195970a51090540c8378989805c4ea02435920",
+      "sha256": "e17f609ce0841640a20a27db677c91634d578dfb79226e577f9f3517cbc30e1d"
+    },
+    {
+      "environment_id": "bindingdb_patents_4fadf2b515d89119__5b11a0512f29",
+      "provenance_group": "prov_6de758da9daad83aa5bf",
+      "target": "WD repeat-containing protein 5",
+      "start_id": "mol_68b288a82b5ecfab2255",
+      "id_key": "0fa6b42b9a30819def722a30064f36f67796819923b1ae7b3fcd2ac3f94f6019",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured Kd potency for WD repeat-containing protein 5.",
+        "assay_description": "Experimental endpoint: Kd for WD repeat-containing protein 5. Source assay label: Surface Plasmon Resonance (SPR) Assay. Method excerpt: Exemplary compounds of the application were dissolved in 100% DMSO at 10 mM, assayed fresh, and then stored at −20° C. for repeat studies and other experiments. The purified WDR5 protein has a molecular weight of 41976 Da.SPR studies were performed using a Biacore T200 instrument (GE Health Sciences Inc.). The running buffer used was HBS-EP (20 mM Hepes pH 7.4, 150 mM NaCl, 3 mM EDTA, 0.05% P-20) plus 5% DMSO with a flow rate of 40 μl/min. For SPR analysis, 5 different concentrations of each exemplary compound of the application were sprayed into 96 or 384 well plates using an HP D300 digital dispenser."
+      },
+      "total_budget": 8,
+      "additional_budget": 7,
+      "file": "environments/bindingdb_patents_4fadf2b515d89119__5b11a0512f29.json.gz",
+      "original_sha256": "ea07a30acec3970d91812b0051ed8ed9189eb247f747cb785f07a44f61edaf30",
+      "sha256": "add5e0aa114f1db53fea041eeb1eed459d300d10a3d926abf2a31ca1a2f2457a"
+    },
+    {
+      "environment_id": "bindingdb_patents_5028c555ce024c56__622b68146351",
+      "provenance_group": "prov_05b6c801e66ae9822ad7",
+      "target": "Toll-like receptor 8",
+      "start_id": "mol_32d8d695d8d2b6b4ff0e",
+      "id_key": "603643835b6f2457dd1667bc1431461931c17e06cb876110a213178269626d1f",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Toll-like receptor 8.",
+        "assay_description": "Experimental endpoint: IC50 for Toll-like receptor 8. Source assay label: TLR7/8/9 Inhibition Reporter Assays. Method excerpt: HEK-Blue -cells (Invivogen) overexpressing human TLR7, TLR8 or TLR9 receptors were used for screening inhibitors of these receptors using an inducible SEAP (secreted embryonic alkaline phosphatase) reporter gene under the control of the IFN-β minimal promoter fused to five NF-κB and AP-1-binding sites. Briefly, cells are seeded into Greiner 384 well plates (15000 cells per well for TLR7, 20,000 for TLR8 and 25,000 for TLR9) and then treated with test compounds in DMSO to yield a final dose response concentration range of 0.05 nM-50 μM. After a 30 minute compound pre-treatment at room temperature, the cells are then stimulated with a TLR7 ligand (gardiquimod at a final concentration of 7.5 μM), TLR8 ligand (R848 at a final concentration of 15.9 μM) or TLR9 ligand (ODN2006 at a final concentration of 5 nM) to activate NF-κB and AP-1 which induce the production of SEAP. After a 22 hour incubation at 37° C., 5% CO2, SEAP levels are determined with the addition of HEK-Blue Detection reagent (Invivogen), a cell culture medium that allows for detection of SEAP, according to manufacturer's specifications. The percent inhibition is determined as the % reduction in the HEK-Blue signal present in wells treated with agonist plus DMSO alone compared to wells treated with a known inhibitor."
+      },
+      "total_budget": 5,
+      "additional_budget": 4,
+      "file": "environments/bindingdb_patents_5028c555ce024c56__622b68146351.json.gz",
+      "original_sha256": "864c70543745a575292cd18a9098d96665cb5c635ea1d95813b9c91be71f39cd",
+      "sha256": "f5d6360df196f84fed647f70956a923d5c2135e1152e25b4920b6a2cb9c28a95"
+    },
+    {
+      "environment_id": "bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a",
+      "provenance_group": "prov_5c5f6c6c8818a59377f0",
+      "target": "Toll-like receptor 9",
+      "start_id": "mol_c163cf1370b91e6bce0c",
+      "id_key": "9f76bd2937dd6ceacfe5699412a79f0e3f0f799048700f182578ad37911f7d8c",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Toll-like receptor 9.",
+        "assay_description": "Experimental endpoint: IC50 for Toll-like receptor 9. Source assay label: Biological Assay. Method excerpt: HEK-Blue-cells (Invivogen) overexpressing human TLR7, TLR8 or TLR9 receptors were used for screening inhibitors of these receptors using an inducible SEAP (secreted embryonic alkaline phosphatase) reporter gene under the control of the IFN-β minimal promoter fused to five NF-κB and AP-1-binding sites. Briefly, cells are seeded into Greiner 384 well plates (15000 cells per well for TLR7, 20,000 for TLR8 and 25,000 for TLR9) and then treated with test compounds in DMSO to yield a final dose response concentration range of 0.05 nM-50 μM. After a 30 minute compound pre-treatment at room temperature, the cells are then stimulated with a TLR7 ligand (gardiquimod at a final concentration of 7.5 μM), TLR8 ligand (R848 at a final concentration of 15.9 μM) or TLR9 ligand (ODN2006 at a final concentration of 5 nM) to activate NF-κB and AP-1 which induce the production of SEAP. After a 22 hour incubation at 37° C., 5% CO2, SEAP levels are determined with the addition of HEK-Blue Detection reagent (Invivogen), a cell culture medium that allows for detection of SEAP, according to manufacturer's specifications."
+      },
+      "total_budget": 90,
+      "additional_budget": 89,
+      "file": "environments/bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a.json.gz",
+      "original_sha256": "6de8f382fe920e3bd2551d33990e41d2e334f02b0fa8d0cf361e493d68416c80",
+      "sha256": "f950be553f6ab452003a182fdbdb48df2e8d5b76a2f467eda728840ccbb435e1"
+    },
+    {
+      "environment_id": "bindingdb_patents_5512469076f7e0b1__f541ec327d83",
+      "provenance_group": "prov_695d625e452de7361bee",
+      "target": "Sodium channel protein type 5 subunit alpha",
+      "start_id": "mol_bb8708cfa44506e81186",
+      "id_key": "6575402f4b9c1fefedf3049526176b21e7bc7bf3e2bbd59f7e813457a3b0d6a5",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Sodium channel protein type 5 subunit alpha.",
+        "assay_description": "Experimental endpoint: IC50 for Sodium channel protein type 5 subunit alpha. Source assay label: In Vitro Assay. Method excerpt: In general, Trex HEK293 cells were stably transfected with an inducible expression vector containing the full-length cDNA coding for the desired human sodium channel α-subunit and with an expression vector containing full length cDNA coding for the β1-subunit. Sodium channel expressing cell lines were induced with tetracycline (1 μg/mL) and plated on 384-well PDL-coated plates at a density of 25K-30K cells/well in culture media (DMEM, containing 10% FBS and 1% L-glutamine). After overnight incubation (37° C., 5% CO2), culture media was removed and cells were loaded with 5 uM ANG2 dye for 1-1.5 h in Buffer 1 (155 mM NMDG, 5 mM KCl, 2 mM CaCl2, 1 mM MgCl2, 10 mM HEPES, 10 mM glucose, adjusted with Tris to pH 7.4). Access dye was removed and cells were incubated with test compounds for 1 hr in buffer 1 containing sodium channel modulator(s) at room temperature. Hamamatsu FDSS μCell was used to perform a 1:1 addition of Na/K challenge buffer (140 mM NaCl, 20 mM HEPES, 1 mM CaCl2, 15 mM KCl, 1 mM MgCl2, 10 mM glucose, adjusted with Tris to pH 7.4) and simultaneously read plates at excitation wavelength of 530 nm and emission wavelength set at 558 nm."
+      },
+      "total_budget": 15,
+      "additional_budget": 14,
+      "file": "environments/bindingdb_patents_5512469076f7e0b1__f541ec327d83.json.gz",
+      "original_sha256": "a5bf247250f7d360bae12ceb659580d1ef27fd424877f2c3b745f2ee2d9d247c",
+      "sha256": "10b4217f7229c6feb611c44b4b79b945f43b2eaf9d043a2ccc82bf1f07501cfb"
+    },
+    {
+      "environment_id": "bindingdb_patents_59a1196d03be83a6__b55af2a86f88",
+      "provenance_group": "prov_95bc39fede623857709c",
+      "target": "Solute carrier family 22 member 12",
+      "start_id": "mol_9964d66c139e3f87f9ac",
+      "id_key": "aa77275b807e4103c01c2d285e7952400f0874a3131d32553e4837b35dd10794",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Solute carrier family 22 member 12.",
+        "assay_description": "Experimental endpoint: IC50 for Solute carrier family 22 member 12. Source assay label: Inhibition Assay. Method excerpt: Assay compound plates were prepared by diluting the compounds of formula (I) with chloride-free buffer (125 mM Na-gluconate, 4.8 mM K-gluconate, 1.3 mM Ca-gluconate, 1.2 mM KH2PO4, 1.2 mM MgSO4, 5.6 mM D-glucose, 25 mM HEPES, pH 7.4 with NaOH) in 100% DMSO to a final concentration of 1% DMSO. [14C]-Uric Uric acid working stock was made by addition of radiolabeled compound to a final concentration of 120 nM in chloride-free buffer. In all wells, the final assay concentration of solvent (DMSO) was 0.25%; the final assay concentration of [14C]-uric acid was 30 nM in chloride-free buffer and the final compound of formula (I) concentrations ranged from 0 to 10 uM. The vehicle comparator was DMSO (i.e. no inhibition of uric acid transport) and the pharmacological blockade (i.e. 100% inhibition of uric acid transport) was defined by benzbromarone at 10 uM final assay concentration.After pre-incubation, cells were washed with 50 uL of chloride-free buffer."
+      },
+      "total_budget": 22,
+      "additional_budget": 21,
+      "file": "environments/bindingdb_patents_59a1196d03be83a6__b55af2a86f88.json.gz",
+      "original_sha256": "f1642c6304cfc909bb239c92fd862d916ce5fcd4dc242ea6513f1d66e6d43c27",
+      "sha256": "632942e7f35d3cf3feecabedf57c8dcbb6420b6b85ff1a6f858a59ab3b06ffdb"
+    },
+    {
+      "environment_id": "bindingdb_patents_5d6d5d51ff2f39f0__812b73425466",
+      "provenance_group": "prov_3e7e0ec0ccbb9d8e8790",
+      "target": "Toll-like receptor 8",
+      "start_id": "mol_c5d51e02bea5ab43ed94",
+      "id_key": "f36c5953b5c54893fe647e2e03434195ba610bb078df96ee67f6bed9969fff29",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Toll-like receptor 8.",
+        "assay_description": "Experimental endpoint: IC50 for Toll-like receptor 8. Source assay label: TLR7/8/9 Inhibition Reporter Assays. Method excerpt: HEK-Blue -cells (Invivogen) overexpressing human TLR7, TLR8 or TLR9 receptors were used for screening inhibitors of these receptors using an inducible SEAP (secreted embryonic alkaline phosphatase) reporter gene under the control of the IFN-β minimal promoter fused to five NF-κB and AP-1-binding sites. Briefly, cells are seeded into Greiner 384 well plates (15000 cells per well for TLR7, 20,000 for TLR8 and 25,000 for TLR9) and then treated with test compounds in DMSO to yield a final dose response concentration range of 0.05 nM-50 μM. After a 30 minute compound pre-treatment at room temperature, the cells are then stimulated with a TLR7 ligand (gardiquimod at a final concentration of 7.5 μM), TLR8 ligand (R848 at a final concentration of 15.9 μM) or TLR9 ligand (ODN2006 at a final concentration of 5 nM) to activate NF-κB and AP-1 which induce the production of SEAP. After a 22 hour incubation at 37° C., 5% CO2, SEAP levels are determined with the addition of HEK-Blue Detection reagent (Invivogen), a cell culture medium that allows for detection of SEAP, according to manufacturer's specifications. The percent inhibition is determined as the % reduction in the HEK-Blue signal present in wells treated with agonist plus DMSO alone compared to wells treated with a known inhibitor."
+      },
+      "total_budget": 62,
+      "additional_budget": 61,
+      "file": "environments/bindingdb_patents_5d6d5d51ff2f39f0__812b73425466.json.gz",
+      "original_sha256": "569d75ee6fc9f34e5ef2a3a3636cdc658ad3886c2b3837a5efa7adef551f3549",
+      "sha256": "bd527a100d571b0c0e31624dc04160b2398a2b50b4fec07b0dde2037e3bc25ec"
+    },
+    {
+      "environment_id": "bindingdb_patents_5ee6dbfd1335f01d__ea18a895ef7c",
+      "provenance_group": "prov_2f92e4ae13d81fc493f9",
+      "target": "Proto-oncogene Wnt-1",
+      "start_id": "mol_5f362429440ebf4858ef",
+      "id_key": "4aff921bfa8abdcb54cf5ea6b2a277aaea2da2233e70ee62d868a0d9de291e3f",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Proto-oncogene Wnt-1.",
+        "assay_description": "Experimental endpoint: IC50 for Proto-oncogene Wnt-1. Source assay label: Wnt activity assay. Method excerpt: Reporter cell lines were generated by stably transducing cells of cancer cell lines (e.g., colon cancer) with a lentiviral construct that include a Wnt-responsive promoter driving expression of the firefly luciferase gene.Lentiviral constructs were made in which the SP5 promoter, a promoter having eight TCF/LEF binding sites derived from the SP5 promoter, was linked upstream of the firefly luciferase gene. The SP5 promoter construct was used to transduce SW480 cells, a colon cancer cell line having a mutated APC gene that generates a truncated APC protein, leading to de-regulated accumulation of β-catenin. A control cell line was generated using another lentiviral construct containing the luciferase gene under the control of the SV40 promoter which does not require β-catenin for activation.Cultured SW480 cells bearing a reporter construct were distributed at approximately 10,000 cells per well into 384 well multiwell plates. A series of control wells for each cell type received only buffer and compound solvent. Readings were normalized to DMSO only treated cells, and normalized activities were then used for the IC50 calculations."
+      },
+      "total_budget": 19,
+      "additional_budget": 18,
+      "file": "environments/bindingdb_patents_5ee6dbfd1335f01d__ea18a895ef7c.json.gz",
+      "original_sha256": "a94e9cbf948f3fe0fc82cf2dc6336d5732d154219463ad6dee1adf39aeab8e33",
+      "sha256": "eb346ed22cfdb2cce2a769f07762a7d8f326478248173af0062c59a10e35869a"
+    },
+    {
+      "environment_id": "bindingdb_patents_629164d6b1a64627__8706672c487b",
+      "provenance_group": "prov_70b519a14c87c7f1fc6d",
+      "target": "Proteinase-activated receptor 4",
+      "start_id": "mol_7d0d0e9e145b1d58fea6",
+      "id_key": "f728d306b6649eb288a242d68c3cd9da877d0f684d2b3b73917a3e04afdd75b2",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Proteinase-activated receptor 4.",
+        "assay_description": "Experimental endpoint: IC50 for Proteinase-activated receptor 4. Source assay label: FLIPR Assay. Method excerpt: The FLIPR assay is an exemplary in vitro assay for measuring the activity of the PAR4 antagonists of the present invention. In this assay, intracellular calcium mobilization is induced in PAR4 expressing cells by a PAR4 agonist and calcium mobilization is monitored. Additionally, H-Ala-Phe(4-F)-Pro-Gly-Trp-Leu-Val-Lys-Asn-Gly-NH2 has improved agonist activity as compared to AYPGKF with an EC50 that is 10 fold lower than the EC50 for AYPGKF in the FLIPR assay. H-Ala-Phe(4-F)-Pro-Gly-Trp-Leu-Val-Lys-Asn-Gly-NH2 can be synthesized using methods well known to those of skill in the art.The FLIPR assay can also be used as a counterscreen to test agonist activity or PAR1 antagonist activity in a cell line that expresses both PAR1 and PAR4."
+      },
+      "total_budget": 24,
+      "additional_budget": 23,
+      "file": "environments/bindingdb_patents_629164d6b1a64627__8706672c487b.json.gz",
+      "original_sha256": "448360117c819c5eb5bba0e57c37d8ff0526ffe2b542d465ce08a98577685d8e",
+      "sha256": "590b4c90e6686883f8da7c30aa607260c68d1c49f6164704cd2da0ff3d3091a5"
+    },
+    {
+      "environment_id": "bindingdb_patents_657cffc0df78d160__c4349843ad19",
+      "provenance_group": "prov_1a5a8e23ec8c0e42aea8",
+      "target": "Mast/stem cell growth factor receptor Kit [V654A]",
+      "start_id": "mol_8eb50a4919b6be77087b",
+      "id_key": "ad7c99243ecbf4e0f124f80322a808c49d746a3e3304f27c2567e93b46289bc5",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Mast/stem cell growth factor receptor Kit [V654A].",
+        "assay_description": "Experimental endpoint: IC50 for Mast/stem cell growth factor receptor Kit [V654A]. Source assay label: c-Kit(V654A) Assay. Method excerpt: c-Kit(V654A) (N-terminal GST-tagged, recombinant human c-Kit, amino acids 544-end containing the V654A mutation) is incubated with 8 mM MOPS pH 7.0, 0.2 mM EDTA, 250 μM GGMEDIYEFMGGKKK, 10 mM MgAcetate and [gamma-33P-ATP](specific activity approx. 500 cpm/pmol, concentration 200 μM). The reaction is initiated by the addition of the MgATP mix. After incubation for 40 minutes at room temperature, the reaction is stopped by the addition of 3% phosphoric acid solution. 10 μL of the reaction is then spotted onto a P30 filtermat and washed three times for 5 minutes in 75 mM phosphoric acid and once in methanol prior to drying and scintillation counting."
+      },
+      "total_budget": 15,
+      "additional_budget": 14,
+      "file": "environments/bindingdb_patents_657cffc0df78d160__c4349843ad19.json.gz",
+      "original_sha256": "0d4ad25d4391e17ea3841cef07b0e401071e6a52197e9c0c7d53c90ce5151762",
+      "sha256": "1c8dfc3f1baf805abdc585aa3c2c7229fc91ab327605e75843f8cdeb68a05d16"
+    },
+    {
+      "environment_id": "bindingdb_patents_67056e0541dd2074__f10f856faf9d",
+      "provenance_group": "prov_3dadf3b89975aa1aff69",
+      "target": "Kappa-type opioid receptor",
+      "start_id": "mol_973ffd235c6f91cd6200",
+      "id_key": "c2e4751e252e6d986daa6bcfead7945082a3c3fa813fdbc5ce6ef786a85036b1",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Kappa-type opioid receptor.",
+        "assay_description": "Experimental endpoint: IC50 for Kappa-type opioid receptor. Source assay label: enzyme assay. Method excerpt: Well-known assay for kappa opioid receptor"
+      },
+      "total_budget": 11,
+      "additional_budget": 10,
+      "file": "environments/bindingdb_patents_67056e0541dd2074__f10f856faf9d.json.gz",
+      "original_sha256": "82b0aebdd43cba31e2a7dd2cb1fc0b093ac73a0d6985dc2148d31b56f37bbda2",
+      "sha256": "91705e794254b68dd6b268f0ff0df202c48174bdf36db02f975df8e7e215a7c7"
+    },
+    {
+      "environment_id": "bindingdb_patents_68eb518faeee0dfe__b85e0bdf9a9e",
+      "provenance_group": "prov_6d9588abe72866e7f45d",
+      "target": "Poly(ADP-ribose) glycohydrolase",
+      "start_id": "mol_ebd5b776e910565c7a8d",
+      "id_key": "3b051cb4bc410a6b17e8f94870e836da051453756973d98450c06a27c42b39ae",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured EC50 potency for Poly(ADP-ribose) glycohydrolase.",
+        "assay_description": "Experimental endpoint: EC50 for Poly(ADP-ribose) glycohydrolase. Source assay label: PARG assay. Method excerpt: PARG In vitro assays were conducted in a total volume of 15 ul in a standard 384 well format. 5 ul of Human Full Length PARG (Produced internally by Astra Zeneca), used at a final reaction concentration of 80 μM, was added to 5 ul of Ribosylated PARP substrate (also produced internally by Astra Zeneca) at final reaction concentration of 4.5 nM in assay buffer (50 mM Tris pH7.4, 0.1 mg/ml BSA, 3 mM EDTA, 0.4 mM EGTA, 1 mM DTT, 0.01% Tween 20, 50 mM KCl). The reaction was incubated at room temperature for 10 minutes and then 5 ul detection reagent was added. Detection Reagent consists of 42 nM MAb Anti-6HIS XL665 (CisBio: 61 HISXLB) and 2.25 nM Streptavidin Europium Cryptate (CisBio: 610SAKLB), both at 3× working stock concentrations (final concentrations of 14 nM and 0.75 nM respectively), in a detection buffer of 50 mM Tris pH7.4, BSA at 0.1 mg/ml and KF at 100 mM. Following incubation at room temperature for 60 minutes in the dark, TR-FRET signal was measured at Ex 340 and Em 665 and Em 620."
+      },
+      "total_budget": 18,
+      "additional_budget": 17,
+      "file": "environments/bindingdb_patents_68eb518faeee0dfe__b85e0bdf9a9e.json.gz",
+      "original_sha256": "4882cb683b27e52fbe241ae146047c3e53c0eae19aaed28c6b5e17dfc9355250",
+      "sha256": "b070bd5712921940a55b0113eabb3d8e0f5451debb06dfe67e8adc7d3b72c71f"
+    },
+    {
+      "environment_id": "bindingdb_patents_6d58595b462765cc__376dbbcf6c36",
+      "provenance_group": "prov_35fb1059728deec5a437",
+      "target": "5'-nucleotidase",
+      "start_id": "mol_8fca1bf71944263dd92e",
+      "id_key": "13bf3434a7f83061cf704808df7d0eae40d61449a77b4f737ce1f6699b239cd8",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for 5'-nucleotidase.",
+        "assay_description": "Experimental endpoint: IC50 for 5'-nucleotidase. Source assay label: CD73 Biochemical IC50 Assay. Method excerpt: Compound serial dilutions were pre-spotted into Thermo Nunc assay plate. 50 uL CD73 enzyme buffer (CD73 purchased from R&D system=0.6 nM, 25 mM Tris, pH 7.4, 5 mM MgCl2, 1 mM NaH2PO4) was added into the assay plate and incubate for 15 mins. 50 uL AMP buffer (AMP=30 uM in 25 mM Tris, pH 7.4, 5 mM MgCl2, final AMP=15 uM, 2×Km, final CD73=0.3 nM) was added into assay plate. After incubation for 60 mins, the supernatant (20 uL) was transferred into 384-well NUNC plate pre-filled with 60 uL Quench buffer (80% organic and 20% water+0.1% FA) with internal standard. The plate was spun down at 4500 rpm for 20 mins, then 20 uL of supernatant was transferred to another Nunc plate prefilled with 80 uL of water."
+      },
+      "total_budget": 30,
+      "additional_budget": 29,
+      "file": "environments/bindingdb_patents_6d58595b462765cc__376dbbcf6c36.json.gz",
+      "original_sha256": "add73efa136f4e2edbe7e553270096f9798e414484ef4c65d4a02ce4d6922e38",
+      "sha256": "6e3d74ec1d644c67532e28cd0a5d8281c98741d31d9c5959f308995dc3005300"
+    },
+    {
+      "environment_id": "bindingdb_patents_81a5a17683547ceb__fc1f8f2c88ae",
+      "provenance_group": "prov_08b45f5c969ce79f9311",
+      "target": "Toll-like receptor 9",
+      "start_id": "mol_df42fcc4f0a8511a42e5",
+      "id_key": "1cd35b8ab19871ee7d606df46330d838e33fe422d8cce3ad7dba29b3fc71d2c8",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Toll-like receptor 9.",
+        "assay_description": "Experimental endpoint: IC50 for Toll-like receptor 9. Source assay label: TLR7/8/9 Inhibition Reporter Assay. Method excerpt: HEK-Blue-cells (Invivogen) overexpressing human TLR7, TLR8 or TLR9 receptors were used for screening inhibitors of these receptors using an inducible SEAP (secreted embryonic alkaline phosphatase) reporter gene under the control of the IFN-β minimal promoter fused to five NF-κB and AP-1-binding sites. Briefly, cells are seeded into Greiner 384 well plates (15000 cells per well for TLR7, 20,000 for TLR8 and 25,000 for TLR9) and then treated with test compounds in DMSO to yield a final dose response concentration range of 0.05 nM-50 μM. After a 30 minute compound pre-treatment at room temperature, the cells are then stimulated with a TLR7 ligand (gardiquimod at a final concentration of 7.5 μM), TLR8 ligand (R848 at a final concentration of 15.9 μM) or TLR9 ligand (ODN2006 at a final concentration of 5 nM) to activate NF-κB and AP-1 which induce the production of SEAP. After a 22 hour incubation at 37° C., 5% CO2, SEAP levels are determined with the addition of HEK-Blue Detection reagent (Invivogen), a cell culture medium that allows for detection of SEAP, according to manufacturer's specifications. The percent inhibition is determined as the % reduction in the HEK-Blue signal present in wells treated with agonist plus DMSO alone compared to wells treated with a known inhibitor."
+      },
+      "total_budget": 90,
+      "additional_budget": 89,
+      "file": "environments/bindingdb_patents_81a5a17683547ceb__fc1f8f2c88ae.json.gz",
+      "original_sha256": "992c7f0446ae3cdfbc965eb9f989b04ca50ea617ee481e6ef3a5d352971c35a7",
+      "sha256": "1bf6dcd0017ebbda88c21cc409742f04fee61df94416178fde40113d23ad4a39"
+    },
+    {
+      "environment_id": "bindingdb_patents_b3d4788c46a5ee6a__b5c5afa60593",
+      "provenance_group": "prov_86ee94bba95cfb9ab4c8",
+      "target": "Eukaryotic translation initiation factor 4E (eIF4E)",
+      "start_id": "mol_110316bd0a7da52cd0ed",
+      "id_key": "03c5567a303aebbfdb06c4c89b50bfb629b1d9eac6553fb1074bc55a174ffee3",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Eukaryotic translation initiation factor 4E (eIF4E).",
+        "assay_description": "Experimental endpoint: IC50 for Eukaryotic translation initiation factor 4E (eIF4E). Source assay label: Fluorescence Polarization Assay. Method excerpt: Compounds were screened for eIF4E binding potency using a fluorescence polarization competition assay. All binding reactions were performed in fluorescence polarization buffer (FPB) containing 20 mM Tris pH 7.5, 100 mM NaCl, 1 mM DTT, and 0.02% Tween-20. Final DMSO concentration in each reaction was 1%. eIF4E protein was pre-incubated with EDA-m 7 GDP-ATTO-550 in FPB at 2× concentrations for 5 minutes prior to the addition of compounds. Compounds (100×) were prepared using 3-fold serial dilutions in 100% DMSO, and subsequently diluted 1:50 in FPB to produce 2× stocks. 50 μl of 2× eIF4E/EDA-m 7 GDP-ATTO-550 were transferred to the wells of a 96-well half-area black flat bottom polystyrene plate. 50 μl of 2× test compound were added, and binding reactions were allowed to equilibrate for 30 minutes at room temperature while protected from light. The fluorescent polarization signal was detected using a Victor 2 multi-label counter (Perkin Elmer) and the concentration necessary to achieve inhibition of eIF4E/EDA-m 7 GDP-ATTO-550 binding by 50% (IC 50 ) was calculated using data from an 8-point compound dilution series."
+      },
+      "total_budget": 56,
+      "additional_budget": 55,
+      "file": "environments/bindingdb_patents_b3d4788c46a5ee6a__b5c5afa60593.json.gz",
+      "original_sha256": "5b2f93c8d27561b03f93b2331ae869a582376b4d6060cba8f73a8d45b8c62961",
+      "sha256": "90d4d4d414cf3220931f1ee36ed4664320815fc29c261e7fcfd382ddc9207438"
+    },
+    {
+      "environment_id": "bindingdb_patents_c80cf23dd239fa78__9df30d234739",
+      "provenance_group": "prov_019ff637b4d9a07a7db5",
+      "target": "Tumor necrosis factor",
+      "start_id": "mol_0aca47bdc05d50a40201",
+      "id_key": "9e7aecbd4b6242544df5bddb0b92486bf935f4a1939101c2242ac606dc37c468",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured EC50 potency for Tumor necrosis factor.",
+        "assay_description": "Experimental endpoint: EC50 for Tumor necrosis factor. Source assay label: IRAK4 Monocyte TNFalpha Cell Based Assay. Method excerpt: Cryopreserved human monocytes (Stem Cell Technologies) were thawed, diluted in RPMI with GlutaMAX (Gibco 200 mM L-alanyl-L-glutamine) (10 mM HEPES, 1× Pen-Strep, 55 μM -mercaptoethanol, 1 mM Sodium pyruvate) media containing 10% FBS to 0.125×106 cells/ml and recovered at 37° C. for 2 hours. The cell suspension was then plated at a density of 5,000 cells/well onto black 384 well Greiner clear bottom plates. Plates were pre-spotted with test compounds and serially diluted in DMSO where 200 nL/well were delivered using the Echo 550 acoustic liquid dispenser (Labcyte ) for a final DMSO concentration of 0.5%. Plated cells were treated with compound for 1 hour at 37° C. Cells were then stimulated with 50 pg/ml of LPS (Sigma) excluding outside columns of plate used for unstimulated cell control wells. Cells were incubated for an additional 4 hours at 37° C. Cells were then spun out of the media and 5 μl of sample were taken and analyzed for total TNFα content using the TR-FRET Human TNFα detection system (CisBio). Plates were covered with clear seals and incubated at room temp overnight. The following morning plates were read using an Envision 2103 Multilabeled reader (PerkinElmer) with excitation/emission/FRET emission at 340 nm/615 nm/665 nm, respectively. Fluorescence intensities at 615 nm and 665 nm emission wavelengths were expressed as a ratio (665 nm/615 nm). This is a time-resolved fluorescence resonance energy transfer (TR-FRET) immunoassay, based on the STK1 KinEASE Assay (Cisbio, Bedford, Mass.). The assay was designed as a simple two-step, endpoint assay (a 5 μl enzyme reaction followed by 5 μl stop and detect Solution) performed in ProxiPlate-384 Plus plates (Perkin Elmer, Waltham, Mass.). Reaction solutions were delivered using a Multi-Flo (Bio-Tek Instruments)."
+      },
+      "total_budget": 78,
+      "additional_budget": 77,
+      "file": "environments/bindingdb_patents_c80cf23dd239fa78__9df30d234739.json.gz",
+      "original_sha256": "a5dd4a795bd9494cd80fd85e6dbda2d06f718d644ca5d0d83ead7003214265f5",
+      "sha256": "5a24b52f7b6f2c258c43fa0f8f26538bef057eeb6e9fb66a54de145fb7a8e0ac"
+    },
+    {
+      "environment_id": "bindingdb_patents_fc6d2e14e8df6f96__ef411e440976",
+      "provenance_group": "prov_6fb41728087bffe7cb0c",
+      "target": "Toll-like receptor 8",
+      "start_id": "mol_a046748fbdfb39db29df",
+      "id_key": "2e03c8977211ba429210c2a6423ba6acaed5db3978f2dc9088fb895707fca928",
+      "stratum": "gap95",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Toll-like receptor 8.",
+        "assay_description": "Experimental endpoint: IC50 for Toll-like receptor 8. Source assay label: TLR7/8/9 Inhibition Reporter Assays. Method excerpt: HEK-Blue-cells (Invivogen) overexpressing human TLR7, TLR8 or TLR9 receptors were used for screening inhibitors of these receptors using an inducible SEAP (secreted embryonic alkaline phosphatase) reporter gene under the control of the IFN-β minimal promoter fused to five NF-κB and AP-1-binding sites. Briefly, cells are seeded into Greiner 384 well plates (15000 cells per well for TLR7, 20,000 for TLR8 and 25,000 for TLR9) and then treated with test compounds in DMSO to yield a final dose response concentration range of 0.05 nM-50 μM. After a 30 minute compound pre-treatment at room temperature, the cells are then stimulated with a TLR7 ligand (gardiquimod at a final concentration of 7.5 μM), TLR8 ligand (R848 at a final concentration of 15.9 μM) or TLR9 ligand (ODN2006 at a final concentration of 5 nM) to activate NF-κB and AP-1 which induce the production of SEAP. After a 22 hour incubation at 37° C., 5% CO2, SEAP levels are determined with the addition of HEK-Blue Detection reagent (Invivogen), a cell culture medium that allows for detection of SEAP, according to manufacturer's specifications. The percent inhibition is determined as the % reduction in the HEK-Blue signal present in wells treated with agonist plus DMSO alone compared to wells treated with a known inhibitor."
+      },
+      "total_budget": 59,
+      "additional_budget": 58,
+      "file": "environments/bindingdb_patents_fc6d2e14e8df6f96__ef411e440976.json.gz",
+      "original_sha256": "bd4e12524df8ed06129504cdc7010ede3b721d5b9c48a2fbaf65f537f3372d5b",
+      "sha256": "08e45485769486044ef71e6d39385c4760c915ea3ea16da0ce2a3e5825077ca9"
+    },
+    {
+      "environment_id": "validation_5A09-JJD_041b51370d9f__8d080100d153",
+      "provenance_group": "prov_b65d86a767b69d0e4105",
+      "target": "Leukocyte elastase",
+      "start_id": "mol_a268863e34df3d99d334",
+      "id_key": "79c273cffb7ec52d9c2f7eb7a602a18bb0eaf9bf0a75ab02d9759f140f6ad8f1",
+      "stratum": "random",
+      "public_context": {
+        "program_goal": "Improve measured IC50 potency for Leukocyte elastase.",
+        "assay_description": "Experimental endpoint: IC50 for Leukocyte elastase. Method excerpt: The following buffers were used: Compound buffer: 100 mM Tris, 500 mM NaCl, adjusted to pH 7.5; Assay buffer: 100 mM Tris, 500 mM NaCl, adjusted to pH 7.5, containing 0.01% BSA.Assay conditions: Test compounds were prediluted in DMSO and subsequently in compound buffer (5% DMSO final). 5 μL of these compound dilutions were mixed with 10 μl Neutrophil elastase (9 ng/ml in assay buffer) in a black 384 well OptiPlate (Perkin Elmer, Cat No.: 6007270) and incubated for 15 min at room temperature. Subsequently 10 μL substrate solution in assay buffer were added (250 μM final concentration) and the plates were incubated for 60 min at room temperature. After inactivation of the enzyme, fluorescence intensities were measured at 380 nm excitation and 460 nm emission wavelengths."
+      },
+      "total_budget": 13,
+      "additional_budget": 12,
+      "file": "environments/validation_5A09-JJD_041b51370d9f__8d080100d153.json.gz",
+      "original_sha256": "706c5bc0e58dbf77aec7838a86d86cf9365666c73fa772cef029f8883aebc46b",
+      "sha256": "36228b0936eace135cecf194b591c7748c2089066e2e756e9a60a6535adb5344"
+    }
+  ],
+  "parent_manifest_sha256": "86023e7ab1010632bf5ca1259570d39b099e335cb92e34958f997f0b13c59421",
+  "parent_splits_sha256": "140a11180c6932ac24c515db83107ba6d05fb1ff9d93a6651c71bf0ddde4cd47",
+  "budget_rule": "floor(0.10*N) including supplied starting measurement; no STOP or first-hit termination",
+  "elite_rule": "Finite exact pActivity >= full-pool best exact pActivity - log10(3) - 1e-10",
+  "metric": "Mean per-environment elite recall; distinct measured elites / full-pool exact elites"
+}

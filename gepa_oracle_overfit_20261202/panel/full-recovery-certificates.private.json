@@ -1,0 +1,23 @@
+{
+  "bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8": {
+    "environment_id": "bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8",
+    "method": "Executed legal constructive route; not minimum cost",
+    "total_budget": 5,
+    "new_assays": 2,
+    "route": [
+      {
+        "branch_node_id": "mol_3aa284e9feac475882cc",
+        "exact_jumps": 1,
+        "node_id": "mol_9ebd327be0c5e293f500"
+      },
+      {
+        "branch_node_id": "mol_9ebd327be0c5e293f500",
+        "exact_jumps": 1,
+        "node_id": "mol_9592ab2a1882e3851d6d"
+      }
+    ],
+    "elite_count": 2,
+    "elite_recovered": 2,
+    "elite_recall_percent": 100.0
+  }
+}

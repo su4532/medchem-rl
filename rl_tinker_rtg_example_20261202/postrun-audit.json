@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "replayed_rollouts": 80,
+  "verified_wire_records": 481,
+  "training_groups": 8,
+  "optimizer_updates": 3,
+  "source_hashes_verified": true,
+  "per_turn_advantages_verified": true,
+  "private_labels_excluded_from_messages": true
+}

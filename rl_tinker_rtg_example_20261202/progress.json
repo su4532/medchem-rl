@@ -1,0 +1,16 @@
+{
+  "started_at": 1796234137.007894,
+  "updates": 3,
+  "completed_groups": 8,
+  "checkpoint": "tinker://528bbe0d-e1ac-577d-b55d-c977b1e0a44c:train:0/weights/group-005-update-003",
+  "owned_checkpoints": [
+    "tinker://528bbe0d-e1ac-577d-b55d-c977b1e0a44c:train:0/weights/initial",
+    "tinker://528bbe0d-e1ac-577d-b55d-c977b1e0a44c:train:0/weights/group-001-update-001",
+    "tinker://528bbe0d-e1ac-577d-b55d-c977b1e0a44c:train:0/weights/group-003-update-002",
+    "tinker://528bbe0d-e1ac-577d-b55d-c977b1e0a44c:train:0/weights/group-005-update-003"
+  ],
+  "evaluations": [],
+  "accumulated_training_seconds": 589.6186885852367,
+  "status": "complete",
+  "finished_at": 1796234942.50787
+}

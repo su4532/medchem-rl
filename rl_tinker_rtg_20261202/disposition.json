@@ -1,0 +1,7 @@
+{
+  "status": "stopped_at_user_request",
+  "reason": "User explicitly requested preserving the original three-hop branching interface.",
+  "optimizer_updates": 0,
+  "excluded_from_three_hop_results": true,
+  "time": 1796233468.6821
+}

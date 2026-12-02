@@ -1,0 +1,12 @@
+{
+  "status": "interrupted",
+  "phase": "test",
+  "started": 1796206002.029824,
+  "driver_pid": 7661,
+  "max_gepa_proposals": 5,
+  "paired_test_after_search": true,
+  "phase_started": 1796224063.012224,
+  "finished": 1796247472.9928849,
+  "error_type": "CalledProcessError",
+  "error": "Command '['/bin/bash', '/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/launch.sh', 'test']' returned non-zero exit status 1."
+}

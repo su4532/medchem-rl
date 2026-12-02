@@ -1,0 +1,7 @@
+test_actual_render_parse_execute_and_rationale_only_history (test_renderer.RendererTests.test_actual_render_parse_execute_and_rationale_only_history) ... ok
+test_public_worker_subprocess_offline (test_renderer.RendererTests.test_public_worker_subprocess_offline) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 3.013s
+
+OK

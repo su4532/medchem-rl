@@ -1,0 +1,21 @@
+environment_id,target,stratum,split,test_cohort,compounds,exact,censored,elite_count,total_budget,new_budget,starting_elite_recall_percent,counting_ceiling_percent,full_recovery_certificate_new_assays
+GC4_CatS_f2046a8fb04a__693632996641,Cathepsin S C25S,gap95,test,original,120,120,0,4,12,11,0.0,100.0,
+bindingdb_articles_e9335a0f93df3e7c__efe7e798db70,"cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A",gap95,test,added-full-recovery,91,91,0,1,9,8,0.0,100.0,2
+bindingdb_patents_07f522c6093ab33e__c1c14ce1d6b2,Mitogen-activated protein kinase kinase kinase kinase 3,random,test,original,152,143,9,31,15,14,0.0,45.16129032258065,
+bindingdb_patents_0b30d535e0cc6cc1__40b68a4dc1ba,"cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A",gap95,test,added-full-recovery,95,95,0,4,9,8,0.0,100.0,4
+bindingdb_patents_0b52ad04d0f7bbbe__8969df439a27,Trace amine-associated receptor 1,random,test,original,215,215,0,12,21,20,0.0,100.0,
+bindingdb_patents_148b070602b16f31__5587a6289dc6,Lysophosphatidic acid receptor 1,gap95,test,added-full-recovery,278,278,0,5,27,26,0.0,100.0,6
+bindingdb_patents_1b51bd832d1bf058__ccbc10ea04da,Proto-oncogene tyrosine-protein kinase receptor Ret,gap95,test,original,643,643,0,20,64,63,0.0,100.0,
+bindingdb_patents_1d09464dda1574c7__d67a00369083,Prostaglandin E synthase,gap95,test,original,213,213,0,8,21,20,0.0,100.0,
+bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5,"cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A",gap95,test,added-full-recovery,126,126,0,4,12,11,0.0,100.0,4
+bindingdb_patents_30d4647716da6ea6__c4cc04980421,Lysine-specific histone demethylase 1A,gap95,test,added-full-recovery,69,69,0,1,6,5,0.0,100.0,2
+bindingdb_patents_3108975f63ee1199__0150c5167487,Proto-oncogene tyrosine-protein kinase receptor Ret [G810R],random,test,original,501,501,0,72,50,49,0.0,68.05555555555556,
+bindingdb_patents_3512a7e1a259179f__558f187e519b,Bromodomain-containing protein 4 [352-457],gap95,test,added-full-recovery,277,276,1,8,27,26,0.0,100.0,8
+bindingdb_patents_4a1e2f2b656229f7__c16b823d47d5,Proto-oncogene tyrosine-protein kinase receptor Ret (aa658-end),gap95,test,original,637,637,0,20,63,62,0.0,100.0,
+bindingdb_patents_4aa7474cf8af0960__2f1e7bba4bc4,Sodium channel protein type 8 subunit alpha,gap95,test,added-full-recovery,160,160,0,5,16,15,0.0,100.0,7
+bindingdb_patents_4ab058a7349f707a__1c33521ebf56,Lysine-specific histone demethylase 1A,random,test,added-full-recovery,54,54,0,4,5,4,0.0,100.0,4
+bindingdb_patents_5512469076f7e0b1__f541ec327d83,Sodium channel protein type 5 subunit alpha,gap95,test,added-full-recovery,157,100,57,4,15,14,0.0,100.0,5
+bindingdb_patents_5ee6dbfd1335f01d__ea18a895ef7c,Proto-oncogene Wnt-1,gap95,test,original,196,133,63,5,19,18,0.0,100.0,
+bindingdb_patents_629164d6b1a64627__8706672c487b,Proteinase-activated receptor 4,gap95,test,original,242,242,0,6,24,23,0.0,100.0,
+bindingdb_patents_6d58595b462765cc__376dbbcf6c36,5'-nucleotidase,gap95,test,added-full-recovery,308,292,16,7,30,29,0.0,100.0,7
+validation_5A09-JJD_041b51370d9f__8d080100d153,Leukocyte elastase,random,test,original,134,122,12,41,13,12,0.0,29.26829268292683,

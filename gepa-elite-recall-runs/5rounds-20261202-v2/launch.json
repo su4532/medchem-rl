@@ -1,0 +1,34 @@
+{
+  "pid": 7661,
+  "command": [
+    "/usr/bin/caffeinate",
+    "-i",
+    "/bin/bash",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/run-five-rounds.sh"
+  ],
+  "run_dir": "/Users/linair23/Desktop/projects/medchem-llm/gepa-elite-recall-runs/5rounds-20261202-v2",
+  "experiment_dir": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2",
+  "max_gepa_proposals": 5,
+  "train_environments": 20,
+  "validation_environments": 10,
+  "test_environments": 20,
+  "assay_budget_percent": 10,
+  "test_after_successful_search": true,
+  "transport_version": 2,
+  "carry_forward": {
+    "parent_run": "/Users/linair23/Desktop/projects/medchem-llm/gepa-elite-recall-runs/5rounds-20261202",
+    "parent_experiment_sha256": "df388edb3bd52d17502735eed65f3d4c82a7230606e44b4bc1d45cf617e865e2",
+    "carried_search_usage": {
+      "started": 1796205713.371041,
+      "calls": 20,
+      "completion_tokens": 81920,
+      "reserved": 0
+    },
+    "reviewer_proposals_used": 0,
+    "committed_assays": 0,
+    "scientific_outcomes_reused": false,
+    "reason": "Known completed sampling replies could not be serialized because SampleResponse is a dataclass; no raw responses or actions were committed. These failed attempts are unscored and intentionally excluded.",
+    "evidence_gap": "Original provider sample bodies were lost before serialization; error logs and exact pending request messages remain.",
+    "caps_rule": "Retain original search deadline and conservatively charged completion allowance; no budget reset"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "receipt": {
+    "path": "tinker://528bbe0d-e1ac-577d-b55d-c977b1e0a44c:train:0/weights/initial",
+    "type": "save_weights"
+  },
+  "updates": 0,
+  "completed_groups": 0,
+  "training_run_id": "528bbe0d-e1ac-577d-b55d-c977b1e0a44c:train:0"
+}

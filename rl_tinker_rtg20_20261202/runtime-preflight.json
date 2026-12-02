@@ -1,0 +1,11 @@
+{
+  "versions": {
+    "tinker": "0.40.1",
+    "tml-renderers": "0.5.0",
+    "torch": "2.15.0"
+  },
+  "credential_override_presence": {
+    "TINKER_API_KEY": false,
+    "TINKER_CREDENTIAL_CMD": false
+  }
+}

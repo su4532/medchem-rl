@@ -1,0 +1,42 @@
+{
+  "rollouts": 8,
+  "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+  "target": "Nuclear receptor ROR-gamma",
+  "elite_count": 2,
+  "total_measurements_allowed": 4,
+  "new_assays_allowed": 3,
+  "mean_elite_recall_percent": 0.0,
+  "starting_elite_count": 0,
+  "starting_elite_recall_percent": 0.0,
+  "recovered_elite_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "mean_recovered_elites": 0,
+  "any_elite_hit_rate": 0,
+  "any_elite_in_evaluation_batch": false,
+  "mean_new_assays_used": 3,
+  "mean_pactivity_gain": 1.607161387200863,
+  "protocol_failures": 0,
+  "output_limits": 0,
+  "model_stops": 0,
+  "aggregation": "arithmetic mean of per-rollout distinct recovered / full-pool elite count",
+  "label": "baseline",
+  "policy_updates": 0,
+  "paired_evaluation_seeds": [
+    20761202,
+    20761203,
+    20761204,
+    20761205,
+    20761206,
+    20761207,
+    20761208,
+    20761209
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "status": "READY_TO_LAUNCH",
+  "prepared_date": "2026-12-02",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "reviewer": "gpt-6-astra",
+  "reviewer_effort": "low",
+  "assay_budget_percent": 10,
+  "split_sizes": {
+    "train": 20,
+    "validation": 10,
+    "test": 20,
+    "unused": 70
+  },
+  "original_test_retained": true,
+  "added_tests_with_legal_100pct_recovery_certificates": 10,
+  "offline_tests": {
+    "coordinator_contract_gepa_lifecycle_resume": 13,
+    "actual_inkling_renderer_serialization_subprocess": 4,
+    "failures": 0,
+    "skips": 0
+  },
+  "actual_codex_sdk_wire_audit": {
+    "status": "PASS",
+    "model": "gpt-6-astra",
+    "effort": "low",
+    "requests": 2,
+    "isolated_persistent_threads": true,
+    "project_instructions_excluded": true,
+    "tools": 0,
+    "live_model_calls": 0,
+    "sdk_executable_sha256": "1b7ee0f02650f3e2d31f50232699f667a1cbe60f431a57e118f2e785fe372c4b",
+    "evidence_directory": "/Users/linair23/Desktop/projects/medchem-llm/gepa-elite-recall-runs/5rounds-20261202-v2/wire-audit/attempt-k1fnyg2_"
+  },
+  "free_model_currently_advertised": true,
+  "auth_status_and_identity_checked": true,
+  "live_policy_calls": 0,
+  "live_reviewer_calls": 0,
+  "optimizer_steps": 0,
+  "test_policy_rollouts": 0,
+  "launch_command": "bash gepa_elite_recall5_20261202_v2/run-five-rounds.sh",
+  "final_test_command": "bash gepa_elite_recall5_20261202/launch.sh test",
+  "max_gepa_proposals": 5,
+  "source_and_panel_sha256": {
+    "configuration.json": "cb759e4d97f3e93286007453704b2ef61b9b53d0082bc4f1998596069a3eaceb",
+    "launch.sh": "09960c99acb78ae40d512b2a55c85636175a99ad3d35580c723742eac3cc4ac5",
+    "run-five-rounds.sh": "113183a23528969667e719cef45638be1ca880281582ccfc0f970e2fc23f0674",
+    "source/common.py": "fdb556b3e69ecec0d5ccc9ac0fffcf89b904c2ac50f717a1d610c9d7098816d7",
+    "source/drive.py": "875ffb7f49153a5f187789b991e9f475bbe5d041fb964eca445b01014400d054",
+    "source/endpoint.py": "eba88943e17ce999324832e31198a48b71b81c5a817b43f7f732dbdbd6da201c",
+    "source/environment.py": "0fd4009893653c0eed49039973b4444ba251dcd4d7e0ed2a350dcdc2930d5a13",
+    "source/prepare.py": "68cf6b8e96a901728c5860218f695cc99dd55093937ed0ce9b10f9daa8500baa",
+    "source/reviewer.py": "7083c5de8fc8ad3f3255097acc78f89358ca786e6d880d5e003556a9627610b5",
+    "source/run.py": "656387b61aabedf794960e5541e6db4d5e251c135a59d88acb7695e2092b9abc",
+    "source/test_experiment.py": "36c34534ece01768645ae589e3537db3f78cae05dbf221aa253715c553cac26e",
+    "source/test_renderer.py": "538b622506407311883e362c5ac843406ec4a3ed99f68de69f10ac39c100e016",
+    "source/worker.py": "59168b48c81c9bf9f08acf8528a6bbc8e79eb17d3d1bdb3fc12ff5fa0c4d6ab4"
+  },
+  "transport_version": 2
+}

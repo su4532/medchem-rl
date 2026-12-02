@@ -1,0 +1,14 @@
+{
+  "train": [
+    "bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8"
+  ],
+  "validation": [
+    "bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8"
+  ],
+  "test": [
+    "bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8"
+  ],
+  "unused": [],
+  "intentional_overlap": true,
+  "rule": "Same one training pool; distinct seed ranges for search, selection and final paired repeats"
+}

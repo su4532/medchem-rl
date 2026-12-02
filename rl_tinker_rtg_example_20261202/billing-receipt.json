@@ -1,0 +1,12 @@
+{
+  "session_id": "528bbe0d-e1ac-577d-b55d-c977b1e0a44c",
+  "starting_on": "2026-12-02T17:00:00+00:00",
+  "ending_before": "2026-12-02T19:00:00+00:00",
+  "cost_data_through": null,
+  "events": [],
+  "estimated_cost_usd": null,
+  "events_with_cost": 0,
+  "events_without_cost": 0,
+  "status": "no_attributable_usage_events_returned_yet",
+  "reported_event_cost_sum_usd": 0
+}

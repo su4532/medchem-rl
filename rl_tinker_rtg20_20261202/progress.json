@@ -1,0 +1,13 @@
+{
+  "started_at": 1796247809.729447,
+  "updates": 2,
+  "completed_groups": 2,
+  "checkpoint": "tinker://903a6f0b-c004-5323-b036-feaa4d0c1b21:train:0/weights/group-001-update-002",
+  "owned_checkpoints": [
+    "tinker://903a6f0b-c004-5323-b036-feaa4d0c1b21:train:0/weights/initial",
+    "tinker://903a6f0b-c004-5323-b036-feaa4d0c1b21:train:0/weights/group-000-update-001",
+    "tinker://903a6f0b-c004-5323-b036-feaa4d0c1b21:train:0/weights/group-001-update-002"
+  ],
+  "evaluations": [],
+  "accumulated_training_seconds": 592.2012148331851
+}

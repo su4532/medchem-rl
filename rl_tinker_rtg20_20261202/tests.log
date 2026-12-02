@@ -1,0 +1,17 @@
+test_branch_selection_share_returns_even_with_equal_terminal_totals (test_contract.Contract.test_branch_selection_share_returns_even_with_equal_terminal_totals) ... ok
+test_display_does_not_measure_intermediates_and_duplicates_rejected (test_contract.Contract.test_display_does_not_measure_intermediates_and_duplicates_rejected) ... ok
+test_exact_step_zero_initialization_lineage (test_contract.Contract.test_exact_step_zero_initialization_lineage) ... ok
+test_exact_threshold_censoring_and_each_distinct_elite_counts (test_contract.Contract.test_exact_threshold_censoring_and_each_distinct_elite_counts) ... ok
+test_original_snapshot_exact_three_hop_shell_and_no_menu_cap (test_contract.Contract.test_original_snapshot_exact_three_hop_shell_and_no_menu_cap) ... ok
+test_private_labels_invariant_in_both_public_stages (test_contract.Contract.test_private_labels_invariant_in_both_public_stages) ... ok
+test_renderer_retains_private_reasoning_without_replaying_it (test_contract.Contract.test_renderer_retains_private_reasoning_without_replaying_it) ... ok
+test_replay_corrections_and_output_limits (test_contract.Contract.test_replay_corrections_and_output_limits) ... ok
+test_reward_to_go_against_direct_sum (test_contract.Contract.test_reward_to_go_against_direct_sum) ... ok
+test_terminated_padding_and_correction_assay_clock (test_contract.Contract.test_terminated_padding_and_correction_assay_clock) ... ok
+test_token_gradient_masks_turn_credit_and_likelihood_guard (test_contract.Contract.test_token_gradient_masks_turn_credit_and_likelihood_guard) ... ok
+test_twenty_percent_budget_is_visible_and_enforced (test_contract.Contract.test_twenty_percent_budget_is_visible_and_enforced) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.427s
+
+OK

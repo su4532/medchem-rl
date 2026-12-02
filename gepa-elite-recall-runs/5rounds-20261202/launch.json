@@ -1,0 +1,22 @@
+{
+  "pid": 3772,
+  "command": [
+    "/usr/bin/caffeinate",
+    "-i",
+    "/bin/bash",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202/run-five-rounds.sh"
+  ],
+  "run_dir": "/Users/linair23/Desktop/projects/medchem-llm/gepa-elite-recall-runs/5rounds-20261202",
+  "experiment_dir": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202",
+  "max_gepa_proposals": 5,
+  "policy": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "reviewer": "gpt-6-astra",
+  "reviewer_effort": "low",
+  "train_environments": 20,
+  "validation_environments": 10,
+  "test_environments": 20,
+  "test_repeats_per_environment_per_prompt": 4,
+  "assay_budget_percent": 10,
+  "test_after_successful_search": true,
+  "private_codex_state": "/Users/linair23/Desktop/projects/medchem-llm/.benchmark-codex-state/gepa-elite-recall5-20261202"
+}

@@ -1,0 +1,93 @@
+{
+  "recorded_at": "2026-12-02T14:01:49.333728-08:00",
+  "scope": "Source/configuration/input and compact evidence push; no live model calls or remote compute",
+  "test_suites": [
+    {
+      "case": "gepa_elite_recall_20261202-contract",
+      "returncode": 0,
+      "seconds": 2.34,
+      "tests": 12
+    },
+    {
+      "case": "gepa_elite_recall_20261202-renderer",
+      "returncode": 0,
+      "seconds": 4.41,
+      "tests": 2
+    },
+    {
+      "case": "gepa_elite_recall5_20261202-contract",
+      "returncode": 0,
+      "seconds": 2.28,
+      "tests": 12
+    },
+    {
+      "case": "gepa_elite_recall5_20261202-renderer",
+      "returncode": 0,
+      "seconds": 6.17,
+      "tests": 3
+    },
+    {
+      "case": "gepa_elite_recall5_20261202_v2-contract",
+      "returncode": 0,
+      "seconds": 2.48,
+      "tests": 13
+    },
+    {
+      "case": "gepa_elite_recall5_20261202_v2-renderer",
+      "returncode": 0,
+      "seconds": 5.69,
+      "tests": 4
+    },
+    {
+      "case": "gepa_oracle_overfit_20261202-contract",
+      "returncode": 0,
+      "seconds": 0.84,
+      "tests": 13
+    },
+    {
+      "case": "gepa_oracle_overfit_20261202-renderer",
+      "returncode": 0,
+      "seconds": 4.91,
+      "tests": 4
+    },
+    {
+      "case": "gepa_oracle_overfit_20261202-oracle",
+      "returncode": 0,
+      "seconds": 0.13,
+      "tests": 2
+    },
+    {
+      "case": "rl_tinker_rtg_20261202",
+      "returncode": 0,
+      "seconds": 2.05,
+      "tests": 10
+    },
+    {
+      "case": "rl_tinker_rtg_3hop_20261202",
+      "returncode": 0,
+      "seconds": 1.89,
+      "tests": 10
+    },
+    {
+      "case": "rl_tinker_rtg_example_20261202",
+      "returncode": 0,
+      "seconds": 2.21,
+      "tests": 10
+    },
+    {
+      "case": "rl_tinker_rtg20_20261202",
+      "returncode": 0,
+      "seconds": 2.58,
+      "tests": 12
+    }
+  ],
+  "total_tests": 107,
+  "all_passed": true,
+  "copied_workspace_files": 287,
+  "copied_workspace_manifest": "copied-files.json",
+  "raw_traces_and_binary_resume_state_included": false,
+  "prior_screening": {
+    "files": 555,
+    "findings": []
+  }
+}

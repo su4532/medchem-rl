@@ -1,0 +1,7 @@
+test_complete_table_labels_and_edges (test_oracle.OracleTests.test_complete_table_labels_and_edges) ... ok
+test_teacher_labels_cannot_change_public_selection_prompt (test_oracle.OracleTests.test_teacher_labels_cannot_change_public_selection_prompt) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.012s
+
+OK

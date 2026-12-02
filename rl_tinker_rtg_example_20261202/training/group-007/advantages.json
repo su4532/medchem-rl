@@ -1,0 +1,400 @@
+{
+  "gamma": 1.0,
+  "assay_returns": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "turns": [
+    [
+      {
+        "turn": 0,
+        "assay_index": 0,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 1,
+        "assay_index": 0,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 2,
+        "assay_index": 1,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 3,
+        "assay_index": 1,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 4,
+        "assay_index": 2,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 5,
+        "assay_index": 2,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      }
+    ],
+    [
+      {
+        "turn": 0,
+        "assay_index": 0,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 1,
+        "assay_index": 0,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 2,
+        "assay_index": 1,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 3,
+        "assay_index": 1,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 4,
+        "assay_index": 2,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 5,
+        "assay_index": 2,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      }
+    ],
+    [
+      {
+        "turn": 0,
+        "assay_index": 0,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 1,
+        "assay_index": 0,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 2,
+        "assay_index": 1,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 3,
+        "assay_index": 1,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 4,
+        "assay_index": 2,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 5,
+        "assay_index": 2,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      }
+    ],
+    [
+      {
+        "turn": 0,
+        "assay_index": 0,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 1,
+        "assay_index": 0,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 2,
+        "assay_index": 1,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 3,
+        "assay_index": 1,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 4,
+        "assay_index": 2,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 5,
+        "assay_index": 2,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      }
+    ],
+    [
+      {
+        "turn": 0,
+        "assay_index": 0,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 1,
+        "assay_index": 0,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 2,
+        "assay_index": 1,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 3,
+        "assay_index": 1,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 4,
+        "assay_index": 2,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 5,
+        "assay_index": 2,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      }
+    ],
+    [
+      {
+        "turn": 0,
+        "assay_index": 0,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 1,
+        "assay_index": 0,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 2,
+        "assay_index": 1,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 3,
+        "assay_index": 1,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 4,
+        "assay_index": 2,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 5,
+        "assay_index": 2,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      }
+    ],
+    [
+      {
+        "turn": 0,
+        "assay_index": 0,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 1,
+        "assay_index": 0,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 2,
+        "assay_index": 1,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 3,
+        "assay_index": 1,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 4,
+        "assay_index": 2,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 5,
+        "assay_index": 2,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      }
+    ],
+    [
+      {
+        "turn": 0,
+        "assay_index": 0,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 1,
+        "assay_index": 0,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 2,
+        "assay_index": 1,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 3,
+        "assay_index": 1,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 4,
+        "assay_index": 2,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      },
+      {
+        "turn": 5,
+        "assay_index": 2,
+        "return_to_go": 0.0,
+        "leave_one_out_baseline": 0.0,
+        "advantage": 0.0
+      }
+    ]
+  ],
+  "baseline": "leave-one-out mean at same assay index; zero after termination"
+}

@@ -1,0 +1,11 @@
+# Oracle GEPA overfit sanity check
+
+Deliberate overfit on one pool from the newer Inkling 20-environment training split: FLAP (58 compounds, two exact elites). The 10% rule allows five total measurements, including the supplied start (four new assays). A private executed certificate recovers both elites in two new assays.
+
+The frozen Inkling 2 Mini free model is the policy. Astra (`gpt-6-astra`, low) receives the full training-pool table (all exact/censored fields and structures), complete undirected graph, start/budget, exact elite labels and training decision traces, in context once per proposal. GEPA changes only a <=6000-character strategy. Target-specific chemistry is permitted; answer-ID/elite-SMILES lists and hidden numeric assays/cutoffs are forbidden in the strategy. Only acquired measurements and one-sentence decision rationales enter subsequent policy inputs.
+
+Upstream GEPA 0.1.4 handles proposals, candidate selection and acceptance; no custom optimizer. Upstream evaluation caching is disabled because default index IDs can overlap between train and validation; our durable episode cache keys the complete split/seed/environment/strategy. Three search seeds and two selection seeds share this pool. Five proposals maximum, followed by four paired baseline/selected repeat seeds. These are **same-pool overfit results, not held-out generalization**. Primary reward is elite recall fraction. No potency-gain bonus, assay penalty or early stopping at a first elite.
+
+`launch.sh check` runs offline verifier, renderer, resume and actual official Codex SDK wire audits. `run-five-rounds.sh` launches bounded search then paired repeats. Search has four hours, 60 unique episodes, 1000 policy calls and 1.5M completion tokens; final repeats have two hours, 200 calls and 400k tokens. Astra has five calls maximum. All original experiments are preserved. The local controller uses hosted inference; no GPU instance or trained checkpoint is created.
+
+Evidence: ../../gepa-elite-recall-runs/oracle-overfit-20261202. Private reviewer SDK state: ../../.benchmark-codex-state/gepa-oracle-overfit-20261202. Provider failures interrupt without being scored as zero and uncertain requests are not blindly replayed.

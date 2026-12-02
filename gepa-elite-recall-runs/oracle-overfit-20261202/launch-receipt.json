@@ -1,0 +1,6 @@
+{
+  "launcher_pid": 26728,
+  "launched_at": 1796248161.716854,
+  "run_dir": "/Users/linair23/Desktop/projects/medchem-llm/gepa-elite-recall-runs/oracle-overfit-20261202",
+  "sleep_inhibitor": "caffeinate -i -s; lifetime bounded by driver"
+}

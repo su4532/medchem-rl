@@ -1,0 +1,52 @@
+bash: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8): No such file or directory
+test_display_does_not_measure_or_unlock (test_experiment.ExperimentTests.test_display_does_not_measure_or_unlock) ... ok
+test_frozen_panel_and_full_graph_certificates (test_experiment.ExperimentTests.test_frozen_panel_and_full_graph_certificates) ... ok
+test_full_search_test_lifecycle_fake_provider_and_resume (test_experiment.ExperimentTests.test_full_search_test_lifecycle_fake_provider_and_resume) ... ok
+test_infrastructure_error_is_interruption_and_not_zero_reward (test_experiment.ExperimentTests.test_infrastructure_error_is_interruption_and_not_zero_reward) ... ok
+test_legal_episode_replay_without_model_calls (test_experiment.ExperimentTests.test_legal_episode_replay_without_model_calls) ... ok
+test_macro_summary_and_signed_changes (test_experiment.ExperimentTests.test_macro_summary_and_signed_changes) ... ok
+test_public_task_and_unpurchased_labels (test_experiment.ExperimentTests.test_public_task_and_unpurchased_labels) ... ok
+test_real_gepa_mutation_selection_cache_resume (test_experiment.ExperimentTests.test_real_gepa_mutation_selection_cache_resume) ... ok
+test_reflection_ledger_once_and_private_fields_omitted (test_experiment.ExperimentTests.test_reflection_ledger_once_and_private_fields_omitted) ... ok
+test_reviewer_receives_training_only (test_experiment.ExperimentTests.test_reviewer_receives_training_only) ... ok
+test_split_gate_rejects_test_in_search (test_experiment.ExperimentTests.test_split_gate_rejects_test_in_search) ... ok
+test_token_cap_persisted_and_not_reset_on_resume (test_experiment.ExperimentTests.test_token_cap_persisted_and_not_reset_on_resume) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.335s
+
+OK
+Iteration 0: Base program full valset score: 0.0 over 10 / 10 examples
+Iteration 1: Selected program 0 score: 0.0
+Iteration 1: Proposed new text for strategy: Improved chemical strategy.
+Iteration 1: New subsample score 0.0 is not better than old score 0.0, skipping
+Iteration 0: Base program full valset score: 0.10000000000000002 over 3 / 3 examples
+Iteration 1: Selected program 0 score: 0.10000000000000002
+Iteration 1: Proposed new text for strategy: improved reusable chemical strategy
+Iteration 1: Accepted candidate (subsample score 0.2 -> 1.5); running full eval.
+Iteration 1: Found a better program on the valset with score 0.75.
+Iteration 1: Valset score for new program: 0.75 (coverage 3 / 3)
+Iteration 1: Val aggregate for new program: 0.75
+Iteration 1: Individual valset scores for new program: {0: 0.75, 1: 0.75, 2: 0.75}
+Iteration 1: New valset pareto front scores: {0: 0.75, 1: 0.75, 2: 0.75}
+Iteration 1: Valset pareto front aggregate score: 0.75
+Iteration 1: Updated valset pareto front programs: {0: {1}, 1: {1}, 2: {1}}
+Iteration 1: Best valset aggregate score so far: 0.75
+Iteration 1: Best program as per aggregate score on valset: 1
+Iteration 1: Best score on valset: 0.75
+Iteration 1: Linear pareto front program index: 1
+Iteration 1: New program candidate index: 1
+Iteration 2: Selected program 1 score: 0.75
+Iteration 2: Proposed new text for strategy: improved reusable chemical strategy
+Iteration 2: New subsample score 1.5 is not better than old score 1.5, skipping
+Loading gepa state from run dir
+Iteration 2: Base program full valset score: 0.10000000000000002 over 3 / 3 examples
+test_actual_render_parse_execute_and_rationale_only_history (test_renderer.RendererTests.test_actual_render_parse_execute_and_rationale_only_history) ... ok
+test_large_selection_response_exceeds_default_pipe_limit (test_renderer.RendererTests.test_large_selection_response_exceeds_default_pipe_limit) ... ok
+test_public_worker_subprocess_offline (test_renderer.RendererTests.test_public_worker_subprocess_offline) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 4.814s
+
+OK
+{"status": "PASS", "model": "gpt-6-astra", "effort": "low", "requests": 2, "isolated_persistent_threads": true, "project_instructions_excluded": true, "tools": 0, "live_model_calls": 0, "sdk_executable_sha256": "1b7ee0f02650f3e2d31f50232699f667a1cbe60f431a57e118f2e785fe372c4b"}

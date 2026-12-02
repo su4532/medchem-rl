@@ -1,0 +1,24 @@
+{
+  "random_policy": "uniform branch-distance pair, then uniform endpoint",
+  "exact_dynamic_program": true,
+  "by_assay": [
+    {
+      "new_assays": 1,
+      "probability_mass": 1.000000000000001,
+      "any_hit_probability": 0,
+      "mean_elite_recall_percent": 0.0
+    },
+    {
+      "new_assays": 2,
+      "probability_mass": 0.999999999999994,
+      "any_hit_probability": 0.0009551656920077973,
+      "mean_elite_recall_percent": 0.04775828460038987
+    },
+    {
+      "new_assays": 3,
+      "probability_mass": 1.000000000000036,
+      "any_hit_probability": 0.0023344503723071418,
+      "mean_elite_recall_percent": 0.11824542309878802
+    }
+  ]
+}

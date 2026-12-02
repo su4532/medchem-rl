@@ -1,0 +1,59 @@
+{"event": "phase_started", "phase": "search"}
+Traceback (most recent call last):
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202/source/run.py", line 249, in <module>
+    main()
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202/source/run.py", line 241, in main
+    value=search(run_dir,config) if args.command=='search' else final_test(run_dir,config)
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202/source/run.py", line 167, in search
+    result=gepa.optimize(seed_candidate={'strategy':seed},trainset=train,valset=validation,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_strategy_20261127/vendor/python/gepa/api.py", line 464, in optimize
+    state = engine.run()
+            ^^^^^^^^^^^^
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_strategy_20261127/vendor/python/gepa/core/engine.py", line 630, in run
+    seed_valset_evaluation = valset_evaluator(self.seed_candidate, seed_val_ids)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_strategy_20261127/vendor/python/gepa/core/engine.py", line 597, in valset_evaluator
+    outputs, scores, objective_scores = self.evaluator(valset.fetch(val_ids), program)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_strategy_20261127/vendor/python/gepa/core/engine.py", line 128, in evaluator
+    eval_result = adapter.evaluate(batch, program, capture_traces=False)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202/source/run.py", line 51, in evaluate
+    values=self.endpoint.rollouts(batch,strategy)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202/source/endpoint.py", line 173, in rollouts
+    return asyncio.run(self.batch(items,strategy))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.11/asyncio/base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202/source/endpoint.py", line 167, in batch
+    raise errors[0]
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202/source/endpoint.py", line 160, in one
+    return await self.episode(item,strategy,index)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202/source/endpoint.py", line 120, in episode
+    response=await asyncio.wait_for(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.11/asyncio/tasks.py", line 489, in wait_for
+    return fut.result()
+           ^^^^^^^^^^^^
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202/source/endpoint.py", line 65, in call
+    raise RuntimeError('Sampling infrastructure interruption: '+response['error_type']+': '+response['error'])
+RuntimeError: Sampling infrastructure interruption: AttributeError: 'SampleResponse' object has no attribute 'model_dump'
+Traceback (most recent call last):
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202/source/drive.py", line 45, in <module>
+    main()
+  File "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202/source/drive.py", line 35, in main
+    subprocess.run(['/bin/bash',str(ROOT/'launch.sh'),phase],cwd=ROOT.parent,env=env,check=True)
+  File "/opt/anaconda3/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/bin/bash', '/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202/launch.sh', 'search']' returned non-zero exit status 1.

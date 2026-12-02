@@ -1,0 +1,11 @@
+{
+  "started_at": 1796233121.668461,
+  "updates": 0,
+  "completed_groups": 2,
+  "checkpoint": "tinker://bf0d1fa8-8da8-579e-9874-15f5f144a71d:train:0/weights/initial",
+  "owned_checkpoints": [
+    "tinker://bf0d1fa8-8da8-579e-9874-15f5f144a71d:train:0/weights/initial"
+  ],
+  "evaluations": [],
+  "accumulated_training_seconds": 100.59795433375984
+}

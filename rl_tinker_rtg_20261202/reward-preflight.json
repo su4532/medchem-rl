@@ -1,0 +1,19 @@
+{
+  "immediate_rewards": [
+    0,
+    1,
+    1
+  ],
+  "undiscounted_returns": [
+    2.0,
+    2.0,
+    1.0
+  ],
+  "discounted_returns_gamma09": [
+    1.71,
+    1.9,
+    1.0
+  ],
+  "elite_recall_percent": 50.0,
+  "hidden_evaluator_control": true
+}

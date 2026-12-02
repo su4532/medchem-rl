@@ -1,0 +1,9 @@
+test_actual_render_parse_execute_and_rationale_only_history (test_renderer.RendererTests.test_actual_render_parse_execute_and_rationale_only_history) ... ok
+test_complete_selection_menu_fits_actual_renderer (test_renderer.RendererTests.test_complete_selection_menu_fits_actual_renderer) ... ok
+test_public_worker_subprocess_offline (test_renderer.RendererTests.test_public_worker_subprocess_offline) ... ok
+test_real_sdk_sample_dataclass_serialization (test_renderer.RendererTests.test_real_sdk_sample_dataclass_serialization) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.843s
+
+OK

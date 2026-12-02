@@ -1,0 +1,25 @@
+{
+  "row": {
+    "environment_id": "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+    "target": "Rho-associated protein kinase 2",
+    "provenance_group": "prov_b1a2b76104d8bbf337dd",
+    "start_id": "mol_b4805b7245df68bffa51",
+    "id_key": "b6992375ca94c27e0c3df59cfecdbed68481c55d6061e1804c7999bcfb9c9d6e",
+    "public_context": {
+      "program_goal": "Improve measured IC50 potency for Rho-associated protein kinase 2.",
+      "assay_description": "Experimental endpoint: IC50 for Rho-associated protein kinase 2. Source assay label: In Vitro Assay. Method excerpt: The effectiveness of compounds of the present invention as ROCK inhibitors can be determined in a 30 \u03bcL assay containing 20 mM HEPES, pH 7.5, 20 mM MgCl2, 0.015% Brij-35, 4 mM DTT, 5 \u03bcM ATP and 1.5 \u03bcM peptide substrate (FITC-AHA-AKRRRLSSLRA-OH). Compounds were dissolved in DMSO so that the final concentration of DMSO was <2%, and the reaction was initiated with Rho kinase variants. After incubation, the reaction was terminated by the addition of EDTA and the phosphorylated and non-phosphorylated peptides separated using a LABCHIP 3000 Reader (Caliper Life Sciences). Controls consisted of assays that did not contain compound, and backgrounds consisted of assays that contained enzyme and substrate but had EDTA from the beginning of the reaction to inhibit kinase activity."
+    },
+    "nodes": 80,
+    "total_budget": 4,
+    "additional_budget": 3,
+    "file": "environments/bindingdb_patents_4ec9e9075377e23c__dc935098d811.json",
+    "sha256": "7eee3f8550f5d50ba4564dda0cc78553745d347af9f68a3177d8224e45ce3d4b",
+    "original_sha256": "7eee3f8550f5d50ba4564dda0cc78553745d347af9f68a3177d8224e45ce3d4b",
+    "gap_fold": 3.035714285714285,
+    "elite_count": 4,
+    "min_assays_to_elite": 1
+  },
+  "selection": "First existing panel target with an elite reachable within the original three-new-assay budget using the current one-hop frontier; selected before any model sampling. All original starts and labels retained.",
+  "parent_manifest": "rl_tinker_fixed20pct_20261129/source/panel/manifest.json",
+  "parent_manifest_sha256": "d4658273bf923ed48f705264288ec65b1a443c5255ed9b0bc4c22e4ec1f952f9"
+}

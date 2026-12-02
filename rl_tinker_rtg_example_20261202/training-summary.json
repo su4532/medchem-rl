@@ -1,0 +1,18 @@
+{
+  "training_rollouts": 64,
+  "training_elite_positive_rollouts": 3,
+  "training_per_rollout_recovered_counts_sum": 4,
+  "maximum_elites_in_one_training_rollout": 2,
+  "training_mean_elite_recall_percent": 1.5625,
+  "finite_positive_gradient_updates": 3,
+  "all_likelihood_guards_passed": true,
+  "max_mean_likelihood_error": 0.0,
+  "max_token_likelihood_error": 0.0,
+  "corrected_errors": [
+    {
+      "path": "training/group-004/sample-06/turn-002.json",
+      "error": "Branch stage requires branch with the specified keys; continue until the environment ends the rollout"
+    }
+  ],
+  "elapsed_seconds": 805.4999759197235
+}

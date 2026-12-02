@@ -1,0 +1,9 @@
+{
+  "parent": "/Users/linair23/Desktop/projects/medchem-llm/rl_tinker_rtg_example_20261202",
+  "parent_experiment_sha256": "820fd315e59ef90add7f63235c8e31c9f9162ce204dd499ad6558aa05b722b09",
+  "parent_initial_receipt_sha256": "a4fb81406d357bb6015a0f79c745834b1f3abb52269adff453c4d97f24f24ff3",
+  "initial_checkpoint": "tinker://528bbe0d-e1ac-577d-b55d-c977b1e0a44c:train:0/weights/initial",
+  "parent_initial_updates": 0,
+  "parent_environment_sha256": "7eee3f8550f5d50ba4564dda0cc78553745d347af9f68a3177d8224e45ce3d4b",
+  "parent_baseline_sha256": "5f4d88cee825439b36ea347aacd0efc6610f376e17ec9be10eb26895c1b2177d"
+}

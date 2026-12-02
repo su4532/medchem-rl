@@ -1,0 +1,25 @@
+{
+  "sessions": [
+    {
+      "session_id": "bf0d1fa8-8da8-579e-9874-15f5f144a71d",
+      "created_at": "2026-12-02T17:38:47.293343Z",
+      "owner": "tml:organization_user:42226be1-83b0-4c27-bb38-304854298ff5",
+      "project_id": "tml:organization:be835420-9fa6-4793-88e5-f4d186395046:default",
+      "status": {
+        "type": "client_finished",
+        "reason": {
+          "type": "errored"
+        },
+        "detail": null
+      },
+      "checkpoints_count": 1,
+      "display_name": "Medchem chronological elite reward-to-go pilot",
+      "user_metadata": {
+        "date": "2026-12-02",
+        "task": "elite-recall-per-assay-rtg"
+      },
+      "checkpoint_storage_bytes": 2177269379
+    }
+  ],
+  "next_cursor": null
+}

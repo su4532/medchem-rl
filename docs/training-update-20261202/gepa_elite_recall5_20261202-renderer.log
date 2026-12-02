@@ -1,0 +1,8 @@
+test_actual_render_parse_execute_and_rationale_only_history (test_renderer.RendererTests.test_actual_render_parse_execute_and_rationale_only_history) ... ok
+test_large_selection_response_exceeds_default_pipe_limit (test_renderer.RendererTests.test_large_selection_response_exceeds_default_pipe_limit) ... ok
+test_public_worker_subprocess_offline (test_renderer.RendererTests.test_public_worker_subprocess_offline) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 5.144s
+
+OK

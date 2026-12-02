@@ -1,0 +1,39 @@
+{
+  "group": 0,
+  "behavior_updates": 0,
+  "optimizer_step": true,
+  "summary": {
+    "rollouts": 8,
+    "environment_id": "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+    "target": "Rho-associated protein kinase 2",
+    "elite_count": 4,
+    "total_measurements_allowed": 16,
+    "new_assays_allowed": 15,
+    "mean_elite_recall_percent": 28.125,
+    "starting_elite_count": 0,
+    "starting_elite_recall_percent": 0.0,
+    "recovered_elite_counts": [
+      2,
+      1,
+      1,
+      2,
+      1,
+      0,
+      1,
+      1
+    ],
+    "mean_recovered_elites": 1.125,
+    "any_elite_hit_rate": 0.875,
+    "any_elite_in_evaluation_batch": true,
+    "mean_new_assays_used": 15,
+    "mean_pactivity_gain": 2.8824146416206875,
+    "protocol_failures": 0,
+    "output_limits": 0,
+    "model_stops": 0,
+    "aggregation": "arithmetic mean of per-rollout distinct recovered / full-pool elite count"
+  },
+  "min_advantage": -1.2857142857142858,
+  "max_advantage": 1.8571428571428572,
+  "gradient": 1.040696620941162,
+  "updates": 1
+}

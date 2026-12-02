@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "one training environment; deliberate same-pool overfit",
+  "split_sizes": {
+    "train": 1,
+    "validation": 1,
+    "test": 1
+  },
+  "compounds": 58,
+  "graph_edges": 589,
+  "elite_count": 2,
+  "starting_elite_recall_percent": 0.0,
+  "total_budget": 5,
+  "new_assays": 4,
+  "certificate_new_assays": 2,
+  "teacher_context_characters": 21953,
+  "assay_budget_percent": 10,
+  "model_calls": 0,
+  "held_out_environments_used": 0
+}
