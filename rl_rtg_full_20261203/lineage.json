@@ -1,0 +1,15 @@
+{
+  "parent_revision": "rl_rtg_multicampaign_20261202_v2",
+  "parent_run": "/home/adityashah/cluster-results/local/medchem-rl/rtg-20261202-v2/pilot",
+  "parent_checkpoint": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/weights/group-004",
+  "parent_committed_groups": 5,
+  "authorization": "User: oh dont worry about keeping small run the full training",
+  "changes": [
+    "complete one epoch over 98 eligible campaigns",
+    "remove pilot-wide wall/token/sample limits",
+    "validate committed checkpoint before any new update",
+    "light validation probes every two groups; full every ten/end",
+    "rollback uncertain pending work to immutable committed optimizer checkpoint",
+    "rolling retention for new-run checkpoints only"
+  ]
+}

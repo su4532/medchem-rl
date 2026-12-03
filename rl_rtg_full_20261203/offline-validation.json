@@ -1,0 +1,31 @@
+{
+  "tests_passed": 36,
+  "skipped": 0,
+  "live_model_calls_in_tests": 0,
+  "checks": [
+    "normalized reward-to-go and chronological credit",
+    "same optimizer gradient for chunked/unsplit requests",
+    "one optimizer step after accumulating all chunks",
+    "zero-advantage omission",
+    "independent state for concurrent campaigns",
+    "last-committed optimizer recovery after lost checkpoint reply",
+    "owned-only protected checkpoint retention",
+    "null pilot limits and finite epoch completion",
+    "frozen panel and held-out split checks"
+  ],
+  "source_sha256": {
+    "credit.py": "35879bba034d4836f3c64ea5c47d5be4be5ccdf3b16c760717d56234bbbe0c9c",
+    "test_recall.py": "f86de5af1b69e211d7ccabc592cb0677031d526bce786fe54927cddcff0b1d7a",
+    "provider.py": "c884defdfe28d4c52c5c49f534a7a01dd8015ecb2b3e104dee4ce5892dfa811e",
+    "train.py": "101e0bee49d15f1f4abafe11406b70ba484f4785db8736fd1a6a9a7ee474eda3",
+    "common.py": "a2dd55a0d358ecad736f509cc212a57f01f2cba1067fcf2ba8c979348e856ed8",
+    "environment.py": "cb464bcf0ff0491b4c5fefaa19342c8d13c3ca090826a1031a2bd11c01524f27",
+    "test_training.py": "d6948fd0abdfe00106c1295252b35de48c36f4ee637cf429f00f65592d0197ee",
+    "monitor.py": "d98dc501a3e5ac552e594dfe79d70def0db520fec15b2186dd58b405078d3a97",
+    "test_credit.py": "d11db29e7fd02a759de3da17b2d07fad2aa6d80ab0477397a90a15eb9ee5d9d0",
+    "test_full.py": "5632cc0654ed4d4563ef63fa60fb311ff19d77c4a9970e49d3b2d970d7942aa8",
+    "test_provider.py": "b0567434cac94594bd7f1d630031d24cc8fb3334941167e2fe688e4b10090c8e",
+    "prepare.py": "a286b9e2511e7a3ef52b823589c0c697454680769ac26319c0884cb16d1cd3bb",
+    "bootstrap.py": "d8b27bf9f2532ff71414ba6deeda6fff5eee7b14a40ed6109841180acb794a44"
+  }
+}
