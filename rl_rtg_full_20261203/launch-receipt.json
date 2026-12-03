@@ -1,0 +1,18 @@
+{
+  "started_at": 1796291034.1465223,
+  "supervisor_pid": 2723858,
+  "configs": {
+    "multicampaign.json": "bbb50c8b831b3735470f26684de77f7b2e8a68f0530811f5b21db6a237e5f710"
+  },
+  "test_evaluation": false,
+  "authorization": "User authorized full training Dec3; no four-hour or small token limit. One full pass over 98 reachable campaigns.",
+  "code_commit": "100f14ef18e3577b233bdb555e39222fac90b266",
+  "output_directory": "/home/adityashah/cluster-results/local/medchem-rl/rtg-full-20261203",
+  "monitor_status_file": "/home/adityashah/cluster-results/local/medchem-rl/rtg-full-20261203/monitor.json",
+  "offline_tests_passed": 36,
+  "parent_checkpoint_verified_via_tinker": true,
+  "full_training_campaigns": 98,
+  "starting_committed_updates": 5,
+  "global_wall_time_limit": null,
+  "global_completion_token_limit": null
+}
