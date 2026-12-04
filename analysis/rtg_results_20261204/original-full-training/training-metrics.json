@@ -1,0 +1,1940 @@
+[
+  {
+    "group": 0,
+    "environment_id": "bindingdb_patents_0e7f8ab29765a143__32b9c78a7432",
+    "rewards": [
+      0.0,
+      0.03125,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 1,
+    "checkpoint": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/weights/group-000",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.0013537068152800202
+    }
+  },
+  {
+    "group": 1,
+    "environment_id": "bindingdb_patents_4d72dfe160f98214__6040aed42b61",
+    "rewards": [
+      0.15384615384615385,
+      0.23076923076923078,
+      0.07692307692307693,
+      0.07692307692307693,
+      0.23076923076923078,
+      0.07692307692307693,
+      0.07692307692307693,
+      0.07692307692307693
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 2,
+    "checkpoint": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/weights/group-001",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.18335045874118805
+    }
+  },
+  {
+    "group": 2,
+    "environment_id": "bindingdb_patents_6d7841f9c3a5dd31__123b23595673",
+    "rewards": [
+      0.0,
+      0.0,
+      0.041666666666666664,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.08333333333333333
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 3,
+    "checkpoint": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/weights/group-002",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.04670477285981178
+    }
+  },
+  {
+    "group": 3,
+    "environment_id": "bindingdb_patents_c80cf23dd239fa78__9df30d234739",
+    "rewards": [
+      0.125,
+      0.1875,
+      0.0,
+      0.0,
+      0.0,
+      0.0625,
+      0.0625,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 4,
+    "checkpoint": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/weights/group-003",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.16428802907466888
+    }
+  },
+  {
+    "group": 4,
+    "environment_id": "bindingdb_patents_23be7c8f85892cab__edb3130a391b",
+    "rewards": [
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 5,
+    "checkpoint": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/weights/group-004",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.6558727025985718
+    }
+  },
+  {
+    "group": 5,
+    "environment_id": "bindingdb_articles_4df888214ae9f3c3__a740e4e06eee",
+    "rewards": [
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 6,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-005",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.08162573724985123
+    }
+  },
+  {
+    "group": 6,
+    "environment_id": "bindingdb_patents_3127c86f2b18d8d9__a1e5a64f0b78",
+    "rewards": [
+      0.0,
+      0.2,
+      0.2,
+      0.2,
+      0.26666666666666666,
+      0.2,
+      0.2,
+      0.2
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 7,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-006",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.15391086041927338
+    }
+  },
+  {
+    "group": 7,
+    "environment_id": "bindingdb_patents_4fadf2b515d89119__5b11a0512f29",
+    "rewards": [
+      0.0,
+      0.5,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 8,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-007",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.5858902931213379
+    }
+  },
+  {
+    "group": 8,
+    "environment_id": "bindingdb_patents_68eb518faeee0dfe__b85e0bdf9a9e",
+    "rewards": [
+      0.3333333333333333,
+      0.4444444444444444,
+      0.4444444444444444,
+      0.3333333333333333,
+      0.2222222222222222,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 9,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-008",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.090598464012146
+    }
+  },
+  {
+    "group": 9,
+    "environment_id": "bindingdb_patents_08b14672510da8aa__aa003a3b4a8b",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 9,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-008"
+  },
+  {
+    "group": 10,
+    "environment_id": "bindingdb_patents_6b94b477e47e69f7__cdbd538f57d7",
+    "rewards": [
+      0.0,
+      0.0,
+      0.125,
+      0.0,
+      0.0,
+      0.0,
+      0.125,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 10,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-010",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.050634291023015976
+    }
+  },
+  {
+    "group": 11,
+    "environment_id": "bindingdb_patents_148b070602b16f31__5587a6289dc6",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 11,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-011",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.013973242603242397
+    }
+  },
+  {
+    "group": 12,
+    "environment_id": "bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 11,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-011"
+  },
+  {
+    "group": 13,
+    "environment_id": "bindingdb_patents_3b55873b6c342392__9cf970ee40ac",
+    "rewards": [
+      0.08695652173913043,
+      0.13043478260869565,
+      0.08695652173913043,
+      0.0,
+      0.08695652173913043,
+      0.08695652173913043,
+      0.08695652173913043,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 12,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-013",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.03737100213766098
+    }
+  },
+  {
+    "group": 14,
+    "environment_id": "bindingdb_articles_e9335a0f93df3e7c__efe7e798db70",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 12,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-013"
+  },
+  {
+    "group": 15,
+    "environment_id": "bindingdb_patents_4fa5151a154f2442__65537b9e5675",
+    "rewards": [
+      0.0,
+      0.0,
+      0.6,
+      0.0,
+      0.0,
+      0.0,
+      0.8,
+      0.8
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 13,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-015",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.5474132895469666
+    }
+  },
+  {
+    "group": 16,
+    "environment_id": "bindingdb_patents_4aa7474cf8af0960__2f1e7bba4bc4",
+    "rewards": [
+      0.4,
+      0.2,
+      0.0,
+      0.0,
+      0.2,
+      0.2,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 14,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-016",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.40165919065475464
+    }
+  },
+  {
+    "group": 17,
+    "environment_id": "bindingdb_patents_45a9dcbd2d39a1ff__6ba027d59aaf",
+    "rewards": [
+      0.15789473684210525,
+      0.10526315789473684,
+      0.10526315789473684,
+      0.10526315789473684,
+      0.10526315789473684,
+      0.15789473684210525,
+      0.10526315789473684,
+      0.05263157894736842
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 15,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-017",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.017833953723311424
+    }
+  },
+  {
+    "group": 18,
+    "environment_id": "bindingdb_patents_7b0d02faa8b2e6ad__f73f97c6269b",
+    "rewards": [
+      0.0,
+      0.15384615384615385,
+      0.0,
+      0.0,
+      0.07692307692307693,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 16,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-018",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.47883105278015137
+    }
+  },
+  {
+    "group": 19,
+    "environment_id": "bindingdb_patents_2e3e296bc9b3a288__13b99cff16b8",
+    "rewards": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 17,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-019",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.23620520532131195
+    }
+  },
+  {
+    "group": 20,
+    "environment_id": "bindingdb_patents_610f5b73a8732c6e__d25ebb023e11",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 17,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-019"
+  },
+  {
+    "group": 21,
+    "environment_id": "bindingdb_patents_09782a99b6a7445d__19ae41d50642",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 17,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-019"
+  },
+  {
+    "group": 22,
+    "environment_id": "bindingdb_patents_47d33d3ba33cab90__2217d35af2fe",
+    "rewards": [
+      0.14285714285714285,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.14285714285714285,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 18,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-022",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.3137587606906891
+    }
+  },
+  {
+    "group": 23,
+    "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 18,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-022"
+  },
+  {
+    "group": 24,
+    "environment_id": "bindingdb_patents_30d4647716da6ea6__c4cc04980421",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 18,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-022"
+  },
+  {
+    "group": 25,
+    "environment_id": "bindingdb_patents_6d58595b462765cc__376dbbcf6c36",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2857142857142857,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 19,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-025",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.180831640958786
+    }
+  },
+  {
+    "group": 26,
+    "environment_id": "bindingdb_patents_6037cd9554759b59__11373fef6088",
+    "rewards": [
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.5
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 20,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-026",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.35239046812057495
+    }
+  },
+  {
+    "group": 27,
+    "environment_id": "bindingdb_patents_490e81e530b2dc42__4592c5a1bd72",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 20,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-026"
+  },
+  {
+    "group": 28,
+    "environment_id": "bindingdb_patents_17fc3e97698f0d0f__a66801843729",
+    "rewards": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 21,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-028",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.3498416543006897
+    }
+  },
+  {
+    "group": 29,
+    "environment_id": "bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3",
+    "rewards": [
+      0.15384615384615385,
+      0.0,
+      0.07692307692307693,
+      0.0,
+      0.0,
+      0.0,
+      0.15384615384615385,
+      0.15384615384615385
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 22,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-029",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.1764855682849884
+    }
+  },
+  {
+    "group": 30,
+    "environment_id": "bindingdb_patents_4b24553700afee85__7f8c161b7b01",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 23,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-030",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.022302962839603424
+    }
+  },
+  {
+    "group": 31,
+    "environment_id": "bindingdb_patents_561777732dfa2a80__3bcb6b7dc26f",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.18181818181818182,
+      0.09090909090909091,
+      0.0,
+      0.0,
+      0.18181818181818182
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 24,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-031",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.015930011868476868
+    }
+  },
+  {
+    "group": 32,
+    "environment_id": "bindingdb_patents_a220d23028784dd6__dc237da7cdde",
+    "rewards": [
+      0.0,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.0,
+      0.0,
+      0.1111111111111111
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 25,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-032",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.07612480223178864
+    }
+  },
+  {
+    "group": 33,
+    "environment_id": "bindingdb_patents_67056e0541dd2074__f10f856faf9d",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 25,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-032"
+  },
+  {
+    "group": 34,
+    "environment_id": "bindingdb_patents_4f5aa7917815a279__c6256d504751",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 25,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-032"
+  },
+  {
+    "group": 35,
+    "environment_id": "bindingdb_patents_8ece1ad8f044f3dc__fcc012480c14",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 25,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-032"
+  },
+  {
+    "group": 36,
+    "environment_id": "validation_5DIA-5E6_94f9e29a1085__aff407f810a8",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2857142857142857,
+      0.14285714285714285,
+      0.2857142857142857,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 26,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-036",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.12213964760303497
+    }
+  },
+  {
+    "group": 37,
+    "environment_id": "bindingdb_patents_324aa3b0f31f665c__6c65cb677d3b",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 26,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-036"
+  },
+  {
+    "group": 38,
+    "environment_id": "bindingdb_patents_b3d4788c46a5ee6a__b5c5afa60593",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 26,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-036"
+  },
+  {
+    "group": 39,
+    "environment_id": "bindingdb_patents_55b5260931b700d7__8b973eb4acd8",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 26,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-036"
+  },
+  {
+    "group": 40,
+    "environment_id": "bindingdb_patents_14874d412d1c2b69__24b2fc78b96a",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 26,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-036"
+  },
+  {
+    "group": 41,
+    "environment_id": "bindingdb_patents_217cc5616e55117b__01696c87368d",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 26,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-036"
+  },
+  {
+    "group": 42,
+    "environment_id": "bindingdb_patents_40ae4ef199e5dbe4__13193ab9d943",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 27,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-042",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.14324936270713806
+    }
+  },
+  {
+    "group": 43,
+    "environment_id": "bindingdb_patents_8ab6d765dca7665b__fdca467c1bcc",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 27,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-042"
+  },
+  {
+    "group": 44,
+    "environment_id": "bindingdb_patents_41885cfeb1aa62ae__67a4421f26cf",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 27,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-042"
+  },
+  {
+    "group": 45,
+    "environment_id": "bindingdb_patents_5c3d72700040ea9d__673a11e9b23c",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 27,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-042"
+  },
+  {
+    "group": 46,
+    "environment_id": "bindingdb_patents_495c736f1aa39a25__d3affc07c7e6",
+    "rewards": [
+      0.0,
+      0.0,
+      0.14285714285714285,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 28,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-046",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.11609236150979996
+    }
+  },
+  {
+    "group": 47,
+    "environment_id": "bindingdb_patents_65258b647b3bcf35__2d8e000617f5",
+    "rewards": [
+      0.0,
+      0.0,
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 29,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-047",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.4990011751651764
+    }
+  },
+  {
+    "group": 48,
+    "environment_id": "bindingdb_patents_6d5b88d4d3e3884a__84666364e5d6",
+    "rewards": [
+      0.75,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 30,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-048",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.6720572113990784
+    }
+  },
+  {
+    "group": 49,
+    "environment_id": "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.25,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 31,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-049",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.050917476415634155
+    }
+  },
+  {
+    "group": 50,
+    "environment_id": "bindingdb_patents_639e8dfb19dc14c0__4acaf59842fb",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 31,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-049"
+  },
+  {
+    "group": 51,
+    "environment_id": "bindingdb_patents_3b2ba80bce41caab__896cf7fde9b6",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 31,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-049"
+  },
+  {
+    "group": 52,
+    "environment_id": "bindingdb_patents_1c469893c88fa0a1__dc0845c802bc",
+    "rewards": [
+      0.3125,
+      0.3125,
+      0.1875,
+      0.4375,
+      0.0,
+      0.3125,
+      0.0625,
+      0.4375
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 32,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-052",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.3496537506580353
+    }
+  },
+  {
+    "group": 53,
+    "environment_id": "bindingdb_patents_362a29fda56c988b__24573ca4a54d",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 32,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-052"
+  },
+  {
+    "group": 54,
+    "environment_id": "bindingdb_patents_d4b0b670b5fdaf75__a53ff640ed85",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 32,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-052"
+  },
+  {
+    "group": 55,
+    "environment_id": "bindingdb_patents_62083dda64d75e3f__acfda7b9de9d",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 32,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-052"
+  },
+  {
+    "group": 56,
+    "environment_id": "bindingdb_patents_0b85b4e506735299__8087f04324ee",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.14285714285714285,
+      0.14285714285714285,
+      0.0,
+      0.0,
+      0.14285714285714285
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 33,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-056",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.150014266371727
+    }
+  },
+  {
+    "group": 57,
+    "environment_id": "bindingdb_patents_0b30d535e0cc6cc1__40b68a4dc1ba",
+    "rewards": [
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 34,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-057",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.0564386323094368
+    }
+  },
+  {
+    "group": 58,
+    "environment_id": "validation_4ZTL-4S1_41e9662a85ee__c27d9237984a",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 35,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-058",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.033538538962602615
+    }
+  },
+  {
+    "group": 59,
+    "environment_id": "validation_4OBZ-2S4_d1c95b590a60__9d887055cbb7",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 35,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-058"
+  },
+  {
+    "group": 60,
+    "environment_id": "bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 36,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-060",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.03237741440534592
+    }
+  },
+  {
+    "group": 61,
+    "environment_id": "bindingdb_patents_660837729591dcbd__b575393ab92e",
+    "rewards": [
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 37,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-061",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.045112550258636475
+    }
+  },
+  {
+    "group": 62,
+    "environment_id": "bindingdb_patents_6222de3cb1519276__ebdeadb0de04",
+    "rewards": [
+      0.0,
+      0.2,
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      0.0,
+      0.2
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 38,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-062",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.27209150791168213
+    }
+  },
+  {
+    "group": 63,
+    "environment_id": "bindingdb_patents_1f5ed2867a4cd812__2ad86e890ca7",
+    "rewards": [
+      0.15384615384615385,
+      0.0,
+      0.15384615384615385,
+      0.0,
+      0.07692307692307693,
+      0.07692307692307693,
+      0.07692307692307693,
+      0.07692307692307693
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 39,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-063",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.06542402505874634
+    }
+  },
+  {
+    "group": 64,
+    "environment_id": "bindingdb_articles_f702cc02131ca2dc__7edf53104dcc",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 39,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-063"
+  },
+  {
+    "group": 65,
+    "environment_id": "bindingdb_patents_499cfdcfc9af1f7c__bd662500a2ff",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 39,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-063"
+  },
+  {
+    "group": 66,
+    "environment_id": "bindingdb_patents_1e9173734c6f1400__e9ff7fabcef5",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 39,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-063"
+  },
+  {
+    "group": 67,
+    "environment_id": "bindingdb_patents_3616fb861a9c2cc9__49c994c5b516",
+    "rewards": [
+      0.0,
+      0.07142857142857142,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 40,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-067",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.02472328580915928
+    }
+  },
+  {
+    "group": 68,
+    "environment_id": "bindingdb_patents_2fc395266f92c020__a89ceeed396b",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.125,
+      0.125
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 41,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-068",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.013190638273954391
+    }
+  },
+  {
+    "group": 69,
+    "environment_id": "bindingdb_patents_016844caf2b92fc4__07b137d348ba",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 41,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-068"
+  },
+  {
+    "group": 70,
+    "environment_id": "bindingdb_patents_4ab058a7349f707a__1c33521ebf56",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 42,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-070",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.01437131967395544
+    }
+  },
+  {
+    "group": 71,
+    "environment_id": "bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 42,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-070"
+  },
+  {
+    "group": 72,
+    "environment_id": "bindingdb_patents_5512469076f7e0b1__f541ec327d83",
+    "rewards": [
+      0.25,
+      0.0,
+      0.0,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 43,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-072",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.051209770143032074
+    }
+  },
+  {
+    "group": 73,
+    "environment_id": "bindingdb_patents_13c7abdaa3acdbb9__4ba8c7265577",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0625,
+      0.0,
+      0.125,
+      0.125,
+      0.0,
+      0.125
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 44,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-073",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.08936156332492828
+    }
+  },
+  {
+    "group": 74,
+    "environment_id": "bindingdb_patents_4c5af70a46a893a8__da3c9d1d8b9f",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 44,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-073"
+  },
+  {
+    "group": 75,
+    "environment_id": "bindingdb_patents_4766f12a6d4cb433__f32f74082730",
+    "rewards": [
+      0.10526315789473684,
+      0.10526315789473684,
+      0.10526315789473684,
+      0.10526315789473684,
+      0.13157894736842105,
+      0.07894736842105263,
+      0.13157894736842105,
+      0.13157894736842105
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 45,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-075",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.03362945094704628
+    }
+  },
+  {
+    "group": 76,
+    "environment_id": "bindingdb_patents_2dfce6b5097562b9__fee8efdd65f1",
+    "rewards": [
+      0.0625,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0625,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 46,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-076",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.012858729809522629
+    }
+  },
+  {
+    "group": 77,
+    "environment_id": "bindingdb_patents_5ce1093f98e5ea3f__22246986eea2",
+    "rewards": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.5,
+      0.5,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 47,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-077",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.16158665716648102
+    }
+  },
+  {
+    "group": 78,
+    "environment_id": "bindingdb_patents_39368c5e16412339__1343f8b586d7",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 47,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-077"
+  },
+  {
+    "group": 79,
+    "environment_id": "bindingdb_patents_5d4197f4c07f4bf2__17ae779ffb9a",
+    "rewards": [
+      0.2,
+      0.4,
+      0.0,
+      0.0,
+      0.4,
+      0.2,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 48,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-079",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.13514511287212372
+    }
+  },
+  {
+    "group": 80,
+    "environment_id": "bindingdb_patents_64aa18c6a606edfd__1dc86c2844da",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 48,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-079"
+  },
+  {
+    "group": 81,
+    "environment_id": "bindingdb_patents_59a1196d03be83a6__b55af2a86f88",
+    "rewards": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 49,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-081",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.17530061304569244
+    }
+  },
+  {
+    "group": 82,
+    "environment_id": "bindingdb_patents_3512a7e1a259179f__558f187e519b",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 49,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-081"
+  },
+  {
+    "group": 83,
+    "environment_id": "bindingdb_patents_657cffc0df78d160__c4349843ad19",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 49,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-081"
+  },
+  {
+    "group": 84,
+    "environment_id": "bindingdb_patents_1e59e44eda0d7f2d__ccb832f1ee12",
+    "rewards": [
+      0.4,
+      0.2,
+      0.0,
+      0.4,
+      0.2,
+      0.0,
+      0.2,
+      0.2
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 50,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-084",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.0602496936917305
+    }
+  },
+  {
+    "group": 85,
+    "environment_id": "bindingdb_patents_4ba51e6480b29267__fc5e0317e3ad",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.5
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 51,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-085",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.469088077545166
+    }
+  },
+  {
+    "group": 86,
+    "environment_id": "bindingdb_patents_04a9bdb907adee2f__1dde38949ad3",
+    "rewards": [
+      0.0,
+      0.0,
+      0.16666666666666666,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 52,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-086",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.0326046422123909
+    }
+  },
+  {
+    "group": 87,
+    "environment_id": "bindingdb_patents_370b07345ce3937e__98e495200f83",
+    "rewards": [
+      0.15384615384615385,
+      0.0,
+      0.0,
+      0.15384615384615385,
+      0.15384615384615385,
+      0.07692307692307693,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 53,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-087",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.11298467963933945
+    }
+  },
+  {
+    "group": 88,
+    "environment_id": "bindingdb_patents_1b0883040dbd8506__059055a23d13",
+    "rewards": [
+      0.75,
+      1.0,
+      0.0,
+      0.25,
+      0.75,
+      0.0,
+      0.25,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 54,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-088",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.18732252717018127
+    }
+  },
+  {
+    "group": 89,
+    "environment_id": "bindingdb_patents_f440e5ee1bcfec62__18286183fbde",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.3,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 55,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-089",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.6271266937255859
+    }
+  },
+  {
+    "group": 90,
+    "environment_id": "bindingdb_patents_0b928afb02e3f901__a7f9f974e714",
+    "rewards": [
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 56,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-090",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.5216389894485474
+    }
+  },
+  {
+    "group": 91,
+    "environment_id": "bindingdb_patents_0b3b90c0db5d18aa__57ee0ec76797",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 56,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-090"
+  },
+  {
+    "group": 92,
+    "environment_id": "bindingdb_patents_1d27d25b075e3379__182b35e9b5bb",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 56,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-090"
+  },
+  {
+    "group": 93,
+    "environment_id": "bindingdb_patents_1f478f191dd6df5f__1b7febc66680",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.15384615384615385,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 57,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-093",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.07932444661855698
+    }
+  },
+  {
+    "group": 94,
+    "environment_id": "bindingdb_patents_2b708868ce11e534__01f8524ea070",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 57,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-093"
+  },
+  {
+    "group": 95,
+    "environment_id": "bindingdb_patents_1c43e5836d853976__26d647fbb388",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 57,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-093"
+  },
+  {
+    "group": 96,
+    "environment_id": "bindingdb_patents_2c2e6480152be128__42810bc6cc12",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": false,
+    "zero_reward_group": true,
+    "updates": 57,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-093"
+  },
+  {
+    "group": 97,
+    "environment_id": "bindingdb_patents_1b2ca57bbc96dac5__11b1ffeec7a8",
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 58,
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-097",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.1593293845653534
+    }
+  }
+]

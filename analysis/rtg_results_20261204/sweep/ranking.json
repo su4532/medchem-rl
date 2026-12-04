@@ -1,0 +1,18 @@
+[
+  {
+    "name": "10pct_low_lr",
+    "status": "complete",
+    "run_dir": "/home/adityashah/cluster-results/local/medchem-rl/rtg-sweep-20261204/screens/10pct_low_lr",
+    "configuration": "/home/adityashah/projects/medchem-rl/rl_rtg_sweep_20261204/configs/10pct_low_lr.json",
+    "base_recall_percent": 15.792397660818713,
+    "best_recall_percent": 16.622389306599832,
+    "gain_pp": 0.829991645781119,
+    "best": {
+      "checkpoint": "tinker://22153cdf-5792-51ba-a907-c4470e0d8fe0:train:0/weights/group-007",
+      "validation_recall_percent": 16.622389306599832,
+      "label": "group-008"
+    },
+    "updates": 13,
+    "groups": 16
+  }
+]

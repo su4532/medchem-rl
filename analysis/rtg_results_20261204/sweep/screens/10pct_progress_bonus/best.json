@@ -1,0 +1,5 @@
+{
+  "checkpoint": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/weights/initial",
+  "validation_recall_percent": 15.792397660818713,
+  "label": "base"
+}

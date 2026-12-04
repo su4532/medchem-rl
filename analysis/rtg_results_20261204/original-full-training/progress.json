@@ -1,0 +1,14 @@
+{
+  "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-097",
+  "initial_checkpoint": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/weights/initial",
+  "completed_groups": 98,
+  "updates": 58,
+  "zero_signal_groups": 0,
+  "last_validated_group": 98,
+  "status": "epoch_complete",
+  "best": {
+    "checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-058",
+    "validation_recall_percent": 11.374269005847953,
+    "label": "group-060"
+  }
+}

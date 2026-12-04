@@ -1,0 +1,284 @@
+{
+  "base": {
+    "environments": 10,
+    "episodes": 50,
+    "mean_elite_recall_percent": 3.6506775067750676,
+    "mean_starting_elite_recall_percent": 0.0,
+    "mean_within_episode_recall_change_pp": 3.6506775067750676,
+    "mean_elite_recovered": 1.06,
+    "mean_training_reward": 0.03650677506775068,
+    "mean_pactivity_gain": 1.9753888263551278,
+    "mean_measurements": 14.8,
+    "any_elite_hits": 16,
+    "any_elite_hit_rate": 0.32,
+    "protocol_failures": 0,
+    "output_limits": 0,
+    "per_environment": {
+      "GC4_CatS_f2046a8fb04a__693632996641": {
+        "elite_recall_percent": 5.0,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 5.0,
+        "elite_recovered": 0.2,
+        "training_reward": 0.05,
+        "pactivity_gain": 2.2696902687606757,
+        "measurements": 6
+      },
+      "bindingdb_patents_07f522c6093ab33e__c1c14ce1d6b2": {
+        "elite_recall_percent": 0.0,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 0.0,
+        "elite_recovered": 0,
+        "training_reward": 0.0,
+        "pactivity_gain": 1.131529200743732,
+        "measurements": 7
+      },
+      "bindingdb_patents_0b52ad04d0f7bbbe__8969df439a27": {
+        "elite_recall_percent": 0.0,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 0.0,
+        "elite_recovered": 0,
+        "training_reward": 0.0,
+        "pactivity_gain": 2.313624039092109,
+        "measurements": 10
+      },
+      "bindingdb_patents_1b51bd832d1bf058__ccbc10ea04da": {
+        "elite_recall_percent": 8.0,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 8.0,
+        "elite_recovered": 1.6,
+        "training_reward": 0.08,
+        "pactivity_gain": 2.492831521215358,
+        "measurements": 32
+      },
+      "bindingdb_patents_1d09464dda1574c7__d67a00369083": {
+        "elite_recall_percent": 7.5,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 7.5,
+        "elite_recovered": 0.6,
+        "training_reward": 0.075,
+        "pactivity_gain": 2.5180895591161327,
+        "measurements": 10
+      },
+      "bindingdb_patents_3108975f63ee1199__0150c5167487": {
+        "elite_recall_percent": 9.722222222222221,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 9.722222222222221,
+        "elite_recovered": 7,
+        "training_reward": 0.09722222222222222,
+        "pactivity_gain": 1.9472424176921286,
+        "measurements": 25
+      },
+      "bindingdb_patents_4a1e2f2b656229f7__c16b823d47d5": {
+        "elite_recall_percent": 1.0,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 1.0,
+        "elite_recovered": 0.2,
+        "training_reward": 0.01,
+        "pactivity_gain": 1.8173466424639908,
+        "measurements": 31
+      },
+      "bindingdb_patents_5ee6dbfd1335f01d__ea18a895ef7c": {
+        "elite_recall_percent": 0.0,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 0.0,
+        "elite_recovered": 0,
+        "training_reward": 0.0,
+        "pactivity_gain": 1.6748549786593465,
+        "measurements": 9
+      },
+      "bindingdb_patents_629164d6b1a64627__8706672c487b": {
+        "elite_recall_percent": 3.333333333333333,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 3.333333333333333,
+        "elite_recovered": 0.2,
+        "training_reward": 0.03333333333333333,
+        "pactivity_gain": 2.79685330078369,
+        "measurements": 12
+      },
+      "validation_5A09-JJD_041b51370d9f__8d080100d153": {
+        "elite_recall_percent": 1.951219512195122,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 1.951219512195122,
+        "elite_recovered": 0.8,
+        "training_reward": 0.01951219512195122,
+        "pactivity_gain": 0.7918263350241157,
+        "measurements": 6
+      }
+    },
+    "aggregation": "Equal environment weight, then equal episode weight within environment"
+  },
+  "selected": {
+    "environments": 10,
+    "episodes": 50,
+    "mean_elite_recall_percent": 4.53089430894309,
+    "mean_starting_elite_recall_percent": 0.0,
+    "mean_within_episode_recall_change_pp": 4.53089430894309,
+    "mean_elite_recovered": 1.0,
+    "mean_training_reward": 0.0453089430894309,
+    "mean_pactivity_gain": 2.0629337751233465,
+    "mean_measurements": 14.8,
+    "any_elite_hits": 19,
+    "any_elite_hit_rate": 0.38,
+    "protocol_failures": 0,
+    "output_limits": 0,
+    "per_environment": {
+      "GC4_CatS_f2046a8fb04a__693632996641": {
+        "elite_recall_percent": 15.0,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 15.0,
+        "elite_recovered": 0.6,
+        "training_reward": 0.15,
+        "pactivity_gain": 2.3861594314369574,
+        "measurements": 6
+      },
+      "bindingdb_patents_07f522c6093ab33e__c1c14ce1d6b2": {
+        "elite_recall_percent": 0.0,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 0.0,
+        "elite_recovered": 0,
+        "training_reward": 0.0,
+        "pactivity_gain": 0.9786795072531194,
+        "measurements": 7
+      },
+      "bindingdb_patents_0b52ad04d0f7bbbe__8969df439a27": {
+        "elite_recall_percent": 0.0,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 0.0,
+        "elite_recovered": 0,
+        "training_reward": 0.0,
+        "pactivity_gain": 2.42990068104743,
+        "measurements": 10
+      },
+      "bindingdb_patents_1b51bd832d1bf058__ccbc10ea04da": {
+        "elite_recall_percent": 8.0,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 8.0,
+        "elite_recovered": 1.6,
+        "training_reward": 0.08,
+        "pactivity_gain": 2.510379331151936,
+        "measurements": 32
+      },
+      "bindingdb_patents_1d09464dda1574c7__d67a00369083": {
+        "elite_recall_percent": 10.0,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 10.0,
+        "elite_recovered": 0.8,
+        "training_reward": 0.1,
+        "pactivity_gain": 3.058575666405238,
+        "measurements": 10
+      },
+      "bindingdb_patents_3108975f63ee1199__0150c5167487": {
+        "elite_recall_percent": 8.333333333333334,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 8.333333333333334,
+        "elite_recovered": 6,
+        "training_reward": 0.08333333333333333,
+        "pactivity_gain": 1.9472424176921286,
+        "measurements": 25
+      },
+      "bindingdb_patents_4a1e2f2b656229f7__c16b823d47d5": {
+        "elite_recall_percent": 3.0,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 3.0,
+        "elite_recovered": 0.6,
+        "training_reward": 0.030000000000000002,
+        "pactivity_gain": 1.8458821071780627,
+        "measurements": 31
+      },
+      "bindingdb_patents_5ee6dbfd1335f01d__ea18a895ef7c": {
+        "elite_recall_percent": 0.0,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 0.0,
+        "elite_recovered": 0,
+        "training_reward": 0.0,
+        "pactivity_gain": 1.8782664032669114,
+        "measurements": 9
+      },
+      "bindingdb_patents_629164d6b1a64627__8706672c487b": {
+        "elite_recall_percent": 0.0,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 0.0,
+        "elite_recovered": 0,
+        "training_reward": 0.0,
+        "pactivity_gain": 2.9118016751143854,
+        "measurements": 12
+      },
+      "validation_5A09-JJD_041b51370d9f__8d080100d153": {
+        "elite_recall_percent": 0.975609756097561,
+        "starting_elite_recall_percent": 0.0,
+        "within_episode_recall_change_pp": 0.975609756097561,
+        "elite_recovered": 0.4,
+        "training_reward": 0.00975609756097561,
+        "pactivity_gain": 0.6824505306872949,
+        "measurements": 6
+      }
+    },
+    "aggregation": "Equal environment weight, then equal episode weight within environment"
+  },
+  "recall_change_pp": 0.8802168021680217,
+  "paired_hierarchical_bootstrap95": [
+    -1.6599085365853659,
+    4.904969512195114
+  ],
+  "per_environment": [
+    {
+      "environment_id": "GC4_CatS_f2046a8fb04a__693632996641",
+      "repeats": 5,
+      "recall_change_pp": 10.0
+    },
+    {
+      "environment_id": "bindingdb_patents_07f522c6093ab33e__c1c14ce1d6b2",
+      "repeats": 5,
+      "recall_change_pp": 0.0
+    },
+    {
+      "environment_id": "bindingdb_patents_0b52ad04d0f7bbbe__8969df439a27",
+      "repeats": 5,
+      "recall_change_pp": 0.0
+    },
+    {
+      "environment_id": "bindingdb_patents_1b51bd832d1bf058__ccbc10ea04da",
+      "repeats": 5,
+      "recall_change_pp": 0.0
+    },
+    {
+      "environment_id": "bindingdb_patents_1d09464dda1574c7__d67a00369083",
+      "repeats": 5,
+      "recall_change_pp": 2.5
+    },
+    {
+      "environment_id": "bindingdb_patents_3108975f63ee1199__0150c5167487",
+      "repeats": 5,
+      "recall_change_pp": -1.3888888888888888
+    },
+    {
+      "environment_id": "bindingdb_patents_4a1e2f2b656229f7__c16b823d47d5",
+      "repeats": 5,
+      "recall_change_pp": 2.0
+    },
+    {
+      "environment_id": "bindingdb_patents_5ee6dbfd1335f01d__ea18a895ef7c",
+      "repeats": 5,
+      "recall_change_pp": 0.0
+    },
+    {
+      "environment_id": "bindingdb_patents_629164d6b1a64627__8706672c487b",
+      "repeats": 5,
+      "recall_change_pp": -3.333333333333333
+    },
+    {
+      "environment_id": "validation_5A09-JJD_041b51370d9f__8d080100d153",
+      "repeats": 5,
+      "recall_change_pp": -0.9756097560975607
+    }
+  ],
+  "confirmation_pass": true,
+  "uncertainty": "Paired hierarchical bootstrap: resample campaigns, then paired seeds within campaigns. Ten campaigns; descriptive uncertainty only. Validation is still the selection set, not an independent test.",
+  "phase": "test",
+  "checkpoint_locked_before_evaluation": {
+    "base": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/weights/initial",
+    "selected": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-058"
+  },
+  "test_gate": "Positive fresh-seed validation macro difference; no parameter or checkpoint changes",
+  "note": "All output/protocol failures remain in means; displayed compounds never count as assayed."
+}

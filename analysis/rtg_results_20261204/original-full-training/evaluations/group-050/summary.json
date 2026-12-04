@@ -1,0 +1,108 @@
+{
+  "environments": 10,
+  "episodes": 10,
+  "mean_elite_recall_percent": 7.276524644945697,
+  "mean_starting_elite_recall_percent": 0.0,
+  "mean_within_episode_recall_change_pp": 7.276524644945697,
+  "mean_elite_recovered": 1.1,
+  "mean_training_reward": 0.07276524644945698,
+  "mean_pactivity_gain": 2.2613233315271755,
+  "mean_measurements": 21.8,
+  "any_elite_hits": 6,
+  "any_elite_hit_rate": 0.6,
+  "protocol_failures": 0,
+  "output_limits": 1,
+  "per_environment": {
+    "bindingdb_patents_1a59bae56bc67353__29464ddd6d08": {
+      "elite_recall_percent": 0.0,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 0.0,
+      "elite_recovered": 0,
+      "training_reward": 0.0,
+      "pactivity_gain": 1.5904348573285496,
+      "measurements": 8
+    },
+    "bindingdb_patents_1b809c1d124b4225__8917884a3726": {
+      "elite_recall_percent": 11.11111111111111,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 11.11111111111111,
+      "elite_recovered": 1,
+      "training_reward": 0.1111111111111111,
+      "pactivity_gain": 2.0366288953621616,
+      "measurements": 4
+    },
+    "bindingdb_patents_1f43878841238246__2fef7a243800": {
+      "elite_recall_percent": 0.0,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 0.0,
+      "elite_recovered": 0,
+      "training_reward": 0.0,
+      "pactivity_gain": 2.2722485951302733,
+      "measurements": 38
+    },
+    "bindingdb_patents_2d94a70cec9e2abd__0f655717c59f": {
+      "elite_recall_percent": 5.263157894736842,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 5.263157894736842,
+      "elite_recovered": 1,
+      "training_reward": 0.05263157894736842,
+      "pactivity_gain": 2.285305804234791,
+      "measurements": 31
+    },
+    "bindingdb_patents_3198dfe43f2aa264__c179877a8288": {
+      "elite_recall_percent": 10.526315789473683,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 10.526315789473683,
+      "elite_recovered": 2,
+      "training_reward": 0.10526315789473684,
+      "pactivity_gain": 3.423394834487712,
+      "measurements": 7
+    },
+    "bindingdb_patents_5028c555ce024c56__622b68146351": {
+      "elite_recall_percent": 0.0,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 0.0,
+      "elite_recovered": 0,
+      "training_reward": 0.0,
+      "pactivity_gain": 0.6879163137336146,
+      "measurements": 2
+    },
+    "bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a": {
+      "elite_recall_percent": 0.0,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 0.0,
+      "elite_recovered": 0,
+      "training_reward": 0.0,
+      "pactivity_gain": 2.408566085686041,
+      "measurements": 23
+    },
+    "bindingdb_patents_5d6d5d51ff2f39f0__812b73425466": {
+      "elite_recall_percent": 5.263157894736842,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 5.263157894736842,
+      "elite_recovered": 1,
+      "training_reward": 0.05263157894736842,
+      "pactivity_gain": 2.3010299956639813,
+      "measurements": 31
+    },
+    "bindingdb_patents_81a5a17683547ceb__fc1f8f2c88ae": {
+      "elite_recall_percent": 14.285714285714285,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 14.285714285714285,
+      "elite_recovered": 1,
+      "training_reward": 0.14285714285714285,
+      "pactivity_gain": 2.8944974901940013,
+      "measurements": 45
+    },
+    "bindingdb_patents_fc6d2e14e8df6f96__ef411e440976": {
+      "elite_recall_percent": 26.31578947368421,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 26.31578947368421,
+      "elite_recovered": 5,
+      "training_reward": 0.2631578947368421,
+      "pactivity_gain": 2.7132104434506292,
+      "measurements": 29
+    }
+  },
+  "aggregation": "Equal environment weight, then equal episode weight within environment"
+}

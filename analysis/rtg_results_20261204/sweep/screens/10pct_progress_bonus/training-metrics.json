@@ -1,0 +1,170 @@
+[
+  {
+    "group": 0,
+    "environment_id": "bindingdb_patents_0e7f8ab29765a143__32b9c78a7432",
+    "rewards": [
+      0.1377892673404309,
+      0.20625,
+      0.037100793688425615,
+      0.030679328952134752,
+      0.1743620722769976,
+      0.2321783202054295,
+      0.037100793688425615,
+      0.175
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 1,
+    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-000",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.06673040241003036
+    }
+  },
+  {
+    "group": 1,
+    "environment_id": "bindingdb_patents_4d72dfe160f98214__6040aed42b61",
+    "rewards": [
+      0.20384615384615384,
+      0.5884615384615385,
+      0.4346153846153846,
+      0.3576923076923077,
+      0.27482049091526256,
+      0.3576923076923077,
+      0.4346153846153846,
+      0.5115384615384616
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 2,
+    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-001",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.21884803473949432
+    }
+  },
+  {
+    "group": 2,
+    "environment_id": "bindingdb_patents_6d7841f9c3a5dd31__123b23595673",
+    "rewards": [
+      0.03558267399550038,
+      0.1240421943137964,
+      0.1240421943137964,
+      0.08391745007773053,
+      0.1240421943137964,
+      0.16725078341106386,
+      0.17157091703245764,
+      0.1255841167443972
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 3,
+    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-002",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.14924122393131256
+    }
+  },
+  {
+    "group": 3,
+    "environment_id": "bindingdb_patents_c80cf23dd239fa78__9df30d234739",
+    "rewards": [
+      0.10266637666486395,
+      0.17500000000000002,
+      0.10992497224003221,
+      0.10992497224003221,
+      0.16516637666486395,
+      0.17500000000000002,
+      0.10992497224003221,
+      0.037591348904896155
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 4,
+    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-003",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.36951297521591187
+    }
+  },
+  {
+    "group": 4,
+    "environment_id": "bindingdb_patents_4ba51e6480b29267__fc5e0317e3ad",
+    "rewards": [
+      0.03830748436610408,
+      1.05,
+      0.03830748436610409,
+      0.03830748436610409,
+      1.05,
+      0.5433986975878212,
+      1.05,
+      0.03830748436610408
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 5,
+    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-004",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 1.7088748216629028
+    }
+  },
+  {
+    "group": 5,
+    "environment_id": "bindingdb_patents_639e8dfb19dc14c0__4acaf59842fb",
+    "rewards": [
+      0.043099495391074154,
+      0.03928708470176166,
+      0.04175706870637598,
+      0.03928708470176166,
+      0.03812099906481546,
+      0.03928708470176166,
+      0.03812099906481546,
+      0.03928708470176166
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 6,
+    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-005",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.004025623202323914
+    }
+  },
+  {
+    "group": 6,
+    "environment_id": "bindingdb_patents_3512a7e1a259179f__558f187e519b",
+    "rewards": [
+      0.16707518749639422,
+      0.16707518749639422,
+      0.17060147116858854,
+      0.16810744188373136,
+      0.041344083792139004,
+      0.03868482797083103,
+      0.04179226985456237,
+      0.1690548308780499
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 7,
+    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-006",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.17648360133171082
+    }
+  },
+  {
+    "group": 7,
+    "environment_id": "bindingdb_patents_6037cd9554759b59__11373fef6088",
+    "rewards": [
+      0.5479072916458885,
+      0.5479072916458885,
+      0.04024390342343138,
+      1.05,
+      1.05,
+      0.5479072916458886,
+      0.5479072916458885,
+      0.5479072916458885
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 8,
+    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-007",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 1.1675126552581787
+    }
+  }
+]

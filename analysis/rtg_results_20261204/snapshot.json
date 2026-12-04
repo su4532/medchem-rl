@@ -1,0 +1,9 @@
+{
+  "exported_at": "2026-12-04T19:53:33.414835+00:00",
+  "sources": {
+    "original_full_training": "/home/adityashah/cluster-results/local/medchem-rl/rtg-full-20261203/full",
+    "original_confirmation": "/home/adityashah/cluster-results/local/medchem-rl/rtg-confirmation-20261203",
+    "sweep": "/home/adityashah/cluster-results/local/medchem-rl/rtg-sweep-20261204"
+  },
+  "scope": "Compact researcher-facing snapshot. Live progress and partial episode CSVs are not completed evaluation results. Completed comparison/summary JSON is authoritative; frozen source and full wire evidence remain in source result folders. One training seed; rollout seed variation does not measure training seed variation."
+}

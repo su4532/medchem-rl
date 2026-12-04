@@ -1,0 +1,5 @@
+{
+  "checkpoint": "tinker://22153cdf-5792-51ba-a907-c4470e0d8fe0:train:0/weights/group-007",
+  "validation_recall_percent": 16.622389306599832,
+  "label": "group-008"
+}
