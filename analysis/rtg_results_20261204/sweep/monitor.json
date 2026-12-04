@@ -2,33 +2,33 @@
   "status": "running",
   "phase": "screen:10pct_progress_bonus",
   "supervisor_pid": 3421330,
-  "updated_at": 1796414012.693831,
+  "updated_at": 1796422041.2098086,
   "run_dir": "/home/adityashah/cluster-results/local/medchem-rl/rtg-sweep-20261204/screens/10pct_progress_bonus",
   "worker_pid": 3587658,
   "attempt": 0,
   "progress": {
-    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-007",
+    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-014",
     "initial_checkpoint": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/weights/initial",
-    "completed_groups": 8,
-    "updates": 8,
+    "completed_groups": 15,
+    "updates": 15,
     "zero_signal_groups": 0,
-    "last_validated_group": 0,
+    "last_validated_group": 8,
     "status": "running",
     "best": {
-      "checkpoint": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/weights/initial",
-      "validation_recall_percent": 15.792397660818713,
-      "label": "base"
+      "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-007",
+      "validation_recall_percent": 19.97911445279866,
+      "label": "group-008"
     }
   },
   "operation": {
     "phase": "optimizer",
-    "updated_at": 1796413400.7641308
+    "updated_at": 1796421716.8985655
   },
   "usage": {
     "started_at": 1796404711.682671,
-    "sample_calls": 3998,
-    "completion_tokens": 2813434,
-    "reserved_tokens": 32768
+    "sample_calls": 7898,
+    "completion_tokens": 5812630,
+    "reserved_tokens": 28672
   },
-  "completed_episodes": 96
+  "completed_episodes": 173
 }

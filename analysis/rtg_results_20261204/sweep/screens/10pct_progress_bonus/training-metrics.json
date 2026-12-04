@@ -166,5 +166,152 @@
     "optimizer_metrics": {
       "unclipped_grad_l2:mean": 1.1675126552581787
     }
+  },
+  {
+    "group": 8,
+    "environment_id": "bindingdb_patents_370b07345ce3937e__98e495200f83",
+    "rewards": [
+      0.1941059095813059,
+      0.34795206342745977,
+      0.1989760317137299,
+      0.032620768047092324,
+      0.03584294019537619,
+      0.031284814801273916,
+      0.11372742601501357,
+      0.031284814801273916
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 9,
+    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-008",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.23136332631111145
+    }
+  },
+  {
+    "group": 9,
+    "environment_id": "bindingdb_articles_f702cc02131ca2dc__7edf53104dcc",
+    "rewards": [
+      0.02588565337880657,
+      0.038187004383723425,
+      0.038187004383723425,
+      0.2923846611825911,
+      0.29294302185980353,
+      0.3,
+      0.038187004383723425,
+      0.03818700438372343
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 10,
+    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-009",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.2329806238412857
+    }
+  },
+  {
+    "group": 10,
+    "environment_id": "bindingdb_patents_b3d4788c46a5ee6a__b5c5afa60593",
+    "rewards": [
+      0.02023926999887056,
+      0.030631514589705203,
+      0.020267992887029584,
+      0.016957860141612883,
+      0.019264129197562253,
+      0.029417161407265364,
+      0.02023926999887056,
+      0.030631514589705207
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 11,
+    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-010",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.038467589765787125
+    }
+  },
+  {
+    "group": 11,
+    "environment_id": "bindingdb_patents_2b708868ce11e534__01f8524ea070",
+    "rewards": [
+      0.038894740852034065,
+      0.039733388521884815,
+      0.039733388521884815,
+      0.039733388521884815,
+      0.038894740852034065,
+      0.038894740852034065,
+      0.6461025555060662,
+      0.033903699188827796
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 12,
+    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-011",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.23454536497592926
+    }
+  },
+  {
+    "group": 12,
+    "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+    "rewards": [
+      0.036581029890973456,
+      0.017224868171025524,
+      0.036581029890973456,
+      0.029453984795418026,
+      0.036581029890973456,
+      0.024695459854887733,
+      0.04056147586479464,
+      0.035183492885603136
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 13,
+    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-012",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.007399324327707291
+    }
+  },
+  {
+    "group": 13,
+    "environment_id": "bindingdb_patents_4fa5151a154f2442__65537b9e5675",
+    "rewards": [
+      0.03258293613533566,
+      0.03154604440485781,
+      0.03258293613533566,
+      0.03258293613533566,
+      1.05,
+      0.03258293613533566,
+      1.05,
+      0.03258293613533566
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 14,
+    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-013",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.6157202124595642
+    }
+  },
+  {
+    "group": 14,
+    "environment_id": "bindingdb_patents_1f5ed2867a4cd812__2ad86e890ca7",
+    "rewards": [
+      0.19911717817333058,
+      0.28076923076923077,
+      0.11410986394103592,
+      0.19911717817333058,
+      0.19911717817333058,
+      0.19911717817333058,
+      0.03383152538156453,
+      0.11410986394103592
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 15,
+    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-014",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.09815333783626556
+    }
   }
 ]

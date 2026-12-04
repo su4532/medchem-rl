@@ -52,5 +52,49 @@
         "rollout_seed_sd": 5.476090109940931
       }
     ]
+  },
+  {
+    "name": "10pct_progress_bonus",
+    "progress": {
+      "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-014",
+      "initial_checkpoint": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/weights/initial",
+      "completed_groups": 15,
+      "updates": 15,
+      "zero_signal_groups": 0,
+      "last_validated_group": 8,
+      "status": "running",
+      "best": {
+        "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-007",
+        "validation_recall_percent": 19.97911445279866,
+        "label": "group-008"
+      }
+    },
+    "completed_metric_groups": 15,
+    "zero_reward_groups": 0,
+    "optimizer_steps": 15,
+    "gradient_median": 0.21884803473949432,
+    "gradient_max": 1.7088748216629028,
+    "curve": [
+      {
+        "phase": "base-validation",
+        "group": 0,
+        "recall_percent": 15.792397660818713,
+        "rollout_seed_means": [
+          18.5547201336675,
+          13.030075187969924
+        ],
+        "rollout_seed_sd": 3.9065139047507427
+      },
+      {
+        "phase": "group-008",
+        "group": 8,
+        "recall_percent": 19.97911445279866,
+        "rollout_seed_means": [
+          27.788638262322472,
+          12.169590643274853
+        ],
+        "rollout_seed_sd": 11.044334487104171
+      }
+    ]
   }
 ]

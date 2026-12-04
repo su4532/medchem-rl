@@ -1,0 +1,108 @@
+{
+  "environments": 10,
+  "episodes": 20,
+  "mean_elite_recall_percent": 19.97911445279866,
+  "mean_starting_elite_recall_percent": 0.0,
+  "mean_within_episode_recall_change_pp": 19.97911445279866,
+  "mean_elite_recovered": 2.35,
+  "mean_training_reward": 0.24163836720212062,
+  "mean_pactivity_gain": 2.4027403168063364,
+  "mean_measurements": 36.0,
+  "any_elite_hits": 14,
+  "any_elite_hit_rate": 0.7,
+  "protocol_failures": 0,
+  "output_limits": 6,
+  "per_environment": {
+    "bindingdb_patents_1a59bae56bc67353__29464ddd6d08": {
+      "elite_recall_percent": 6.666666666666667,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 6.666666666666667,
+      "elite_recovered": 1,
+      "training_reward": 0.1038770339557018,
+      "pactivity_gain": 1.9199754793876136,
+      "measurements": 16
+    },
+    "bindingdb_patents_1b809c1d124b4225__8917884a3726": {
+      "elite_recall_percent": 22.22222222222222,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 22.22222222222222,
+      "elite_recovered": 2,
+      "training_reward": 0.2641830588391951,
+      "pactivity_gain": 2.0366288953621616,
+      "measurements": 8
+    },
+    "bindingdb_patents_1f43878841238246__2fef7a243800": {
+      "elite_recall_percent": 10.0,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 10.0,
+      "elite_recovered": 1,
+      "training_reward": 0.14537680559475596,
+      "pactivity_gain": 2.9546193376468306,
+      "measurements": 54.5
+    },
+    "bindingdb_patents_2d94a70cec9e2abd__0f655717c59f": {
+      "elite_recall_percent": 42.10526315789473,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 42.10526315789473,
+      "elite_recovered": 8,
+      "training_reward": 0.46967124383690073,
+      "pactivity_gain": 2.6619696375640967,
+      "measurements": 63
+    },
+    "bindingdb_patents_3198dfe43f2aa264__c179877a8288": {
+      "elite_recall_percent": 26.31578947368421,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 26.31578947368421,
+      "elite_recovered": 5,
+      "training_reward": 0.3128592278999616,
+      "pactivity_gain": 3.4440911770668245,
+      "measurements": 14
+    },
+    "bindingdb_patents_5028c555ce024c56__622b68146351": {
+      "elite_recall_percent": 50.0,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 50.0,
+      "elite_recovered": 1,
+      "training_reward": 0.5447914512452815,
+      "pactivity_gain": 2.5887384392697363,
+      "measurements": 5
+    },
+    "bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a": {
+      "elite_recall_percent": 0.0,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 0.0,
+      "elite_recovered": 0,
+      "training_reward": 0.027980791161105897,
+      "pactivity_gain": 1.6387089039677099,
+      "measurements": 29
+    },
+    "bindingdb_patents_5d6d5d51ff2f39f0__812b73425466": {
+      "elite_recall_percent": 18.421052631578945,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 18.421052631578945,
+      "elite_recovered": 3.5,
+      "training_reward": 0.230763768631247,
+      "pactivity_gain": 2.4850183883112784,
+      "measurements": 62
+    },
+    "bindingdb_patents_81a5a17683547ceb__fc1f8f2c88ae": {
+      "elite_recall_percent": 21.428571428571427,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 21.428571428571427,
+      "elite_recovered": 1.5,
+      "training_reward": 0.2530532825361423,
+      "pactivity_gain": 2.2621362950297685,
+      "measurements": 57.5
+    },
+    "bindingdb_patents_fc6d2e14e8df6f96__ef411e440976": {
+      "elite_recall_percent": 2.631578947368421,
+      "starting_elite_recall_percent": 0.0,
+      "within_episode_recall_change_pp": 2.631578947368421,
+      "elite_recovered": 0.5,
+      "training_reward": 0.06382700832091442,
+      "pactivity_gain": 2.035516614457342,
+      "measurements": 51
+    }
+  },
+  "aggregation": "Equal environment weight, then equal episode weight within environment"
+}

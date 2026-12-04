@@ -1,5 +1,5 @@
 {
-  "checkpoint": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/weights/initial",
-  "validation_recall_percent": 15.792397660818713,
-  "label": "base"
+  "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-007",
+  "validation_recall_percent": 19.97911445279866,
+  "label": "group-008"
 }
