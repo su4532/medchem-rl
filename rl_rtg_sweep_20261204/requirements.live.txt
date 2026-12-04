@@ -1,0 +1,6 @@
+# Tested with Python 3.13 on Linux. Install CPU torch first (README.txt).
+# No local GPU or downloaded model weights are needed for Tinker training.
+tinker==0.40.1
+tml-renderers==0.5.0
+torch==2.15.0
+numpy==2.4.3
