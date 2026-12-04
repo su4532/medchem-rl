@@ -1,0 +1,39 @@
+{
+  "parent_run": "/home/adityashah/cluster-results/local/medchem-rl/rtg-full-20261203/full",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "split_order": [
+    "validation",
+    "test"
+  ],
+  "repeats": 5,
+  "validation_seeds": [
+    22261202,
+    22261203,
+    22261204,
+    22261205,
+    22261206
+  ],
+  "test_seeds": [
+    24261201,
+    24261202,
+    24261203,
+    24261204,
+    24261205
+  ],
+  "policies": {
+    "base": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/weights/initial",
+    "selected": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-058"
+  },
+  "sampler_paths": {
+    "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/weights/initial": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/sampler_weights/policy-4ff4678b721cbaf0",
+    "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-058": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/sampler_weights/policy-81699a0bf06977f8"
+  },
+  "selected_at_training_group": "group-060",
+  "selected_validation_recall_percent": 11.374269005847953,
+  "gate": "After complete fresh-seed validation, run one pre-locked five-seed test comparison only if selected macro recall minus base macro recall is positive. No checkpoint reselection or parameter changes.",
+  "concurrency": 8,
+  "automatic_restarts": 3,
+  "bootstrap_repeats": 20000,
+  "bootstrap_seed": 20261203,
+  "scope": "Inference/evaluation only. No optimizer creation/updates, no new training, no paid model fallback. Validation fresh seeds are disjoint from checkpoint-selection seeds. Test phases/seed counts locked before either phase."
+}
