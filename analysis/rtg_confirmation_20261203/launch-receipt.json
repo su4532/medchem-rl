@@ -1,0 +1,12 @@
+{
+  "code_commit": "a11ac9f1bdd6f552aa12cd8f1d278990407635de",
+  "output_directory": "/home/adityashah/cluster-results/local/medchem-rl/rtg-confirmation-20261203",
+  "supervisor_pid": 3129259,
+  "worker_pid": 3129283,
+  "first_phase": "validation confirmation, 50 paired episodes per model",
+  "automatic_next_phase": "one locked test comparison if fresh validation macro difference is positive",
+  "offline_checks_passed": 5,
+  "training_updates": 0,
+  "free_model_route_verified": true,
+  "test_rollouts_at_launch": 0
+}
