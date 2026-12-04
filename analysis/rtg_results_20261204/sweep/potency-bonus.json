@@ -1,0 +1,44 @@
+{
+  "allowance_percent": 10,
+  "training_campaigns": 8,
+  "rollouts_per_training_campaign": 8,
+  "validation_campaigns": 10,
+  "validation_rollout_seeds": [
+    22261204,
+    22261205
+  ],
+  "means": {
+    "untrained": 15.792397660818713,
+    "elite_only": 16.622389306599832,
+    "potency_bonus": 19.97911445279866
+  },
+  "seed_means": {
+    "untrained": [
+      18.5547201336675,
+      13.030075187969924
+    ],
+    "elite_only": [
+      16.380116959064328,
+      16.864661654135336
+    ],
+    "potency_bonus": [
+      27.788638262322472,
+      12.169590643274853
+    ]
+  },
+  "bonus_vs_untrained": {
+    "change_pp": 4.1867167919799515,
+    "paired_bootstrap95": [
+      -10.77847744360902,
+      21.94260651629071
+    ]
+  },
+  "bonus_vs_elite_only": {
+    "change_pp": 3.356725146198832,
+    "paired_bootstrap95": [
+      -11.946992481203006,
+      21.310087719298235
+    ]
+  },
+  "caveat": "Fixed checkpoint after same first eight campaigns, one training seed, two evaluation rollout seeds. Validation only. Paired hierarchical bootstrap resamples campaigns then paired seeds. Both intervals include zero; improvement is not established. Elite recall excludes auxiliary training reward."
+}
