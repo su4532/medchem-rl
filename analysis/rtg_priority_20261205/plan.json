@@ -1,0 +1,50 @@
+{
+  "initial_checkpoint": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/weights/initial",
+  "initial_sampler": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/sampler_weights/policy-4ff4678b721cbaf0",
+  "selected_run": "/home/adityashah/cluster-results/local/medchem-rl/rtg-sweep-20261204/screens/10pct_progress_bonus",
+  "selected_checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-007",
+  "selected_sampler": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/sampler_weights/policy-758f6910762cfe13",
+  "selected_label": "group-008",
+  "selection_locked_before_new_evaluation": {
+    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-007",
+    "validation_recall_percent": 19.97911445279866,
+    "label": "group-008"
+  },
+  "old_supervisor_pid": 3421330,
+  "parked_worker_pid": 3816520,
+  "parked_run": "/home/adityashah/cluster-results/local/medchem-rl/rtg-sweep-20261204/screens/10pct_original_lr",
+  "early_confirmation_seeds": [
+    22261207,
+    22261208,
+    22261209,
+    22261210,
+    22261211
+  ],
+  "final_confirmation_seeds": [
+    22261217,
+    22261218,
+    22261219,
+    22261220,
+    22261221
+  ],
+  "test_seeds": [
+    24261211,
+    24261212,
+    24261213,
+    24261214,
+    24261215
+  ],
+  "gates": "Strictly positive paired validation macro point difference versus matched untrained weights; not a significance threshold. New holdout only after full-pass checkpoint and final validation confirmation are locked.",
+  "revised_priority": "Park remaining exploratory screens; confirm selected early bonus checkpoint, replicate its eight-campaign protocol with another training-sampling seed, then promote original checkpoint through full pass only if both are positive. Fresh final confirmation then once-only new holdout. No further reward changes.",
+  "secondary_replication_scope": "Same first eight campaigns and zero-update initialization; different training sampling seed. Full-pass result still has one training seed.",
+  "deferred_candidates": [
+    "10pct_original_lr",
+    "5pct_low_lr",
+    "10pct_terminal",
+    "10pct_standardized",
+    "10pct_exploration"
+  ],
+  "elite_only_checkpoint": "tinker://22153cdf-5792-51ba-a907-c4470e0d8fe0:train:0/weights/group-007",
+  "elite_only_sampler": "tinker://22153cdf-5792-51ba-a907-c4470e0d8fe0:train:0/sampler_weights/policy-0c6298b506a87884",
+  "early_confirmation_scope": "Three locked arms: untrained, elite-only after 8 campaigns, bonus after 8 campaigns. Five paired rollout seeds. Require bonus point improvement over BOTH comparators before replication/promotion."
+}
