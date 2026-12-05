@@ -1,0 +1,17 @@
+{
+  "repeats": 32,
+  "seed": 20261205,
+  "allowances": [
+    5,
+    10
+  ],
+  "policies": [
+    "random",
+    "best_measured",
+    "best_measured_local"
+  ],
+  "split": "validation",
+  "manifest_sha256": "345b9d83ff3d717367144de855c8337cb393eb10f78a643908f36a1d029c33e8",
+  "splits_sha256": "5548b30f263600340694fea80d363637fc532f56a4725ec56e3b9bec91a96251",
+  "source_sha256": "213a0da840f9fb0df24dc8a73f3c0aa5f781a2e325c083067d2a4a6f24d59eb5"
+}

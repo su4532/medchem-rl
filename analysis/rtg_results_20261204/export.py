@@ -87,7 +87,23 @@ def main():
     for phase in ['confirmation','new-holdout']:
         copy_json(sweep/phase/'comparison.json',dest/phase/'comparison.json')
         if (sweep/phase/'complete.json').exists():episodes(sweep/phase,dest/phase/'episodes.csv','*/*/sample-*/result.json')
-    write(HERE/'snapshot.json',dict(exported_at=datetime.now(timezone.utc).isoformat(),
+    priority=RESULTS/'rtg-priority-20261205';pdest=HERE/'priority'
+    for name in ['monitor','takeover','replication-comparison','decision']:
+        copy_json(priority/f'{name}.json',pdest/f'{name}.json')
+    for phase in ['early-confirmation','final-confirmation','new-holdout']:
+        for name in ['comparison','bonus-vs-elite-only']:
+            copy_json(priority/phase/f'{name}.json',pdest/phase/f'{name}.json')
+        for arm in (priority/phase).glob('*'):
+            if arm.is_dir():
+                for name in ['summary','receipt']:
+                    copy_json(arm/f'{name}.json',pdest/phase/arm.name/f'{name}.json')
+        if (priority/phase).exists():episodes(priority/phase,pdest/phase/'episodes.csv','*/*/sample-*/result.json')
+    for name in ['replication-8-campaigns','full-pass']:
+        if (priority/name/'progress.json').exists():run_summary(priority/name,pdest/name)
+    for name in ['comparison','monitor','experiment']:
+        copy_json(priority/'cheap-controls'/f'{name}.json',pdest/'cheap-controls'/f'{name}.json')
+    stable_plot(priority/'cheap-controls/controls.png',pdest/'cheap-controls/controls.png')
+    write(HERE/'snapshot.json',dict(active_monitor=str(priority/'monitor.json'),exported_at=datetime.now(timezone.utc).isoformat(),
         sources=dict(original_full_training=str(RESULTS/'rtg-full-20261203/full'),original_confirmation=str(confirmation),sweep=str(sweep)),
         scope='Compact researcher-facing snapshot. Live progress and partial episode CSVs are not completed evaluation results. Completed comparison/summary JSON is authoritative; frozen source and full wire evidence remain in source result folders. One training seed; rollout seed variation does not measure training seed variation.'))
     print('Exported compact results to',HERE)

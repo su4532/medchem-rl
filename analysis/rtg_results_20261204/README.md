@@ -1,3 +1,5 @@
+Current priority: [live-run snapshot](priority/monitor.json) and [priority protocol](../rtg_priority_20261205/README.md). The old seven-run supervisor is parked; its monitor is historical. Five-seed matched confirmation and cheap legal-policy controls take priority over further search.
+
 Compact training results and plots. Start with:
 
 - [Original five-seed comparison plot](original-five-seed/confirmation.png), [validation](original-five-seed/validation/comparison.json), and [original test](original-five-seed/test/comparison.json).

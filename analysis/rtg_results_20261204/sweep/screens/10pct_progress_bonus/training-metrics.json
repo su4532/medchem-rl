@@ -313,5 +313,26 @@
     "optimizer_metrics": {
       "unclipped_grad_l2:mean": 0.09815333783626556
     }
+  },
+  {
+    "group": 15,
+    "environment_id": "bindingdb_patents_499cfdcfc9af1f7c__bd662500a2ff",
+    "rewards": [
+      0.5499999999999999,
+      0.026259928497293514,
+      0.0232209038221745,
+      0.5499999999999999,
+      0.0232209038221745,
+      0.55,
+      0.5499999999999999,
+      0.5499999999999999
+    ],
+    "optimizer_step": true,
+    "zero_reward_group": false,
+    "updates": 16,
+    "checkpoint": "tinker://f2e59b93-5e03-5473-9d0c-3bb4224609fd:train:0/weights/group-015",
+    "optimizer_metrics": {
+      "unclipped_grad_l2:mean": 0.5544698238372803
+    }
   }
 ]
