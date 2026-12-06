@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "catalog_environments": 42063,
+  "frozen_panel_environments": 110,
+  "unique_environment_ids": 42063,
+  "sequence_records": 782,
+  "source_assignments": 2772,
+  "assignment_status_counts": {
+    "needs_resolution": 1192,
+    "recorded_chain_unverified_construct": 1578,
+    "verified_reference_construct_reconstruction": 1,
+    "resolved_by_user_with_source_conflict": 1
+  },
+  "current_panel_assignment_status_counts": {
+    "recorded_chain_unverified_construct": 97,
+    "needs_resolution": 11,
+    "verified_reference_construct_reconstruction": 1,
+    "resolved_by_user_with_source_conflict": 1
+  },
+  "review_issue_counts": {
+    "organism_not_recorded": 962,
+    "no_recorded_target_sequence": 920,
+    "multiple_recorded_chains_require_assignment_and_stoichiometry_review": 121,
+    "source_assay_correction_requires_sequence_review": 2,
+    "named_mutations_need_reference_sequence_verification": 127,
+    "GenBank Y07683.1 / CAA68947.1 has P126; BindingDB / UniProt P56373 sequence version 2 has R126.": 1,
+    "recorded_sequence_length_disagrees_with_named_construct": 37
+  },
+  "caveat": "Catalog bindings are unpinned; only exact-hash reviewed environment versions can be exported for new prompts. Recorded chains are not assumed to be assayed constructs.",
+  "metadata_read_errors": []
+}

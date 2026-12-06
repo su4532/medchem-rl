@@ -1,0 +1,406 @@
+{
+  "bindingdb_patents_6d7841f9c3a5dd31": {
+    "status": "resolved_by_user_with_source_conflict",
+    "selected_sequences": [
+      "MNCISDFFTYETTKSVVVKSWTIGIINRVVQLLIISYFVGWVFLHEKAYQVRDTAIESSVVTKVKGSGLYANRVMDVSDYVTPPQGTSVFVIITKMIVTENQMQGFCPESEEKYRCVSDSQCGPEPLPGGGILTGRCVNYSSVLRTCEIQGWCPTEVDTVETPIMMEAENFTIFIKNSIRFPLFNFEKGNLLPNLTARDMKTCRFHPDKDPFCPILRVGDVVKFAGQDFAKLARTGGVLGIKIGWVCDLDKAWDQCIPKYSFTRLDSVSEKSSVSPGYNFRFAKYYKMENGSEYRTLLKAFGIRFDVLVYGNAGKFNIIPTIISSVAAFTSVGVGTVLCDIILLNFLKGADQYKAKKFEEVNETTLKIAALTNPVYPSDQTTAEKQSTDSGAFSIGH"
+    ],
+    "additional_candidates": [
+      {
+        "sequence": "MNCISDFFTYETTKSVVVKSWTIGIINRVVQLLIISYFVGWVFLHEKAYQVRDTAIESSVVTKVKGSGLYANRVMDVSDYVTPPQGTSVFVIITKMIVTENQMQGFCPESEEKYRCVSDSQCGPEPLPGGGILTGRCVNYSSVLRTCEIQGWCPTEVDTVETPIMMEAENFTIFIKNSIRFPLFNFEKGNLLPNLTARDMKTCRFHPDKDPFCPILRVGDVVKFAGQDFAKLARTGGVLGIKIGWVCDLDKAWDQCIPKYSFTRLDSVSEKSSVSPGYNFRFAKYYKMENGSEYRTLLKAFGIRFDVLVYGNAGKFNIIPTIISSVAAFTSVGVGTVLCDIILLNFLKGADQYKAKKFEEVNETTLKIAALTNPVYPSDQTTAEKQSTDSGAFSIGH",
+        "accession": "CAA68947.1",
+        "source": "https://www.ncbi.nlm.nih.gov/nuccore/Y07683.1"
+      }
+    ],
+    "issues": [
+      "GenBank Y07683.1 / CAA68947.1 has P126; BindingDB / UniProt P56373 sequence version 2 has R126."
+    ],
+    "resolution": {
+      "decision": "Use the assay-cited P126 sequence for now; retain and flag the conflict.",
+      "authority": "Explicit user instruction in this chat, December 5, 2026",
+      "recorded_at": 1796542664.841744,
+      "source_accession": "Y07683.1 / CAA68947.1",
+      "sequence_sha256": "afb3121b9fb16fd9f9f95235ea533b91a2ae3da2d8c12975796dd02fd75e9d34",
+      "boundaries": [
+        1,
+        397
+      ],
+      "mutations_relative_to_uniprot": [
+        "R126P"
+      ],
+      "tag_status": "No fusion/tag sequence established; sequence is the cited gene product, not a sequenced assay vial."
+    },
+    "public_scope": "Human P2X3, 397 residues, translated from the assay-cited GenBank Y07683.1 (CAA68947.1); P126 differs from current UniProt R126; use of the assay-cited sequence was chosen by the researcher."
+  },
+  "bindingdb_patents_0e51e80e8175dadc": {
+    "status": "verified_reference_construct_reconstruction",
+    "selected_sequences": [
+      "SFHRVDQKEITQLSHLGQGTRTNVYEGRLRVEGSGDPEEGKMDDEDPLVPGRDRGQELRVVLKVLDPSHHDIALAFYETASLMSQVSHTHLAFVHGVCVRGPENIMVTEYVEHGPLDVWLRRERGHVPMAWKMVVAQQLASALSYLENKNLVHGNVCGRNILLARLGLAEGTSPFIKLSDPGVGLGALSREERVERIPWLAPECLPGGANSLSTAMDKWGFGATLLEICFDGEAPLQSRSPSEKEHFYQRQHRLPEPSCPQLATLTSQCLTYEPTQRPSFRTILRDLTRLQPHNLADVLTVNPDSPASDPTVFHKRYLKKIRDLGEGHFGKVSLYCYDPTNDGTGEMVAVKALKADAGPQHRSGWKQEIDILRTLYHEHIIKYKGCCEDQGEKSLQLVMEYVPLGSLRDYLPRHSIGLAQLLLFAQQICEGMAYLHAQHYIHRDLAARNVLLDNDRLVKIGDFGLAKAVPEGHEYYRVREDGDSPVFWYAPECLKEYKFYYASDVWSFGVTLYELLTHCDSSQSPPTKFLELIGIAQGQMTVLRLTELLERGERLPRPDKCPAEVYHLMKNCWETEASFRPTFENLIPILKTVHEKYQGQAPS"
+    ],
+    "issues": [],
+    "resolution": {
+      "decision": "Recorded chain exactly matches human UniProt P29597 residues 580-1182 with C936A and C1142A.",
+      "authority": "Exact local sequence comparison and explicit recorded target construct",
+      "boundaries": [
+        580,
+        1182
+      ],
+      "mutations": [
+        "C936A",
+        "C1142A"
+      ],
+      "tag_status": "Purification tags unspecified; not included."
+    },
+    "public_scope": "Human TYK2 residues 580-1182 inclusive with C936A/C1142A; purification tags unspecified."
+  },
+  "bindingdb_patents_45a9dcbd2d39a1ff": {
+    "status": "excluded_by_user",
+    "selected_sequences": [],
+    "issues": [],
+    "organism": "Rat-human recombinant chimera",
+    "resolution": {
+      "decision": "Exclude this reviewed ADAMTS7 source pool from future sequence-enabled runs; retain historical inputs and both documented chimera alternatives in provenance.",
+      "authority": "Explicit user choices in this side conversation on December 6, 2026, following patent and supplier review.",
+      "recorded_date": "2026-12-06",
+      "chains": [],
+      "sources": [
+        "https://patents.google.com/patent/US12398120B2/en"
+      ],
+      "sequence_sha256": []
+    },
+    "public_scope": "Excluded: patent assay uses ambiguously assigned rat-human ADAMTS7 chimeras, not the recorded full-length human chain."
+  },
+  "bindingdb_patents_3616fb861a9c2cc9": {
+    "status": "verified_reference_construct_reconstruction",
+    "selected_sequences": [
+      "MAKQYDSVECPFCDEVSKYEKLAKIGQGTFGEVFKARHRKTGQKVALKKVLMENEKEGFPITALREIKILQLLKHENVVNLIEICRTKASPYNRCKGSIYLVFDFCEHDLAGLLSNVLVKFTLSEIKRVMQMLLNGLYYIHRNKILHRDMKAANVLITRDGVLKLADFGLARAFSLAKNSQPNRYTNRVVTLWYRPPELLLGERDYGPPIDLWGAGCIMAEMWTRSPIMQGNTEQHQLALISQLCGSITPEVWPNVDNYELYEKLELVKGQKRKVKDRLKAYVRDPYALDLIDKLLVLDPAQRIDSDDALNHDFFWSDPMPSDLKGMLSTHLTSMFEYLAPPRRKGSQITQQSTNQSRNPATTNQTEFERVF",
+      "MEGERKNNNKRWYFTREQLENSPSRRFGVDPDKELSYRQQAANLLQDMGQRLNVSQLTINTAIVYMHRFYMIQSFTQFPGNSVAPAALFLAAKVEEQPKKLEHVIKVAHTCLHPQESLPDTRSEAYLQQVQDLVILESIILQTLGFELTIDHPHTHVVKCTQLVRASKDLAQTSYFMATNSLHLTTFSLQYTPPVVACVCIHLACKWSNWEIPVSTDGKHWWEYVDATVTLELLDELTHEFLQILEKTPNRLKRIWNWRACEAAKKTKADDRGTDEKTSEQTILNMISQSSSDTTIAGLMSMSTSTTSAVPSLPVSEESSSNLTSVEMLPGKRWLSSQPSFKLEPTQGHRTSENLALTGVDHSLPQDGSNAFISQKQNSKSVPSAKVSLKEYRAKHAEELAAQKRQLENMEANVKSQYAYAAQNLLSHHDSHSSVILKMPIEGSENPERPFLEKADKTALKMRIPVAGGDKAASSKPEEIKMRIKVHAAADKHNSVEDSVTKSREHKEKHKTHPSNHHHHHNHHSHKHSHSQLPVGTGNKRPGDPKHSSQTSNLAHKTYSLSSSFSSSSSTRKRGPSEETGGAVFDHPAKIAKSTKSSSLNFSFPSLPTMGQMPGHSSDTSGLSFSQPSCKTRVPHSKLDKGPTGANGHNTTQTIDYQDTVNMLHSLLSAQGVQPTQPTAFEFVRPYSDYLNPRSGGISSRSGNTDKPRPPPLPSEPPPPLPPLPK"
+    ],
+    "issues": [
+      "supplier_fusion_tag_and_linker_sequences_not_included"
+    ],
+    "organism": "Homo sapiens",
+    "resolution": {
+      "decision": "Use both full-length human protein portions for Millipore 14-685; record supplier-specific tags without inventing linker sequences.",
+      "authority": "Explicit user choices in this side conversation on December 6, 2026, following patent and supplier review.",
+      "recorded_date": "2026-12-06",
+      "chains": [
+        {
+          "name": "CDK9",
+          "accession": "P50750",
+          "bounds": [
+            1,
+            372
+          ],
+          "tag": "C-terminal His6",
+          "stoichiometry": 1
+        },
+        {
+          "name": "Cyclin T1",
+          "accession": "O60563",
+          "bounds": [
+            1,
+            726
+          ],
+          "tag": "Untagged",
+          "stoichiometry": 1
+        }
+      ],
+      "sources": [
+        "https://patents.google.com/patent/US8778951/en",
+        "https://www.sigmaaldrich.com/US/en/product/mm/14685m"
+      ],
+      "sequence_sha256": [
+        "2709b182438598d2b9f146586fb2c8549857ef08c97505fddab5a0a8782aaee7",
+        "7cddb9224d8365b7b8cacec7ab8d651735abffb63fbe3ee06b6c0c99ae9ca842"
+      ]
+    },
+    "public_scope": "Chain 1: human CDK9 1-372, C-terminal His6; chain 2: human Cyclin T1 1-726, Untagged; CDK9-Cyclin T1 complex with one of each chain per functional heterodimer. Supplied sequences are biological protein portions; fusion tags/linkers are annotated but omitted."
+  },
+  "bindingdb_patents_f440e5ee1bcfec62": {
+    "status": "verified_reference_construct_reconstruction",
+    "selected_sequences": [
+      "MAKQYDSVECPFCDEVSKYEKLAKIGQGTFGEVFKARHRKTGQKVALKKVLMENEKEGFPITALREIKILQLLKHENVVNLIEICRTKASPYNRCKGSIYLVFDFCEHDLAGLLSNVLVKFTLSEIKRVMQMLLNGLYYIHRNKILHRDMKAANVLITRDGVLKLADFGLARAFSLAKNSQPNRYTNRVVTLWYRPPELLLGERDYGPPIDLWGAGCIMAEMWTRSPIMQGNTEQHQLALISQLCGSITPEVWPNVDNYELYEKLELVKGQKRKVKDRLKAYVRDPYALDLIDKLLVLDPAQRIDSDDALNHDFFWSDPMPSDLKGMLSTHLTSMFEYLAPPRRKGSQITQQSTNQSRNPATTNQTEFERVF",
+      "MEGERKNNNKRWYFTREQLENSPSRRFGVDPDKELSYRQQAANLLQDMGQRLNVSQLTINTAIVYMHRFYMIQSFTQFPGNSVAPAALFLAAKVEEQPKKLEHVIKVAHTCLHPQESLPDTRSEAYLQQVQDLVILESIILQTLGFELTIDHPHTHVVKCTQLVRASKDLAQTSYFMATNSLHLTTFSLQYTPPVVACVCIHLACKWSNWEIPVSTDGKHWWEYVDATVTLELLDELTHEFLQILEKTPNRLKRIWNWRACEAAKKTKADDRGTDEKTSEQTILNMISQSSSDTTIAGLMSMSTSTTSAVPSLPVSEESSSNLTSVEMLPGKRWLSSQPSFKLEPTQGHRTSENLALTGVDHSLPQDGSNAFISQKQNSKSVPSAKVSLKEYRAKHAEELAAQKRQLENMEANVKSQYAYAAQNLLSHHDSHSSVILKMPIEGSENPERPFLEKADKTALKMRIPVAGGDKAASSKPEEIKMRIKVHAAADKHNSVEDSVTKSREHKEKHKTHPSNHHHHHNHHSHKHSHSQLPVGTGNKRPGDPKHSSQTSNLAHKTYSLSSSFSSSSSTRKRGPSEETGGAVFDHPAKIAKSTKSSSLNFSFPSLPTMGQMPGHSSDTSGLSFSQPSCKTRVPHSKLDKGPTGANGHNTTQTIDYQDTVNMLHSLLSAQGVQPTQPTAFEFVRPYSDYLNPRSGGISSRSGNTDKPRPPPLPSEPPPPLPPLPK"
+    ],
+    "issues": [
+      "supplier_fusion_tag_and_linker_sequences_not_included"
+    ],
+    "organism": "Homo sapiens",
+    "resolution": {
+      "decision": "Use both full-length human protein portions for Carna 04-110; record supplier-specific tags without inventing linker sequences.",
+      "authority": "Explicit user choices in this side conversation on December 6, 2026, following patent and supplier review.",
+      "recorded_date": "2026-12-06",
+      "chains": [
+        {
+          "name": "CDK9",
+          "accession": "P50750",
+          "bounds": [
+            1,
+            372
+          ],
+          "tag": "N-terminal GST",
+          "stoichiometry": 1
+        },
+        {
+          "name": "Cyclin T1",
+          "accession": "O60563",
+          "bounds": [
+            1,
+            726
+          ],
+          "tag": "His-tagged",
+          "stoichiometry": 1
+        }
+      ],
+      "sources": [
+        "https://patents.google.com/patent/US9796708/en",
+        "https://www.carnabio.com/output/pdf/ProfilingProfilingBook_en.pdf#page=15"
+      ],
+      "sequence_sha256": [
+        "2709b182438598d2b9f146586fb2c8549857ef08c97505fddab5a0a8782aaee7",
+        "7cddb9224d8365b7b8cacec7ab8d651735abffb63fbe3ee06b6c0c99ae9ca842"
+      ]
+    },
+    "public_scope": "Chain 1: human CDK9 1-372, N-terminal GST; chain 2: human Cyclin T1 1-726, His-tagged; CDK9-Cyclin T1 complex with one of each chain per functional heterodimer. Supplied sequences are biological protein portions; fusion tags/linkers are annotated but omitted."
+  },
+  "validation_4ZTL-4S1_41e9662a85ee": {
+    "status": "resolved_by_user",
+    "selected_sequences": [
+      "MNKPITPSTYVRCLNVGLIRKLSDFIDPQEGWKKLAVAIKKPSGDDRYNQFHIRRFEALLQTGKSPTSELLFDWGTTNCTVGDLVDLLIQNEFFAPASLLLPDAVPKTANTLPSKEAITVQQKQMPFCDKDRTLMTPVQNLEQSYMPPDSSSPENKSLEVSDTRFHSFSFYELKNVTNNFDERPISVGGNKMGEGGFGVVYKGYVNNTTVAVKKLAAMVDITTEELKQQFDQEIKVMAKCQHENLVELLGFSSDGDDLCLVYVYMPNGSLLDRLSCLDGTPPLSWHMRCKIAQGAANGINFLHENHHIHRDIKSANILLDEAFTAKISDFGLARASEKFAQTVMTSRIVGTTAYMAPEALRGEITPKSDIYSFGVVLLEIITGLPAVDEHREPQLLLDIKEEIEDEEKTIEDYIDKKMNDADSTSVEAMYSVASQCLHEKKNKRPDIKKVQQLLQEMTAS"
+    ],
+    "issues": [
+      "full_length_reference_selected_by_user_assay_boundaries_unverified",
+      "assay_GST_tag_and_linker_not_included"
+    ],
+    "organism": "Homo sapiens",
+    "resolution": {
+      "decision": "Use the full 460-aa human IRAK4 reference as explicitly requested; exact SignalChem product boundaries are not established.",
+      "authority": "Explicit user choices in this side conversation on December 6, 2026, following patent and supplier review.",
+      "recorded_date": "2026-12-06",
+      "chains": [
+        {
+          "name": "IRAK4",
+          "accession": "Q9NWZ3",
+          "bounds": [
+            1,
+            460
+          ]
+        }
+      ],
+      "sources": [
+        "https://patents.google.com/patent/US9221809B2/en"
+      ],
+      "sequence_sha256": [
+        "d1e98792da352b2d83ccca532e6144d5e51ae1b39a9c272494a4c18a7d3ec3fd"
+      ]
+    },
+    "public_scope": "Researcher-selected full-length human IRAK4 1-460 (Q9NWZ3). Patent assay used GST-tagged IRAK4 from SignalChem; whether the assayed protein was full-length or a catalytic domain is unverified. GST and linkers are omitted."
+  },
+  "bindingdb_patents_0b3b90c0db5d18aa": {
+    "status": "verified_assay_construct",
+    "selected_sequences": [
+      "GPGMSKKISGGSVVEMQGDEMTRIIWELIKEKLIFPYVELDLHSYDLGIENRDATNDQVTKDAAEAIKKHNVGVKCATITPDEKRVEEFKLKQMWKSPNGTIRNILGGTVFREAIICKNIPRLVSGWVKPIIIGHHAYGDQYRATDFVVPGPGKVEITYTPSDGTQKVTYLVHNFEEGGGVAMGMYNQDKSIEDFAHSSFQMALSKGWPLYLSTKNTILKKYDGRFKDIFQEIYDKQYKSQFEAQKIWYEHRLIDDMVAQAMKSEGGFIWACKNYDGDVQSDSVAQGYGSLGMMTSVLVCPDGKTVEAEAAHGTVTRHYRMYQKGQETSTNPIASIFAWTRGLAHRAKLDNNKELAFFANALEEVSIETIEAGFMTKDLAACIKGLPNVQRSDYLNTFEFMDKLGENLKIKLAQAKL"
+    ],
+    "issues": [],
+    "organism": "Homo sapiens",
+    "resolution": {
+      "decision": "Use patent SEQ ID NO:2, the cleaved IDH1 R132H protein retaining its N-terminal GPG cloning scar.",
+      "authority": "Explicit user choices in this side conversation on December 6, 2026, following patent and supplier review.",
+      "recorded_date": "2026-12-06",
+      "chains": [
+        {
+          "name": "IDH1 R132H",
+          "accession": "O75874",
+          "bounds": [
+            1,
+            414
+          ],
+          "mutations": [
+            "R132H"
+          ],
+          "n_terminal_extension": "GPG",
+          "patent_seq_id": 2
+        }
+      ],
+      "sources": [
+        "https://patents.google.com/patent/US10112931B2/en"
+      ],
+      "sequence_sha256": [
+        "37977222629c1f407dcfeedd2fd03f481d35be4a6079cf699111f61ba20bb752"
+      ]
+    },
+    "public_scope": "Human IDH1 R132H: 414-aa protein portion preceded by the patent-specified GPG cloning scar, 417 residues total. His6 purification tag was removed as described in the patent."
+  },
+  "bindingdb_patents_657cffc0df78d160": {
+    "status": "verified_reference_construct_reconstruction",
+    "selected_sequences": [
+      "TYKYLQKPMYEVQWKVVEEINGNNYVYIDPTQLPYDHKWEFPRNRLSFGKTLGAGAFGKVVEATAYGLIKSDAAMTVAVKMLKPSAHLTEREALMSELKVLSYLGNHMNIANLLGACTIGGPTLVITEYCCYGDLLNFLRRKRDSFICSKQEDHAEAALYKNLLHSKESSCSDSTNEYMDMKPGVSYVVPTKADKRRSVRIGSYIERDVTPAIMEDDELALDLEDLLSFSYQVAKGMAFLASKNCIHRDLAARNILLTHGRITKICDFGLARDIKNDSNYVVKGNARLPVKWMAPESIFNCVYTFESDVWSYGIFLWELFSLGSSPYPGMPVDSKFYKMIKEGFRMLSPEHAPAEMYDIMKTCWDADPLKRPTFKQIVQLIEKQISESTNHIYSNLANCSPNRQKPVVDHSVRINSVGSTASSSQPLLVHDDV"
+    ],
+    "issues": [
+      "assay_GST_tag_and_linker_not_included"
+    ],
+    "organism": "Homo sapiens",
+    "resolution": {
+      "decision": "Use the patent-specified human KIT protein portion 544-976 with V654A, rather than full-length KIT.",
+      "authority": "Explicit user choices in this side conversation on December 6, 2026, following patent and supplier review.",
+      "recorded_date": "2026-12-06",
+      "chains": [
+        {
+          "name": "KIT V654A",
+          "accession": "P10721",
+          "bounds": [
+            544,
+            976
+          ],
+          "mutations": [
+            "V654A"
+          ],
+          "tag": "N-terminal GST, omitted"
+        }
+      ],
+      "sources": [
+        "https://patents.google.com/patent/US20260042753A1/en"
+      ],
+      "sequence_sha256": [
+        "e1595608a33c798c44537060dd2cde20cace5dd20356b158dfa5e0a7be114612"
+      ]
+    },
+    "public_scope": "Human KIT residues 544-976 with V654A, 433 residues. Assay protein has an N-terminal GST tag; the supplied sequence is the KIT portion and omits unspecified GST/linker sequence."
+  },
+  "bindingdb_patents_495c736f1aa39a25": {
+    "status": "resolved_by_user",
+    "selected_sequences": [
+      "AAMAVGGAGGSRVSSGRDLNCVPEIADTLGAVAKQGFDFLCMPVFHPRFKREFIQEPAKNRPGPQTRSDLLLSGRDWNTLIVGKLSPWIRPDSKVEKIRRNSEAAMLQELNFGAYLGLPAFLLPLNQEDNTNLARVLTNHIHTGHHSSMFWMRVPLVAPEDLRDDIIENAPTTHTEEYSGEEKTWMWWHNFRTLCDYSKRIAVALEIGADLPSNHVIDRWLGEPIKAAILPTSIFLTNKKGFPVLSKMHQRLIFRLLKLEVQFIITGTNHHSEKEFCSYLQYLEYLSQNRPPPNAYELFAKGYEDYLQSPLQPLMDNLESQTYEVFEKDPIKYSQYQQAIYKCLLDRVPEEEKDTNVQVLMVLGAGRGPLVNASLRAAKQADRRIKLYAVEKNPNAVVTLENWQFEEWGSQVTVVSSDMREWVAPEKADIIVSELLGSFADNELSPECLDGAQHFLKDDGVSIPGEYTSFLAPISSSKLYNEVRACREKDRDPEAQFEMPYVVRLHNFHQLSAPQPCFTFSHPNRDPMIDNNRYCTLEFPVEVNTVLHGFAGYFETVLYQDITLSIRPETHSPGMFSWFPILFPIKQPITVREGQTICVRFWRCSNSKKVWYEWAVTAPVCSAIHNPTGRSYTIGL",
+      "RKETPPPLVPPAAREWNLPPNAPACMERQLEAARYRSDGALLLGASSLSGRCWAGSLWLFKDPCAAPNEGFCSAGVQTEAGVADLTWVGERGILVASDSGAVELWELDENETLIVSKFCKYEHDDIVSTVSVLSSGTQAVSGSKDICIKVWDLAQQVVLSSYRAHAAQVTCVAASPHKDSVFLSCSEDNRILLWDTRCPKPASQIGCSAPGYLPTSLAWHPQQSEVFVFGDENGTVSLVDTKSTSCVLSSAVHSQCVTGLVFSPHSVPFLASLSEDCSLAVLDSSLSELFRSQAHRDFVRDATWSPLNHSLLTTVGWDHQVVHHVVPTEPLPAPGPASVTE"
+    ],
+    "issues": [
+      "supplier_construct_reconstruction_selected_by_user_historical_lot_unverified",
+      "supplier_tags_and_linkers_not_included"
+    ],
+    "organism": "Homo sapiens",
+    "resolution": {
+      "decision": "Use the supplied Reaction Biology reconstruction: PRMT5 2-637 and MEP50 2-342; keep both chains and the historical supplier-version qualification.",
+      "authority": "Explicit user choices in this side conversation on December 6, 2026, following patent and supplier review.",
+      "recorded_date": "2026-12-06",
+      "chains": [
+        {
+          "name": "PRMT5",
+          "accession": "O14744",
+          "bounds": [
+            2,
+            637
+          ],
+          "stoichiometry": 4
+        },
+        {
+          "name": "MEP50/WDR77",
+          "accession": "Q9BQA1",
+          "bounds": [
+            2,
+            342
+          ],
+          "stoichiometry": 4
+        }
+      ],
+      "sources": [
+        "https://patents.google.com/patent/US11492351B2/en",
+        "https://www.reactionbiology.com/sites/default/files/Downloads/service-related/products/US-product-sheets/PRMT5_MEP50_Complex_.pdf"
+      ],
+      "sequence_sha256": [
+        "cf4d5c2f5f2777021e653becdd3df22f9a72e7b521b99821a66eece1879529b0",
+        "c7312a2b1642180ede80cdca826acea6f42a12130d7e3484d469617962d7f2ef"
+      ]
+    },
+    "public_scope": "Chain 1: human PRMT5 2-637 (636 aa); chain 2: human MEP50/WDR77 2-342 (341 aa). Supplier describes a 4:4 assembly of four heterodimers; encode the two distinct sequences with stoichiometry metadata, not concatenation. Supplier tags (PRMT5 N-terminal StrepII/FLAG, MEP50 N-terminal His) and linkers are omitted; patent lot/catalog version is not established."
+  },
+  "validation_5DIA-5E6_94f9e29a1085": {
+    "status": "resolved_by_user",
+    "selected_sequences": [
+      "MLLSKINSLAHLRAAPCNDLHATKLAPGKEKEPLESQYQVGPLLGSGGFGSVYSGIRVSDNLPVAIKHVEKDRISDWGELPNGTRVPMEVVLLKKVSSGFSGVIRLLDWFERPDSFVLILERPEPVQDLFDFITERGALQEELARSFFWQVLEAVRHCHNCGVLHRDIKDENILIDLNRGELKLIDFGSGALLKDTVYTDFDGTRVYSPPEWIRYHRYHGRSAAVWSLGILLYDMVCGDIPFEHDEEIIRGQVFFRQRVSSECQHLIRWCLALRPSDRPTFEEIQNHPWMQDVLLPQETAEIHLHSLSPGPSK"
+    ],
+    "issues": [
+      "313_aa_reference_selected_by_user_exact_fusion_construct_unverified"
+    ],
+    "organism": "Homo sapiens",
+    "resolution": {
+      "decision": "Use the 313-aa human PIM1 reference as explicitly requested; retain the unspecified bacterial fusion-construct qualification.",
+      "authority": "Explicit user choices in this side conversation on December 6, 2026, following patent and supplier review.",
+      "recorded_date": "2026-12-06",
+      "chains": [
+        {
+          "name": "PIM1",
+          "accession": "P11309",
+          "bounds": [
+            1,
+            313
+          ]
+        }
+      ],
+      "sources": [
+        "https://patents.google.com/patent/US9260425B2/en"
+      ],
+      "sequence_sha256": [
+        "cbbfcc670c8d3cfe5351d9417fad177009931986ab5207bc8bd5898e389de502"
+      ]
+    },
+    "public_scope": "Researcher-selected human PIM1 reference P11309, residues 1-313. Patent tables report Pim-1 Ki; assay protein was a bacterial fusion with unspecified boundaries/tags. The separate 299-aa crystallographic construct is not substituted.",
+    "target": "Serine/threonine-protein kinase PIM1"
+  },
+  "bindingdb_patents_4d72dfe160f98214": {
+    "status": "resolved_scenario_only",
+    "context_mode": "scenario_only",
+    "target": "p38alpha-dependent MK2 activation (coupled biochemical assay)",
+    "organism": "Homo sapiens",
+    "selected_sequences": [],
+    "assay_scenario": "The objective is to recover compounds that inhibit p38alpha-dependent MK2 activation in a coupled biochemical assay. Active p38alpha phosphorylates and activates MK2; activated MK2 then phosphorylates an HSP27 peptide substrate. Test compounds are preincubated with MK2 and active p38alpha, and inhibition is quantified from the downstream HSP27 phosphorylation signal. The endpoint is a functional IC50 for the coupled assay: lower IC50 corresponds to greater apparent inhibitory potency. The physical protein or complex pocket bound by each compound is not assigned by this assay, so activity must not be represented as verified direct binding to one protein.",
+    "issues": [
+      "direct_binding_target_unassigned_from_coupled_functional_assay"
+    ],
+    "resolution": {
+      "decision": "Use the coupled p38alpha-MK2 assay scenario instead of protein sequences, as explicitly requested by the user.",
+      "authority": "Explicit user annotation 1304abe5-a7d0-4535-971c-687f25b25f8b in this side conversation, December 6, 2026.",
+      "recorded_date": "2026-12-06",
+      "sources": [
+        "https://patents.google.com/patent/US20250051309A1/en"
+      ],
+      "historical_metadata": "Recorded MAPK1/ERK2 and MAPK14/p38alpha candidate chains retained as provenance; neither is selected for this scenario-only context."
+    },
+    "public_scope": "User-approved assay scenario only; no protein sequences. Functional inhibition of p38alpha-dependent MK2 activation; direct binding target unassigned."
+  },
+  "validation_4OBZ-2S4_d1c95b590a60": {
+    "status": "excluded_by_user",
+    "selected_sequences": [],
+    "issues": [],
+    "resolution": {
+      "decision": "Exclude this reviewed Cathepsin D source pool from future sequence-enabled training, evaluation and benchmark runs. Retain frozen inputs and historical results.",
+      "authority": "Explicit user instruction to exclude the two reviewed entries in side-conversation annotation 2b301966-932a-42d5-a0fe-32716a3d3034 on December 6, 2026.",
+      "recorded_date": "2026-12-06",
+      "scope": "This reviewed assay source pool and its graph variants; other assay source pools for the same target are not implicitly excluded.",
+      "reason": "The assayed native human-liver enzyme preparation is not tied to a supplier catalogue or lot, so its exact processed chains are not verified.",
+      "chains": [],
+      "sources": [
+        "https://patents.google.com/patent/US9884814B2/en"
+      ],
+      "sequence_sha256": []
+    },
+    "public_scope": "Excluded by user: reviewed Cathepsin D assay construct unresolved."
+  },
+  "bindingdb_patents_b3d4788c46a5ee6a": {
+    "status": "excluded_by_user",
+    "selected_sequences": [],
+    "issues": [],
+    "resolution": {
+      "decision": "Exclude this reviewed eIF4E source pool from future sequence-enabled training, evaluation and benchmark runs. Retain frozen inputs and historical results.",
+      "authority": "Explicit user instruction to exclude the two reviewed entries in side-conversation annotation 2b301966-932a-42d5-a0fe-32716a3d3034 on December 6, 2026.",
+      "recorded_date": "2026-12-06",
+      "scope": "This reviewed assay source pool and its graph variants; other assay source pools for the same target are not implicitly excluded.",
+      "reason": "The custom Beryllium assay construct is unspecified, and the recorded 4E-BP1 sequence is a different protein.",
+      "chains": [],
+      "sources": [
+        "https://patents.google.com/patent/US11286268B1/en"
+      ],
+      "sequence_sha256": []
+    },
+    "public_scope": "Excluded by user: reviewed eIF4E assay construct unresolved."
+  }
+}

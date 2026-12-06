@@ -1,0 +1,84 @@
+LOCUS       Y07683                  1456 bp    mRNA    linear   PRI 24-SEP-2008
+DEFINITION  H.sapiens mRNA for P2X3 purinoceptor.
+ACCESSION   Y07683
+VERSION     Y07683.1
+KEYWORDS    P2X3 purinoceptor.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1
+  AUTHORS   Garcia-Guzman,M., Soto,F., Gomez-Hernandez,J.M., Lund,P.E. and
+            Stuhmer,W.
+  TITLE     Characterization of recombinant human P2X4 receptor reveals
+            pharmacological differences to the rat homologue
+  JOURNAL   Mol. Pharmacol. 51 (1), 109-118 (1997)
+   PUBMED   9016352
+REFERENCE   2
+  AUTHORS   Garcia-Guzman,M., Stuhmer,W. and Soto,F.
+  TITLE     Molecular characterization and pharmacological properties of the
+            human P2X3 purinoceptor
+  JOURNAL   Brain Res. Mol. Brain Res. 47 (1-2), 59-66 (1997)
+   PUBMED   9221902
+REFERENCE   3  (bases 1 to 1456)
+  AUTHORS   Garcia-Guzman,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (27-AUG-1996) M. Garcia-Guzman, Max-Planck institut fuer
+            Experimentelle Medizin, (Abt. XI), Hermann-Rein Strasse, 3, D-
+            37075-Goettingen, FRG
+FEATURES             Location/Qualifiers
+     source          1..1456
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /sex="female"
+                     /tissue_type="whole heart"
+                     /dev_stage="24 year old adult"
+                     /note="caucasian"
+     CDS             166..1359
+                     /codon_start=1
+                     /product="P2X3 purinoceptor"
+                     /protein_id="CAA68947.1"
+                     /db_xref="GDB:7154722"
+                     /db_xref="GOA:P56373"
+                     /db_xref="HGNC:HGNC:8534"
+                     /db_xref="InterPro:IPR001429"
+                     /db_xref="InterPro:IPR003046"
+                     /db_xref="UniProtKB/Swiss-Prot:P56373"
+                     /translation="MNCISDFFTYETTKSVVVKSWTIGIINRVVQLLIISYFVGWVFL
+                     HEKAYQVRDTAIESSVVTKVKGSGLYANRVMDVSDYVTPPQGTSVFVIITKMIVTENQ
+                     MQGFCPESEEKYRCVSDSQCGPEPLPGGGILTGRCVNYSSVLRTCEIQGWCPTEVDTV
+                     ETPIMMEAENFTIFIKNSIRFPLFNFEKGNLLPNLTARDMKTCRFHPDKDPFCPILRV
+                     GDVVKFAGQDFAKLARTGGVLGIKIGWVCDLDKAWDQCIPKYSFTRLDSVSEKSSVSP
+                     GYNFRFAKYYKMENGSEYRTLLKAFGIRFDVLVYGNAGKFNIIPTIISSVAAFTSVGV
+                     GTVLCDIILLNFLKGADQYKAKKFEEVNETTLKIAALTNPVYPSDQTTAEKQSTDSGA
+                     FSIGH"
+ORIGIN      
+        1 aattccggag aggggttgga ggaatgggga gcctgtccct ttaagccatg caatcctagt
+       61 gagattctct gctcttgata ctctggcttc ctgtcctgta ggacctccct ctcctgaggc
+      121 caccactggg cccccttctg agtgtcccct gagcactctc tcagcatgaa ctgcatatcc
+      181 gacttcttca cctatgagac caccaagtcg gtggttgtga agagctggac catcgggatc
+      241 atcaaccgag tagttcagct tctgatcatc tcctactttg tagggtgggt tttcttgcac
+      301 gagaaggctt accaggtacg ggacacagcc attgagtcct cggtggtaac caaggtgaag
+      361 ggctccggac tctacgccaa cagagtcatg gatgtgtctg attacgtgac gccacctcag
+      421 ggcacctcgg tctttgtcat catcaccaag atgattgtta ctgaaaatca gatgcaagga
+      481 ttctgcccag agagtgagga gaaataccgc tgtgtatcag acagccagtg cgggcctgag
+      541 cccttgccag gtggggggat cctcactggc cgctgcgtga actacagctc tgtgctccgg
+      601 acctgtgaga tccagggctg gtgccccacg gaggtggaca cagtggaaac gcccatcatg
+      661 atggaagctg agaacttcac tattttcatc aagaacagca tccgtttccc cctcttcaac
+      721 tttgagaagg gaaacctcct tcccaacctg acagccaggg acatgaagac ctgccgcttc
+      781 cacccggaca aggacccttt ctgccccatc ttgcgggtag gggacgtggt caagtttgcg
+      841 gggcaggatt ttgccaaact ggcgcgcacg gggggagttc tgggcattaa gatcggctgg
+      901 gtgtgcgact tggacaaggc ctgggaccag tgcatcccca aatactcctt cacccggctc
+      961 gacagcgttt ctgagaaaag cagcgtgtcc ccaggctaca acttcaggtt tgccaagtac
+     1021 tacaaaatgg aaaatggcag tgagtaccgc accctcctga aggcttttgg catccgcttc
+     1081 gacgtgctgg tatacgggaa tgctggcaag ttcaacatca tccccaccat catcagctct
+     1141 gtggcggcct ttacttctgt gggagtggga actgttctct gtgacatcat cctgctcaac
+     1201 ttcctcaagg gggccgacca gtacaaagcc aagaagtttg aggaggtgaa tgagactacg
+     1261 ctgaaaatcg cggctttgac caacccagtg taccccagcg accagaccac agcggagaag
+     1321 cagtccaccg attcgggggc cttctccata ggccactagg gcctctttcc agggccccac
+     1381 actcacaaag gctccaggcc tccccacaga ggaccctgcc tgagcaaggg ggcatgggaa
+     1441 atcgaattcc tgctgt
+//
+

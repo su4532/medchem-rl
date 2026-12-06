@@ -164,6 +164,25 @@ with at least one successful rollout among eight, alongside per-rollout recovery
 Publish a final pass@8 only after all required rollouts complete. Repeats of a
 target are clustered observations, not additional distinct targets.
 
+## 6. Include protein sequence in future contexts
+
+Douglas requested on December 5, 2026 that new medicinal chemistry training,
+evaluation and benchmark contexts include the target protein's amino-acid
+sequence by default. The sequence accompanies the existing target identity and
+assay description; its inclusion is no longer only an optional ablation.
+
+Match the actual assayed organism, construct boundaries, chain and mutations.
+For example, the panel's TYK2 `[580-1182,C936A,C1142A]` record must not silently
+receive a full-length wild-type sequence. Report unresolved mappings instead
+of treating a guessed canonical sequence as verified. Retain sequence source,
+construct mapping and checksum in private provenance; keep the constant sequence
+and target context in a stable prompt prefix to support caching.
+
+This applies prospectively. Preserve all frozen model inputs, source snapshots,
+results and resume states. Add sequences in a new protocol/condition version;
+older prepared templates also need a separately versioned sequence-aware follow-up
+before being used for a new run under this default.
+
 ## Implementation status and source of these decisions
 
 The December 1 workspace update imports the integrated GAP95 runner and RL

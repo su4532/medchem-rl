@@ -1,0 +1,19 @@
+Sequence/construct review requested: current 110-environment panel
+
+Excluded from future sequence-enabled runs (historical inputs retained):
+A disintegrin and metalloproteinase with thrombospondin motifs 7: Exclude this reviewed ADAMTS7 source pool from future sequence-enabled runs; retain historical inputs and both documented chimera alternatives in provenance.
+Eukaryotic translation initiation factor 4E (eIF4E): Exclude this reviewed eIF4E source pool from future sequence-enabled training, evaluation and benchmark runs. Retain frozen inputs and historical results.
+Cathepsin D: Exclude this reviewed Cathepsin D source pool from future sequence-enabled training, evaluation and benchmark runs. Retain frozen inputs and historical results.
+
+User-approved scenario-only contexts (no protein sequences):
+p38alpha-dependent MK2 activation (coupled biochemical assay): Use the coupled p38alpha-MK2 assay scenario instead of protein sequences, as explicitly requested by the user.
+
+P2X purinoceptor 3 — USER-RESOLVED WITH SOURCE CONFLICT
+Use the assay-cited P126 sequence for now; retain and flag the conflict.
+GenBank Y07683.1 / CAA68947.1 has P126; BindingDB / UniProt P56373 sequence version 2 has R126.
+
+0 additional panel entries have automatically detected review issues.
+These are missing metadata or candidate/construct ambiguities, not all proven
+sequence conflicts. Another 97 panel entries have recorded chains but
+their assayed constructs have not yet been independently verified.
+

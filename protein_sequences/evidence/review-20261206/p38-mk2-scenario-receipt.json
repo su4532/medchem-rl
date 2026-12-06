@@ -1,0 +1,35 @@
+{
+  "environment": {
+    "assignment_id": "bindingdb_patents_4d72dfe160f98214:13692e64d37499fc",
+    "binding": "Exact frozen file hash; target-chain candidates linked through source-pool metadata.",
+    "environment_id": "bindingdb_patents_4d72dfe160f98214__6040aed42b61",
+    "input_path": "medchem-rl-aditya/rl_rtg_sweep_20261204/panel/environments/bindingdb_patents_4d72dfe160f98214__6040aed42b61.json.gz",
+    "input_sha256": "c991d153050dc33243922c15ab862ac8d781a6194f8c21734f3e18465cbff519",
+    "scope": "frozen_benchmark_panel"
+  },
+  "target": "p38alpha-dependent MK2 activation (coupled biochemical assay)",
+  "organism": "Homo sapiens",
+  "context_mode": "scenario_only",
+  "status": "resolved_scenario_only",
+  "chains": [],
+  "public_scope": "User-approved assay scenario only; no protein sequences. Functional inhibition of p38alpha-dependent MK2 activation; direct binding target unassigned.",
+  "issues": [
+    "direct_binding_target_unassigned_from_coupled_functional_assay"
+  ],
+  "resolution": {
+    "decision": "Use the coupled p38alpha-MK2 assay scenario instead of protein sequences, as explicitly requested by the user.",
+    "authority": "Explicit user annotation 1304abe5-a7d0-4535-971c-687f25b25f8b in this side conversation, December 6, 2026.",
+    "recorded_date": "2026-12-06",
+    "sources": [
+      "https://patents.google.com/patent/US20250051309A1/en"
+    ],
+    "historical_metadata": "Recorded MAPK1/ERK2 and MAPK14/p38alpha candidate chains retained as provenance; neither is selected for this scenario-only context."
+  },
+  "registry_hashes": {
+    "overrides.json": "967dc414a2ad8f36fd7024a81851a2d8e5d2846b53053689c0aa096aeb1eb01d",
+    "assignments.json": "87a6d49289ad9a83a4dd717907c4e3206e2ebe5d6f94ec98e9599d9f38b3e552",
+    "sequences.json": "ea3384aad32a15d24e2ed7fa30ebb0beff28ee1f8676dcd4fc393673a606a9f7",
+    "environments.jsonl": "e17606d7a02da89b35231007631d659a6b8d45ba5bd801d7b6dc5daf79997627"
+  },
+  "assay_scenario": "The objective is to recover compounds that inhibit p38alpha-dependent MK2 activation in a coupled biochemical assay. Active p38alpha phosphorylates and activates MK2; activated MK2 then phosphorylates an HSP27 peptide substrate. Test compounds are preincubated with MK2 and active p38alpha, and inhibition is quantified from the downstream HSP27 phosphorylation signal. The endpoint is a functional IC50 for the coupled assay: lower IC50 corresponds to greater apparent inhibitory potency. The physical protein or complex pocket bound by each compound is not assigned by this assay, so activity must not be represented as verified direct binding to one protein."
+}

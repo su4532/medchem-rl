@@ -1,0 +1,134 @@
+{
+  "status": "pass",
+  "unit_tests": 10,
+  "checks": [
+    "Exact-hash version guard",
+    "Unreviewed mappings refused",
+    "Sequence checksum mismatch refused",
+    "Explicit user exclusion enforced",
+    "User reference qualifications retained",
+    "All 110 frozen panel file hashes unchanged",
+    "All accepted panel mappings resolve with intended chain lengths",
+    "Explicit scenario-only exception exports the assay scenario and no protein sequences",
+    "Unapproved empty-sequence mappings remain rejected",
+    "Reviewed Cathepsin D and eIF4E source-pool exclusions enforced; other assay source pools retain independent decisions"
+  ],
+  "accepted_panel_mappings": [
+    {
+      "environment_id": "bindingdb_patents_0b3b90c0db5d18aa__57ee0ec76797",
+      "target": "Isocitrate dehydrogenase [NADP] cytoplasmic [R132H]",
+      "context_mode": "protein_sequences",
+      "chain_lengths": [
+        417
+      ]
+    },
+    {
+      "environment_id": "bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8",
+      "target": "Non-receptor tyrosine-protein kinase TYK2 [580-1182,C936A,C1142A]",
+      "context_mode": "protein_sequences",
+      "chain_lengths": [
+        603
+      ]
+    },
+    {
+      "environment_id": "bindingdb_patents_3616fb861a9c2cc9__49c994c5b516",
+      "target": "Cyclin-T1/Cyclin-dependent kinase 9",
+      "context_mode": "protein_sequences",
+      "chain_lengths": [
+        372,
+        726
+      ]
+    },
+    {
+      "environment_id": "bindingdb_patents_495c736f1aa39a25__d3affc07c7e6",
+      "target": "Methylosome protein 50/Protein arginine N-methyltransferase 5",
+      "context_mode": "protein_sequences",
+      "chain_lengths": [
+        636,
+        341
+      ]
+    },
+    {
+      "environment_id": "bindingdb_patents_4d72dfe160f98214__6040aed42b61",
+      "target": "p38alpha-dependent MK2 activation (coupled biochemical assay)",
+      "context_mode": "scenario_only",
+      "chain_lengths": []
+    },
+    {
+      "environment_id": "bindingdb_patents_657cffc0df78d160__c4349843ad19",
+      "target": "Mast/stem cell growth factor receptor Kit [V654A]",
+      "context_mode": "protein_sequences",
+      "chain_lengths": [
+        433
+      ]
+    },
+    {
+      "environment_id": "bindingdb_patents_6d7841f9c3a5dd31__123b23595673",
+      "target": "P2X purinoceptor 3",
+      "context_mode": "protein_sequences",
+      "chain_lengths": [
+        397
+      ]
+    },
+    {
+      "environment_id": "bindingdb_patents_f440e5ee1bcfec62__18286183fbde",
+      "target": "Cyclin-T1/Cyclin-dependent kinase 9",
+      "context_mode": "protein_sequences",
+      "chain_lengths": [
+        372,
+        726
+      ]
+    },
+    {
+      "environment_id": "validation_4ZTL-4S1_41e9662a85ee__c27d9237984a",
+      "target": "Interleukin-1 receptor-associated kinase 4",
+      "context_mode": "protein_sequences",
+      "chain_lengths": [
+        460
+      ]
+    },
+    {
+      "environment_id": "validation_5DIA-5E6_94f9e29a1085__aff407f810a8",
+      "target": "Serine/threonine-protein kinase PIM1",
+      "context_mode": "protein_sequences",
+      "chain_lengths": [
+        313
+      ]
+    }
+  ],
+  "excluded_panel_environments": [
+    "bindingdb_patents_45a9dcbd2d39a1ff__6ba027d59aaf",
+    "bindingdb_patents_b3d4788c46a5ee6a__b5c5afa60593",
+    "validation_4OBZ-2S4_d1c95b590a60__9d887055cbb7"
+  ],
+  "scenario_only_environment_ids": [
+    "bindingdb_patents_4d72dfe160f98214__6040aed42b61"
+  ],
+  "remaining_flagged_panel_resolution_requests": 0,
+  "recent_20_environment_panel_membership": [
+    {
+      "run": "astra-high-multihop-20261205",
+      "manifest_sha256": "a13182cf1735434c652dfe156cec9f5c43af689010982e7751883d3e688963c7",
+      "environments": 20,
+      "excluded_environment_matches": []
+    },
+    {
+      "run": "astra-high-frontier-20261205",
+      "manifest_sha256": "a13182cf1735434c652dfe156cec9f5c43af689010982e7751883d3e688963c7",
+      "environments": 20,
+      "excluded_environment_matches": []
+    },
+    {
+      "run": "inkling-recovery-sweep-20261204-v2",
+      "manifest_sha256": "a13182cf1735434c652dfe156cec9f5c43af689010982e7751883d3e688963c7",
+      "environments": 20,
+      "excluded_environment_matches": []
+    },
+    {
+      "run": "luna-multihop-low-20261205-v2",
+      "manifest_sha256": "a13182cf1735434c652dfe156cec9f5c43af689010982e7751883d3e688963c7",
+      "environments": 20,
+      "excluded_environment_matches": []
+    }
+  ]
+}

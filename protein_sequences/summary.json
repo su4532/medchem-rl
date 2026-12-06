@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "catalog_environments": 42063,
+  "frozen_panel_environments": 110,
+  "unique_environment_ids": 42063,
+  "excluded_frozen_panel_environments": 3,
+  "scenario_only_frozen_panel_environments": 1,
+  "sequence_records": 785,
+  "source_assignments": 2772,
+  "assignment_status_counts": {
+    "needs_resolution": 1181,
+    "recorded_chain_unverified_construct": 1578,
+    "verified_assay_construct": 1,
+    "verified_reference_construct_reconstruction": 4,
+    "excluded_by_user": 3,
+    "resolved_by_user": 3,
+    "resolved_scenario_only": 1,
+    "resolved_by_user_with_source_conflict": 1
+  },
+  "current_panel_assignment_status_counts": {
+    "recorded_chain_unverified_construct": 97,
+    "verified_assay_construct": 1,
+    "verified_reference_construct_reconstruction": 4,
+    "excluded_by_user": 3,
+    "resolved_by_user": 3,
+    "resolved_scenario_only": 1,
+    "resolved_by_user_with_source_conflict": 1
+  },
+  "review_issue_counts": {
+    "supplier_fusion_tag_and_linker_sequences_not_included": 2,
+    "full_length_reference_selected_by_user_assay_boundaries_unverified": 1,
+    "assay_GST_tag_and_linker_not_included": 2,
+    "supplier_construct_reconstruction_selected_by_user_historical_lot_unverified": 1,
+    "supplier_tags_and_linkers_not_included": 1,
+    "GenBank Y07683.1 / CAA68947.1 has P126; BindingDB / UniProt P56373 sequence version 2 has R126.": 1,
+    "313_aa_reference_selected_by_user_exact_fusion_construct_unverified": 1,
+    "no_recorded_target_sequence": 916,
+    "organism_not_recorded": 956,
+    "multiple_recorded_chains_require_assignment_and_stoichiometry_review": 117,
+    "named_mutations_need_reference_sequence_verification": 125,
+    "recorded_sequence_length_disagrees_with_named_construct": 37,
+    "source_assay_correction_requires_sequence_review": 1
+  },
+  "caveat": "Catalog bindings are unpinned; only exact-hash reviewed environment versions can be exported for new prompts. Recorded chains are not assumed to be assayed constructs.",
+  "metadata_read_errors": []
+}
