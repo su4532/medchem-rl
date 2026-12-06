@@ -50,6 +50,7 @@ updates a policy. The viewer reads saved evidence and makes no model calls.
 | Location | Responsibility | Good entry point |
 | --- | --- | --- |
 | `bindingdb_campaigns/` | Source ingestion, assay/scaffold grouping, graph inputs, provenance and curation audits | [Source tools](../bindingdb_campaigns/src) |
+| `protein_sequences/` | Canonical environment-to-construct sequence registry, source conflicts, checksums and user resolutions | [Registry instructions](../protein_sequences/README.txt), [review queue](../protein_sequences/REVIEW.txt) |
 | `chembl_pubchem_mining/` | Separate ChEMBL/PubChem candidate and draft-environment work | [README](../chembl_pubchem_mining/README.md) |
 | `pilot/medchem_env/` | Earlier graph, series and runtime machinery reused by later work | [Runtime](../pilot/medchem_env/runtime.py) |
 | `harness/` | Panel preparation, model transports, action protocols, evidence capture, replay and benchmark reports | [README](../harness/README.md), [GAP95 protocol](../harness/gap95_protocol.py) |
@@ -101,6 +102,14 @@ contain similar-looking `environment.py` or `run.py` files on purpose. Do not
 consolidate them or update a frozen source copy during a cleanup. For a new
 experiment, copy the selected implementation into a new directory, declare
 changes and lineage, and retain the parent evidence.
+
+For new protein-sequence contexts, resolve the exact environment input hash
+through `protein_sequences/registry.py`. Recorded target chains remain
+candidates until the assayed construct is checked or the user explicitly
+resolves the uncertainty. Keep ambiguous mappings in the review queue rather
+than silently choosing a chain or full-length wild type. Freeze the selected
+sequence, checksum, provenance and decision receipt with the new run; a registry
+update must not rewrite a frozen prompt.
 
 The source data, environment JSON, evaluator state, hidden labels, whole-run
 traces and curator view are available to researchers in this private repository.

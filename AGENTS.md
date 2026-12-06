@@ -9,6 +9,19 @@ Preserve frozen experiments and keep researcher/evaluator data outside the
 evaluated agent's observation and filesystem. Documentation is not authorization
 to launch or resume a workload.
 
+# Protein sequence registry for future contexts
+
+New medicinal chemistry training, evaluation and benchmark contexts include the
+target protein sequence by default, alongside target and assay context. Follow
+[the registry instructions](protein_sequences/README.txt) and resolve the exact
+environment input SHA256 with `protein_sequences/registry.py`. Use the actual
+assayed organism, construct, chains and mutations when established; retain
+qualifications on user-selected references and keep unreviewed mappings blocked.
+Honor source-pool exclusions and the explicit scenario-only exception rather
+than inventing a protein sequence. Freeze sequence/scenario context, provenance
+and checksums with each new run, and use a stable prompt prefix for caching.
+Preserve frozen prompts, results, source snapshots and resume state.
+
 # Benchmark and model-call implementations
 
 Douglas requested on November 12, 2026 that future benchmarks and Codex model
