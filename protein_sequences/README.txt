@@ -95,3 +95,11 @@ Using a clone
   The panel directory must also contain the environment files named by that
   manifest. The builder verifies their hashes before binding sequences.
   A clone of medchem-rl alone does not supply that sibling-workspace layout.
+
+GitHub follow-up issues
+  Verify the 97 remaining protein constructs in the current benchmark panel
+    https://github.com/su4532/medchem-rl/issues/1
+  Follow up the P2X3 P126/R126 sequence-source conflict
+    https://github.com/su4532/medchem-rl/issues/2
+  Review catalog sequence gaps and pin additional environment versions
+    https://github.com/su4532/medchem-rl/issues/3
