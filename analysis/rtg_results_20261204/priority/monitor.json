@@ -1,16 +1,6 @@
 {
   "status": "running",
-  "phase": "early_fresh_seed_confirmation",
+  "phase": "complete_early_signal_not_confirmed",
   "supervisor_pid": 3995179,
-  "updated_at": 1796436481.6005595,
-  "run_dir": "/home/adityashah/cluster-results/local/medchem-rl/rtg-priority-20261205/early-confirmation",
-  "worker_pid": 3995257,
-  "attempt": 0,
-  "usage": {
-    "started_at": 1796436377.4916847,
-    "sample_calls": 85,
-    "completion_tokens": 23546,
-    "reserved_tokens": 32768
-  },
-  "completed_episodes": 0
+  "updated_at": 1796451772.5399182
 }

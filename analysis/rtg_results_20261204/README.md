@@ -1,3 +1,5 @@
+Latest result: five fresh validation rollout seeds did **not** confirm the early potency-bonus gain. Untrained: **17.32%**; elite-only: **17.26%**; bonus: **11.74%**. Bonus minus untrained: **−5.58 pp**, paired hierarchical bootstrap 95% **[−18.74, +3.82] pp**. The early two-seed plot remains historical evidence, not a confirmed benefit. Further training was gated off and the new holdout remains unused. See [completed comparison](priority/early-confirmation/comparison.json).
+
 Current priority: [live-run snapshot](priority/monitor.json) and [priority protocol](../rtg_priority_20261205/README.md). The old seven-run supervisor is parked; its monitor is historical. Five-seed matched confirmation and cheap legal-policy controls take priority over further search.
 
 Compact training results and plots. Start with:

@@ -1,0 +1,1132 @@
+{
+  "5": {
+    "random": {
+      "environments": 10,
+      "episodes": 320,
+      "mean_elite_recall_percent": 3.7609388053467,
+      "mean_starting_elite_recall_percent": 0.0,
+      "mean_within_episode_recall_change_pp": 3.7609388053467,
+      "mean_elite_recovered": 0.534375,
+      "mean_training_reward": 0.037609388053466995,
+      "mean_pactivity_gain": 2.1137004813653464,
+      "mean_measurements": 24,
+      "any_elite_hits": 115,
+      "any_elite_hit_rate": 0.359375,
+      "protocol_failures": 0,
+      "output_limits": 0,
+      "per_environment": {
+        "bindingdb_patents_1a59bae56bc67353__29464ddd6d08": {
+          "elite_recall_percent": 1.25,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 1.25,
+          "elite_recovered": 0.1875,
+          "training_reward": 0.0125,
+          "pactivity_gain": 1.6215864629606307,
+          "measurements": 8
+        },
+        "bindingdb_patents_1b809c1d124b4225__8917884a3726": {
+          "elite_recall_percent": 3.819444444444444,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 3.819444444444444,
+          "elite_recovered": 0.34375,
+          "training_reward": 0.03819444444444444,
+          "pactivity_gain": 1.8579707614337306,
+          "measurements": 4
+        },
+        "bindingdb_patents_1f43878841238246__2fef7a243800": {
+          "elite_recall_percent": 0.9375,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 0.9375,
+          "elite_recovered": 0.09375,
+          "training_reward": 0.009375000000000001,
+          "pactivity_gain": 2.4913549627902154,
+          "measurements": 38
+        },
+        "bindingdb_patents_2d94a70cec9e2abd__0f655717c59f": {
+          "elite_recall_percent": 9.046052631578947,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 9.046052631578947,
+          "elite_recovered": 1.71875,
+          "training_reward": 0.09046052631578946,
+          "pactivity_gain": 2.4541424037646613,
+          "measurements": 31
+        },
+        "bindingdb_patents_3198dfe43f2aa264__c179877a8288": {
+          "elite_recall_percent": 5.098684210526315,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 5.098684210526315,
+          "elite_recovered": 0.96875,
+          "training_reward": 0.05098684210526316,
+          "pactivity_gain": 3.0673042188785735,
+          "measurements": 7
+        },
+        "bindingdb_patents_5028c555ce024c56__622b68146351": {
+          "elite_recall_percent": 0.0,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 0.0,
+          "elite_recovered": 0,
+          "training_reward": 0.0,
+          "pactivity_gain": 0.9749096984676134,
+          "measurements": 2
+        },
+        "bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a": {
+          "elite_recall_percent": 4.910714285714286,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 4.910714285714286,
+          "elite_recovered": 0.34375,
+          "training_reward": 0.049107142857142856,
+          "pactivity_gain": 2.2173033393114343,
+          "measurements": 45
+        },
+        "bindingdb_patents_5d6d5d51ff2f39f0__812b73425466": {
+          "elite_recall_percent": 4.276315789473684,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 4.276315789473684,
+          "elite_recovered": 0.8125,
+          "training_reward": 0.042763157894736836,
+          "pactivity_gain": 2.185203345156572,
+          "measurements": 31
+        },
+        "bindingdb_patents_81a5a17683547ceb__fc1f8f2c88ae": {
+          "elite_recall_percent": 5.803571428571428,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 5.803571428571428,
+          "elite_recovered": 0.40625,
+          "training_reward": 0.05803571428571428,
+          "pactivity_gain": 2.1223685858476524,
+          "measurements": 45
+        },
+        "bindingdb_patents_fc6d2e14e8df6f96__ef411e440976": {
+          "elite_recall_percent": 2.4671052631578947,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 2.4671052631578947,
+          "elite_recovered": 0.46875,
+          "training_reward": 0.024671052631578948,
+          "pactivity_gain": 2.1448610350423793,
+          "measurements": 29
+        }
+      },
+      "aggregation": "Equal environment weight, then equal episode weight within environment"
+    },
+    "best_measured": {
+      "environments": 10,
+      "episodes": 320,
+      "mean_elite_recall_percent": 5.0890768588137005,
+      "mean_starting_elite_recall_percent": 0.0,
+      "mean_within_episode_recall_change_pp": 5.0890768588137005,
+      "mean_elite_recovered": 0.7125,
+      "mean_training_reward": 0.05089076858813701,
+      "mean_pactivity_gain": 2.176153341461072,
+      "mean_measurements": 24,
+      "any_elite_hits": 131,
+      "any_elite_hit_rate": 0.409375,
+      "protocol_failures": 0,
+      "output_limits": 0,
+      "per_environment": {
+        "bindingdb_patents_1a59bae56bc67353__29464ddd6d08": {
+          "elite_recall_percent": 2.291666666666667,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 2.291666666666667,
+          "elite_recovered": 0.34375,
+          "training_reward": 0.022916666666666665,
+          "pactivity_gain": 1.7914886716048046,
+          "measurements": 8
+        },
+        "bindingdb_patents_1b809c1d124b4225__8917884a3726": {
+          "elite_recall_percent": 3.4722222222222223,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 3.4722222222222223,
+          "elite_recovered": 0.3125,
+          "training_reward": 0.034722222222222224,
+          "pactivity_gain": 1.9050232071145978,
+          "measurements": 4
+        },
+        "bindingdb_patents_1f43878841238246__2fef7a243800": {
+          "elite_recall_percent": 3.75,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 3.75,
+          "elite_recovered": 0.375,
+          "training_reward": 0.0375,
+          "pactivity_gain": 2.5552115252518743,
+          "measurements": 38
+        },
+        "bindingdb_patents_2d94a70cec9e2abd__0f655717c59f": {
+          "elite_recall_percent": 10.526315789473683,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 10.526315789473683,
+          "elite_recovered": 2,
+          "training_reward": 0.10526315789473684,
+          "pactivity_gain": 2.4009003514199416,
+          "measurements": 31
+        },
+        "bindingdb_patents_3198dfe43f2aa264__c179877a8288": {
+          "elite_recall_percent": 7.401315789473683,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 7.401315789473683,
+          "elite_recovered": 1.40625,
+          "training_reward": 0.07401315789473684,
+          "pactivity_gain": 3.141701996671858,
+          "measurements": 7
+        },
+        "bindingdb_patents_5028c555ce024c56__622b68146351": {
+          "elite_recall_percent": 0.0,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 0.0,
+          "elite_recovered": 0,
+          "training_reward": 0.0,
+          "pactivity_gain": 0.9749096984676134,
+          "measurements": 2
+        },
+        "bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a": {
+          "elite_recall_percent": 6.25,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 6.25,
+          "elite_recovered": 0.4375,
+          "training_reward": 0.0625,
+          "pactivity_gain": 2.280448253542459,
+          "measurements": 45
+        },
+        "bindingdb_patents_5d6d5d51ff2f39f0__812b73425466": {
+          "elite_recall_percent": 5.098684210526315,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 5.098684210526315,
+          "elite_recovered": 0.96875,
+          "training_reward": 0.05098684210526316,
+          "pactivity_gain": 2.221055872174192,
+          "measurements": 31
+        },
+        "bindingdb_patents_81a5a17683547ceb__fc1f8f2c88ae": {
+          "elite_recall_percent": 8.482142857142856,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 8.482142857142856,
+          "elite_recovered": 0.59375,
+          "training_reward": 0.08482142857142856,
+          "pactivity_gain": 2.262571869267753,
+          "measurements": 45
+        },
+        "bindingdb_patents_fc6d2e14e8df6f96__ef411e440976": {
+          "elite_recall_percent": 3.6184210526315788,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 3.6184210526315788,
+          "elite_recovered": 0.6875,
+          "training_reward": 0.03618421052631579,
+          "pactivity_gain": 2.228221969095627,
+          "measurements": 29
+        }
+      },
+      "aggregation": "Equal environment weight, then equal episode weight within environment"
+    },
+    "best_measured_local": {
+      "environments": 10,
+      "episodes": 320,
+      "mean_elite_recall_percent": 3.0109388053467,
+      "mean_starting_elite_recall_percent": 0.0,
+      "mean_within_episode_recall_change_pp": 3.0109388053467,
+      "mean_elite_recovered": 0.403125,
+      "mean_training_reward": 0.030109388053467,
+      "mean_pactivity_gain": 2.0329604006114614,
+      "mean_measurements": 24,
+      "any_elite_hits": 110,
+      "any_elite_hit_rate": 0.34375,
+      "protocol_failures": 0,
+      "output_limits": 0,
+      "per_environment": {
+        "bindingdb_patents_1a59bae56bc67353__29464ddd6d08": {
+          "elite_recall_percent": 0.0,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 0.0,
+          "elite_recovered": 0,
+          "training_reward": 0.0,
+          "pactivity_gain": 1.2307461127052828,
+          "measurements": 8
+        },
+        "bindingdb_patents_1b809c1d124b4225__8917884a3726": {
+          "elite_recall_percent": 6.944444444444445,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 6.944444444444445,
+          "elite_recovered": 0.625,
+          "training_reward": 0.06944444444444445,
+          "pactivity_gain": 1.891574254123407,
+          "measurements": 4
+        },
+        "bindingdb_patents_1f43878841238246__2fef7a243800": {
+          "elite_recall_percent": 0.9375,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 0.9375,
+          "elite_recovered": 0.09375,
+          "training_reward": 0.009375000000000001,
+          "pactivity_gain": 2.394010829052453,
+          "measurements": 38
+        },
+        "bindingdb_patents_2d94a70cec9e2abd__0f655717c59f": {
+          "elite_recall_percent": 0.9868421052631577,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 0.9868421052631577,
+          "elite_recovered": 0.1875,
+          "training_reward": 0.009868421052631578,
+          "pactivity_gain": 2.098804727979606,
+          "measurements": 31
+        },
+        "bindingdb_patents_3198dfe43f2aa264__c179877a8288": {
+          "elite_recall_percent": 4.605263157894736,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 4.605263157894736,
+          "elite_recovered": 0.875,
+          "training_reward": 0.046052631578947366,
+          "pactivity_gain": 3.1638942853057546,
+          "measurements": 7
+        },
+        "bindingdb_patents_5028c555ce024c56__622b68146351": {
+          "elite_recall_percent": 0.0,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 0.0,
+          "elite_recovered": 0,
+          "training_reward": 0.0,
+          "pactivity_gain": 0.6879163137336146,
+          "measurements": 2
+        },
+        "bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a": {
+          "elite_recall_percent": 3.125,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 3.125,
+          "elite_recovered": 0.21875,
+          "training_reward": 0.03125,
+          "pactivity_gain": 2.1908374282543703,
+          "measurements": 45
+        },
+        "bindingdb_patents_5d6d5d51ff2f39f0__812b73425466": {
+          "elite_recall_percent": 3.289473684210526,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 3.289473684210526,
+          "elite_recovered": 0.625,
+          "training_reward": 0.03289473684210526,
+          "pactivity_gain": 2.1922743124813713,
+          "measurements": 31
+        },
+        "bindingdb_patents_81a5a17683547ceb__fc1f8f2c88ae": {
+          "elite_recall_percent": 4.4642857142857135,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 4.4642857142857135,
+          "elite_recovered": 0.3125,
+          "training_reward": 0.04464285714285714,
+          "pactivity_gain": 2.2629345490451644,
+          "measurements": 45
+        },
+        "bindingdb_patents_fc6d2e14e8df6f96__ef411e440976": {
+          "elite_recall_percent": 5.75657894736842,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 5.75657894736842,
+          "elite_recovered": 1.09375,
+          "training_reward": 0.05756578947368421,
+          "pactivity_gain": 2.216611193433588,
+          "measurements": 29
+        }
+      },
+      "aggregation": "Equal environment weight, then equal episode weight within environment"
+    },
+    "oracle_bounds": {
+      "per_environment": [
+        {
+          "environment_id": "bindingdb_patents_1a59bae56bc67353__29464ddd6d08",
+          "elite_count": 15,
+          "total_budget": 8,
+          "reachable_elites": 15,
+          "feasible_oracle_recall_percent": 46.666666666666664,
+          "recall_upper_bound_percent": 46.666666666666664,
+          "feasible_oracle_measured": [
+            "mol_c3e0e6abe8f76b61f69e",
+            "mol_545b2f228237b2750abb",
+            "mol_c52de19d396082531b61",
+            "mol_7c992d27110e886d800b",
+            "mol_0207689f5fd06ebd9467",
+            "mol_60e73bdad8d7f371c018",
+            "mol_7cb5c4b0e46ae9bfeae2",
+            "mol_a8f7e1af06a55c1e935e"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        },
+        {
+          "environment_id": "bindingdb_patents_1b809c1d124b4225__8917884a3726",
+          "elite_count": 9,
+          "total_budget": 4,
+          "reachable_elites": 9,
+          "feasible_oracle_recall_percent": 33.33333333333333,
+          "recall_upper_bound_percent": 33.333333333333336,
+          "feasible_oracle_measured": [
+            "mol_0922bd75ff049a37c610",
+            "mol_fae53f95c0f69987a3c8",
+            "mol_11dd33843c7bc33bad10",
+            "mol_fb83493ab14d82d292b2"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        },
+        {
+          "environment_id": "bindingdb_patents_1f43878841238246__2fef7a243800",
+          "elite_count": 10,
+          "total_budget": 38,
+          "reachable_elites": 10,
+          "feasible_oracle_recall_percent": 100.0,
+          "recall_upper_bound_percent": 100.0,
+          "feasible_oracle_measured": [
+            "mol_47d91d8e5176d4e02c23",
+            "mol_7a704905ac5eb33e08fc",
+            "mol_e82a4406385654fb6ed3",
+            "mol_8acf650c2a1f7786e190",
+            "mol_ab25b8202ce84b22e319",
+            "mol_1d66acb98bf2e7c34b95",
+            "mol_d661d89f0f1601733239",
+            "mol_eabca1967c494dbebf24",
+            "mol_2c607aabfd72a7ad3189",
+            "mol_76c7066a8c531cf739c4",
+            "mol_76d2858690787ce5b739",
+            "mol_d2c5d978f3f4b559aaf0",
+            "mol_13d47067900de1f4c6af"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        },
+        {
+          "environment_id": "bindingdb_patents_2d94a70cec9e2abd__0f655717c59f",
+          "elite_count": 19,
+          "total_budget": 31,
+          "reachable_elites": 19,
+          "feasible_oracle_recall_percent": 100.0,
+          "recall_upper_bound_percent": 100.0,
+          "feasible_oracle_measured": [
+            "mol_9003083891f02f3b93b0",
+            "mol_062cfd116af213d40147",
+            "mol_153923806080bad6bcac",
+            "mol_93dab2435fac07504f62",
+            "mol_bbd38517640e96a8638b",
+            "mol_d9bb4083543abcb5f29e",
+            "mol_dbc229e55834dae1f325",
+            "mol_e415f80094a8472e0486",
+            "mol_1c726e25cce863592ee3",
+            "mol_44bd51a39e92003da4d1",
+            "mol_79b4c6e054ad449d02d3",
+            "mol_d7177fc08efef5462d3b",
+            "mol_0079faddca4e90877db3",
+            "mol_d1562c6b556e234d39d1",
+            "mol_42ebe9f06d8724583911",
+            "mol_abdf42f75c408e0da2d6",
+            "mol_6d05afc443e8fad8354b",
+            "mol_f01546b73d70a6558bc1",
+            "mol_00fef166310f95835725",
+            "mol_4848012ccccc728a545d"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        },
+        {
+          "environment_id": "bindingdb_patents_3198dfe43f2aa264__c179877a8288",
+          "elite_count": 19,
+          "total_budget": 7,
+          "reachable_elites": 19,
+          "feasible_oracle_recall_percent": 31.57894736842105,
+          "recall_upper_bound_percent": 31.57894736842105,
+          "feasible_oracle_measured": [
+            "mol_d7f4c5382f00d59596d0",
+            "mol_32966d12263439d5358a",
+            "mol_4d81e77c78201eb35c0e",
+            "mol_64a14e654656030d65d4",
+            "mol_72166390bc5ced524354",
+            "mol_abbc6cd21d24dec0523d",
+            "mol_d45c5ef5fc1e45f771ad"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        },
+        {
+          "environment_id": "bindingdb_patents_5028c555ce024c56__622b68146351",
+          "elite_count": 2,
+          "total_budget": 2,
+          "reachable_elites": 2,
+          "feasible_oracle_recall_percent": 50.0,
+          "recall_upper_bound_percent": 50.0,
+          "feasible_oracle_measured": [
+            "mol_32d8d695d8d2b6b4ff0e",
+            "mol_d2b82194ebc6d9d557a8"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        },
+        {
+          "environment_id": "bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a",
+          "elite_count": 7,
+          "total_budget": 45,
+          "reachable_elites": 7,
+          "feasible_oracle_recall_percent": 100.0,
+          "recall_upper_bound_percent": 100.0,
+          "feasible_oracle_measured": [
+            "mol_c163cf1370b91e6bce0c",
+            "mol_5b0f7efc75beedaa1bc1",
+            "mol_202feff199d8ab77c846",
+            "mol_36b7bee9b36748cc635e",
+            "mol_9145de5d285e8d02620f",
+            "mol_c1699bf512606668ac14",
+            "mol_5f936efaa7e2ac31f923",
+            "mol_392435eb2f7d682dbdc9",
+            "mol_d6b0c2f0a56c9b25ca30"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        },
+        {
+          "environment_id": "bindingdb_patents_5d6d5d51ff2f39f0__812b73425466",
+          "elite_count": 19,
+          "total_budget": 31,
+          "reachable_elites": 19,
+          "feasible_oracle_recall_percent": 100.0,
+          "recall_upper_bound_percent": 100.0,
+          "feasible_oracle_measured": [
+            "mol_c5d51e02bea5ab43ed94",
+            "mol_4848012ccccc728a545d",
+            "mol_00fef166310f95835725",
+            "mol_bbd38517640e96a8638b",
+            "mol_062cfd116af213d40147",
+            "mol_153923806080bad6bcac",
+            "mol_1c726e25cce863592ee3",
+            "mol_44bd51a39e92003da4d1",
+            "mol_79b4c6e054ad449d02d3",
+            "mol_93dab2435fac07504f62",
+            "mol_d7177fc08efef5462d3b",
+            "mol_d9bb4083543abcb5f29e",
+            "mol_dbc229e55834dae1f325",
+            "mol_e415f80094a8472e0486",
+            "mol_0079faddca4e90877db3",
+            "mol_d1562c6b556e234d39d1",
+            "mol_42ebe9f06d8724583911",
+            "mol_abdf42f75c408e0da2d6",
+            "mol_6d05afc443e8fad8354b",
+            "mol_f01546b73d70a6558bc1"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        },
+        {
+          "environment_id": "bindingdb_patents_81a5a17683547ceb__fc1f8f2c88ae",
+          "elite_count": 7,
+          "total_budget": 45,
+          "reachable_elites": 7,
+          "feasible_oracle_recall_percent": 100.0,
+          "recall_upper_bound_percent": 100.0,
+          "feasible_oracle_measured": [
+            "mol_df42fcc4f0a8511a42e5",
+            "mol_5b0f7efc75beedaa1bc1",
+            "mol_202feff199d8ab77c846",
+            "mol_36b7bee9b36748cc635e",
+            "mol_9145de5d285e8d02620f",
+            "mol_c1699bf512606668ac14",
+            "mol_5f936efaa7e2ac31f923",
+            "mol_392435eb2f7d682dbdc9",
+            "mol_d6b0c2f0a56c9b25ca30"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        },
+        {
+          "environment_id": "bindingdb_patents_fc6d2e14e8df6f96__ef411e440976",
+          "elite_count": 19,
+          "total_budget": 29,
+          "reachable_elites": 19,
+          "feasible_oracle_recall_percent": 100.0,
+          "recall_upper_bound_percent": 100.0,
+          "feasible_oracle_measured": [
+            "mol_a046748fbdfb39db29df",
+            "mol_60f6eb56e514918ea8f9",
+            "mol_abdf42f75c408e0da2d6",
+            "mol_062cfd116af213d40147",
+            "mol_153923806080bad6bcac",
+            "mol_93dab2435fac07504f62",
+            "mol_bbd38517640e96a8638b",
+            "mol_d9bb4083543abcb5f29e",
+            "mol_dbc229e55834dae1f325",
+            "mol_e415f80094a8472e0486",
+            "mol_1c726e25cce863592ee3",
+            "mol_44bd51a39e92003da4d1",
+            "mol_79b4c6e054ad449d02d3",
+            "mol_d7177fc08efef5462d3b",
+            "mol_0079faddca4e90877db3",
+            "mol_d1562c6b556e234d39d1",
+            "mol_42ebe9f06d8724583911",
+            "mol_6d05afc443e8fad8354b",
+            "mol_f01546b73d70a6558bc1",
+            "mol_00fef166310f95835725",
+            "mol_4848012ccccc728a545d"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        }
+      ],
+      "mean_feasible_oracle_recall_percent": 76.15789473684211,
+      "mean_recall_upper_bound_percent": 76.15789473684211
+    }
+  },
+  "10": {
+    "random": {
+      "environments": 10,
+      "episodes": 320,
+      "mean_elite_recall_percent": 9.0593932748538,
+      "mean_starting_elite_recall_percent": 0.0,
+      "mean_within_episode_recall_change_pp": 9.0593932748538,
+      "mean_elite_recovered": 1.265625,
+      "mean_training_reward": 0.09059393274853801,
+      "mean_pactivity_gain": 2.3780438630776826,
+      "mean_measurements": 48.3,
+      "any_elite_hits": 184,
+      "any_elite_hit_rate": 0.575,
+      "protocol_failures": 0,
+      "output_limits": 0,
+      "per_environment": {
+        "bindingdb_patents_1a59bae56bc67353__29464ddd6d08": {
+          "elite_recall_percent": 4.375,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 4.375,
+          "elite_recovered": 0.65625,
+          "training_reward": 0.04375,
+          "pactivity_gain": 1.9545817680286857,
+          "measurements": 16
+        },
+        "bindingdb_patents_1b809c1d124b4225__8917884a3726": {
+          "elite_recall_percent": 9.722222222222221,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 9.722222222222221,
+          "elite_recovered": 0.875,
+          "training_reward": 0.09722222222222221,
+          "pactivity_gain": 2.0216817760949497,
+          "measurements": 8
+        },
+        "bindingdb_patents_1f43878841238246__2fef7a243800": {
+          "elite_recall_percent": 2.8125,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 2.8125,
+          "elite_recovered": 0.28125,
+          "training_reward": 0.028125,
+          "pactivity_gain": 2.641010805024816,
+          "measurements": 76
+        },
+        "bindingdb_patents_2d94a70cec9e2abd__0f655717c59f": {
+          "elite_recall_percent": 19.407894736842103,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 19.407894736842103,
+          "elite_recovered": 3.6875,
+          "training_reward": 0.19407894736842105,
+          "pactivity_gain": 2.551894189100479,
+          "measurements": 63
+        },
+        "bindingdb_patents_3198dfe43f2aa264__c179877a8288": {
+          "elite_recall_percent": 13.980263157894736,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 13.980263157894736,
+          "elite_recovered": 2.65625,
+          "training_reward": 0.13980263157894737,
+          "pactivity_gain": 3.2864450134665875,
+          "measurements": 14
+        },
+        "bindingdb_patents_5028c555ce024c56__622b68146351": {
+          "elite_recall_percent": 3.125,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 3.125,
+          "elite_recovered": 0.0625,
+          "training_reward": 0.03125,
+          "pactivity_gain": 1.8421028991375916,
+          "measurements": 5
+        },
+        "bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a": {
+          "elite_recall_percent": 9.821428571428571,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 9.821428571428571,
+          "elite_recovered": 0.6875,
+          "training_reward": 0.09821428571428571,
+          "pactivity_gain": 2.449618634511404,
+          "measurements": 90
+        },
+        "bindingdb_patents_5d6d5d51ff2f39f0__812b73425466": {
+          "elite_recall_percent": 8.223684210526315,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 8.223684210526315,
+          "elite_recovered": 1.5625,
+          "training_reward": 0.08223684210526315,
+          "pactivity_gain": 2.263009373140631,
+          "measurements": 62
+        },
+        "bindingdb_patents_81a5a17683547ceb__fc1f8f2c88ae": {
+          "elite_recall_percent": 12.053571428571427,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 12.053571428571427,
+          "elite_recovered": 0.84375,
+          "training_reward": 0.12053571428571427,
+          "pactivity_gain": 2.46792617520678,
+          "measurements": 90
+        },
+        "bindingdb_patents_fc6d2e14e8df6f96__ef411e440976": {
+          "elite_recall_percent": 7.072368421052631,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 7.072368421052631,
+          "elite_recovered": 1.34375,
+          "training_reward": 0.07072368421052631,
+          "pactivity_gain": 2.3021679970649025,
+          "measurements": 59
+        }
+      },
+      "aggregation": "Equal environment weight, then equal episode weight within environment"
+    },
+    "best_measured": {
+      "environments": 10,
+      "episodes": 320,
+      "mean_elite_recall_percent": 11.933479532163743,
+      "mean_starting_elite_recall_percent": 0.0,
+      "mean_within_episode_recall_change_pp": 11.933479532163743,
+      "mean_elite_recovered": 1.559375,
+      "mean_training_reward": 0.11933479532163742,
+      "mean_pactivity_gain": 2.43798536694632,
+      "mean_measurements": 48.3,
+      "any_elite_hits": 203,
+      "any_elite_hit_rate": 0.634375,
+      "protocol_failures": 0,
+      "output_limits": 0,
+      "per_environment": {
+        "bindingdb_patents_1a59bae56bc67353__29464ddd6d08": {
+          "elite_recall_percent": 6.458333333333333,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 6.458333333333333,
+          "elite_recovered": 0.96875,
+          "training_reward": 0.06458333333333333,
+          "pactivity_gain": 2.0552779197382702,
+          "measurements": 16
+        },
+        "bindingdb_patents_1b809c1d124b4225__8917884a3726": {
+          "elite_recall_percent": 9.027777777777777,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 9.027777777777777,
+          "elite_recovered": 0.8125,
+          "training_reward": 0.09027777777777778,
+          "pactivity_gain": 2.0332092414905256,
+          "measurements": 8
+        },
+        "bindingdb_patents_1f43878841238246__2fef7a243800": {
+          "elite_recall_percent": 8.125,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 8.125,
+          "elite_recovered": 0.8125,
+          "training_reward": 0.08125,
+          "pactivity_gain": 2.69961508801083,
+          "measurements": 76
+        },
+        "bindingdb_patents_2d94a70cec9e2abd__0f655717c59f": {
+          "elite_recall_percent": 19.57236842105263,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 19.57236842105263,
+          "elite_recovered": 3.71875,
+          "training_reward": 0.1957236842105263,
+          "pactivity_gain": 2.5282399801070246,
+          "measurements": 63
+        },
+        "bindingdb_patents_3198dfe43f2aa264__c179877a8288": {
+          "elite_recall_percent": 15.296052631578947,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 15.296052631578947,
+          "elite_recovered": 2.90625,
+          "training_reward": 0.15296052631578946,
+          "pactivity_gain": 3.308192787606421,
+          "measurements": 14
+        },
+        "bindingdb_patents_5028c555ce024c56__622b68146351": {
+          "elite_recall_percent": 6.25,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 6.25,
+          "elite_recovered": 0.125,
+          "training_reward": 0.0625,
+          "pactivity_gain": 1.9651987503834594,
+          "measurements": 5
+        },
+        "bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a": {
+          "elite_recall_percent": 18.303571428571427,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 18.303571428571427,
+          "elite_recovered": 1.28125,
+          "training_reward": 0.18303571428571427,
+          "pactivity_gain": 2.622988666452499,
+          "measurements": 90
+        },
+        "bindingdb_patents_5d6d5d51ff2f39f0__812b73425466": {
+          "elite_recall_percent": 10.361842105263158,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 10.361842105263158,
+          "elite_recovered": 1.96875,
+          "training_reward": 0.10361842105263157,
+          "pactivity_gain": 2.331882538991501,
+          "measurements": 62
+        },
+        "bindingdb_patents_81a5a17683547ceb__fc1f8f2c88ae": {
+          "elite_recall_percent": 16.07142857142857,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 16.07142857142857,
+          "elite_recovered": 1.125,
+          "training_reward": 0.1607142857142857,
+          "pactivity_gain": 2.4708663871727343,
+          "measurements": 90
+        },
+        "bindingdb_patents_fc6d2e14e8df6f96__ef411e440976": {
+          "elite_recall_percent": 9.868421052631579,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 9.868421052631579,
+          "elite_recovered": 1.875,
+          "training_reward": 0.09868421052631579,
+          "pactivity_gain": 2.364382309509934,
+          "measurements": 59
+        }
+      },
+      "aggregation": "Equal environment weight, then equal episode weight within environment"
+    },
+    "best_measured_local": {
+      "environments": 10,
+      "episodes": 320,
+      "mean_elite_recall_percent": 9.212275480367586,
+      "mean_starting_elite_recall_percent": 0.0,
+      "mean_within_episode_recall_change_pp": 9.212275480367586,
+      "mean_elite_recovered": 1.29375,
+      "mean_training_reward": 0.09212275480367585,
+      "mean_pactivity_gain": 2.3655410273831157,
+      "mean_measurements": 48.3,
+      "any_elite_hits": 201,
+      "any_elite_hit_rate": 0.628125,
+      "protocol_failures": 0,
+      "output_limits": 0,
+      "per_environment": {
+        "bindingdb_patents_1a59bae56bc67353__29464ddd6d08": {
+          "elite_recall_percent": 0.8333333333333334,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 0.8333333333333334,
+          "elite_recovered": 0.125,
+          "training_reward": 0.008333333333333333,
+          "pactivity_gain": 1.508090575064124,
+          "measurements": 16
+        },
+        "bindingdb_patents_1b809c1d124b4225__8917884a3726": {
+          "elite_recall_percent": 9.722222222222221,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 9.722222222222221,
+          "elite_recovered": 0.875,
+          "training_reward": 0.09722222222222221,
+          "pactivity_gain": 1.9960729513344933,
+          "measurements": 8
+        },
+        "bindingdb_patents_1f43878841238246__2fef7a243800": {
+          "elite_recall_percent": 1.5625,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 1.5625,
+          "elite_recovered": 0.15625,
+          "training_reward": 0.015625,
+          "pactivity_gain": 2.5442447049789734,
+          "measurements": 76
+        },
+        "bindingdb_patents_2d94a70cec9e2abd__0f655717c59f": {
+          "elite_recall_percent": 9.046052631578947,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 9.046052631578947,
+          "elite_recovered": 1.71875,
+          "training_reward": 0.09046052631578946,
+          "pactivity_gain": 2.416813300114916,
+          "measurements": 63
+        },
+        "bindingdb_patents_3198dfe43f2aa264__c179877a8288": {
+          "elite_recall_percent": 14.802631578947368,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 14.802631578947368,
+          "elite_recovered": 2.8125,
+          "training_reward": 0.14802631578947367,
+          "pactivity_gain": 3.4196830478125264,
+          "measurements": 14
+        },
+        "bindingdb_patents_5028c555ce024c56__622b68146351": {
+          "elite_recall_percent": 6.25,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 6.25,
+          "elite_recovered": 0.125,
+          "training_reward": 0.0625,
+          "pactivity_gain": 1.687275541959841,
+          "measurements": 5
+        },
+        "bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a": {
+          "elite_recall_percent": 8.482142857142856,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 8.482142857142856,
+          "elite_recovered": 0.59375,
+          "training_reward": 0.08482142857142856,
+          "pactivity_gain": 2.602854471857528,
+          "measurements": 90
+        },
+        "bindingdb_patents_5d6d5d51ff2f39f0__812b73425466": {
+          "elite_recall_percent": 5.263157894736842,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 5.263157894736842,
+          "elite_recovered": 1,
+          "training_reward": 0.05263157894736842,
+          "pactivity_gain": 2.2949842033163215,
+          "measurements": 62
+        },
+        "bindingdb_patents_81a5a17683547ceb__fc1f8f2c88ae": {
+          "elite_recall_percent": 11.160714285714285,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 11.160714285714285,
+          "elite_recovered": 0.78125,
+          "training_reward": 0.11160714285714285,
+          "pactivity_gain": 2.6684369195558237,
+          "measurements": 90
+        },
+        "bindingdb_patents_fc6d2e14e8df6f96__ef411e440976": {
+          "elite_recall_percent": 24.999999999999996,
+          "starting_elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 24.999999999999996,
+          "elite_recovered": 4.75,
+          "training_reward": 0.25,
+          "pactivity_gain": 2.5169545578366086,
+          "measurements": 59
+        }
+      },
+      "aggregation": "Equal environment weight, then equal episode weight within environment"
+    },
+    "oracle_bounds": {
+      "per_environment": [
+        {
+          "environment_id": "bindingdb_patents_1a59bae56bc67353__29464ddd6d08",
+          "elite_count": 15,
+          "total_budget": 16,
+          "reachable_elites": 15,
+          "feasible_oracle_recall_percent": 100.0,
+          "recall_upper_bound_percent": 100.0,
+          "feasible_oracle_measured": [
+            "mol_c3e0e6abe8f76b61f69e",
+            "mol_545b2f228237b2750abb",
+            "mol_c52de19d396082531b61",
+            "mol_7c992d27110e886d800b",
+            "mol_0207689f5fd06ebd9467",
+            "mol_60e73bdad8d7f371c018",
+            "mol_7cb5c4b0e46ae9bfeae2",
+            "mol_a8f7e1af06a55c1e935e",
+            "mol_b17c580eba0b5fed3fe4",
+            "mol_6f88e361038a3d3ffb18",
+            "mol_a5a11cedf8662f10d9fc",
+            "mol_9a4236ddc13c064b060d",
+            "mol_e2083d33fd990aacad32",
+            "mol_94d2bc8aaf2ba43b7c53",
+            "mol_5afb6956ed03eaf3a364",
+            "mol_dc1872ea3f33df0df377"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        },
+        {
+          "environment_id": "bindingdb_patents_1b809c1d124b4225__8917884a3726",
+          "elite_count": 9,
+          "total_budget": 8,
+          "reachable_elites": 9,
+          "feasible_oracle_recall_percent": 77.77777777777779,
+          "recall_upper_bound_percent": 77.77777777777777,
+          "feasible_oracle_measured": [
+            "mol_0922bd75ff049a37c610",
+            "mol_fae53f95c0f69987a3c8",
+            "mol_11dd33843c7bc33bad10",
+            "mol_fb83493ab14d82d292b2",
+            "mol_c757f436b3a431bcdca3",
+            "mol_fb9cd356da1af6810701",
+            "mol_7b0363c2116f06cbc89d",
+            "mol_cf2d4e41cd74650e0a2c"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        },
+        {
+          "environment_id": "bindingdb_patents_1f43878841238246__2fef7a243800",
+          "elite_count": 10,
+          "total_budget": 76,
+          "reachable_elites": 10,
+          "feasible_oracle_recall_percent": 100.0,
+          "recall_upper_bound_percent": 100.0,
+          "feasible_oracle_measured": [
+            "mol_47d91d8e5176d4e02c23",
+            "mol_7a704905ac5eb33e08fc",
+            "mol_e82a4406385654fb6ed3",
+            "mol_8acf650c2a1f7786e190",
+            "mol_ab25b8202ce84b22e319",
+            "mol_1d66acb98bf2e7c34b95",
+            "mol_d661d89f0f1601733239",
+            "mol_eabca1967c494dbebf24",
+            "mol_2c607aabfd72a7ad3189",
+            "mol_76c7066a8c531cf739c4",
+            "mol_76d2858690787ce5b739",
+            "mol_d2c5d978f3f4b559aaf0",
+            "mol_13d47067900de1f4c6af"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        },
+        {
+          "environment_id": "bindingdb_patents_2d94a70cec9e2abd__0f655717c59f",
+          "elite_count": 19,
+          "total_budget": 63,
+          "reachable_elites": 19,
+          "feasible_oracle_recall_percent": 100.0,
+          "recall_upper_bound_percent": 100.0,
+          "feasible_oracle_measured": [
+            "mol_9003083891f02f3b93b0",
+            "mol_062cfd116af213d40147",
+            "mol_153923806080bad6bcac",
+            "mol_93dab2435fac07504f62",
+            "mol_bbd38517640e96a8638b",
+            "mol_d9bb4083543abcb5f29e",
+            "mol_dbc229e55834dae1f325",
+            "mol_e415f80094a8472e0486",
+            "mol_1c726e25cce863592ee3",
+            "mol_44bd51a39e92003da4d1",
+            "mol_79b4c6e054ad449d02d3",
+            "mol_d7177fc08efef5462d3b",
+            "mol_0079faddca4e90877db3",
+            "mol_d1562c6b556e234d39d1",
+            "mol_42ebe9f06d8724583911",
+            "mol_abdf42f75c408e0da2d6",
+            "mol_6d05afc443e8fad8354b",
+            "mol_f01546b73d70a6558bc1",
+            "mol_00fef166310f95835725",
+            "mol_4848012ccccc728a545d"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        },
+        {
+          "environment_id": "bindingdb_patents_3198dfe43f2aa264__c179877a8288",
+          "elite_count": 19,
+          "total_budget": 14,
+          "reachable_elites": 19,
+          "feasible_oracle_recall_percent": 68.42105263157895,
+          "recall_upper_bound_percent": 68.42105263157895,
+          "feasible_oracle_measured": [
+            "mol_d7f4c5382f00d59596d0",
+            "mol_32966d12263439d5358a",
+            "mol_4d81e77c78201eb35c0e",
+            "mol_64a14e654656030d65d4",
+            "mol_72166390bc5ced524354",
+            "mol_abbc6cd21d24dec0523d",
+            "mol_d45c5ef5fc1e45f771ad",
+            "mol_f019f969f3a3e3e73d99",
+            "mol_f775ca6e32b8e9044ed2",
+            "mol_ff8283b1e74559468e83",
+            "mol_7caaae7a6b92526a137f",
+            "mol_8e16227f7829049ba3e8",
+            "mol_8f83bcf9fd51f3b8de9f",
+            "mol_aa3af44773706675866f"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        },
+        {
+          "environment_id": "bindingdb_patents_5028c555ce024c56__622b68146351",
+          "elite_count": 2,
+          "total_budget": 5,
+          "reachable_elites": 2,
+          "feasible_oracle_recall_percent": 100.0,
+          "recall_upper_bound_percent": 100.0,
+          "feasible_oracle_measured": [
+            "mol_32d8d695d8d2b6b4ff0e",
+            "mol_d2b82194ebc6d9d557a8",
+            "mol_323f8ad8d10c7acd904c"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        },
+        {
+          "environment_id": "bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a",
+          "elite_count": 7,
+          "total_budget": 90,
+          "reachable_elites": 7,
+          "feasible_oracle_recall_percent": 100.0,
+          "recall_upper_bound_percent": 100.0,
+          "feasible_oracle_measured": [
+            "mol_c163cf1370b91e6bce0c",
+            "mol_5b0f7efc75beedaa1bc1",
+            "mol_202feff199d8ab77c846",
+            "mol_36b7bee9b36748cc635e",
+            "mol_9145de5d285e8d02620f",
+            "mol_c1699bf512606668ac14",
+            "mol_5f936efaa7e2ac31f923",
+            "mol_392435eb2f7d682dbdc9",
+            "mol_d6b0c2f0a56c9b25ca30"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        },
+        {
+          "environment_id": "bindingdb_patents_5d6d5d51ff2f39f0__812b73425466",
+          "elite_count": 19,
+          "total_budget": 62,
+          "reachable_elites": 19,
+          "feasible_oracle_recall_percent": 100.0,
+          "recall_upper_bound_percent": 100.0,
+          "feasible_oracle_measured": [
+            "mol_c5d51e02bea5ab43ed94",
+            "mol_4848012ccccc728a545d",
+            "mol_00fef166310f95835725",
+            "mol_bbd38517640e96a8638b",
+            "mol_062cfd116af213d40147",
+            "mol_153923806080bad6bcac",
+            "mol_1c726e25cce863592ee3",
+            "mol_44bd51a39e92003da4d1",
+            "mol_79b4c6e054ad449d02d3",
+            "mol_93dab2435fac07504f62",
+            "mol_d7177fc08efef5462d3b",
+            "mol_d9bb4083543abcb5f29e",
+            "mol_dbc229e55834dae1f325",
+            "mol_e415f80094a8472e0486",
+            "mol_0079faddca4e90877db3",
+            "mol_d1562c6b556e234d39d1",
+            "mol_42ebe9f06d8724583911",
+            "mol_abdf42f75c408e0da2d6",
+            "mol_6d05afc443e8fad8354b",
+            "mol_f01546b73d70a6558bc1"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        },
+        {
+          "environment_id": "bindingdb_patents_81a5a17683547ceb__fc1f8f2c88ae",
+          "elite_count": 7,
+          "total_budget": 90,
+          "reachable_elites": 7,
+          "feasible_oracle_recall_percent": 100.0,
+          "recall_upper_bound_percent": 100.0,
+          "feasible_oracle_measured": [
+            "mol_df42fcc4f0a8511a42e5",
+            "mol_5b0f7efc75beedaa1bc1",
+            "mol_202feff199d8ab77c846",
+            "mol_36b7bee9b36748cc635e",
+            "mol_9145de5d285e8d02620f",
+            "mol_c1699bf512606668ac14",
+            "mol_5f936efaa7e2ac31f923",
+            "mol_392435eb2f7d682dbdc9",
+            "mol_d6b0c2f0a56c9b25ca30"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        },
+        {
+          "environment_id": "bindingdb_patents_fc6d2e14e8df6f96__ef411e440976",
+          "elite_count": 19,
+          "total_budget": 59,
+          "reachable_elites": 19,
+          "feasible_oracle_recall_percent": 100.0,
+          "recall_upper_bound_percent": 100.0,
+          "feasible_oracle_measured": [
+            "mol_a046748fbdfb39db29df",
+            "mol_60f6eb56e514918ea8f9",
+            "mol_abdf42f75c408e0da2d6",
+            "mol_062cfd116af213d40147",
+            "mol_153923806080bad6bcac",
+            "mol_93dab2435fac07504f62",
+            "mol_bbd38517640e96a8638b",
+            "mol_d9bb4083543abcb5f29e",
+            "mol_dbc229e55834dae1f325",
+            "mol_e415f80094a8472e0486",
+            "mol_1c726e25cce863592ee3",
+            "mol_44bd51a39e92003da4d1",
+            "mol_79b4c6e054ad449d02d3",
+            "mol_d7177fc08efef5462d3b",
+            "mol_0079faddca4e90877db3",
+            "mol_d1562c6b556e234d39d1",
+            "mol_42ebe9f06d8724583911",
+            "mol_6d05afc443e8fad8354b",
+            "mol_f01546b73d70a6558bc1",
+            "mol_00fef166310f95835725",
+            "mol_4848012ccccc728a545d"
+          ],
+          "definition": "Upper bound: individually reachable elites and remaining assay slots; not jointly route-tight. Feasible oracle: greedy nearest-elite routing with hidden labels, legal 1/2/3 jumps; lower bound on optimal recall, not a policy baseline."
+        }
+      ],
+      "mean_feasible_oracle_recall_percent": 94.61988304093568,
+      "mean_recall_upper_bound_percent": 94.61988304093568
+    }
+  }
+}

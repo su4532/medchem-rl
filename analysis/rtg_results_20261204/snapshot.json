@@ -1,6 +1,6 @@
 {
   "active_monitor": "/home/adityashah/cluster-results/local/medchem-rl/rtg-priority-20261205/monitor.json",
-  "exported_at": "2026-12-05T02:08:05.837701+00:00",
+  "exported_at": "2026-12-06T09:50:08.379261+00:00",
   "sources": {
     "original_full_training": "/home/adityashah/cluster-results/local/medchem-rl/rtg-full-20261203/full",
     "original_confirmation": "/home/adityashah/cluster-results/local/medchem-rl/rtg-confirmation-20261203",

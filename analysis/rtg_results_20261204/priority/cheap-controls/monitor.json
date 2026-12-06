@@ -1,7 +1,5 @@
 {
-  "status": "running",
-  "allowance": 5,
-  "policy": "best_measured",
-  "last_campaign": "bindingdb_patents_5028c555ce024c56__622b68146351",
-  "completed_episodes": 192
+  "status": "complete",
+  "scope": "Validation only; no model calls or holdout evaluation",
+  "episodes_per_policy_per_allowance": 320
 }
