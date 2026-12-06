@@ -1,0 +1,34 @@
+[
+  {
+    "name": "10pct_original_lr",
+    "status": "complete",
+    "run_dir": "/home/adityashah/cluster-results/local/medchem-rl/rtg-followup-20261206/screens/10pct_original_lr",
+    "configuration": "/home/adityashah/projects/medchem-rl/rl_followup_20261206/configs/10pct_original_lr.json",
+    "base_recall_percent": 15.792397660818713,
+    "best_recall_percent": 18.330409356725145,
+    "gain_pp": 2.538011695906432,
+    "best": {
+      "checkpoint": "tinker://326ceae9-7d8c-5e8f-a7bd-cdd0244b204e:train:0/weights/group-007",
+      "validation_recall_percent": 18.330409356725145,
+      "label": "group-008"
+    },
+    "updates": 12,
+    "groups": 16
+  },
+  {
+    "name": "10pct_exploration",
+    "status": "complete",
+    "run_dir": "/home/adityashah/cluster-results/local/medchem-rl/rtg-followup-20261206/screens/10pct_exploration",
+    "configuration": "/home/adityashah/projects/medchem-rl/rl_followup_20261206/configs/10pct_exploration.json",
+    "base_recall_percent": 12.242690058479532,
+    "best_recall_percent": 18.277777777777775,
+    "gain_pp": 6.035087719298243,
+    "best": {
+      "checkpoint": "tinker://cad32974-881c-52d5-96ba-5c7cd36d0156:train:0/weights/group-007",
+      "validation_recall_percent": 18.277777777777775,
+      "label": "group-008"
+    },
+    "updates": 13,
+    "groups": 16
+  }
+]
