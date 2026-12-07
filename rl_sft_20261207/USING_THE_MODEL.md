@@ -41,6 +41,11 @@ to produce observations; the model was trained on exactly those prompts.
 
 ## Self-hosting
 
+Adapters (both epochs) are in the private Hugging Face repo
+`AdityaShah/inkling2-mini-medchem-oracle-sft` (ask Aditya for access).
+
+### Self-hosting notes
+
 The base model is public (Apache-2.0) with an official vLLM recipe. A Hugging Face
 format adapter export is produced by `export_weights.py`; whether vLLM applies
 this adapter to the model's expert layers is being tested on Hyak and will be
