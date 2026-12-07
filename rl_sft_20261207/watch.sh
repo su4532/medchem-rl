@@ -28,6 +28,11 @@ while true; do
     [ -f "$f" ] || continue
     cur="$cur RESULT $(echo $f | sed "s|$R/||")=$(python3 -c "import json;print(round(json.load(open('$f'))['change_pp'],2))" 2>/dev/null)pp;"
   done
+  # Hyak jobs (state only; log markers for completion/failure)
+  hj=$(timeout 25 $HOME/bin/cluster run hyak 'squeue -h -u adshah -n medchem-prep,medchem-vllm -o "%j:%T"; for f in /gscratch/scrubbed/adshah/medchem-vllm/logs/*.out; do [ -f "$f" ] || continue; b=$(basename $f .out); grep -q PREP_DONE $f && echo "$b:DONE"; grep -q PARITY_DONE $f && echo "$b:PARITY_DONE"; grep -qiE "Traceback|error:|FATAL|CANCELLED|OOM" $f && echo "$b:ERR"; done' 2>/dev/null | tr '\n' ' ')
+  [ -n "$hj" ] && cur="$cur HYAK:[$hj];"
+  ex=$(ls $R/sft-20261207/exports/*/export.json 2>/dev/null | wc -l)
+  cur="$cur EXPORTS:$ex;"
   ch=$(tail -1 $R/sft-20261207/round2-chain.log 2>/dev/null | cut -c1-90)
   [ -n "$ch" ] && cur="$cur CHAIN:$ch;"
   if [ "$cur" != "$prev" ]; then echo "$(date +%H:%M) $cur"; prev="$cur"; fi
