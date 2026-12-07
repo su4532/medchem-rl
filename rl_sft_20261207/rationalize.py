@@ -240,7 +240,9 @@ async def main():
             break  # at most one example per state
         if a.mode == 'bestofn' and scored:
             vals = sorted(v for v, _ in scored)
-            best = max(scored, key=lambda x: x[0])
+            # Among equally good actions prefer the SHORTEST completion: overlong
+            # turns end episodes outright, so brevity is part of what we imitate.
+            best = max(scored, key=lambda x: (x[0], -len(x[1])))
             # keep only value-optimal actions: as good as the best legal move at
             # this state, counting ties, so we never imitate a worse choice
             opt = optimal_value(ep, targets_set)
