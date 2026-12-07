@@ -39,7 +39,13 @@ arithmetic what-if.
 |---|---|---|---|---|
 | base | - | - | **0.7357** | reference |
 | run1 | 1046 filtered self-imitation turns | 1e-4 | 0.7410 (ep1), 0.7386 (ep2) | **worse; abandoned** |
-| run3 | 1663 oracle-guided turns | 3e-5 | pending | training |
+| run3 | 1663 oracle-guided turns | 3e-5 | **1.1576 -> 0.7300 (ep1) -> 0.7123 (ep2)** | **learning** |
+
+Run1 and run3 use different held-out sets, so compare each against its own
+starting NLL, not against each other. Run3's base NLL of 1.1576 on oracle
+actions (vs 0.7357 on the model's own accepted turns) is itself informative:
+value-optimal actions are far from what the base policy would produce. One
+epoch closes 37% of that gap and a second closes 41%.
 
 **Filtered self-imitation failed.** Keeping episodes that beat their own
 8-rollout group mean does not produce a learnable signal: held-out NLL rose.
