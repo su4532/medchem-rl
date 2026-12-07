@@ -99,3 +99,27 @@ recall. Training data also under-covers deep, long-context states
 The untrained-model 30% allowance run stopped after 45 episodes with a recorded
 infrastructure interruption: the prompt exceeded the 65,536-token context. It
 was not resumed; a 30% allowance needs a shorter history rendering first.
+
+### RAFT round 2 (run4): paired validation, same 5 seeds and same base episodes
+
+Round 2 continued from SFT run3 epoch 1 on 1,555 best-of-n turns sampled from
+that epoch-1 model (LR 2e-5, 1 epoch; held-out NLL 0.8269 -> 0.7634).
+
+| Arm | Elite recall | Elites recovered | Any-elite hit rate | Protocol failures | Output-limit endings | Mean assays | Output tokens/turn |
+|---|---|---|---|---|---|---|---|
+| Untrained Inkling-2-Mini | **13.34%** | 109 | 56% | 0/50 | 11/50 | 38.2 | 720 |
+| SFT epoch 1 | 10.39% | 68 | 64% | 1/50 | 7/50 | 42.3 | 583 |
+| RAFT round 2 | **6.84%** | 50 | 48% | **25/50** | 1/50 | 25.1 | 378 |
+| Round 2 change vs untrained | **-6.50 pp** (95% CI -13.31, +0.33) | -59 | -8 pp | +25 | -10 | -13.1 | -48% |
+
+Starting recall is 0% in every arm, so final minus starting equals the final
+value. The base arm is identical across the two evaluations (same seeds, same
+109 elites and 11 output-limit endings), so both comparisons use the same baseline episodes.
+
+Half of round-2 episodes ended by **protocol failure**: the model repeatedly
+chose compounds that were not in the listed choices (most common correction:
+"Choose a listed unmeasured endpoint") until it ran out of corrections. A second
+round of self-distillation removed truncation almost entirely but damaged
+action validity, so it spent a third fewer assays and recovered fewer than half
+the elites. Conclusion: neither oracle-distilled checkpoint improves elite
+recall; more rounds make it worse.
