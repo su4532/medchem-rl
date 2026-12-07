@@ -14,6 +14,14 @@ configured or that an archived remote resource is still available.
 
 ## Families and starting points
 
+For an opt-in native Tinker PPO transport with pipelined gradient requests, see
+the [integration and validation guide](TINKER_NATIVE_PPO.md) and
+[`harness/tinker_ppo.py`](../harness/tinker_ppo.py). It preserves fixed-divisor
+GRPO-style advantages and checks returned likelihoods before the optimizer step.
+The P2X3 continuation uses it from update 16 by explicit user instruction; the
+paused repeatability audit has not certified numerical equivalence. This does
+not change existing trainers or frozen runs.
+
 | Family | Main implementation | What it tests / how it differs |
 | --- | --- | --- |
 | Early local LoRA | [rl_smoke/train.py](../rl_smoke/train.py), [requirements](../rl_smoke/requirements.txt) | Historical traversal/contact experiments with their own protocols |
