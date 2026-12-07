@@ -1,5 +1,15 @@
 # Controlled-menu campaign harness
 
+## Native PPO and pipelined Tinker training
+
+[`tinker_ppo.py`](tinker_ppo.py) sends existing GRPO-style advantages to Tinker's
+built-in PPO loss, with bounded gradient-request pipelining and an optimizer
+gate on returned completion likelihoods. See the [integration and validation
+guide](../docs/TINKER_NATIVE_PPO.md) for token records, checkpoint recovery,
+dependencies and offline tests. This transport is explicitly selected by the
+P2X3 continuation from update 16; numerical equivalence remains uncertified and
+existing trainer defaults are unchanged.
+
 ## Current elite-recovery decisions (November 26)
 
 See [the protocol decision record](../PROTOCOL_DECISIONS.md) for the saved-sentence
