@@ -28,6 +28,8 @@ while true; do
     [ -f "$f" ] || continue
     cur="$cur RESULT $(echo $f | sed "s|$R/||")=$(python3 -c "import json;print(round(json.load(open('$f'))['change_pp'],2))" 2>/dev/null)pp;"
   done
+  ch=$(tail -1 $R/sft-20261207/round2-chain.log 2>/dev/null | cut -c1-90)
+  [ -n "$ch" ] && cur="$cur CHAIN:$ch;"
   if [ "$cur" != "$prev" ]; then echo "$(date +%H:%M) $cur"; prev="$cur"; fi
   sleep 60
 done
