@@ -72,3 +72,30 @@ also targets truncation.
 
 Hidden labels are used only to *choose among the model's own rollouts*; they
 never enter a prompt, so the trained policy needs no labels at inference.
+
+### SFT run3 epoch 1: paired validation (5 fresh rollout seeds, 10 campaigns, 10% allowance)
+
+| Arm | Elite recall | Elites recovered | Any-elite hit rate | Output-limit endings | Mean assays | Output tokens/turn |
+|---|---|---|---|---|---|---|
+| Untrained Inkling-2-Mini | **13.34%** | 109 (2.18/ep) | 56% | 11/50 | 38.2 | 720 |
+| SFT run3 epoch 1 | **10.39%** | 68 (1.36/ep) | 64% | 7/50 | 42.3 | 583 |
+| Change | **-2.95 pp** (95% CI -10.54, +4.01) | -41 | +8 pp | -4 | +4.1 | -19% |
+
+Starting recall is 0% in both arms, so final minus starting equals the final
+value. The pre-declared confirmation check did **not** pass. SFT shortened
+turns, cut output-limit endings from 11 to 7 and spent more of the budget, but
+recovered fewer distinct elites. It found at least one elite slightly more often
+(32 vs 28 episodes) but fewer per episode. Per campaign: better on 4/10, tied on
+1/10, worse on 5/10; the largest loss is `fc6d2e` (31.6 -> 8.4).
+
+Interpretation: the greedy value function ranks an action by distance to the
+*nearest* unmeasured elite, so imitating it teaches "reach one elite" rather than
+"collect many". That is consistent with a higher any-elite rate but lower
+recall. Training data also under-covers deep, long-context states
+(training prompt median 3.7k tokens vs eval median 12.2k).
+
+### 30% allowance eval stopped
+
+The untrained-model 30% allowance run stopped after 45 episodes with a recorded
+infrastructure interruption: the prompt exceeded the 65,536-token context. It
+was not resumed; a 30% allowance needs a shorter history rendering first.
