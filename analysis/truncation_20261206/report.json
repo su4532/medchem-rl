@@ -1,0 +1,16 @@
+{
+ "episodes": 205,
+ "terminations": {
+  "output_limit": 62,
+  "budget_exhausted": 143
+ },
+ "truncated_fraction": 0.3024390243902439,
+ "median_budget_used_when_truncated": 0.5,
+ "recall_truncated": 10.376344086021504,
+ "recall_complete": 22.323115481010216,
+ "elites_per_assay_truncated": 0.027406545524198304,
+ "elites_per_assay_complete": 0.10019047166755146,
+ "observed_overall_recall": 18.709945595696556,
+ "projected_overall_recall_without_truncation": 23.900006193968146,
+ "caveat": "Projection assumes each truncated episode would keep recovering elites at its own observed rate for the unused budget; it is an upper-ish arithmetic bound, not a measured policy result. Truncated episodes also have a lower hit rate, so they may be intrinsically harder."
+}
