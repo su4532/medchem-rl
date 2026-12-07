@@ -57,11 +57,14 @@ def main():
     ap.add_argument('--token-budget', type=int, default=120000)
     ap.add_argument('--init-state', default=None, help='optional tinker state to start from')
     ap.add_argument('--seed', type=int, default=20261207)
+    ap.add_argument('--nll-max', type=int, default=64, help='subsample held-out turns scored for NLL (cost control)')
     a = ap.parse_args()
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     os.environ.setdefault('TINKER_API_KEY', (Path.home() / '.config/tinker/api-key').read_text().strip())
     train, held = load(Path(a.data) / 'train.jsonl'), load(Path(a.data) / 'heldout.jsonl')
     rng = random.Random(a.seed)
+    if len(held) > a.nll_max:
+        held = random.Random(99).sample(held, a.nll_max)  # fixed subset across runs
     log = open(out / 'log.jsonl', 'a')
     def emit(**kw):
         kw['t'] = time.time(); log.write(json.dumps(kw) + '\n'); log.flush(); print(kw, flush=True)
