@@ -12,6 +12,13 @@ Untrained Inkling, validation campaigns, pooled base arms (205 episodes).
 | Observed overall recall | 18.71% |
 | Arithmetic what-if with no truncation | 23.90% |
 
+**Per-turn view.** Only 26 of 7,770 turns (0.3%) hit the cap, and every one was at
+the selection stage (0.7% of selection turns; the branch stage never hit it).
+Because a single overlong turn ends the episode, that compounds over ~45
+selection turns into ~27% of episodes - matching the 30% observed. Base output
+length is median 548 tokens, p90 1,567, p99 3,082; risk rises with episode
+length (0% in the first 10 assays, 1.3% after 60).
+
 A turn that exceeds `max_new_tokens` (4096) without emitting EOS sets
 `ep.ending = 'output_limit'` in `rl_rtg_sweep_20261204/source/provider.py`,
 ending the episode and forfeiting all remaining assays.

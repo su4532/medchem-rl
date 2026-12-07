@@ -16,6 +16,31 @@ SOURCES = ['rtg-followup-20261206/*/paired/base/*/sample-*/result.json',
            'rtg-priority-20261205/**/base/**/result.json']
 
 
+TURNS = ['rtg-followup-20261206/screens/*/evaluations/base-validation/**/turn-*.json',
+         'rtg-followup-20261206/*/paired/base/*/sample-*/turn-*.json']
+
+
+def turn_stats():
+    rows = []
+    for p in TURNS:
+        for f in glob.glob(str(RES / p), recursive=True):
+            t = json.loads(Path(f).read_text())
+            rows.append((len(t['output_ids']), t['stop_reason'], t['observation']['stage']))
+    if not rows:
+        return {}
+    cut = [r for r in rows if r[1] != 'stop']
+    sel = [r for r in rows if r[2] == 'selection']
+    return dict(turns=len(rows), turns_hitting_cap=len(cut), turn_truncation_rate=len(cut) / len(rows),
+                selection_turn_truncation_rate=sum(r[1] != 'stop' for r in sel) / max(len(sel), 1),
+                branch_turn_truncation_rate=sum(r[1] != 'stop' for r in rows if r[2] == 'branch')
+                / max(sum(r[2] == 'branch' for r in rows), 1),
+                median_output_tokens=st.median(r[0] for r in rows),
+                p90_output_tokens=sorted(r[0] for r in rows)[int(.9 * len(rows))],
+                p99_output_tokens=sorted(r[0] for r in rows)[int(.99 * len(rows))],
+                note='Truncation is a selection-stage phenomenon; the branch stage never hit the cap. '
+                     'A ~0.7% per-selection-turn rate compounds over ~45 selection turns into ~27% of episodes.')
+
+
 def main():
     rows = [json.loads(Path(f).read_text()) for p in SOURCES for f in glob.glob(str(RES / p), recursive=True)]
     term = Counter(r['termination'] for r in rows)
@@ -34,6 +59,7 @@ def main():
         elites_per_assay_complete=st.mean(r['elite_recovered'] / max(r['measurements'], 1) for r in be),
         observed_overall_recall=st.mean(r['elite_recall_percent'] for r in rows),
         projected_overall_recall_without_truncation=st.mean([r['elite_recall_percent'] for r in be] + proj),
+        per_turn=turn_stats(),
         caveat=('Projection assumes each truncated episode would keep recovering elites at its own observed rate '
                 'for the unused budget; it is an upper-ish arithmetic bound, not a measured policy result. '
                 'Truncated episodes also have a lower hit rate, so they may be intrinsically harder.'))
