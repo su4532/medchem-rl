@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_4f32f9720e8856a2:6356f59ab68c546d",
+  "target": "Non-receptor tyrosine-protein kinase TYK2",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_4f32f9720e8856a2__a5cc1dd214e2",
+  "input_sha256": "93396bf6fc4fc04a93e71d2cc668fd09a9a2feb9a53d251861b6b9f541399163",
+  "original_graph_sha256": "93396bf6fc4fc04a93e71d2cc668fd09a9a2feb9a53d251861b6b9f541399163",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:3f6b27ef15f1a0769f6d67bc2e74c379d3b7bd9e36093cb9bb74486a4a241890",
+  "source_metadata_sha256": "6356f59ab68c546d768d451beff4aa6c752c532f79b21aa5ec43eb129dc69fbc",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9556187/en",
+    "article_doi": "",
+    "patent": "US9556187",
+    "uniprot": [
+      "P29597"
+    ]
+  }
+}

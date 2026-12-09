@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_4b24553700afee85__7f8c161b7b01",
+  "target": "Plasma kallikrein",
+  "provenance_group": "prov_89e952643e7623a9babf",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_4b24553700afee85__7f8c161b7b01.json",
+  "sha256": "64359ad26f4c9988c444aa5604493d2527fa8730ac9e7116042a211eef6a133c",
+  "start_id": "mol_24cdf87c85c00e20b314",
+  "id_key": "a6257d5018d7ccb66db6964f0952ea6e47ba49c57fd7f9bd12acf258368de855",
+  "public_context": {
+    "program_goal": "Improve measured Ki potency for Plasma kallikrein.",
+    "assay_description": "Experimental endpoint: Ki for Plasma kallikrein. Source assay label: Enzyme Inhibition Assay. Method excerpt: Plasma kallikrein determinations were made in 0.1 M sodium phosphate buffer at a pH of 7.5 containing 0.1-0.2 M sodium chloride and 0.5% PEG 8000. Determinations were made using purified human plasma kallikrein (Enzyme Research Laboratories) at a final assay concentration of 200 pM and the synthetic substrate S-2302 (H-(D)-Pro-Phe-Arg-pNA; CHROMOGENIX) at a concentration of 0.00008-0.0004 M.",
+    "assayed_protein": {
+      "organism": "Human",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 638,
+          "amino_acid_sequence": "MILFKQATYFISLFATVSCGCLTQLYENAFFRGGDVASMYTPNAQYCQMRCTFHPRCLLFSFLPASSINDMEKRFGCFLKDSVTGTLPKVHRTGAVSGHSLKQCGHQISACHRDIYKGVDMRGVNFNVSKVSSVEECQKRCTNNIRCQFFSYATQTFHKAEYRNNCLLKYSPGGTPTAIKVLSNVESGFSLKPCALSEIGCHMNIFQHLAFSDVDVARVLTPDAFVCRTICTYHPNCLFFTFYTNVWKIESQRNVCLLKTSESGTPSSSTPQENTISGYSLLTCKRTLPEPCHSKIYPGVDFGGEELNVTFVKGVNVCQETCTKMIRCQFFTYSLLPEDCKEEKCKCFLRLSMDGSPTRIAYGTQGSSGYSLRLCNTGDNSVCTTKTSTRIVGGTNSSWGEWPWQVSLQVKLTAQRHLCGGSLIGHQWVLTAAHCFDGLPLQDVWRIYSGILNLSDITKDTPFSQIKEIIIHQNYKVSEGNHDIALIKLQAPLNYTEFQKPICLPSKGDTSTIYTNCWVTGWGFSKEKGEIQNILQKVNIPLVTNEECQKRYQDYKITQRMVCAGYKEGGKDACKGDSGGPLVCKHNGMWRLVGITSWGEGCARREQPGVYTKVAEYMDWILEKTQSSDGKAQMQSPA"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 15,
+  "additional_budget": 14
+}

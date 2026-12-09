@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_76e30a0d876475b9:76e30a0d876475b9",
+  "target": "Serine/threonine-protein kinase pim-1",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_76e30a0d876475b9__36f2f7414d45",
+  "input_sha256": "30945c8a42ae1408880a0843b3e011bab26db14eee60e5122733cd76efbc93d2",
+  "original_graph_sha256": "30945c8a42ae1408880a0843b3e011bab26db14eee60e5122733cd76efbc93d2",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:cbbfcc670c8d3cfe5351d9417fad177009931986ab5207bc8bd5898e389de502",
+  "source_metadata_sha256": "76e30a0d876475b952bd1ee69df659e3e424cae443e162a530789f9ac2eaefe4",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9260425/en",
+    "article_doi": "",
+    "patent": "US9260425",
+    "uniprot": [
+      "P11309"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_1b0883040dbd8506:2a1a9f3b66413fc0",
+  "target": "Inhibitor of nuclear factor kappa-B kinase subunit epsilon",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_1b0883040dbd8506__059055a23d13",
+  "input_sha256": "1149e055bd9f0bbb3f40cbaf0242cc65eca1c735f00df088b3324b009444c97e",
+  "original_graph_sha256": "1149e055bd9f0bbb3f40cbaf0242cc65eca1c735f00df088b3324b009444c97e",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:0485206622621e81abb7366851480e380fd9ea6f6148bec63384662578658e81",
+  "source_metadata_sha256": "2a1a9f3b66413fc079ba3e8f02688dfcf87293a798a563f275d8312704fc32e8",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10259811/en",
+    "article_doi": "",
+    "patent": "US10259811",
+    "uniprot": [
+      "Q14164"
+    ]
+  }
+}

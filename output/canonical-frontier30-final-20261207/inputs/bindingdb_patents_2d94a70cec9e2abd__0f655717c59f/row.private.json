@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_2d94a70cec9e2abd__0f655717c59f",
+  "target": "Toll-like receptor 8",
+  "provenance_group": "prov_61cd574cf47cee68fca7",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_2d94a70cec9e2abd__0f655717c59f.json",
+  "sha256": "db65a3fc766118cae88eb8049112a5e19a4e6bd855c112bf3bdf9cb3ac4eeac9",
+  "start_id": "mol_9003083891f02f3b93b0",
+  "id_key": "374ec6cd1301eee7243e4f0759f0313bdfdf30fbec14392b7227a280817232b4",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Toll-like receptor 8.",
+    "assay_description": "Experimental endpoint: IC50 for Toll-like receptor 8. Source assay label: TLR7/8/9 Inhibition Reporter Assays. Method excerpt: HEK-Blue-cells (Invivogen) overexpressing human TLR7, TLR8 or TLR9 receptors were used for screening inhibitors of these receptors using an inducible SEAP (secreted embryonic alkaline phosphatase) reporter gene under the control of the IFN-β minimal promoter fused to five NF-κB and AP-1-binding sites. Briefly, cells are seeded into Greiner 384 well plates (15000 cells per well for TLR7, 20,000 for TLR8 and 25,000 for TLR9) and then treated with test compounds in DMSO to yield a final dose response concentration range of 0.05 nM-50 μM. After a 30 minute compound pre-treatment at room temperature, the cells are then stimulated with a TLR7 ligand (gardiquimod at a final concentration of 7.5 μM), TLR8 ligand (R848 at a final concentration of 15.9 μM) or TLR9 ligand (ODN2006 at a final concentration of 5 nM) to activate NF-κB and AP-1 which induce the production of SEAP. After a 22 hour incubation at 37° C., 5% CO2, SEAP levels are determined with the addition of HEK-Blue Detection reagent (Invivogen), a cell culture medium that allows for detection of SEAP, according to manufacturer's specifications. The percent inhibition is determined as the % reduction in the HEK-Blue signal present in wells treated with agonist plus DMSO alone compared to wells treated with a known inhibitor.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 1041,
+          "amino_acid_sequence": "MENMFLQSSMLTCIFLLISGSCELCAEENFSRSYPCDEKKQNDSVIAECSNRRLQEVPQTVGKYVTELDLSDNFITHITNESFQGLQNLTKINLNHNPNVQHQNGNPGIQSNGLNITDGAFLNLKNLRELLLEDNQLPQIPSGLPESLTELSLIQNNIYNITKEGISRLINLKNLYLAWNCYFNKVCEKTNIEDGVFETLTNLELLSLSFNSLSHVPPKLPSSLRKLFLSNTQIKYISEEDFKGLINLTLLDLSGNCPRCFNAPFPCVPCDGGASINIDRFAFQNLTQLRYLNLSSTSLRKINAAWFKNMPHLKVLDLEFNYLVGEIASGAFLTMLPRLEILDLSFNYIKGSYPQHINISRNFSKLLSLRALHLRGYVFQELREDDFQPLMQLPNLSTINLGINFIKQIDFKLFQNFSNLEIIYLSENRISPLVKDTRQSYANSSSFQRHIRKRRSTDFEFDPHSNFYHFTRPLIKPQCAAYGKALDLSLNSIFFIGPNQFENLPDIACLNLSANSNAQVLSGTEFSAIPHVKYLDLTNNRLDFDNASALTELSDLEVLDLSYNSHYFRIAGVTHHLEFIQNFTNLKVLNLSHNNIYTLTDKYNLESKSLVELVFSGNRLDILWNDDDNRYISIFKGLKNLTRLDLSLNRLKHIPNEAFLNLPASLTELHINDNMLKFFNWTLLQQFPRLELLDLRGNKLLFLTDSLSDFTSSLRTLLLSHNRISHLPSGFLSEVSSLKHLDLSSNLLKTINKSALETKTTTKLSMLELHGNPFECTCDIGDFRRWMDEHLNVKIPRLVDVICASPGDQRGKSIVSLELTTCVSDVTAVILFFFTFFITTMVMLAALAHHLFYWDVWFIYNVCLAKVKGYRSLSTSQTFYDAYISYDTKDASVTDWVINELRYHLEESRDKNVLLCLEERDWDPGLAIIDNLMQSINQSKKTVFVLTKKYAKSWNFKTAFYLALQRLMDENMDVIIFILLEPVLQHSQYLRLRQRICKSSILQWPDNPKAEGLFWQTLRNVVLTENDSRYNNMYVDSIKQY"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 191,
+  "additional_budget": 190
+}

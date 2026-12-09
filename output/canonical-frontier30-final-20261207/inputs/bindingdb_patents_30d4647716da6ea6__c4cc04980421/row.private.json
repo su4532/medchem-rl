@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_30d4647716da6ea6__c4cc04980421",
+  "target": "Lysine-specific histone demethylase 1A",
+  "provenance_group": "prov_89df0c2ced7d0a5185a0",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_30d4647716da6ea6__c4cc04980421.json",
+  "sha256": "fc65c7530ef6bf9b27cc84089782c4c19c0a8d19f35d6a6e97ab5354e1708469",
+  "start_id": "mol_70a60a692f823550f08c",
+  "id_key": "168ee242910f286ce1fbdf80f9328b9ca989b218734b11ec3bff4a87d51685f3",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Lysine-specific histone demethylase 1A.",
+    "assay_description": "Experimental endpoint: IC50 for Lysine-specific histone demethylase 1A. Source assay label: Inhibitory Activity (In Vitro). Method excerpt: Tranylcypromine (final concentration: 3 mM) was then added thereto to terminate the reaction. Finally, the intensity of fluorescence under the excitation light with a wavelength of 337 nm was measured with a PHERAstar FS (BMG Labtech) at two wavelengths: 620 nm and 665 nm. The demethylation level was calculated from the ratio of the fluorescence intensity at the two wavelengths, and the compound concentration at which demethylation was inhibited by 50% was defined as IC50 (nM).",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 852,
+          "amino_acid_sequence": "MLSGKKAAAAAAAAAAAATGTEAGPGTAGGSENGSEVAAQPAGLSGPAEVGPGAVGERTPRKKEPPRASPPGGLAEPPGSAGPQAGPTVVPGSATPMETGIAETPEGRRTSRRKRAKVEYREMDESLANLSEDEYYSEEERNAKAEKEKKLPPPPPQAPPEEENESEPEEPSGVEGAAFQSRLPHDRMTSQEAACFPDIISGPQQTQKVFLFIRNRTLQLWLDNPKIQLTFEATLQQLEAPYNSDTVLVHRVHSYLERHGLINFGIYKRIKPLPTKKTGKVIIIGSGVSGLAAARQLQSFGMDVTLLEARDRVGGRVATFRKGNYVADLGAMVVTGLGGNPMAVVSKQVNMELAKIKQKCPLYEANGQAVPKEKDEMVEQEFNRLLEATSYLSHQLDFNVLNNKPVSLGQALEVVIQLQEKHVKDEQIEHWKKIVKTQEELKELLNKMVNLKEKIKELHQQYKEASEVKPPRDITAEFLVKSKHRDLTALCKEYDELAETQGKLEEKLQELEANPPSDVYLSSRDRQILDWHFANLEFANATPLSTLSLKHWDQDDDFEFTGSHLTVRNGYSCVPVALAEGLDIKLNTAVRQVRYTASGCEVIAVNTRSTSQTFIYKCDAVLCTLPLGVLKQQPPAVQFVPPLPEWKTSAVQRMGFGNLNKVVLCFDRVFWDPSVNLFGHVGSTTASRGELFLFWNLYKAPILLALVAGEAAGIMENISDDVIVGRCLAILKGIFGSSAVPQPKETVVSRWRADPWARGSYSYVAAGSSGNDYDLMAQPITPGPSIPGAPQPIPRLFFAGEHTIRNYPATVHGALLSGLREAGRIADQFLGAMYTLPRQATPGVPAQQSPSM"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 20,
+  "additional_budget": 19
+}

@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_5ce1093f98e5ea3f:a584285a363b7efd",
+  "target": "Oxysterols receptor LXR-alpha",
+  "organism": "Human",
+  "environment_id": "bindingdb_patents_5ce1093f98e5ea3f__22246986eea2",
+  "input_sha256": "5ce92896c528bd20a423d770627eb8dbaef993fefc458ff574d7c10ae3387c7c",
+  "original_graph_sha256": "5ce92896c528bd20a423d770627eb8dbaef993fefc458ff574d7c10ae3387c7c",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:930ebc290600ab8f12f93fc9a88f07aafbd39ee68720b02c19e357865ad59626",
+  "source_metadata_sha256": "a584285a363b7efd569af8656c886251e9cee04e84dba5112e9daa2dc5e88e47",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10144715/en",
+    "article_doi": "",
+    "patent": "US10144715",
+    "uniprot": [
+      "Q13133"
+    ]
+  }
+}

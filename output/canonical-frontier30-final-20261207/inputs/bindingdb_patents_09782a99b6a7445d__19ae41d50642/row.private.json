@@ -1,0 +1,38 @@
+{
+  "environment_id": "bindingdb_patents_09782a99b6a7445d__19ae41d50642",
+  "provenance_group": "prov_3020c6dace12a5867df3",
+  "target": "Arachidonate 5-lipoxygenase-activating protein (FLAP, ALOX5AP)",
+  "start_id": "mol_909418319179fb3e65d0",
+  "id_key": "07bf824fa6da6ebbb5cd7b3dcd2455ca29f5d749c02e07722e2eb4c6ccf157a2",
+  "stratum": "gap95",
+  "public_context": {
+    "program_goal": "Improve measured Ki potency for Arachidonate 5-lipoxygenase-activating protein (FLAP, ALOX5AP).",
+    "assay_description": "Experimental endpoint: Ki for Arachidonate 5-lipoxygenase-activating protein (FLAP, ALOX5AP). Source assay label: Binding Assay. Method excerpt: The FLAP binding assay is performed in HTRF format (homogeneous time resolved fluorescence). FLAP-containing membranes (1 μg/well final for human) are incubated in the presence of the HTRF ligand. [5-[({[2-(2-{3-[3-(tert-butylsulfanyl)-1-(4-chlorobenzyl)-5-(quinolin-2-ylmethoxy)-1H-indol-2-yl]-2,2-dimethylpropanoyl}hydrazino)-2-oxoethyl]sulfanyl}acetyl)amino]-2-(6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid] (25 nM final), a terbium labeled anti-His tag antibody (0.5 ng/well final, from Cisbio) and compounds. The reaction is allowed to proceed for two hours after which the plate is read on an Envision plate reader in HTRF mode. Data are expressed as a HTRF ratio. Each run comprises two plates and each plate includes duplicates. Data from each plate is averaged and data are imported into 3DX.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "Human wild-type FLAP is the target described by the patent. The supplied sequence is the reviewed 161-residue human ALOX5AP reference (UniProt P20292). The N-terminal His tag, linker, and exact cloned sequence were not reported in full and are unverified.",
+      "sequence_status": "corrected_target_reference_tagged_construct_unverified",
+      "chains": [
+        {
+          "length": 161,
+          "amino_acid_sequence": "MDQETVGNVVLLAIVTLISVVQNGFFAHKVEHESRTQNGRSFQRTGTLAFERVYTANQNCVDAYPTFLAVLWSAGLLCSQVPAAFAGLMYLFVRQKYFVGYLGERTQSTPGYIFGKRIILFLFLMSVAGIFNYYLIFFFGSDFENYIKTISTTISPLLLIP"
+        }
+      ]
+    }
+  },
+  "total_budget": 21,
+  "additional_budget": 20,
+  "file": "environments/bindingdb_patents_09782a99b6a7445d__19ae41d50642.json.gz",
+  "original_sha256": "94d6ae7127372029e6418903c1673c68f11edac4098983bcd7696f4080d8672a",
+  "sha256": "058c63c50bfb586d5dcded382c013e76312d85c9b316550f9f2b88c30a5caacb",
+  "nodes": 70,
+  "budgets": {
+    "5": 3,
+    "10": 7,
+    "20": 14,
+    "30": 21,
+    "50": 35
+  },
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/inkling-frontier-20261204/panel/environments/bindingdb_patents_09782a99b6a7445d__19ae41d50642.json.gz",
+  "budget_percent": 30
+}

@@ -1,0 +1,20 @@
+{
+  "status": "approved_cellular_assay",
+  "historical_target": "Transcription initiation factor TFIID subunit 1",
+  "target": "Influenza cellular cytopathic-effect inhibition",
+  "prior_input_sha256": "78a73ba85759a2ab78f97e994e91050b01835b78089da2cbf4f7f94da1667e49",
+  "updated_input_sha256": "d6cadfb1982f6ba9ae75d52c3711d11aee1ad330431134a04bc1278fbda4e782",
+  "graph_sha256": "8d4595e341989531e606d8a561b84f4b69c81689cbaa1a6017d5a63587bc0b65",
+  "protein_sequences": [],
+  "context_hold": null,
+  "sources": [
+    {
+      "url": "https://patents.google.com/patent/US10202379B2/en#description"
+    }
+  ],
+  "eligibility_decision": {
+    "target": "Influenza cellular cytopathic-effect inhibition",
+    "decision": "User approved retention with the cellular cytopathic-effect context."
+  },
+  "prior_receipt_sha256": "da6c42040af886f857019e946f2254b94013f7237d9258b2c5507944b636f0f6"
+}

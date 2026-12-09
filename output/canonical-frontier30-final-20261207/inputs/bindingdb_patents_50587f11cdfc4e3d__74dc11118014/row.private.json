@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_50587f11cdfc4e3d__74dc11118014",
+  "target": "Trace amine-associated receptor 1",
+  "provenance_group": "prov_3ca6de6d2231a66b555b",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_50587f11cdfc4e3d__74dc11118014.json",
+  "sha256": "467ef965da1d2db25e60e8d51e00598fef49a4ae0ffef7f562bb9252ad0c9dd2",
+  "start_id": "mol_ad7c16d2958d4cd75ca4",
+  "id_key": "95cd0ced86d3370b31a14741767f36616b0d4ce4f3a88435d6aec13892deb913",
+  "public_context": {
+    "program_goal": "Improve measured Ki potency for Trace amine-associated receptor 1.",
+    "assay_description": "Experimental endpoint: Ki for Trace amine-associated receptor 1. Source assay label: Radioligand Binding Assay. Method excerpt: HEK-293 cells stably expressing rat TAAR1 were maintained at 37° C. and 5% CO2 in DMEM high glucose medium, containing fetal calf serum (10%, heat inactivated for 30 min at 56° C.), penicillin/streptomycin (1%), and 375 ug/ml geneticin (Gibco). Cells were released from culture flasks using trypsin/EDTA, harvested, washed twice with ice-cold PBS (without Ca2+ and Mg2+), pelleted at 1,000 rpm for 5 min at 4° C., frozen and stored at -80° C. The TAAR1 radioligand 3[H] (S)-4-[(ethyl-phenyl-amino)-methyl]-4,5-dihydro-oxazol-2-ylamine (described in WO 2008/098857) was used at a concentration equal to the calculated Kd value, that was usually around 2.3 nM, resulting in the binding of approximately 0.2% of the radioligand and a specific binding representing approximately 85% of the total binding. The test compounds (20 ul/well) were transferred into a 96 deep well plate (TreffLab), and 180 ul of HEPES-NaOH (20 mM, pH 7.4) containing MgCl2 (10 mM) and CaCl2 (2 mM) (binding buffer), 300 ul of the radioligand 3[H] (S)-4-[(ethyl-phenyl-amino)-methyl]-4,5-dihydro-oxazol-2-ylamine at a concentration of 3.3xKd in nM and 500 ul of the membranes (resuspended at 50 ug protein per ml) added. The 96 deep well plates were incubated for 1 hr at 4° C. Incubations were terminated by rapid filtration through Unifilter-96 plates (Packard Instrument Company) and glass filters GF/C (Perkin Elmer) presoaked for 1 hr in polyethylenimine (0.3%) and washed 3 times with 1 ml of cold binding buffer. After addition of 45 ul of Microscint 40 (PerkinElmer) the Unifilter-96 plate was sealed and after 1 hr the ratioactivity counted using a TopCount Microplate Scintillation Counter (Packard Instrument Company).",
+    "assayed_protein": {
+      "organism": "Rattus norvegicus",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 332,
+          "amino_acid_sequence": "MHLCHNSANISHTNSNWSRDVRASLYSLISLIILTTLVGNLIVIISISHFKQLHTPTNWLLHSMAVVDFLLGCLVMPYSMVRTVEHCWYFGELFCKLHTSTDIMLSSASILHLAFISIDRYYAVCDPLRYKAKINLAAIFVMILISWSLPAVFAFGMIFLELNLEGVEELYHNQVFCLRGCFPFFSKVSGVLAFMTSFYIPGSVMLFVYYRIYFIAKGQARSINRANLQVGLEGESRAPQSKETKAAKTLGIMVGVFLLCWCPFFFCMVLDPFLGYVIPPTLNDTLNWFGYLNSAFNPMVYAFFYPWFRRALKMVLFGKIFQKDSSRSKLFL"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 73,
+  "additional_budget": 72
+}

@@ -1,0 +1,23 @@
+{
+  "status": "verified_assay_construct",
+  "environment_id": "GC4_CatS_f2046a8fb04a__693632996641",
+  "input_sha256": "8dd5dc761cde6357991100188213ab005324efddc0808374b1807e8a0399f4a2",
+  "target": "Cathepsin S C25S",
+  "public_scope": "Human cathepsin S construct for D3R Grand Challenge 4. The assay-linked chain is 218 residues, matching UniProt P25774 residues 115–331 with C139S and an additional N-terminal alanine. The mature-domain mutation is called C25S.",
+  "organism": "Homo sapiens",
+  "sequence_sha256": "b1da4fae3025a1d16404f821fcf1678ac9e6f749e3511171f9a968f4fd8d1eeb",
+  "sources": [
+    {
+      "url": "https://bindingdb.org/rwd/jsp/dbsearch/Summary_ki.jsp?energyterm=kcal%2Fmole&entryid=11033&icunit=nM&ki_result_id=1236100&kiunit=nM&reactant_set_id=1233830",
+      "sha256": "aec6f1e29e7cad3e6ba1f5835d74dc3d12b1605c23dbbe651d6fb9375ee57244"
+    },
+    {
+      "url": "https://drugdesigndata.org/about/grand-challenge-4/cathepsin_s",
+      "sha256": "e7daf3c7123a4df9e09c47acd5735537fae3cb9da992bda341fbfdde0329e1d7"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P25774.fasta",
+      "sha256": "ce2b4d46b51afce92457e8ad6e250081715fb02cd2cf2f7a875d63b51b7d846c"
+    }
+  ]
+}

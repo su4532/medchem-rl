@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_016844caf2b92fc4:01f90071da3bee74",
+  "target": "P2X purinoceptor 7",
+  "organism": "Human",
+  "environment_id": "bindingdb_patents_016844caf2b92fc4__07b137d348ba",
+  "input_sha256": "2ca92d6edfcedc53b348dfe13c43cd8ad893375d9dffc07e98b8957cabcf85ca",
+  "original_graph_sha256": "82955e0da8c661c05908340ba777d2e9ea6593060aa8a72bae967ff199f2ad20",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:155a223fdcfff03dcbafe49e96681986d306ca27fba7bd88c55e1480c0f59316",
+  "source_metadata_sha256": "01f90071da3bee744fb701a91fa48505e27899fda590b139d6c147bde36c2b74",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9593105/en",
+    "article_doi": "",
+    "patent": "US9593105",
+    "uniprot": [
+      "Q99572"
+    ]
+  }
+}

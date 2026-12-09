@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_202c296e5729056b__84457bbf05dc",
+  "target": "cGMP-inhibited 3',5'-cyclic phosphodiesterase 3B",
+  "provenance_group": "prov_b4f0181b9e7a5ed7ccfc",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_202c296e5729056b__84457bbf05dc.json",
+  "sha256": "ae8eb7babea5c0482adaa6d87cc6a84596750e20cc24bc4e59f366897859e4ca",
+  "start_id": "mol_80116146172288a5114f",
+  "id_key": "d6419646f400e6bcdfa4020a72ba0f09b7146488c2b121e4e44977df3d968d2c",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for cGMP-inhibited 3',5'-cyclic phosphodiesterase 3B.",
+    "assay_description": "Experimental endpoint: IC50 for cGMP-inhibited 3',5'-cyclic phosphodiesterase 3B. Source assay label: PDE3B Enzyme Inhibition. Method excerpt: The commercially available 3H-cAMP Scintillation Proximity Assay (SPA, Perkin Elmer) system was used for enzyme inhibition studies. The dilution of the PDE3B cell extract was chosen such that the reaction kinetics was linear and less than 70% of the substrate was consumed (typical dilution 1:6000). The reaction was started by addition of 50 μl (0.025 μCi) of 1:2000 in buffer A w/o BSA diluted substrate [8-3H]adenosine 3′, 5′-cyclic phosphate (1 μCi/μl; Perkin Elmer). After incubation at room temperature for 60 min, the reaction was stopped by addition of 25 μl of a suspension containing 18 mg/ml yttrium scintillation proximity beads (Perkin Elmer) in water. The microtiter plates were sealed and measured in a Microbeta scintillation counter (PerkinElmer Wallac).",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 1112,
+          "amino_acid_sequence": "MRRDERDAKAMRSLQPPDGAGSPPESLRNGYVKSCVSPLRQDPPRGFFFHLCRFCNVELRPPPASPQQPRRCSPFCRARLSLGALAAFVLALLLGAEPESWAAGAAWLRTLLSVCSHSLSPLFSIACAFFFLTCFLTRTKRGPGPGRSCGSWWLLALPACCYLGDFLVWQWWSWPWGDGDAGSAAPHTPPEAAAGRLLLVLSCVGLLLTLAHPLRLRHCVLVLLLASFVWWVSFTSLGSLPSALRPLLSGLVGGAGCLLALGLDHFFQIREAPLHPRLSSAAEEKVPVIRPRRRSSCVSLGETAASYYGSCKIFRRPSLPCISREQMILWDWDLKQWYKPHYQNSGGGNGVDLSVLNEARNMVSDLLTDPSLPPQVISSLRSISSLMGAFSGSCRPKINPLTPFPGFYPCSEIEDPAEKGDRKLNKGLNRNSLPTPQLRRSSGTSGLLPVEQSSRWDRNNGKRPHQEFGISSQGCYLNGPFNSNLLTIPKQRSSSVSLTHHVGLRRAGVLSSLSPVNSSNHGPVSTGSLTNRSPIEFPDTADFLNKPSVILQRSLGNAPNTPDFYQQLRNSDSNLCNSCGHQMLKYVSTSESDGTDCCSGKSGEEENIFSKESFKLMETQQEEETEKKDSRKLFQEGDKWLTEEAQSEQQTNIEQEVSLDLILVEEYDSLIEKMSNWNFPIFELVEKMGEKSGRILSQVMYTLFQDTGLLEIFKIPTQQFMNYFRALENGYRDIPYHNRIHATDVLHAVWYLTTRPVPGLQQIHNGCGTGNETDSDGRINHGRIAYISSKSCSNPDESYGCLSSNIPALELMALYVAAAMHDYDHPGRTNAFLVATNAPQAVLYNDRSVLENHHAASAWNLYLSRPEYNFLLHLDHVEFKRFRFLVIEAILATDLKKHFDFLAEFNAKANDVNSNGIEWSNENDRLLVCQVCIKLADINGPAKVRDLHLKWTEGIVNEFYEQGDEEANLGLPISPFMDRSSPQLAKLQESFITHIVGPLCNSYDAAGLLPGQWLEAEEDNDTESGDDEDGEELDTEDEEMENNLNPKPPRRKSRRRIFCQLMHHLTENHKIWKEIVEEEEKCKADGNKLQVENSSLPQADEIQVIEEADEEE"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 72,
+  "additional_budget": 71
+}

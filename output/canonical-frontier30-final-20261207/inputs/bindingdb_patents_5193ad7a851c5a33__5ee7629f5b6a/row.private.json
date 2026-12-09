@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a",
+  "target": "Toll-like receptor 9",
+  "provenance_group": "prov_5c5f6c6c8818a59377f0",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a.json",
+  "sha256": "e62b59577bcd2f5950dc891ae48c6f8594bd2f55524be683064aa63af79f9eb9",
+  "start_id": "mol_c163cf1370b91e6bce0c",
+  "id_key": "9f76bd2937dd6ceacfe5699412a79f0e3f0f799048700f182578ad37911f7d8c",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Toll-like receptor 9.",
+    "assay_description": "Experimental endpoint: IC50 for Toll-like receptor 9. Source assay label: Biological Assay. Method excerpt: HEK-Blue-cells (Invivogen) overexpressing human TLR7, TLR8 or TLR9 receptors were used for screening inhibitors of these receptors using an inducible SEAP (secreted embryonic alkaline phosphatase) reporter gene under the control of the IFN-β minimal promoter fused to five NF-κB and AP-1-binding sites. Briefly, cells are seeded into Greiner 384 well plates (15000 cells per well for TLR7, 20,000 for TLR8 and 25,000 for TLR9) and then treated with test compounds in DMSO to yield a final dose response concentration range of 0.05 nM-50 μM. After a 30 minute compound pre-treatment at room temperature, the cells are then stimulated with a TLR7 ligand (gardiquimod at a final concentration of 7.5 μM), TLR8 ligand (R848 at a final concentration of 15.9 μM) or TLR9 ligand (ODN2006 at a final concentration of 5 nM) to activate NF-κB and AP-1 which induce the production of SEAP. After a 22 hour incubation at 37° C., 5% CO2, SEAP levels are determined with the addition of HEK-Blue Detection reagent (Invivogen), a cell culture medium that allows for detection of SEAP, according to manufacturer's specifications.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 1032,
+          "amino_acid_sequence": "MGFCRSALHPLSLLVQAIMLAMTLALGTLPAFLPCELQPHGLVNCNWLFLKSVPHFSMAAPRGNVTSLSLSSNRIHHLHDSDFAHLPSLRHLNLKWNCPPVGLSPMHFPCHMTIEPSTFLAVPTLEELNLSYNNIMTVPALPKSLISLSLSHTNILMLDSASLAGLHALRFLFMDGNCYYKNPCRQALEVAPGALLGLGNLTHLSLKYNNLTVVPRNLPSSLEYLLLSYNRIVKLAPEDLANLTALRVLDVGGNCRRCDHAPNPCMECPRHFPQLHPDTFSHLSRLEGLVLKDSSLSWLNASWFRGLGNLRVLDLSENFLYKCITKTKAFQGLTQLRKLNLSFNYQKRVSFAHLSLAPSFGSLVALKELDMHGIFFRSLDETTLRPLARLPMLQTLRLQMNFINQAQLGIFRAFPGLRYVDLSDNRISGASELTATMGEADGGEKVWLQPGDLAPAPVDTPSSEDFRPNCSTLNFTLDLSRNNLVTVQPEMFAQLSHLQCLRLSHNCISQAVNGSQFLPLTGLQVLDLSHNKLDLYHEHSFTELPRLEALDLSYNSQPFGMQGVGHNFSFVAHLRTLRHLSLAHNNIHSQVSQQLCSTSLRALDFSGNALGHMWAEGDLYLHFFQGLSGLIWLDLSQNRLHTLLPQTLRNLPKSLQVLRLRDNYLAFFKWWSLHFLPKLEVLDLAGNQLKALTNGSLPAGTRLRRLDVSCNSISFVAPGFFSKAKELRELNLSANALKTVDHSWFGPLASALQILDVSANPLHCACGAAFMDFLLEVQAAVPGLPSRVKCGSPGQLQGLSIFAQDLRLCLDEALSWDCFALSLLAVALGLGVPMLHHLCGWDLWYCFHLCLAWLPWRGRQSGRDEDALPYDAFVVFDKTQSAVADWVYNELRGQLEECRGRWALRLCLEERDWLPGKTLFENLWASVYGSRKTLFVLAHTDRVSGLLRASFLLAQQRLLEDRKDVVVLVILSPDGRRSRYVRLRQRLCRQSVLLWPHQPSGQRSFWAQLGMALTRDNHHFYNRNFCQGPTAE"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 270,
+  "additional_budget": 269
+}

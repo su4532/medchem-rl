@@ -1,0 +1,28 @@
+{
+  "environment_id": "bindingdb_patents_23be7c8f85892cab__edb3130a391b",
+  "target": "Human FLAP (ALOX5AP)",
+  "provenance_group": "prov_3a8b93d7b161b0fbcbc0",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_23be7c8f85892cab__edb3130a391b.json",
+  "sha256": "b18f0717815b36f82bd50adfda658b1ea03c56ceb62fa3f00a65d8b6a7b96864",
+  "start_id": "mol_59a836e50f229e494aa4",
+  "id_key": "b5eb7cc1580255731cd0f86f55542d6d03326174e626d63b0432ef2c73c98515",
+  "public_context": {
+    "program_goal": "Improve measured Ki for binding to human FLAP.",
+    "assay_description": "Competitive HTRF binding in membranes containing human FLAP with an N-terminal His6 tag.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The supplied sequence is the human FLAP reference. The exact tagged clone and linker are unverified.",
+      "sequence_status": "human_reference_tagged_construct_unverified",
+      "chains": [
+        {
+          "name": "FLAP",
+          "length": 161,
+          "amino_acid_sequence": "MDQETVGNVVLLAIVTLISVVQNGFFAHKVEHESRTQNGRSFQRTGTLAFERVYTANQNCVDAYPTFLAVLWSAGLLCSQVPAAFAGLMYLFVRQKYFVGYLGERTQSTPGYIFGKRIILFLFLMSVAGIFNYYLIFFFGSDFENYIKTISTTISPLLLIP"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 81,
+  "additional_budget": 80
+}

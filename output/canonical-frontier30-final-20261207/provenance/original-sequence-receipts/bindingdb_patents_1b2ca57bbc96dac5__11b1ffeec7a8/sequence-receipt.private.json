@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_1b2ca57bbc96dac5:1b2ca57bbc96dac5",
+  "target": "Nucleoprotein",
+  "organism": "Human respiratory syncytial virus A (strain A2)",
+  "environment_id": "bindingdb_patents_1b2ca57bbc96dac5__11b1ffeec7a8",
+  "input_sha256": "a33d3fcd97348015027953e7121a689a46037bc280900c7ecb436bce8fae64c9",
+  "original_graph_sha256": "a33d3fcd97348015027953e7121a689a46037bc280900c7ecb436bce8fae64c9",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:616d729d9a53369a0ae19449f9181756bb2e888df09e739054f8eff4fde9442a",
+  "source_metadata_sha256": "1b2ca57bbc96dac558939679fb8b24452f2cc965a2245fdf46b7e4a7417afc36",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9604961/en",
+    "article_doi": "",
+    "patent": "US9604961",
+    "uniprot": [
+      "P03418"
+    ]
+  }
+}

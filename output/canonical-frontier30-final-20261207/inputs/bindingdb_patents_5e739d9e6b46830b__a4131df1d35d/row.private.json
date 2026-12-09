@@ -1,0 +1,16 @@
+{
+  "environment_id": "bindingdb_patents_5e739d9e6b46830b__a4131df1d35d",
+  "target": "Influenza cellular cytopathic-effect inhibition",
+  "provenance_group": "prov_c09d6e7d764a1c66cefb",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_5e739d9e6b46830b__a4131df1d35d.json",
+  "sha256": "8d4595e341989531e606d8a561b84f4b69c81689cbaa1a6017d5a63587bc0b65",
+  "start_id": "mol_2c2623a0213215154301",
+  "id_key": "5e98291184b7aeb460c97b0cea8c9bbe2cde2e4ce8a809d21f4918c2dfd68281",
+  "public_context": {
+    "program_goal": "Improve measured EC50 for suppressing influenza cytopathic effect.",
+    "assay_description": "Cellular EC50 for protection against influenza-induced cell death. The source reports a separate biochemical endonuclease inhibition endpoint. A direct protein target is unassigned for these cellular measurements."
+  },
+  "budget_percent": 30,
+  "total_budget": 27,
+  "additional_budget": 26
+}

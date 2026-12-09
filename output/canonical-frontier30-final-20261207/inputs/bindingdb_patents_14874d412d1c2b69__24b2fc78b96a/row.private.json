@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_14874d412d1c2b69__24b2fc78b96a",
+  "target": "Glycogen synthase kinase-3 beta",
+  "provenance_group": "prov_b6684469dcdf683e641b",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/inkling-frontier-20261204/panel/environments/bindingdb_patents_14874d412d1c2b69__24b2fc78b96a.json.gz",
+  "sha256": "da839160466eb38606969a6a07547a83c1dd020ceb37cec02480d721d5ff9b74",
+  "start_id": "mol_8a53ef633c709ae6bc11",
+  "id_key": "8246382181dec87320d747caeb70b2a606819bef9f2292652bab65aa0934b9e9",
+  "public_context": {
+    "program_goal": "Improve measured EC50 potency for Glycogen synthase kinase-3 beta.",
+    "assay_description": "Experimental endpoint: EC50 for Glycogen synthase kinase-3 beta. Source assay label: Kinase Assay. Method excerpt: This is a non-radioactive assay using fluorescence resonance energy transfer (FRET) between coumarin and fluorescein to detect kinase activity which is represented as ratio of coumarin emission/fluorescein emission.Briefly, recombinant GSK3β kinase, ATP and Ser/Thr peptide 09 are prepared in 1× Kinase buffer to final concentrations of 0.04 μg/mL, 46 μM, and 4 μM respectively. The mixture is allowed to incubate with the representative compounds for one hour at room temperature. Unphosphorylated (0% Control) and phosphorylated (100% control) forms of Ser/Thr 18 serve as control reactions.After incubation, diluted Development Buffer is added to the reaction and allowed to further incubate for one hour at room temperature. The plate is read at Ex 400 Em 455 to detect the coumarin signal and Ex 400 Em 520 to measure the signal (EnVision Multilabel Plate Reader, PerkinElmer).",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 420,
+          "amino_acid_sequence": "MSGRPRTTSFAESCKPVQQPSAFGSMKVSRDKDGSKVTTVVATPGQGPDRPQEVSYTDTKVIGNGSFGVVYQAKLCDSGELVAIKKVLQDKRFKNRELQIMRKLDHCNIVRLRYFFYSSGEKKDEVYLNLVLDYVPETVYRVARHYSRAKQTLPVIYVKLYMYQLFRSLAYIHSFGICHRDIKPQNLLLDPDTAVLKLCDFGSAKQLVRGEPNVSYICSRYYRAPELIFGATDYTSSIDVWSAGCVLAELLLGQPIFPGDSGVDQLVEIIKVLGTPTREQIREMNPNYTEFKFPQIKAHPWTKVFRPRTPPEAIALCSRLLEYTPTARLTPLEACAHSFFDELRDPNVKLPNGRDTPALFNFTTQELSSNPPLATILIPPHARIQAAASTPTNATAASDANTGDRGQTNNAASASASNST"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 45,
+  "additional_budget": 44
+}

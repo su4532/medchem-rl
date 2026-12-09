@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_2c2e6480152be128:17350d8f5e06e29a",
+  "target": "Presequence protease, mitochondrial",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_2c2e6480152be128__42810bc6cc12",
+  "input_sha256": "50c7c0e042e1122f42d63ad34aff610ca9b3672cee2ea8f7f07114d4fdcb2ade",
+  "original_graph_sha256": "50c7c0e042e1122f42d63ad34aff610ca9b3672cee2ea8f7f07114d4fdcb2ade",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:7392a50d8d4b4a9e635f9fe754241ac0ac19feea5a63b9cb04cb971d5cde4ed3",
+  "source_metadata_sha256": "17350d8f5e06e29a511896a27f235fe36734171a99a0b2c88103498409b096e6",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US20230312550/en",
+    "article_doi": "",
+    "patent": "US20230312550",
+    "uniprot": [
+      "Q5JRX3"
+    ]
+  }
+}

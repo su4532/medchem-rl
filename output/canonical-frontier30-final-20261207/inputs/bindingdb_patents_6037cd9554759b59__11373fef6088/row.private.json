@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_6037cd9554759b59__11373fef6088",
+  "target": "Estrogen receptor",
+  "provenance_group": "prov_397fea58d38c600a6354",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_6037cd9554759b59__11373fef6088.json",
+  "sha256": "1bb507f5a8bec8ae234553ef3a2b975b6c8bf17863e5b088b3dcde58beb30dd4",
+  "start_id": "mol_4effa60ab231ded72d7d",
+  "id_key": "549f15bd23327ba8388241298d4adbe049c1fc4aed9ceeab7a1c63b98c80cc26",
+  "public_context": {
+    "program_goal": "Improve measured EC50 potency for Estrogen receptor.",
+    "assay_description": "Experimental endpoint: EC50 for Estrogen receptor. Source assay label: Biological Evaluation. A detailed method description is not available in this context.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 595,
+          "amino_acid_sequence": "MTMTLHTKASGMALLHQIQGNELEPLNRPQLKIPLERPLGEVYLDSSKPAVYNYPEGAAYEFNAAAAANAQVYGQTGLPYGPGSEAAAFGSNGLGGFPPLNSVSPSPLMLLHPPPQLSPFLQPHGQQVPYYLENEPSGYTVREAGPPAFYRPNSDNRRQGGRERLASTNDKGSMAMESAKETRYCAVCNDYASGYHYGVWSCEGCKAFFKRSIQGHNDYMCPATNQCTIDKNRRKSCQACRLRKCYEVGMMKGGIRKDRRGGRMLKHKRQRDDGEGRGEVGSAGDMRAANLWPSPLMIKRSKKNSLALSLTADQMVSALLDAEPPILYSEYDPTRPFSEASMMGLLTNLADRELVHMINWAKRVPGFVDLTLHDQVHLLECAWLEILMIGLVWRSMEHPGKLLFAPNLLLDRNQGKCVEGMVEIFDMLLATSSRFRMMNLQGEEFVCLKSIILLNSGVYTFLSSTLKSLEEKDHIHRVLDKITDTLIHLMAKAGLTLQQQHQRLAQLLLILSHIRHMSNKGMEHLYSMKCKNVVPLYDLLLEMLDAHRLHAPTSRGGASVEETDQSHLATAGSTSSHSLQKYYITGEAEGFPATV"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 66,
+  "additional_budget": 65
+}

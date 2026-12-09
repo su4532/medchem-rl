@@ -1,0 +1,25 @@
+{
+  "status": "corrected_context",
+  "historical_target": "Flap endonuclease 1",
+  "target": "Human FLAP (ALOX5AP)",
+  "prior_input_sha256": "1084620656b1f606c00255d839f31b0fdff9fdfb76bcc4d338755a4bd6c897fd",
+  "updated_input_sha256": "c5cca3c5ade783af186ea9d6b68f782c34638866e2767f65e5b648b265f0cbe4",
+  "graph_sha256": "b18f0717815b36f82bd50adfda658b1ea03c56ceb62fa3f00a65d8b6a7b96864",
+  "protein_sequences": [
+    {
+      "role": "assayed_protein",
+      "chain": "FLAP",
+      "length": 161,
+      "sha256": "79c4fb50b32b27208d2466d10cdcab1cde6127125a76a5a1aecc5fcbb8e2148c"
+    }
+  ],
+  "context_hold": null,
+  "sources": [
+    {
+      "url": "https://patents.google.com/patent/US9732093B2/en#description"
+    },
+    {
+      "url": "https://www.uniprot.org/uniprotkb/P20292/entry"
+    }
+  ]
+}

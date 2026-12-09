@@ -1,0 +1,21 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_2be92c1081f010a9:07f10516d22ab36e",
+  "target": "Nuclear receptor ROR-gamma",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+  "input_sha256": "125433974af99240b205909f40d5e68a6c8623436eadd1aea6738a0abe9353b5",
+  "original_graph_sha256": "125433974af99240b205909f40d5e68a6c8623436eadd1aea6738a0abe9353b5",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:262c7bcde1c365985448d0e69a77135df1680783066e7f72dfb907bead316982",
+  "source_metadata_sha256": "07f10516d22ab36e58f4609cf430fba6b097d94369a42e676d6ebddf5034c152",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10975037/en",
+    "article_doi": "",
+    "patent": "US10975037",
+    "uniprot": [
+      "P51449",
+      "Q6I9R9"
+    ]
+  }
+}

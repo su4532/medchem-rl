@@ -1,0 +1,42 @@
+{
+  "environment": {
+    "assignment_id": "bindingdb_patents_0e51e80e8175dadc:332c5ae5339741ea",
+    "binding": "Exact frozen file hash; target-chain candidates linked through source-pool metadata.",
+    "environment_id": "bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8",
+    "input_path": "medchem-rl-aditya/rl_rtg_sweep_20261204/panel/environments/bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8.json.gz",
+    "input_sha256": "9ced67d29a05fdcc077070f9b253fe69ca96b3862811bb11f5dc1fa46740ad86",
+    "scope": "frozen_benchmark_panel"
+  },
+  "target": "Non-receptor tyrosine-protein kinase TYK2 [580-1182,C936A,C1142A]",
+  "organism": "Homo sapiens",
+  "context_mode": "protein_sequences",
+  "status": "verified_reference_construct_reconstruction",
+  "chains": [
+    {
+      "sequence_id": "sha256:8c6a00c179ea3215c0b791e48cfe1cf127989faa2b133abbe9fccb48125a1a81",
+      "amino_acid_sequence": "SFHRVDQKEITQLSHLGQGTRTNVYEGRLRVEGSGDPEEGKMDDEDPLVPGRDRGQELRVVLKVLDPSHHDIALAFYETASLMSQVSHTHLAFVHGVCVRGPENIMVTEYVEHGPLDVWLRRERGHVPMAWKMVVAQQLASALSYLENKNLVHGNVCGRNILLARLGLAEGTSPFIKLSDPGVGLGALSREERVERIPWLAPECLPGGANSLSTAMDKWGFGATLLEICFDGEAPLQSRSPSEKEHFYQRQHRLPEPSCPQLATLTSQCLTYEPTQRPSFRTILRDLTRLQPHNLADVLTVNPDSPASDPTVFHKRYLKKIRDLGEGHFGKVSLYCYDPTNDGTGEMVAVKALKADAGPQHRSGWKQEIDILRTLYHEHIIKYKGCCEDQGEKSLQLVMEYVPLGSLRDYLPRHSIGLAQLLLFAQQICEGMAYLHAQHYIHRDLAARNVLLDNDRLVKIGDFGLAKAVPEGHEYYRVREDGDSPVFWYAPECLKEYKFYYASDVWSFGVTLYELLTHCDSSQSPPTKFLELIGIAQGQMTVLRLTELLERGERLPRPDKCPAEVYHLMKNCWETEASFRPTFENLIPILKTVHEKYQGQAPS",
+      "length": 603
+    }
+  ],
+  "public_scope": "Human TYK2 residues 580-1182 inclusive with C936A/C1142A; purification tags unspecified.",
+  "issues": [],
+  "resolution": {
+    "decision": "Recorded chain exactly matches human UniProt P29597 residues 580-1182 with C936A and C1142A.",
+    "authority": "Exact local sequence comparison and explicit recorded target construct",
+    "boundaries": [
+      580,
+      1182
+    ],
+    "mutations": [
+      "C936A",
+      "C1142A"
+    ],
+    "tag_status": "Purification tags unspecified; not included."
+  },
+  "registry_hashes": {
+    "overrides.json": "09a5cd963631e1822da83af10420e8d1213b3d2d06f7b9d250ba43c32b47dc4d",
+    "assignments.json": "f34dc8532777e5262c92ff14af0c9fe9c0fe32c6d83748c33e6c500b87fc64d7",
+    "sequences.json": "ea3384aad32a15d24e2ed7fa30ebb0beff28ee1f8676dcd4fc393673a606a9f7",
+    "environments.jsonl": "e17606d7a02da89b35231007631d659a6b8d45ba5bd801d7b6dc5daf79997627"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_23480e13b1d599e0:f32ec0e93c6bc721",
+  "target": "Leucine-rich repeat serine/threonine-protein kinase 2",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_23480e13b1d599e0__da5b42581205",
+  "input_sha256": "d1d1de561728d869e8216a58cf5d833155714c4245803b0f2e09d0cc2518867b",
+  "original_graph_sha256": "d1d1de561728d869e8216a58cf5d833155714c4245803b0f2e09d0cc2518867b",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:f6fea4a0ecf23ce4fe6deaf1145f7085b09640114bfa8d09ccfef82af66d534a",
+  "source_metadata_sha256": "f32ec0e93c6bc7218f4a399ce8e68e9c27a200e8260709cc8bbba8b95dae4136",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US20230303540/en",
+    "article_doi": "",
+    "patent": "US20230303540",
+    "uniprot": [
+      "Q5S007"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_4a1e2f2b656229f7:f10f8e1d9e5d2ff5",
+  "target": "Proto-oncogene tyrosine-protein kinase receptor Ret (aa658-end)",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_4a1e2f2b656229f7__c16b823d47d5",
+  "input_sha256": "abfe717dee1816c74ca36452ea8bff26ff0eef0d9850bbc00ea82c477cbfa122",
+  "original_graph_sha256": "abfe717dee1816c74ca36452ea8bff26ff0eef0d9850bbc00ea82c477cbfa122",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:3f4eda6982f1121d301e8602e30975930740de0cf1dddb03d5d6e3676546d098",
+  "source_metadata_sha256": "f10f8e1d9e5d2ff5e4a8e2d260323209397aade9c5c8e3d61de1bd5c43c7f8bd",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US11648243/en",
+    "article_doi": "",
+    "patent": "US11648243",
+    "uniprot": [
+      "P07949"
+    ]
+  }
+}

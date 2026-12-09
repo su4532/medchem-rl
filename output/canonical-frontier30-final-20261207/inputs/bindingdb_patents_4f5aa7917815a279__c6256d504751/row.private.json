@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_4f5aa7917815a279__c6256d504751",
+  "target": "Induced myeloid leukemia cell differentiation protein Mcl-1",
+  "provenance_group": "prov_fd0d519c139e2883fb66",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_4f5aa7917815a279__c6256d504751.json",
+  "sha256": "61b7b3723a8bf1b64f4ef22821c239560cb2ffce429607f3538bd791dd02eb81",
+  "start_id": "mol_2986c05d6f1e2690263b",
+  "id_key": "a9707589f52440f9fba499a13607cab781917512c48644e621fd11a635757fee",
+  "public_context": {
+    "program_goal": "Improve measured Ki potency for Induced myeloid leukemia cell differentiation protein Mcl-1.",
+    "assay_description": "Experimental endpoint: Ki for Induced myeloid leukemia cell differentiation protein Mcl-1. Source assay label: Method B: Inhibition of Mcl-1 by the Fluorescence Quenching Assay. Method excerpt: The addition of a compound which binds competitively to the same site as the peptide will result in an increase in the fluorescence intensity of the protein due to displacement of the fluorescence quencher. An 11-point serial dilution of each compound was prepared in DMSO, the final buffer conditions were 10 mM 4-(2-hydroxyethyl)-1-piperazineethanesulfonic acid [HEPES], 150 mM NaCl, 0.05% Tween 20, pH 7.4 and 5% DMSO. The final protein concentration in the assay was 1 nM with the peptide present at 10, 20 or 400 nM. The experiments were incubated for 2 hours at room temperature before fluorescence intensity was measured on a Biotek SynergyNeo plate reader (Excitation 620 nm, emission 680 nm). The dose response curves were plotted with XL-Fit software using a 4-Parameter Logistic Model (Sigmoidal DoseResponse Model) and the inhibitory concentrations that gave a 50% increase in fluorescence intensity was determined (IC50).",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 350,
+          "amino_acid_sequence": "MFGLKRNAVIGLNLYCGGAGLGAGSGGATRPGGRLLATEKEASARREIGGGEAGAVIGGSAGASPPSTLTPDSRRVARPPPIGAEVPDVTATPARLLFFAPTRRAAPLEEMEAPAADAIMSPEEELDGYEPEPLGKRPAVLPLLELVGESGNNTSTDGSLPSTPPPAEEEEDELYRQSLEIISRYLREQATGAKDTKPMGRSGATSRKALETLRRVGDGVQRNHETAFQGMLRKLDIKNEDDVKSLSRVMIHVFSDGVTNWGRIVTLISFGAFVAKHLKTINQESCIEPLAESITDVLVRTKRDWLVKQRGWDGFVEFFHVEDLEGGIRNVLLAFAGVAGVGAGLAYLIR"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 30,
+  "additional_budget": 29
+}

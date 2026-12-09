@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_68eb518faeee0dfe__b85e0bdf9a9e",
+  "target": "Poly(ADP-ribose) glycohydrolase",
+  "provenance_group": "prov_6d9588abe72866e7f45d",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_68eb518faeee0dfe__b85e0bdf9a9e.json",
+  "sha256": "f50d7901827e563add416f4835b038db296cc5ffd5db64d698f237ffebac3fd7",
+  "start_id": "mol_ebd5b776e910565c7a8d",
+  "id_key": "3b051cb4bc410a6b17e8f94870e836da051453756973d98450c06a27c42b39ae",
+  "public_context": {
+    "program_goal": "Improve measured EC50 potency for Poly(ADP-ribose) glycohydrolase.",
+    "assay_description": "Experimental endpoint: EC50 for Poly(ADP-ribose) glycohydrolase. Source assay label: PARG assay. Method excerpt: PARG In vitro assays were conducted in a total volume of 15 ul in a standard 384 well format. 5 ul of Human Full Length PARG (Produced internally by Astra Zeneca), used at a final reaction concentration of 80 μM, was added to 5 ul of Ribosylated PARP substrate (also produced internally by Astra Zeneca) at final reaction concentration of 4.5 nM in assay buffer (50 mM Tris pH7.4, 0.1 mg/ml BSA, 3 mM EDTA, 0.4 mM EGTA, 1 mM DTT, 0.01% Tween 20, 50 mM KCl). The reaction was incubated at room temperature for 10 minutes and then 5 ul detection reagent was added. Detection Reagent consists of 42 nM MAb Anti-6HIS XL665 (CisBio: 61 HISXLB) and 2.25 nM Streptavidin Europium Cryptate (CisBio: 610SAKLB), both at 3× working stock concentrations (final concentrations of 14 nM and 0.75 nM respectively), in a detection buffer of 50 mM Tris pH7.4, BSA at 0.1 mg/ml and KF at 100 mM. Following incubation at room temperature for 60 minutes in the dark, TR-FRET signal was measured at Ex 340 and Em 665 and Em 620.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 976,
+          "amino_acid_sequence": "MNAGPGCEPCTKRPRWGAATTSPAASDARSFPSRQRRVLDPKDAHVQFRVPPSSPACVPGRAGQHRGSATSLVFKQKTITSWMDTKGIKTAESESLDSKENNNTRIESMMSSVQKDNFYQHNVEKLENVSQLSLDKSPTEKSTQYLNQHQTAAMCKWQNEGKHTEQLLESEPQTVTLVPEQFSNANIDRSPQNDDHSDTDSEENRDNQQFLTTVKLANAKQTTEDEQAREAKSHQKCSKSCDPGEDCASCQQDEIDVVPESPLSDVGSEDVGTGPKNDNKLTRQESCLGNSPPFEKESEPESPMDVDNSKNSCQDSEADEETSPGFDEQEDGSSSQTANKPSRFQARDADIEFRKRYSTKGGEVRLHFQFEGGESRTGMNDLNAKLPGNISSLNVECRNSKQHGKKDSKITDHFMRLPKAEDRRKEQWETKHQRTERKIPKYVPPHLSPDKKWLGTPIEEMRRMPRCGIRLPLLRPSANHTVTIRVDLLRAGEVPKPFPTHYKDLWDNKHVKMPCSEQNLYPVEDENGERTAGSRWELIQTALLNKFTRPQNLKDAILKYNVAYSKKWDFTALIDFWDKVLEEAEAQHLYQSILPDMVKIALCLPNICTQPIPLLKQKMNHSITMSQEQIASLLANAFFCTFPRRNAKMKSEYSSYPDINFNRLFEGRSSRKPEKLKTLFCYFRRVTEKKPTGLVTFTRQSLEDFPEWERCEKPLTRLHVTYEGTIEENGQGMLQVDFANRFVGGGVTSAGLVQEEIRFLINPELIISRLFTEVLDHNECLIITGTEQYSEYTGYAETYRWSRSHEDGSERDDWQRRCTEIVAIDALHFRRYLDQFVPEKMRRELNKAYCGFLRPGVSSENLSAVATGNWGCGAFGGDARLKALIQILAAAAAERDVVYFTFGDSELMRDIYSMHIFLTERKLTVGDVYKLLLRYYNEECRNCSTPGPDIKLYPFIYHAVESCAETADHSGQRTGT"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 56,
+  "additional_budget": 55
+}

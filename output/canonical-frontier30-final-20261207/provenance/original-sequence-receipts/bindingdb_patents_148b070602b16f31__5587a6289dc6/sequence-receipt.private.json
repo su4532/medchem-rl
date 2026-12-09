@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_148b070602b16f31:f02503d377f159e9",
+  "target": "Lysophosphatidic acid receptor 1",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_148b070602b16f31__5587a6289dc6",
+  "input_sha256": "df1429e201529b392bae6c61a6a4f60cd3e06ede279ad89402831abc74b17519",
+  "original_graph_sha256": "086d93536a62ca78d7dbd82120de7a34fe677b01272aedcf93657dafa4ef0bba",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:932606a6305d90f0ab806da715e889c5dae639689bec63ae1834dd29302474d8",
+  "source_metadata_sha256": "f02503d377f159e96d315d9433fbe46ae502c2120910cb7ddee067598c6c436c",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US11912686/en",
+    "article_doi": "",
+    "patent": "US11912686",
+    "uniprot": [
+      "Q92633"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_4f5aa7917815a279:4f5aa7917815a279",
+  "target": "Induced myeloid leukemia cell differentiation protein Mcl-1",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_4f5aa7917815a279__c6256d504751",
+  "input_sha256": "61b7b3723a8bf1b64f4ef22821c239560cb2ffce429607f3538bd791dd02eb81",
+  "original_graph_sha256": "61b7b3723a8bf1b64f4ef22821c239560cb2ffce429607f3538bd791dd02eb81",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:0b63beb01de62ea4910251f17ee36750f150e89785b412f48844567ec3390baa",
+  "source_metadata_sha256": "4f5aa7917815a2796e8852f4c71a8ce79df236331dc4810ee7df153a393a567e",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US20240150293/en",
+    "article_doi": "",
+    "patent": "US20240150293",
+    "uniprot": [
+      "Q07820"
+    ]
+  }
+}

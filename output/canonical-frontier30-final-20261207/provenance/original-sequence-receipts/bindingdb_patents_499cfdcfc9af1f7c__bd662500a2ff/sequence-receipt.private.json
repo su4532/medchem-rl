@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_499cfdcfc9af1f7c:499cfdcfc9af1f7c",
+  "target": "Cathepsin D",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_499cfdcfc9af1f7c__bd662500a2ff",
+  "input_sha256": "e9dbc9ed93337e42fd4945e99446bcdd8a568551a2f9ccaffcdb4e6baa7e6381",
+  "original_graph_sha256": "e9dbc9ed93337e42fd4945e99446bcdd8a568551a2f9ccaffcdb4e6baa7e6381",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:896dc2f5876476b02db746dcf9e56bd64fa4b51eea6fd81884c473c084a80780",
+  "source_metadata_sha256": "499cfdcfc9af1f7c00f00f8cade25c6987d2c1ef133c61cb712622c93e10515c",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10246429/en",
+    "article_doi": "",
+    "patent": "US10246429",
+    "uniprot": [
+      "P07339"
+    ]
+  }
+}

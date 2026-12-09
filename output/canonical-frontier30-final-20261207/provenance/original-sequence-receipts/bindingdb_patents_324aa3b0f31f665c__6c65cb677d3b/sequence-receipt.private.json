@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_324aa3b0f31f665c:fe159c6e882d5363",
+  "target": "VIM-1 metallo-beta-lactamase",
+  "organism": "Klebsiella pneumoniae",
+  "environment_id": "bindingdb_patents_324aa3b0f31f665c__6c65cb677d3b",
+  "input_sha256": "6d7a233ce5692e2798a26384e2abb5796364df49f7a524db9c4541dbad710949",
+  "original_graph_sha256": "6d7a233ce5692e2798a26384e2abb5796364df49f7a524db9c4541dbad710949",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:daf734d2eac5704af1d0a758f7a698256cff5fd18deb042dce053c1f04ad7bac",
+  "source_metadata_sha256": "fe159c6e882d5363ca5cff46bfa2954cce7e0539cb30751602cd58ae8af13407",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9708336/en",
+    "article_doi": "",
+    "patent": "US9708336",
+    "uniprot": [
+      "Q5GN09"
+    ]
+  }
+}

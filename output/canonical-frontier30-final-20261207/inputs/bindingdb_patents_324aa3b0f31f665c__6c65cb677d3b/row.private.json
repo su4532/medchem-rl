@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_324aa3b0f31f665c__6c65cb677d3b",
+  "target": "VIM-1 metallo-beta-lactamase",
+  "provenance_group": "prov_ea7a94f6f2ff4c9ed275",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_324aa3b0f31f665c__6c65cb677d3b.json",
+  "sha256": "6d7a233ce5692e2798a26384e2abb5796364df49f7a524db9c4541dbad710949",
+  "start_id": "mol_14b217d3d3849ac278d5",
+  "id_key": "a01bdb13df6323dc57ea5d908e8073e71f70b6831a534dab36606d7481d0319f",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for VIM-1 metallo-beta-lactamase.",
+    "assay_description": "Experimental endpoint: IC50 for VIM-1 metallo-beta-lactamase. Source assay label: Class B Enzyme Assay. Method excerpt: The Class B enzyme activities were measured in the presence of the test inhibitor in a fluorescence assay against a commercially available substrate consisting of a cephalosporin core linking 7-hydroxycoumarin to fluorescein (CCF2-FA). The enzyme (NDM-1, IMP-1 or VIM-1) and the substrate were diluted in 100 mM KH2PO4 buffer (pH 7) containing 0.005% Tween-20 and 10 μM ZnSO4. In the assay, the final concentration of enzyme was 1 pM, 2 pM and 30 pM for NDM-1, IMP-1 and VIM-1, respectively, and the final concentration of CCF2-FA was 1.25 μM. The test inhibitor was dissolved in dimethylsulfoxide and diluted 1:50 in the assay, resulting in a final concentration range of 20 uM to 0.00063 uM. In a 384-well microplate, the test inhibitor was incubated with the metallo-β-lactamase enzyme and the substrate for 2 hours at 25° C. Fluorescence at 460 nm following excitation at 405 nm was measured. The IC50 value was determined from semi-logarithmic plots of enzyme inhibition versus inhibitor concentration, with a curve generated using a 4-parameter fit.",
+    "assayed_protein": {
+      "organism": "Klebsiella pneumoniae",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 266,
+          "amino_acid_sequence": "MLKVISSLLVYMTASVMAVASPLAHSGEPSGEYPTVNEIPVGEVRLYQIADGVWSHIATQSFDGAVYPSNGLIVRDGDELLLIDTAWGAKNTAALLAEIEKQIGLPVTRAVSTHFHDDRVGGVDVLRAAGVATYASPSTRRLAEAEGNEIPTHSLEGLSSSGDAVRFGPVELFYPGAAHSTDNLVVYVPSANVLYGGCAVHELSSTSAGNVADADLAEWPTSVERIQKHYPEAEVVIPGHGLPGGLDLLQHTANVVKAHKNRSVAE"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 48,
+  "additional_budget": 47
+}

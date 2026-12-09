@@ -1,0 +1,55 @@
+{
+  "environment": {
+    "assignment_id": "bindingdb_patents_0b3b90c0db5d18aa:f9ef6910a13c57f4",
+    "binding": "Exact frozen file hash; target-chain candidates linked through source-pool metadata.",
+    "environment_id": "bindingdb_patents_0b3b90c0db5d18aa__57ee0ec76797",
+    "input_path": "medchem-rl-aditya/rl_rtg_sweep_20261204/panel/environments/bindingdb_patents_0b3b90c0db5d18aa__57ee0ec76797.json.gz",
+    "input_sha256": "6d5796651600a6be73ee5c48c9fc262c976c785b8d3cf4a71623c9498aa31def",
+    "scope": "frozen_benchmark_panel"
+  },
+  "target": "Isocitrate dehydrogenase [NADP] cytoplasmic [R132H]",
+  "organism": "Homo sapiens",
+  "context_mode": "protein_sequences",
+  "status": "verified_assay_construct",
+  "chains": [
+    {
+      "sequence_id": "sha256:37977222629c1f407dcfeedd2fd03f481d35be4a6079cf699111f61ba20bb752",
+      "amino_acid_sequence": "GPGMSKKISGGSVVEMQGDEMTRIIWELIKEKLIFPYVELDLHSYDLGIENRDATNDQVTKDAAEAIKKHNVGVKCATITPDEKRVEEFKLKQMWKSPNGTIRNILGGTVFREAIICKNIPRLVSGWVKPIIIGHHAYGDQYRATDFVVPGPGKVEITYTPSDGTQKVTYLVHNFEEGGGVAMGMYNQDKSIEDFAHSSFQMALSKGWPLYLSTKNTILKKYDGRFKDIFQEIYDKQYKSQFEAQKIWYEHRLIDDMVAQAMKSEGGFIWACKNYDGDVQSDSVAQGYGSLGMMTSVLVCPDGKTVEAEAAHGTVTRHYRMYQKGQETSTNPIASIFAWTRGLAHRAKLDNNKELAFFANALEEVSIETIEAGFMTKDLAACIKGLPNVQRSDYLNTFEFMDKLGENLKIKLAQAKL",
+      "length": 417
+    }
+  ],
+  "public_scope": "Human IDH1 R132H: 414-aa protein portion preceded by the patent-specified GPG cloning scar, 417 residues total. His6 purification tag was removed as described in the patent.",
+  "issues": [],
+  "resolution": {
+    "decision": "Use patent SEQ ID NO:2, the cleaved IDH1 R132H protein retaining its N-terminal GPG cloning scar.",
+    "authority": "Explicit user choices in this side conversation on December 6, 2026, following patent and supplier review.",
+    "recorded_date": "2026-12-06",
+    "chains": [
+      {
+        "name": "IDH1 R132H",
+        "accession": "O75874",
+        "bounds": [
+          1,
+          414
+        ],
+        "mutations": [
+          "R132H"
+        ],
+        "n_terminal_extension": "GPG",
+        "patent_seq_id": 2
+      }
+    ],
+    "sources": [
+      "https://patents.google.com/patent/US10112931B2/en"
+    ],
+    "sequence_sha256": [
+      "37977222629c1f407dcfeedd2fd03f481d35be4a6079cf699111f61ba20bb752"
+    ]
+  },
+  "registry_hashes": {
+    "overrides.json": "09a5cd963631e1822da83af10420e8d1213b3d2d06f7b9d250ba43c32b47dc4d",
+    "assignments.json": "f34dc8532777e5262c92ff14af0c9fe9c0fe32c6d83748c33e6c500b87fc64d7",
+    "sequences.json": "ea3384aad32a15d24e2ed7fa30ebb0beff28ee1f8676dcd4fc393673a606a9f7",
+    "environments.jsonl": "e17606d7a02da89b35231007631d659a6b8d45ba5bd801d7b6dc5daf79997627"
+  }
+}

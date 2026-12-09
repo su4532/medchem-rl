@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_17fc3e97698f0d0f:17fc3e97698f0d0f",
+  "target": "Genome polyprotein",
+  "organism": "Hepatitis C virus genotype 1a (isolate H77)",
+  "environment_id": "bindingdb_patents_17fc3e97698f0d0f__a66801843729",
+  "input_sha256": "2c0f469df9a97fbe7b02d5c9e07b16548c828b1238698eeddfd46b63a278a860",
+  "original_graph_sha256": "9eebd4f5e480289eea57b166b89be28824a10214c4e8f166f021c65bb0d1be6b",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:543040e7feb75e065b72d6e9a8b490728cdcc607a6514868b14846251c0b0010",
+  "source_metadata_sha256": "17fc3e97698f0d0f84796340e702926d65be6cfd4f46ab824788227a2dd9dd10",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9693997/en",
+    "article_doi": "",
+    "patent": "US9693997",
+    "uniprot": [
+      "P27958"
+    ]
+  }
+}

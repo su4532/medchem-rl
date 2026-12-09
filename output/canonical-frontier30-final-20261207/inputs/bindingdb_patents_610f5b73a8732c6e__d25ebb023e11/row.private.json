@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_610f5b73a8732c6e__d25ebb023e11",
+  "target": "Prostaglandin E2 receptor EP2 subtype",
+  "provenance_group": "prov_6b348a27fe42b79638db",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_610f5b73a8732c6e__d25ebb023e11.json",
+  "sha256": "71ea16dd7f013f34c60b2a867880a1e059c2dfdf608a5bcdc78d7c9313af46f1",
+  "start_id": "mol_4157c7a9d26e4aff6b9e",
+  "id_key": "f6a7f66e743fb2dc139910d2346fdd2fb332fecbd1dbc24441b9f5072f0d7119",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Prostaglandin E2 receptor EP2 subtype.",
+    "assay_description": "Experimental endpoint: IC50 for Prostaglandin E2 receptor EP2 subtype. Source assay label: hEP2 cAMP Assay. Method excerpt: The SF295 cells (NCI/No. 0503170) are detached from culture dishes with a cell dissociation buffer (Invitrogen, 13151-014), and collected in growing medium (GM: RPMI1640 (Invitrogen 21875)/10% FCS, 1% Penicilin/streptomycin). Cells are counted washed and resuspended in assay buffer (AB; HBSS, 20 mM HEPES, 0.2% BSA; 2 mM IBMX). 4'000 cells in 5 μl of AB are seeded per well of a small volume 384 well plate (black with flat bottom, Greiner 784076).Stock solutions of test compounds are made at a concentration of 10 mM in DMSO, and serially diluted in DMSO to concentrations required for inhibition dose response curves (tested concentration range 30 μM-0.4 nM; 30 μM-0.015 nM or 1 μM-0.01 nM).PGE2 (Cayman 14010, stock solution: 75 μM in DMSO) is used as agonist at 75 nM final concentration, corresponding to EC80.Two point five microliters of diluted compounds are transferred into the assay plate. Plate is pre-incubated 45 minutes at RT. Subsequently, 2.5 microliters of PGE2 (final conc. 75 nM) are transferred into the assay plate. Plate is incubated 30 minutes at RT. Five μl of each donor (anti-cAMP cryptate) and acceptor (cAMP-d2) are added and the plate is incubated another hour at RT in the dark and then read using a BMG LABTECH PHERAstar reader (Excitation: 337 nm, Emission: 620 and 665 nm).The obtained Delta F (fluorescence) values (665 nm/620 nM) are converted into % cAMP values using the measurements of the cAMP calibrator provided in the kit. For each compound concentration the percentage of cAMP compared to DMSO control value as average ±STDEV (each concentration is measured in duplicate) is calculated.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 358,
+          "amino_acid_sequence": "MGNASNDSQSEDCETRQWLPPGESPAISSVMFSAGVLGNLIALALLARRWRGDVGCSAGRRSSLSLFHVLVTELVFTDLLGTCLISPVVLASYARNQTLVALAPESRACTYFAFAMTFFSLATMLMLFAMALERYLSIGHPYFYQRRVSRSGGLAVLPVIYAVSLLFCSLPLLDYGQYVQYCPGTWCFIRHGRTAYLQLYATLLLLLIVSVLACNFSVILNLIRMHRRSRRSRCGPSLGSGRGGPGARRRGERVSMAEETDHLILLAIMTITFAVCSLPFTIFAYMNETSSRKEKWDLQALRFLSINSIIDPWVFAILRPPVLRLMRSVLCCRISLRTQDATQTSCSTQSDASKQADL"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 18,
+  "additional_budget": 17
+}

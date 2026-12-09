@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_217cc5616e55117b__01696c87368d",
+  "target": "Endothelial lipase",
+  "provenance_group": "prov_fcc6e569de6765880cf3",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_217cc5616e55117b__01696c87368d.json",
+  "sha256": "6bd93eef8ffbc7816ec44868114acd4b0a969ae9f73575a8bb8758c3f2cb492c",
+  "start_id": "mol_ea8982a36309d2008d41",
+  "id_key": "ac4e761fa1b9b9eac828e67c8003521b07db7d0fcdc8710c95d71239aa913b5b",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Endothelial lipase.",
+    "assay_description": "Experimental endpoint: IC50 for Endothelial lipase. Source assay label: Biological Activity. Method excerpt: Endothelial lipase (EL) and hepatic lipase (HL) activities were measured using a fluorescent substrate, A10070, (Invitrogen, CA) doped into an artificial vesicle containing DMPG (Avanti Polar Lipids) as the excipient. The mixture was dried under nitrogen in multiple vials then resuspended in 20 mL total volume of 50 mM HEPES pH 8.0 buffer containing 50 mM NaCl and 0.2 mM EDTA. This preparation provides vesicles with a mole fraction of 0.11 for the FRET substrate.The enzymatic assay was measured using 384-well white Optiplates. Each well contained 20 μL of assay buffer (50 mM HEPES pH 8.0, 50 mM NaCl and 1 mM CaCl2) and 0.25 μL of a DMSO solution containing a compound of interest. EL or HL (10 μL) was added and allowed to incubate with the compound for 30 min at 37° C. The source of EL was conditioned media obtained from HT-1080 cells that were transformed using RAGE technology (Athersys) to overexpress endogenous EL, and HL was partially purified from conditioned media obtained from COS cells overexpressing HL. The reaction was started by the addition of 10 μL of a 1:10 dilution of vesicles. The final total reaction volume was 20.25 μL. The reaction rates were measured on a Gemini plate reader with an excitation wavelength of 490 nm and an emission wavelength of 530 nm. Readings were taken over a period of 60 minutes, and the slope between 300 and 900 secs of the readout was used to calculate the rate of the reaction.",
+    "assayed_protein": {
+      "organism": "Human",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 500,
+          "amino_acid_sequence": "MSNSVPLLCFWSLCYCFAAGSPVPFGPEGRLEDKLHKPKATQTEVKPSVRFNLRTSKDPEHEGCYLSVGHSQPLEDCSFNMTAKTFFIIHGWTMSGIFENWLHKLVSALHTREKDANVVVVDWLPLAHQLYTDAVNNTRVVGHSIARMLDWLQEKDDFSLGNVHLIGYSLGAHVAGYAGNFVKGTVGRITGLDPAGPMFEGADIHKRLSPDDADFVDVLHTYTRSFGLSIGIQMPVGHIDIYPNGGDFQPGCGLNDVLGSIAYGTITEVVKCEHERAVHLFVDSLVNQDKPSFAFQCTDSNRFKKGICLSCRKNRCNSIGYNAKKMRNKRNSKMYLKTRAGMPFRVYHYQMKIHVFSYKNMGEIEPTFYVTLYGTNADSQTLPLEIVERIEQNATNTFLVYTEEDLGDLLKIQLTWEGASQSWYNLWKEFRSYLSQPRNPGRELNIRRIRVKSGETQRKLTFCTEDPENTSISPGRELWFRKCRDGWRMKNETSPTVELP"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 31,
+  "additional_budget": 30
+}

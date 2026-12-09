@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_5d4197f4c07f4bf2:d51cdddf95589caf",
+  "target": "Dual specificity calcium/calmodulin-dependent 3',5'-cyclic nucleotide phosphodiesterase 1C",
+  "organism": "Human",
+  "environment_id": "bindingdb_patents_5d4197f4c07f4bf2__17ae779ffb9a",
+  "input_sha256": "9ab83e4eaa0f008b2703a21f9c0520d0a0ce346b674f42e9b5d86276ce06e158",
+  "original_graph_sha256": "9ab83e4eaa0f008b2703a21f9c0520d0a0ce346b674f42e9b5d86276ce06e158",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:da52cb57effc9ba63e34676f4b68162d302e03a4d5d7e200aa83288af6496991",
+  "source_metadata_sha256": "d51cdddf95589caf361de3b15d85af06283481822fa16139c5914776245d1ae4",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10766893/en",
+    "article_doi": "",
+    "patent": "US10766893",
+    "uniprot": [
+      "Q14123"
+    ]
+  }
+}

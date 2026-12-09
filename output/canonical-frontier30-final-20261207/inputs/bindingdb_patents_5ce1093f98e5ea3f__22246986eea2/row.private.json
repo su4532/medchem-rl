@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_5ce1093f98e5ea3f__22246986eea2",
+  "target": "Oxysterols receptor LXR-alpha",
+  "provenance_group": "prov_7db25f072ad16aed6908",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_5ce1093f98e5ea3f__22246986eea2.json",
+  "sha256": "5ce92896c528bd20a423d770627eb8dbaef993fefc458ff574d7c10ae3387c7c",
+  "start_id": "mol_d00de730811a0b6addbb",
+  "id_key": "43a0d104d115a01f629043aab9a8165df701928bbbd752edefb771bbbb24d384",
+  "public_context": {
+    "program_goal": "Improve measured Ki potency for Oxysterols receptor LXR-alpha.",
+    "assay_description": "Experimental endpoint: Ki for Oxysterols receptor LXR-alpha. Source assay label: LXR alpha/beta Radioligand Binding Assay. Method excerpt: Compounds of the invention were assessed in a competition binding assay where different concentrations of compounds were incubated with the LXR ligand binding domain (LBD) in the presence of radiolabeled LXR ligand [3H]TO901317. The amount of the LXR-LBD that complexed with [3H]T0901317 was measured by scintillation proximity assay (SPA) employing non-specific binding of LXR-LBD to poly-lysine coated Yttrium silicate beads. Partially purified LXR α or β LBD protein (15-45 nM) was incubated at rt for 30 min with 15 nM [3H]TO901317 (25-40 Ci/mmol) and different concentrations of test compounds in 80 μL of phosphate buffered saline (PBS) buffer containing 2.5% DMSO, 1% glycerol, 2 mM EDTA, 2 mM CHAPS and 5 mM DTT in 96-well plates. The plates were shaken on an orbital shaker for 20 min and then allowed to settle for 10 more min at rt before a brief centrifugation at 2,000 rpm for 1 min. The SPA signal was measured on a MicroBeta liquid scintillation counter (Perkin Elmer, Waltham, Mass.), and the results were used for calculating IC50 values based on the total binding (DMSO control) and non-specific binding (5 μM of unlabeled TO901317) controls. The Ki values were calculated according to equation 1, where [RL] is the final concentration of [3H]TO901317 in the assay, and the Kd values of 20 nM and 10 nM of TO901317 for LBDs of LXRα and LXRβ, respectively, were determined by direct titration of the radioligand with these proteins.",
+    "assayed_protein": {
+      "organism": "Human",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 447,
+          "amino_acid_sequence": "MSLWLGAPVPDIPPDSAVELWKPGAQDASSQAQGGSSCILREEARMPHSAGGTAGVGLEAAEPTALLTRAEPPSEPTEIRPQKRKKGPAPKMLGNELCSVCGDKASGFHYNVLSCEGCKGFFRRSVIKGAHYICHSGGHCPMDTYMRRKCQECRLRKCRQAGMREECVLSEEQIRLKKLKRQEEEQAHATSLPPRASSPPQILPQLSPEQLGMIEKLVAAQQQCNRRSFSDRLRVTPWPMAPDPHSREARQQRFAHFTELAIVSVQEIVDFAKQLPGFLQLSREDQIALLKTSAIEVMLLETSRRYNPGSESITFLKDFSYNREDFAKAGLQVEFINPIFEFSRAMNELQLNDAEFALLIAISIFSADRPNVQDQLQVERLQHTYVEALHAYVSIHHPHDRLMFPRMLMKLVSLRTLSSVHSEQVFALRLQDKKLPPLLSEIWDVHE"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 33,
+  "additional_budget": 32
+}

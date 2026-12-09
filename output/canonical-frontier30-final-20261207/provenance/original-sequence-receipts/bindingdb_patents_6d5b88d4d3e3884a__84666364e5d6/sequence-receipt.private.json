@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_6d5b88d4d3e3884a:02a081f2141ca53b",
+  "target": "Mu-type opioid receptor",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_6d5b88d4d3e3884a__84666364e5d6",
+  "input_sha256": "d7f46ff9f5fd50df5bea420da24d268dbe10acce08e6a358adb387f425faa6fe",
+  "original_graph_sha256": "d7f46ff9f5fd50df5bea420da24d268dbe10acce08e6a358adb387f425faa6fe",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:4d0c1ae8d9c6ecf5ffef01bd5a16f859dac3ae273225407783296131c695c1fd",
+  "source_metadata_sha256": "02a081f2141ca53bc55101ea0ab69289a23c49f7e7b4a035df4d9eb5453ef788",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10807988/en",
+    "article_doi": "",
+    "patent": "US10807988",
+    "uniprot": [
+      "P35372"
+    ]
+  }
+}

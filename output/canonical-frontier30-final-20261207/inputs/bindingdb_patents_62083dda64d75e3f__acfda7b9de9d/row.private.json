@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_62083dda64d75e3f__acfda7b9de9d",
+  "target": "Nuclear receptor ROR-gamma",
+  "provenance_group": "prov_7683fb71cd39095eaadb",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_62083dda64d75e3f__acfda7b9de9d.json",
+  "sha256": "b144512efdcb18bd92b4b50dd442188bcfe4a644a0de35143bc5b3bda986842c",
+  "start_id": "mol_46c8809f0ca1d5ae20a6",
+  "id_key": "fac026d9ac77ff96015c30b04d180b82cb44c0563c49492de99d831e1fbd5a52",
+  "public_context": {
+    "program_goal": "Improve measured Kd potency for Nuclear receptor ROR-gamma.",
+    "assay_description": "Experimental endpoint: Kd for Nuclear receptor ROR-gamma. Source assay label: ThermoFluor Assay. Method excerpt: ThermoFluor is a fluorescence based assay that estimates ligand binding affinities by measuring the effect of a ligand on protein thermal stability (Pantoliano, M. J. (2005) Thermodynamic stability of carbonic anhydrase: measurements of binding affinity and stoichiometry using ThermoFluor. This approach is applicable to a wide variety of systems, and rigorous in theoretical interpretation through quantitation of equilibrium binding constants (KD).In a ThermoFluor experiment where protein stability is monitored as the temperature is steadily increased, an equilibrium binding ligand causes the midpoint of an unfolding transition (Tm) to occur at a higher temperature.",
+    "assayed_protein": {
+      "organism": "Human",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 518,
+          "amino_acid_sequence": "MDRAPQRQHRASRELLAAKKTHTSQIEVIPCKICGDKSSGIHYGVITCEGCKGFFRRSQRCNAAYSCTRQQNCPIDRTSRNRCQHCRLQKCLALGMSRDAVKFGRMSKKQRDSLHAEVQKQLQQRQQQQQEPVVKTPPAGAQGADTLTYTLGLPDGQLPLGSSPDLPEASACPPGLLKASGSGPSYSNNLAKAGLNGASCHLEYSPERGKAEGRESFYSTGSQLTPDRCGLRFEEHRHPGLGELGQGPDSYGSPSFRSTPEAPYASLTEIEHLVQSVCKSYRETCQLRLEDLLRQRSNIFSREEVTGYQRKSMWEMWERCAHHLTEAIQYVVEFAKRLSGFMELCQNDQIVLLKAGAMEVVLVRMCRAYNADNRTVFFEGKYGGMELFRALGCSELISSIFDFSHSLSALHFSEDEIALYTALVLINAHRPGLQEKRKVEQLQYNLELAFHHHLCKTHRQSILAKLPPKGKLRSLCSQHVERLQIFQHLHPIVVQAAFPPLYKELFSTETESPVGLSK"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 25,
+  "additional_budget": 24
+}

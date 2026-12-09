@@ -1,0 +1,21 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_2fa9b3eda92cfd80:2f4e2dd05945b932",
+  "target": "Tyrosine-protein kinase JAK3",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_2fa9b3eda92cfd80__56298af6bf99",
+  "input_sha256": "f227247222be36032f00be181bb6e7c5cd35c49e290d586a55ad9e939acceb50",
+  "original_graph_sha256": "f227247222be36032f00be181bb6e7c5cd35c49e290d586a55ad9e939acceb50",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:18a68eca96f64db10c5b38e1f1bf1b013e7dd5091fad780578010a93474da833",
+  "source_metadata_sha256": "2f4e2dd05945b932f72edb829ac81682e9bc992fae97e44bef4fe97af5e917e9",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9556187/en",
+    "article_doi": "",
+    "patent": "US9556187",
+    "uniprot": [
+      "P52333",
+      "A0A024R7M7"
+    ]
+  }
+}

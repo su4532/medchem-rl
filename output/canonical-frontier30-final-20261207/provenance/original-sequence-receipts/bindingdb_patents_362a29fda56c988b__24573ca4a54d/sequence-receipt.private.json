@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_362a29fda56c988b:703e278760ea3b85",
+  "target": "Diacylglycerol kinase alpha",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_362a29fda56c988b__24573ca4a54d",
+  "input_sha256": "7433e3b87f0bf93a503ee6233fc7c7b78eac11a22d217a2dd4c8df7b32802573",
+  "original_graph_sha256": "7433e3b87f0bf93a503ee6233fc7c7b78eac11a22d217a2dd4c8df7b32802573",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:0d10acbf3c720b873460e19c59a2c62810e91b83e6d06f5477d2a48f5cfb90cf",
+  "source_metadata_sha256": "703e278760ea3b85b4512867cf515fd9c90c68b2f5fc8c696cde985e705d1b3f",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US20240270751/en",
+    "article_doi": "",
+    "patent": "US20240270751",
+    "uniprot": [
+      "P23743"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_1c469893c88fa0a1__dc0845c802bc",
+  "target": "Nuclear receptor ROR-gamma",
+  "provenance_group": "prov_f529fb04d77315f378bd",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_1c469893c88fa0a1__dc0845c802bc.json",
+  "sha256": "e7bcf55adbdb6e4417874955ce4e6ae5d87992dbc3d52fd27bf0fa105537524e",
+  "start_id": "mol_598bad60d043fb8e03ef",
+  "id_key": "71df2a94eb4e6dd1a9c53de0fbdd1b37a2454c9ad84d63da6cc7ec1ebbdabb85",
+  "public_context": {
+    "program_goal": "Improve measured Kd potency for Nuclear receptor ROR-gamma.",
+    "assay_description": "Experimental endpoint: Kd for Nuclear receptor ROR-gamma. Source assay label: ThermoFluor Assay. Method excerpt: 1,8-ANS (Invitrogen) was used as a fluorescent dye. Protein and compound solutions are dispensed into black 384-well polypropylene PCR microplates (Abgene) and overlayed with silicone oil (1 μL, Fluka, type DC 200) to prevent evaporation.Bar-coded assay plates are robotically loaded onto a thermostatically controlled PCR-type thermal block and then heated at a typical ramp-rate of 1° C./min for all experiments. Fluorescence was measured by continuous illumination with UV light (Hamamatsu LC6) supplied via fiber optic and filtered through a band-pass filter (380-400 nm; >6 OD cutoff). Fluorescence emission of the entire 384-well plate was detected by measuring light intensity using a CCD camera (Sensys, Roper Scientific) filtered to detect 500±25 nm, resulting in simultaneous and independent readings of all 384 wells. Images were collected at each temperature, and the sum of the pixel intensity in a given area of the assay plate was recorded versus temperature. Reference wells contained RORγt without compounds, and the assay conditions were as follows: 0.065 mg/mL RORγt 60 μM 1,8-ANS 100 mM Hepes, pH 7.0 10 mM NaCl 2.5 mM GSH 0.002% Tween-20",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 518,
+          "amino_acid_sequence": "MDRAPQRQHRASRELLAAKKTHTSQIEVIPCKICGDKSSGIHYGVITCEGCKGFFRRSQRCNAAYSCTRQQNCPIDRTSRNRCQHCRLQKCLALGMSRDAVKFGRMSKKQRDSLHAEVQKQLQQRQQQQQEPVVKTPPAGAQGADTLTYTLGLPDGQLPLGSSPDLPEASACPPGLLKASGSGPSYSNNLAKAGLNGASCHLEYSPERGKAEGRESFYSTGSQLTPDRCGLRFEEHRHPGLGELGQGPDSYGSPSFRSTPEAPYASLTEIEHLVQSVCKSYRETCQLRLEDLLRQRSNIFSREEVTGYQRKSMWEMWERCAHHLTEAIQYVVEFAKRLSGFMELCQNDQIVLLKAGAMEVVLVRMCRAYNADNRTVFFEGKYGGMELFRALGCSELISSIFDFSHSLSALHFSEDEIALYTALVLINAHRPGLQEKRKVEQLQYNLELAFHHHLCKTHRQSILAKLPPKGKLRSLCSQHVERLQIFQHLHPIVVQAAFPPLYKELFSTETESPVGLSK"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 121,
+  "additional_budget": 120
+}

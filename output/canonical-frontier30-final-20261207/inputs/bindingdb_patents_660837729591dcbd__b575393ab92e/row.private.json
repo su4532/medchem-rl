@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_660837729591dcbd__b575393ab92e",
+  "target": "Potassium channel subfamily K member 3",
+  "provenance_group": "prov_cf4d5438af5d36d6e61a",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_660837729591dcbd__b575393ab92e.json",
+  "sha256": "52a4d9ae2200e01294be526978443546b845ca79653882bf04fabb0743827c9a",
+  "start_id": "mol_2e1290bc5ea5f418da29",
+  "id_key": "c55159b95f8f142854b8a20e88651ed65954184f06699ded1036516d87e5e47c",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Potassium channel subfamily K member 3.",
+    "assay_description": "Experimental endpoint: IC50 for Potassium channel subfamily K member 3. Source assay label: TASK-1 Inhibiition Assay. Method excerpt: Oocytes were continuously superfused with ND96 buffer containing 96 mM sodium chloride, 2 mM potassium chloride, 1.8 mM calcium chloride, 1 mM magnesium chloride, 5 mM 4-(2-hydroxyethyl)-piperazine-1-ethanesulfonic acid (HEPES; pH adjusted to 7.4 with sodium hydroxide).",
+    "assayed_protein": {
+      "organism": "Human",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 394,
+          "amino_acid_sequence": "MKRQNVRTLALIVCTFTYLLVGAAVFDALESEPELIERQRLELRQQELRARYNLSQGGYEELERVVLRLKPHKAGVQWRFAGSFYFAITVITTIGYGHAAPSTDGGKVFCMFYALLGIPLTLVMFQSLGERINTLVRYLLHRAKKGLGMRRADVSMANMVLIGFFSCISTLCIGAAAFSHYEHWTFFQAYYYCFITLTTIGFGDYVALQKDQALQTQPQYVAFSFVYILTGLTVIGAFLNLVVLRFMTMNAEDEKRDAEHRALLTRNGQAGGGGGGGSAHTTDTASSTAAAGGGGFRNVYAEVLHFQSMCSCLWYKSREKLQYSIPMIIPRDLSTSDTCVEQSHSSPGGGGRYSDTPSRRCLCSGAPRSAISSVSTGLHSLSTFRGLMKRRSSV"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 54,
+  "additional_budget": 53
+}

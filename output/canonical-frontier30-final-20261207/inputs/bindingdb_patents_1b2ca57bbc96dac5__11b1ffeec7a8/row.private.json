@@ -1,0 +1,16 @@
+{
+  "environment_id": "bindingdb_patents_1b2ca57bbc96dac5__11b1ffeec7a8",
+  "target": "RSV A2 cellular plaque reduction",
+  "provenance_group": "prov_99dfa9f2ea91e74fd17f",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_1b2ca57bbc96dac5__11b1ffeec7a8.json",
+  "sha256": "a33d3fcd97348015027953e7121a689a46037bc280900c7ecb436bce8fae64c9",
+  "start_id": "mol_9d2100087a968bdd0821",
+  "id_key": "2af1ed7b29e06abfbfd60fe55fd322592ff25794166ad9ee5b87144d7529aff6",
+  "public_context": {
+    "program_goal": "Improve measured EC50 for reducing RSV A2 plaque formation.",
+    "assay_description": "Cell-based assay measuring the reduction in RSV A2 plaque counts. A direct protein target is unassigned."
+  },
+  "budget_percent": 30,
+  "total_budget": 27,
+  "additional_budget": 26
+}

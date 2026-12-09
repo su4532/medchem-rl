@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_1d27d25b075e3379__e440e02cf846",
+  "target": "Galectin-1",
+  "provenance_group": "prov_40b12c6654810ff209eb",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_1d27d25b075e3379__e440e02cf846.json",
+  "sha256": "d8213dbf7dbc6b7842eda571c05b9c99db67a2675b9e328c03961669a7c74236",
+  "start_id": "mol_1aee3462ad46cde850dd",
+  "id_key": "dfb8c51df501a3c04667884fac2ecad63b2844d613aaec6ef1d5b830e0b0fae1",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Galectin-1.",
+    "assay_description": "Experimental endpoint: IC50 for Galectin-1. Source assay label: Inhibitory Activity Assay. Method excerpt: This spectrophotometric assay measures the binding of biotinylated human Gal-3 (hGal-3) or human Gal-1 (hGal-1), respectively, to a microplate-adsorbed glycoprotein, asialofetuin (ASF) (Proc Natl Acad Sci USA. 2013 Mar. 26; 110(13):5052-7.). Alternatively, and preferably, a human Gal-1 version in which all six cysteines are substituted by serines may be used.Briefly, compounds are serially diluted in DMSO (working dilutions). ASF-coated 384 well plates are supplemented with 22.8 μL/well of biotinylated hGal-3 or hGal-1 in assay buffer (i.e. 300-1000 ng/mL biotinylated hGal-3 or hGal-1) to which 1.2 μL of compound working dilutions are added and mixed.Plates are incubated for 3 hours at 4° C., then washed with cold assay buffer (3×50 uL), incubated for 1 hour with 25 μL/well of a streptavidin-peroxidase solution (diluted in assay buffer to 80 ng/mL) at 4° C., followed by further washing steps with assay buffer (3×50 uL). Finally, 25 μL/well of ABTS substrate is added.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 135,
+          "amino_acid_sequence": "MACGLVASNLNLKPGECLRVRGEVAPDAKSFVLNLGKDSNNLCLHFNPRFNAHGDANTIVCNSKDGGAWGTEQREAVFPFQPGSVAEVCITFDQANLTVKLPDGYEFKFPNRLNLEAINYMAADGDFKIKCVAFD"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 68,
+  "additional_budget": 67
+}

@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_1d09464dda1574c7:202c02a3c0356af5",
+  "target": "Prostaglandin E synthase",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_1d09464dda1574c7__d67a00369083",
+  "input_sha256": "971670314a36b287916e18f917a9f3e73a7087815c3cc70f91e8a9e570d0e3b9",
+  "original_graph_sha256": "971670314a36b287916e18f917a9f3e73a7087815c3cc70f91e8a9e570d0e3b9",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:9a6c36f97d2978c36c6849f92aecb662c49a836a2ff32e4acf0271732633dff1",
+  "source_metadata_sha256": "202c02a3c0356af5bc73cf023dbfa539cd43c2a1df2f16c1213117e1995c5398",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9732066/en",
+    "article_doi": "",
+    "patent": "US9732066",
+    "uniprot": [
+      "O14684"
+    ]
+  }
+}

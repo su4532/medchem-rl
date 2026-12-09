@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_1c43e5836d853976:d063620a7320f26c",
+  "target": "VIM-1 protein",
+  "organism": "Pseudomonas aeruginosa",
+  "environment_id": "bindingdb_patents_1c43e5836d853976__26d647fbb388",
+  "input_sha256": "85803d953cd668cd8e51b96c9442fb4849d755aae01d7da0d6c9929ded478f73",
+  "original_graph_sha256": "85803d953cd668cd8e51b96c9442fb4849d755aae01d7da0d6c9929ded478f73",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:daf734d2eac5704af1d0a758f7a698256cff5fd18deb042dce053c1f04ad7bac",
+  "source_metadata_sha256": "d063620a7320f26c5ad5095db7c25488832b2ae66e56ae38933bf5ddef86d9bc",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10227331/en",
+    "article_doi": "",
+    "patent": "US10227331",
+    "uniprot": [
+      "Q9XAY4"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_a220d23028784dd6:a220d23028784dd6",
+  "target": "Receptor-interacting serine/threonine-protein kinase 1",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_a220d23028784dd6__2febea235346",
+  "input_sha256": "1accc5fb9f88455451582e84cd2f7b5830e690e4a3e1b1adbf6273580f22a6bf",
+  "original_graph_sha256": "1accc5fb9f88455451582e84cd2f7b5830e690e4a3e1b1adbf6273580f22a6bf",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:a5738db82a0d8d4b3b1be01d61879e9adcd8fef0377366ac0d930a850c227edc",
+  "source_metadata_sha256": "a220d23028784dd63dbb81413c3d23cd748da554d3e83228a15b0379c14c4c7f",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US11618753/en",
+    "article_doi": "",
+    "patent": "US11618753",
+    "uniprot": [
+      "Q13546",
+      "A0A024QZU0"
+    ]
+  }
+}

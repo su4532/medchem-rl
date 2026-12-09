@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_4b24553700afee85:4b24553700afee85",
+  "target": "Plasma kallikrein",
+  "organism": "Human",
+  "environment_id": "bindingdb_patents_4b24553700afee85__7f8c161b7b01",
+  "input_sha256": "64359ad26f4c9988c444aa5604493d2527fa8730ac9e7116042a211eef6a133c",
+  "original_graph_sha256": "64359ad26f4c9988c444aa5604493d2527fa8730ac9e7116042a211eef6a133c",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:735b69251824d81bd1f525b6810fe2c564a24562435b15a15a40f31075c74cf7",
+  "source_metadata_sha256": "4b24553700afee85e737de162f9eea258155f15719314eb1d288c7c8cdbfa411",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9738655/en",
+    "article_doi": "",
+    "patent": "US9738655",
+    "uniprot": [
+      "P03952"
+    ]
+  }
+}

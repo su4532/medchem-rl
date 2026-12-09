@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3",
+  "target": "Receptor tyrosine-protein kinase erbB-2",
+  "provenance_group": "prov_7b3def4bccecbf7d4111",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3.json",
+  "sha256": "bf05cf6f0aa5bdbd28b5c378911da9717ecc5af6aab9f7f492376eb28f217d21",
+  "start_id": "mol_6407faff7c238fb071ba",
+  "id_key": "9b55d624b1b67b897bb5c5e592194c8780b0dd8bae2bfea9a6219e3832e9376c",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Receptor tyrosine-protein kinase erbB-2.",
+    "assay_description": "Experimental endpoint: IC50 for Receptor tyrosine-protein kinase erbB-2. Source assay label: ErbB Enzyme Assay. Method excerpt: The kinases were incubated with 250 nM TK-substrate biotin (CisBio, part of cat #62TK0PEC) at 1 mM ATP along with test compounds in a buffer consisting of 25 mM HEPES, pH 7.4, 10 mM MgCl2, 0.01% Triton X-100, and 2% DMSO in a volume of 8 uL. Compounds were prepared as a three-fold serial dilution in DMSO and added to the assay to give the appropriate final concentration. After 30-minute incubation at 22 C., the reaction was quenched by adding 8 uL of quench solution containing 62.5 nM Sa-XL665 and 0.25x TK-Ab-Cryptate in HTRF detection buffer (all from CisBio, part of cat #62TK0PEC). After a 1-hour incubation at 22 C., the extent of reaction was determined using a PerkinElmer EnVision multimode plate reader via HTRF dual wavelength detection, and the percent of control (POC) was calculated using a ratiometric emission factor.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 1255,
+          "amino_acid_sequence": "MELAALCRWGLLLALLPPGAASTQVCTGTDMKLRLPASPETHLDMLRHLYQGCQVVQGNLELTYLPTNASLSFLQDIQEVQGYVLIAHNQVRQVPLQRLRIVRGTQLFEDNYALAVLDNGDPLNNTTPVTGASPGGLRELQLRSLTEILKGGVLIQRNPQLCYQDTILWKDIFHKNNQLALTLIDTNRSRACHPCSPMCKGSRCWGESSEDCQSLTRTVCAGGCARCKGPLPTDCCHEQCAAGCTGPKHSDCLACLHFNHSGICELHCPALVTYNTDTFESMPNPEGRYTFGASCVTACPYNYLSTDVGSCTLVCPLHNQEVTAEDGTQRCEKCSKPCARVCYGLGMEHLREVRAVTSANIQEFAGCKKIFGSLAFLPESFDGDPASNTAPLQPEQLQVFETLEEITGYLYISAWPDSLPDLSVFQNLQVIRGRILHNGAYSLTLQGLGISWLGLRSLRELGSGLALIHHNTHLCFVHTVPWDQLFRNPHQALLHTANRPEDECVGEGLACHQLCARGHCWGPGPTQCVNCSQFLRGQECVEECRVLQGLPREYVNARHCLPCHPECQPQNGSVTCFGPEADQCVACAHYKDPPFCVARCPSGVKPDLSYMPIWKFPDEEGACQPCPINCTHSCVDLDDKGCPAEQRASPLTSIISAVVGILLVVVLGVVFGILIKRRQQKIRKYTMRRLLQETELVEPLTPSGAMPNQAQMRILKETELRKVKVLGSGAFGTVYKGIWIPDGENVKIPVAIKVLRENTSPKANKEILDEAYVMAGVGSPYVSRLLGICLTSTVQLVTQLMPYGCLLDHVRENRGRLGSQDLLNWCMQIAKGMSYLEDVRLVHRDLAARNVLVKSPNHVKITDFGLARLLDIDETEYHADGGKVPIKWMALESILRRRFTHQSDVWSYGVTVWELMTFGAKPYDGIPAREIPDLLEKGERLPQPPICTIDVYMIMVKCWMIDSECRPRFRELVSEFSRMARDPQRFVVIQNEDLGPASPLDSTFYRSLLEDDDMGDLVDAEEYLVPQQGFFCPDPAPGAGGMVHHRHRSSSTRSGGGDLTLGLEPSEEEAPRSPLAPSEGAGSDVFDGDLGMGAAKGLQSLPTHDPSPLQRYSEDPTVPLPSETDGYVAPLTCSPQPEYVNQPDVRPQPPSPREGPLPAARPAGATLERPKTLSPGKNGVVKDVFAFGGAVENPEYLTPQGGAAPQPHPPPAFSPAFDNLYYWDQDPPERGAPPSTFKGTPTAENPEYLGLDVPV"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 97,
+  "additional_budget": 96
+}

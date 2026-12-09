@@ -1,0 +1,16 @@
+{
+  "environment_id": "bindingdb_patents_4d72dfe160f98214__6040aed42b61",
+  "target": "p38alpha-dependent MK2 activation (coupled biochemical assay)",
+  "provenance_group": "prov_506b44490539c5e33aad",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl-aditya/rl_rtg_sweep_20261204/panel/environments/bindingdb_patents_4d72dfe160f98214__6040aed42b61.json.gz",
+  "sha256": "c991d153050dc33243922c15ab862ac8d781a6194f8c21734f3e18465cbff519",
+  "start_id": "mol_56b8a7365629d2eb6285",
+  "id_key": "d1351169db44952c546a682754635b64997c725d13f69e6d87411d9b53b7b38e",
+  "public_context": {
+    "program_goal": "Improve measured potency for p38alpha-dependent MK2 activation (coupled biochemical assay).",
+    "assay_description": "The objective is to recover compounds that inhibit p38alpha-dependent MK2 activation in a coupled biochemical assay. Active p38alpha phosphorylates and activates MK2; activated MK2 then phosphorylates an HSP27 peptide substrate. Test compounds are preincubated with MK2 and active p38alpha, and inhibition is quantified from the downstream HSP27 phosphorylation signal. The endpoint is a functional IC50 for the coupled assay: lower IC50 corresponds to greater apparent inhibitory potency. The physical protein or complex pocket bound by each compound is not assigned by this assay, so activity must not be represented as verified direct binding to one protein."
+  },
+  "budget_percent": 30,
+  "total_budget": 96,
+  "additional_budget": 95
+}

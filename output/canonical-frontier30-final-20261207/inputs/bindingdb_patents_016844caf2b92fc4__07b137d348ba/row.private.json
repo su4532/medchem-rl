@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_016844caf2b92fc4__07b137d348ba",
+  "target": "P2X purinoceptor 7",
+  "provenance_group": "prov_e1b0468b8feaf3b066b3",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/inkling-frontier-20261204/panel/environments/bindingdb_patents_016844caf2b92fc4__07b137d348ba.json.gz",
+  "sha256": "2ca92d6edfcedc53b348dfe13c43cd8ad893375d9dffc07e98b8957cabcf85ca",
+  "start_id": "mol_5f13b620cb945f0bb819",
+  "id_key": "0395f05dacf19374ff3bf83b301907fd635e704ef7bc8860f703d4782908b017",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for P2X purinoceptor 7.",
+    "assay_description": "Experimental endpoint: IC50 for P2X purinoceptor 7. Source assay label: Binding Assay. Method excerpt: Cell culture: 293 HEK cells, stably transfected with plasmids capable of expressing human P2X7 receptor, were cultured by standard methods. Cells were plated to cell density of approximately 15,000 cells/well in 384-well assay plates (50 μl/well) with 1.5% low serum media (DMEM, 1.5% BCS, 1% L-glut (2 mM), 1% P/S).293 HEK cells, stably transfected with plasmids capable of expressing rat or mouse P2X7 receptor, were cultured by standard methods. Cells were plated to cell density of approximately 15,000 cells/well in 384-well assay plates (50 μl/well) with 1.5% low serum media (DMEM, 1.5% FBS, 1% L-glut (2 mM), 10 mM HEPES, 1% P/S). Cells were plated 24 hours prior to assay. Cells expressing human, rat or mouse P2X7 receptor were assayed in the following manner.Fluorescent Imaging Plate Reader (FLIPR) assay: Briefly, 293-human or mouse P2X7 stable cells were incubated in sucrose buffer, pH 7.4 [KCl (5 mM), NaH2PO4.2H2O (9.6 mM), HEPES (25 mM), sucrose (280 mM), glucose (5 mM), CaCl2 (0.5 mM), and probenecid (0.1425 g in 3 mL 1N NaOH was added for 500 mL solution)] in 384-well plates.293-rat P2X7 stable cells were incubated in HHPB (pH 7.4) [consisting of Hank's BSS (1×); HEPES (pH 7.4) (20 mM) (Sigma); probenecid (0.710 g/5 mL 1N NaOH) (Sigma); and BSA (0.05%) (Roche) which was added after the pH had been adjusted] in 384-well plates. Cell plates were removed from the 37° C. incubator, the media discarded and then 30 μL of dye was added to each well. Plates were placed in the 37° C., non-CO2 incubator for 30 minutes and then room temperature for 30 minutes.",
+    "assayed_protein": {
+      "organism": "Human",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 595,
+          "amino_acid_sequence": "MPACCSCSDVFQYETNKVTRIQSMNYGTIKWFFHVIIFSYVCFALVSDKLYQRKEPVISSVHTKVKGIAEVKEEIVENGVKKLVHSVFDTADYTFPLQGNSFFVMTNFLKTEGQEQRLCPEYPTRRTLCSSDRGCKKGWMDPQSKGIQTGRCVVYEGNQKTCEVSAWCPIEAVEEAPRPALLNSAENFTVLIKNNIDFPGHNYTTRNILPGLNITCTFHKTQNPQCPIFRLGDIFRETGDNFSDVAIQGGIMGIEIYWDCNLDRWFHHCRPKYSFRRLDDKTTNVSLYPGYNFRYAKYYKENNVEKRTLIKVFGIRFDILVFGTGGKFDIIQLVVYIGSTLSYFGLAAVFIDFLIDTYSSNCCRSHIYPWCKCCQPCVVNEYYYRKKCESIVEPKPTLKYVSFVDESHIRMVNQQLLGRSLQDVKGQEVPRPAMDFTDLSRLPLALHDTPPIPGQPEEIQLLRKEATPRSRDSPVWCQCGSCLPSQLPESHRCLEELCCRKKPGACITTSELFRKLVLSRHVLQFLLLYQEPLLALDVDSTNSRLRHCAYRCYATWRFGSQDMADFAILPSCCRWRIRKEFPKSEGQYSGFKSPY"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 35,
+  "additional_budget": 34
+}

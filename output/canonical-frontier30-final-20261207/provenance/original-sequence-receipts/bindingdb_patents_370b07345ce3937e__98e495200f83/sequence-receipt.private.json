@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_370b07345ce3937e:989daa52273d34e1",
+  "target": "Dual specificity tyrosine-phosphorylation-regulated kinase 1A",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_370b07345ce3937e__98e495200f83",
+  "input_sha256": "7897070a49bb5278d30241f823ba1711f354d5d3f250c01a1ac0c59ac9b148e8",
+  "original_graph_sha256": "7897070a49bb5278d30241f823ba1711f354d5d3f250c01a1ac0c59ac9b148e8",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:ca8783b8053e1373c8358af24d59933449f4a63bbae1a5f44f9b3c81490c6c7f",
+  "source_metadata_sha256": "989daa52273d34e1263fe0ca5e4930768846eacffacd656aeeb2148015072469",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US11174244/en",
+    "article_doi": "",
+    "patent": "US11174244",
+    "uniprot": [
+      "Q13627"
+    ]
+  }
+}

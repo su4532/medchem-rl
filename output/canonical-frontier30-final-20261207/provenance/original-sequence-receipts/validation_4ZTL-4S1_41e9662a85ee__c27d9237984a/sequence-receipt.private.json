@@ -1,0 +1,53 @@
+{
+  "environment": {
+    "assignment_id": "validation_4ZTL-4S1_41e9662a85ee:9e2de239e33a7e64",
+    "binding": "Exact frozen file hash; target-chain candidates linked through source-pool metadata.",
+    "environment_id": "validation_4ZTL-4S1_41e9662a85ee__c27d9237984a",
+    "input_path": "medchem-rl-aditya/rl_rtg_sweep_20261204/panel/environments/validation_4ZTL-4S1_41e9662a85ee__c27d9237984a.json.gz",
+    "input_sha256": "5bf9eb9c7a3c2d0e46460fd7f7330506bfad6ca5a81d3f208a0ff3931e2fe5cb",
+    "scope": "frozen_benchmark_panel"
+  },
+  "target": "Interleukin-1 receptor-associated kinase 4",
+  "organism": "Homo sapiens",
+  "context_mode": "protein_sequences",
+  "status": "resolved_by_user",
+  "chains": [
+    {
+      "sequence_id": "sha256:d1e98792da352b2d83ccca532e6144d5e51ae1b39a9c272494a4c18a7d3ec3fd",
+      "amino_acid_sequence": "MNKPITPSTYVRCLNVGLIRKLSDFIDPQEGWKKLAVAIKKPSGDDRYNQFHIRRFEALLQTGKSPTSELLFDWGTTNCTVGDLVDLLIQNEFFAPASLLLPDAVPKTANTLPSKEAITVQQKQMPFCDKDRTLMTPVQNLEQSYMPPDSSSPENKSLEVSDTRFHSFSFYELKNVTNNFDERPISVGGNKMGEGGFGVVYKGYVNNTTVAVKKLAAMVDITTEELKQQFDQEIKVMAKCQHENLVELLGFSSDGDDLCLVYVYMPNGSLLDRLSCLDGTPPLSWHMRCKIAQGAANGINFLHENHHIHRDIKSANILLDEAFTAKISDFGLARASEKFAQTVMTSRIVGTTAYMAPEALRGEITPKSDIYSFGVVLLEIITGLPAVDEHREPQLLLDIKEEIEDEEKTIEDYIDKKMNDADSTSVEAMYSVASQCLHEKKNKRPDIKKVQQLLQEMTAS",
+      "length": 460
+    }
+  ],
+  "public_scope": "Researcher-selected full-length human IRAK4 1-460 (Q9NWZ3). Patent assay used GST-tagged IRAK4 from SignalChem; whether the assayed protein was full-length or a catalytic domain is unverified. GST and linkers are omitted.",
+  "issues": [
+    "full_length_reference_selected_by_user_assay_boundaries_unverified",
+    "assay_GST_tag_and_linker_not_included"
+  ],
+  "resolution": {
+    "decision": "Use the full 460-aa human IRAK4 reference as explicitly requested; exact SignalChem product boundaries are not established.",
+    "authority": "Explicit user choices in this side conversation on December 6, 2026, following patent and supplier review.",
+    "recorded_date": "2026-12-06",
+    "chains": [
+      {
+        "name": "IRAK4",
+        "accession": "Q9NWZ3",
+        "bounds": [
+          1,
+          460
+        ]
+      }
+    ],
+    "sources": [
+      "https://patents.google.com/patent/US9221809B2/en"
+    ],
+    "sequence_sha256": [
+      "d1e98792da352b2d83ccca532e6144d5e51ae1b39a9c272494a4c18a7d3ec3fd"
+    ]
+  },
+  "registry_hashes": {
+    "overrides.json": "09a5cd963631e1822da83af10420e8d1213b3d2d06f7b9d250ba43c32b47dc4d",
+    "assignments.json": "f34dc8532777e5262c92ff14af0c9fe9c0fe32c6d83748c33e6c500b87fc64d7",
+    "sequences.json": "ea3384aad32a15d24e2ed7fa30ebb0beff28ee1f8676dcd4fc393673a606a9f7",
+    "environments.jsonl": "e17606d7a02da89b35231007631d659a6b8d45ba5bd801d7b6dc5daf79997627"
+  }
+}

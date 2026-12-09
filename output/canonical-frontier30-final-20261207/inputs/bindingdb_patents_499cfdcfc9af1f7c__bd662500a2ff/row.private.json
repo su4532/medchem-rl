@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_499cfdcfc9af1f7c__bd662500a2ff",
+  "target": "Cathepsin D",
+  "provenance_group": "prov_84948ed1fbf71c26a037",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_499cfdcfc9af1f7c__bd662500a2ff.json",
+  "sha256": "e9dbc9ed93337e42fd4945e99446bcdd8a568551a2f9ccaffcdb4e6baa7e6381",
+  "start_id": "mol_9bfbd7af3a992ceeac7d",
+  "id_key": "faea47b7536015092137ade0e776adca889271e4b6522e8e28269fcb74535fe4",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Cathepsin D.",
+    "assay_description": "Experimental endpoint: IC50 for Cathepsin D. Source assay label: In Vitro Enzymatic Cathepsin D (Cat D) FRET (Fluorescence Resonance Energy Transfer) Assay. Method excerpt: Recombinant Cat D was expressed in CHO cells. The assay buffer for CatD is 0.05M citrate pH 3.5, 10% DMSO final, 5 mM CHAPS. The CatD enzyme (9 nM) is pre-incubated for one hour with inhibitors, typically in about 1 uL of DMSO according to a serial dilution, is added thereto. The assays are effectively started by the addition of different FRET substrates (20 nM for CatD) and the combination is incubated for one hour. The FRET assay is terminated with by addition of Tris buffer, which raises the pH to neutrality, and the fluorescence is determined. The FRET substrate is a peptide with commercially available fluorophore and quencher, on opposite sides of the BACE cleavage site. Proteolytic cleavage of the FRET substrate releases quenching of fluorescence (CatD excitation 500 nm and emission 580 nm).Alternatively, a CatD assay may also be run according to the procedure described in the article, Characterization of new fluorgenic substrates for the rapid and sensitive assay of cathepsin E and cathepsin D, J.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 412,
+          "amino_acid_sequence": "MQPSSLLPLALCLLAAPASALVRIPLHKFTSIRRTMSEVGGSVEDLIAKGPVSKYSQAVPAVTEGPIPEVLKNYMDAQYYGEIGIGTPPQCFTVVFDTGSSNLWVPSIHCKLLDIACWIHHKYNSDKSSTYVKNGTSFDIHYGSGSLSGYLSQDTVSVPCQSASSASALGGVKVERQVFGEATKQPGITFIAAKFDGILGMAYPRISVNNVLPVFDNLMQQKLVDQNIFSFYLSRDPDAQPGGELMLGGTDSKYYKGSLSYLNVTRKAYWQVHLDQVEVASGLTLCKEGCEAIVDTGTSLMVGPVDEVRELQKAIGAVPLIQGEYMIPCEKVSTLPAITLKLGGKGYKLSPEDYTLKVSQAGKTLCLSGFMGMDIPPPSGPLWILGDVFIGRYYTVFDRDNNRVGFAEAARL"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 56,
+  "additional_budget": 55
+}

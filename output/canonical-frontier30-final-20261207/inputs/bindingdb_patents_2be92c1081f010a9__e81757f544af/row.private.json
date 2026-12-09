@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+  "target": "Nuclear receptor ROR-gamma",
+  "provenance_group": "prov_52755ae4544105758f6b",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_2be92c1081f010a9__e81757f544af.json",
+  "sha256": "125433974af99240b205909f40d5e68a6c8623436eadd1aea6738a0abe9353b5",
+  "start_id": "mol_007f8ac8d648248ed96d",
+  "id_key": "fc4571ab65a2a665bbbbc4ce62351ea4c44a36d58ffce37e301ed7351bdba588",
+  "public_context": {
+    "program_goal": "Improve measured Kd potency for Nuclear receptor ROR-gamma.",
+    "assay_description": "Experimental endpoint: Kd for Nuclear receptor ROR-gamma. Source assay label: ThermoFluor Assay. Method excerpt: ThermoFluor experiments were carried out using instruments owned by Janssen Research and Development, L.L.C. through its acquisition of 3-Dimensional Pharmaceuticals, Inc. 1,8-ANS (Invitrogen) was used as a fluorescent dye. Bar-coded assay plates are robotically loaded onto a thermostatically controlled PCR-type thermal block and then heated at a typical ramp-rate of 1° C./min for all experiments. Fluorescence was measured by continuous illumination with UV light (Hamamatsu LC6) supplied via fiber optic and filtered through a band-pass filter (380-400 nm; >6 OD cutoff). Fluorescence emission of the entire 384-well plate was detected by measuring light intensity using a CCD camera (Sensys, Roper Scientific) filtered to detect 500±25 nm, resulting in simultaneous and independent readings of all 384 wells. Images were collected at each temperature, and the sum of the pixel intensity in a given area of the assay plate was recorded versus temperature.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 518,
+          "amino_acid_sequence": "MDRAPQRQHRASRELLAAKKTHTSQIEVIPCKICGDKSSGIHYGVITCEGCKGFFRRSQRCNAAYSCTRQQNCPIDRTSRNRCQHCRLQKCLALGMSRDAVKFGRMSKKQRDSLHAEVQKQLQQRQQQQQEPVVKTPPAGAQGADTLTYTLGLPDGQLPLGSSPDLPEASACPPGLLKASGSGPSYSNNLAKAGLNGASCHLEYSPERGKAEGRESFYSTGSQLTPDRCGLRFEEHRHPGLGELGQGPDSYGSPSFRSTPEAPYASLTEIEHLVQSVCKSYRETCQLRLEDLLRQRSNIFSREEVTGYQRKSMWEMWERCAHHLTEAIQYVVEFAKRLSGFMELCQNDQIVLLKAGAMEVVLVRMCRAYNADNRTVFFEGKYGGMELFRALGCSELISSIFDFSHSLSALHFSEDEIALYTALVLINAHRPGLQEKRKVEQLQYNLELAFHHHLCKTHRQSILAKLPPKGKLRSLCSQHVERLQIFQHLHPIVVQAAFPPLYKELFSTETESPVGLSK"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 24,
+  "additional_budget": 23
+}

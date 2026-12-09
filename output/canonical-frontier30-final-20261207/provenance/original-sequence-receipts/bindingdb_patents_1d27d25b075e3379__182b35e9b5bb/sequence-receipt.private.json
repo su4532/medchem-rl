@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_1d27d25b075e3379:6d3ed9623c281f11",
+  "target": "Galectin-1",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_1d27d25b075e3379__182b35e9b5bb",
+  "input_sha256": "8ef9b27e973a8f64a68b0d2704f2c868ef7d9af4a6f118f5f956815fec91f5e5",
+  "original_graph_sha256": "8ef9b27e973a8f64a68b0d2704f2c868ef7d9af4a6f118f5f956815fec91f5e5",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:4c0cef143858b123b57fe94ba580d433ebbad7bbfb5265d8ae729c1e43be5e46",
+  "source_metadata_sha256": "6d3ed9623c281f11d1e28bc987e3daf2fc765f6c9e679b52baee285291d502d4",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US12319672/en",
+    "article_doi": "",
+    "patent": "US12319672",
+    "uniprot": [
+      "P09382"
+    ]
+  }
+}

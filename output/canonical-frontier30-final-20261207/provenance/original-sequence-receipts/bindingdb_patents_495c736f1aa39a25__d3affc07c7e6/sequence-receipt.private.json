@@ -1,0 +1,70 @@
+{
+  "environment": {
+    "assignment_id": "bindingdb_patents_495c736f1aa39a25:27116fc142d0f228",
+    "binding": "Exact frozen file hash; target-chain candidates linked through source-pool metadata.",
+    "environment_id": "bindingdb_patents_495c736f1aa39a25__d3affc07c7e6",
+    "input_path": "medchem-rl-aditya/rl_rtg_sweep_20261204/panel/environments/bindingdb_patents_495c736f1aa39a25__d3affc07c7e6.json.gz",
+    "input_sha256": "9e6a08b633743642b1ef5ca067207dec1a592e8209092cafccc9350ee74c7ae5",
+    "scope": "frozen_benchmark_panel"
+  },
+  "target": "Methylosome protein 50/Protein arginine N-methyltransferase 5",
+  "organism": "Homo sapiens",
+  "context_mode": "protein_sequences",
+  "status": "resolved_by_user",
+  "chains": [
+    {
+      "sequence_id": "sha256:cf4d5c2f5f2777021e653becdd3df22f9a72e7b521b99821a66eece1879529b0",
+      "amino_acid_sequence": "AAMAVGGAGGSRVSSGRDLNCVPEIADTLGAVAKQGFDFLCMPVFHPRFKREFIQEPAKNRPGPQTRSDLLLSGRDWNTLIVGKLSPWIRPDSKVEKIRRNSEAAMLQELNFGAYLGLPAFLLPLNQEDNTNLARVLTNHIHTGHHSSMFWMRVPLVAPEDLRDDIIENAPTTHTEEYSGEEKTWMWWHNFRTLCDYSKRIAVALEIGADLPSNHVIDRWLGEPIKAAILPTSIFLTNKKGFPVLSKMHQRLIFRLLKLEVQFIITGTNHHSEKEFCSYLQYLEYLSQNRPPPNAYELFAKGYEDYLQSPLQPLMDNLESQTYEVFEKDPIKYSQYQQAIYKCLLDRVPEEEKDTNVQVLMVLGAGRGPLVNASLRAAKQADRRIKLYAVEKNPNAVVTLENWQFEEWGSQVTVVSSDMREWVAPEKADIIVSELLGSFADNELSPECLDGAQHFLKDDGVSIPGEYTSFLAPISSSKLYNEVRACREKDRDPEAQFEMPYVVRLHNFHQLSAPQPCFTFSHPNRDPMIDNNRYCTLEFPVEVNTVLHGFAGYFETVLYQDITLSIRPETHSPGMFSWFPILFPIKQPITVREGQTICVRFWRCSNSKKVWYEWAVTAPVCSAIHNPTGRSYTIGL",
+      "length": 636
+    },
+    {
+      "sequence_id": "sha256:c7312a2b1642180ede80cdca826acea6f42a12130d7e3484d469617962d7f2ef",
+      "amino_acid_sequence": "RKETPPPLVPPAAREWNLPPNAPACMERQLEAARYRSDGALLLGASSLSGRCWAGSLWLFKDPCAAPNEGFCSAGVQTEAGVADLTWVGERGILVASDSGAVELWELDENETLIVSKFCKYEHDDIVSTVSVLSSGTQAVSGSKDICIKVWDLAQQVVLSSYRAHAAQVTCVAASPHKDSVFLSCSEDNRILLWDTRCPKPASQIGCSAPGYLPTSLAWHPQQSEVFVFGDENGTVSLVDTKSTSCVLSSAVHSQCVTGLVFSPHSVPFLASLSEDCSLAVLDSSLSELFRSQAHRDFVRDATWSPLNHSLLTTVGWDHQVVHHVVPTEPLPAPGPASVTE",
+      "length": 341
+    }
+  ],
+  "public_scope": "Chain 1: human PRMT5 2-637 (636 aa); chain 2: human MEP50/WDR77 2-342 (341 aa). Supplier describes a 4:4 assembly of four heterodimers; encode the two distinct sequences with stoichiometry metadata, not concatenation. Supplier tags (PRMT5 N-terminal StrepII/FLAG, MEP50 N-terminal His) and linkers are omitted; patent lot/catalog version is not established.",
+  "issues": [
+    "supplier_construct_reconstruction_selected_by_user_historical_lot_unverified",
+    "supplier_tags_and_linkers_not_included"
+  ],
+  "resolution": {
+    "decision": "Use the supplied Reaction Biology reconstruction: PRMT5 2-637 and MEP50 2-342; keep both chains and the historical supplier-version qualification.",
+    "authority": "Explicit user choices in this side conversation on December 6, 2026, following patent and supplier review.",
+    "recorded_date": "2026-12-06",
+    "chains": [
+      {
+        "name": "PRMT5",
+        "accession": "O14744",
+        "bounds": [
+          2,
+          637
+        ],
+        "stoichiometry": 4
+      },
+      {
+        "name": "MEP50/WDR77",
+        "accession": "Q9BQA1",
+        "bounds": [
+          2,
+          342
+        ],
+        "stoichiometry": 4
+      }
+    ],
+    "sources": [
+      "https://patents.google.com/patent/US11492351B2/en",
+      "https://www.reactionbiology.com/sites/default/files/Downloads/service-related/products/US-product-sheets/PRMT5_MEP50_Complex_.pdf"
+    ],
+    "sequence_sha256": [
+      "cf4d5c2f5f2777021e653becdd3df22f9a72e7b521b99821a66eece1879529b0",
+      "c7312a2b1642180ede80cdca826acea6f42a12130d7e3484d469617962d7f2ef"
+    ]
+  },
+  "registry_hashes": {
+    "overrides.json": "09a5cd963631e1822da83af10420e8d1213b3d2d06f7b9d250ba43c32b47dc4d",
+    "assignments.json": "f34dc8532777e5262c92ff14af0c9fe9c0fe32c6d83748c33e6c500b87fc64d7",
+    "sequences.json": "ea3384aad32a15d24e2ed7fa30ebb0beff28ee1f8676dcd4fc393673a606a9f7",
+    "environments.jsonl": "e17606d7a02da89b35231007631d659a6b8d45ba5bd801d7b6dc5daf79997627"
+  }
+}

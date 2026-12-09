@@ -1,0 +1,39 @@
+{
+  "status": "corrected_context",
+  "historical_target": "Sodium channel protein type 1 subunit alpha",
+  "target": "Human NaV1.1 with sodium-channel β1",
+  "prior_input_sha256": "c7ae9f0d4f8b71a58158a3775ec1bc4e05784808c8c7083e4e31523c221aac24",
+  "updated_input_sha256": "ac4f626ec24ff1cfee68dd24aa9c6077cfeef6ea492687817cc218aee685d879",
+  "graph_sha256": "eb2f693fcf315e1b9a7c0761528df3b703cff9de2bc12086899d0e86a57cc8a2",
+  "protein_sequences": [
+    {
+      "role": "assayed_protein",
+      "chain": "NaV1.1 α",
+      "length": 2009,
+      "sha256": "df512f038af3c758d9eec41a8fdd4311fe2b3e450ba092fd3807056cf97b40ef"
+    },
+    {
+      "role": "assayed_protein",
+      "chain": "β1",
+      "length": 218,
+      "sha256": "4ae53380337033c7826f7b5631660982682d16497df5d8bb480d0e4ba2e349f8"
+    }
+  ],
+  "context_hold": null,
+  "sources": [
+    {
+      "url": "https://paperclip.gxl.ai/citations/patents/US-10815229-B1#L2779-L2784"
+    },
+    {
+      "url": "https://paperclip.gxl.ai/citations/patents/US-11174268-B2#L3733-L3738"
+    },
+    {
+      "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-assay-corrections-20261207/evidence/sequences/P35498.json",
+      "sha256": "e2287c6ffae28f9073508a327bf973b1ac7549c10270136e33fc60ffa65d6f2e"
+    },
+    {
+      "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-assay-corrections-20261207/evidence/sequences/Q07699.json",
+      "sha256": "3ea98672d61c87af12cfcd704bf3b19134dd61d3877e610125f13ddd2bd9b86e"
+    }
+  ]
+}

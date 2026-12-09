@@ -1,0 +1,19 @@
+{
+  "status": "corrected_context",
+  "historical_target": "Genome polyprotein",
+  "target": "Hepatitis C genotype 1b pseudoparticle entry",
+  "prior_input_sha256": "f1941068a17370eeda87829fac1eee98a0044237fb2b52f980adbf4364717c59",
+  "updated_input_sha256": "0de752e0090225e6903b1da1eaa03e281df5ab1d6279d2f1e43666e3d375b15f",
+  "graph_sha256": "2c0f469df9a97fbe7b02d5c9e07b16548c828b1238698eeddfd46b63a278a860",
+  "protein_sequences": [],
+  "context_hold": null,
+  "sources": [
+    {
+      "url": "https://patents.google.com/patent/US9693997B2/en#description"
+    },
+    {
+      "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-assay-corrections-20261207/evidence/antiviral-column-check.json",
+      "sha256": "112436038e73363890150dd8978282a65880a6ae1c214108d3ba5cacbdb5cf8c"
+    }
+  ]
+}

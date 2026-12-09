@@ -1,0 +1,26 @@
+{
+  "environment_id": "bindingdb_patents_657cffc0df78d160__c4349843ad19",
+  "target": "Mast/stem cell growth factor receptor Kit [V654A]",
+  "provenance_group": "prov_1a5a8e23ec8c0e42aea8",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl-aditya/rl_rtg_sweep_20261204/panel/environments/bindingdb_patents_657cffc0df78d160__c4349843ad19.json.gz",
+  "sha256": "1c8dfc3f1baf805abdc585aa3c2c7229fc91ab327605e75843f8cdeb68a05d16",
+  "start_id": "mol_8eb50a4919b6be77087b",
+  "id_key": "ad7c99243ecbf4e0f124f80322a808c49d746a3e3304f27c2567e93b46289bc5",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Mast/stem cell growth factor receptor Kit [V654A].",
+    "assay_description": "Experimental endpoint: IC50 for Mast/stem cell growth factor receptor Kit [V654A]. Source assay label: c-Kit(V654A) Assay. Method excerpt: c-Kit(V654A) (N-terminal GST-tagged, recombinant human c-Kit, amino acids 544-end containing the V654A mutation) is incubated with 8 mM MOPS pH 7.0, 0.2 mM EDTA, 250 μM GGMEDIYEFMGGKKK, 10 mM MgAcetate and [gamma-33P-ATP](specific activity approx. 500 cpm/pmol, concentration 200 μM). The reaction is initiated by the addition of the MgATP mix. After incubation for 40 minutes at room temperature, the reaction is stopped by the addition of 3% phosphoric acid solution. 10 μL of the reaction is then spotted onto a P30 filtermat and washed three times for 5 minutes in 75 mM phosphoric acid and once in methanol prior to drying and scintillation counting.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "Human KIT residues 544-976 with V654A, 433 residues. Assay protein has an N-terminal GST tag; the supplied sequence is the KIT portion and omits unspecified GST/linker sequence.",
+      "chains": [
+        {
+          "length": 433,
+          "amino_acid_sequence": "TYKYLQKPMYEVQWKVVEEINGNNYVYIDPTQLPYDHKWEFPRNRLSFGKTLGAGAFGKVVEATAYGLIKSDAAMTVAVKMLKPSAHLTEREALMSELKVLSYLGNHMNIANLLGACTIGGPTLVITEYCCYGDLLNFLRRKRDSFICSKQEDHAEAALYKNLLHSKESSCSDSTNEYMDMKPGVSYVVPTKADKRRSVRIGSYIERDVTPAIMEDDELALDLEDLLSFSYQVAKGMAFLASKNCIHRDLAARNILLTHGRITKICDFGLARDIKNDSNYVVKGNARLPVKWMAPESIFNCVYTFESDVWSYGIFLWELFSLGSSPYPGMPVDSKFYKMIKEGFRMLSPEHAPAEMYDIMKTCWDADPLKRPTFKQIVQLIEKQISESTNHIYSNLANCSPNRQKPVVDHSVRINSVGSTASSSQPLLVHDDV"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 47,
+  "additional_budget": 46
+}

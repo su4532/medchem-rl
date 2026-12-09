@@ -1,0 +1,1170 @@
+{
+  "run_id": "canonical-frontier30-final-20261207",
+  "output_root": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207",
+  "canonical_manifest": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/manifest.private.json",
+  "canonical_manifest_sha256": "e7d3f8d5469d9c2b19d21302b3efa2bf19b85f450d261a231a860a41e2b2a741",
+  "original_plan_sha256": "35d58745cc1cdc168e7decb9d55d22814a177624b1fa57829c34f8db614c5cbf",
+  "arms": [
+    "astra-low",
+    "astra-high",
+    "luna-low",
+    "inkling"
+  ],
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "assay_budget_percent": 30,
+  "canonical_roster": [
+    "GC4_CatS_f2046a8fb04a__693632996641",
+    "bindingdb_articles_4df888214ae9f3c3__a740e4e06eee",
+    "bindingdb_articles_e9335a0f93df3e7c__efe7e798db70",
+    "bindingdb_articles_f702cc02131ca2dc__7edf53104dcc",
+    "bindingdb_patents_016844caf2b92fc4__07b137d348ba",
+    "bindingdb_patents_08b14672510da8aa__aa003a3b4a8b",
+    "bindingdb_patents_09782a99b6a7445d__19ae41d50642",
+    "bindingdb_patents_09d9a4dd5ff7c4ca__54e2f3eb3011",
+    "bindingdb_patents_0b30d535e0cc6cc1__40b68a4dc1ba",
+    "bindingdb_patents_0b3b90c0db5d18aa__57ee0ec76797",
+    "bindingdb_patents_0b85b4e506735299__8087f04324ee",
+    "bindingdb_patents_0b928afb02e3f901__a7f9f974e714",
+    "bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8",
+    "bindingdb_patents_0e6389c38303c2ce__e9f87e0d7af3",
+    "bindingdb_patents_11d71f8bd0ce340e__82d6c767705e",
+    "bindingdb_patents_11e9681a4a8ebe9e__b03db44cc7fb",
+    "bindingdb_patents_13c7abdaa3acdbb9__4ba8c7265577",
+    "bindingdb_patents_14874d412d1c2b69__24b2fc78b96a",
+    "bindingdb_patents_148b070602b16f31__5587a6289dc6",
+    "bindingdb_patents_17fc3e97698f0d0f__a66801843729",
+    "bindingdb_patents_183d4d7bc57325a4__023d6bd64b50",
+    "bindingdb_patents_183d4d7bc57325a4__b3666fd44a04",
+    "bindingdb_patents_1b0883040dbd8506__059055a23d13",
+    "bindingdb_patents_1b2ca57bbc96dac5__11b1ffeec7a8",
+    "bindingdb_patents_1b51bd832d1bf058__ccbc10ea04da",
+    "bindingdb_patents_1c43e5836d853976__26d647fbb388",
+    "bindingdb_patents_1c469893c88fa0a1__dc0845c802bc",
+    "bindingdb_patents_1d09464dda1574c7__d67a00369083",
+    "bindingdb_patents_1d27d25b075e3379__182b35e9b5bb",
+    "bindingdb_patents_1d27d25b075e3379__e440e02cf846",
+    "bindingdb_patents_1e59e44eda0d7f2d__ccb832f1ee12",
+    "bindingdb_patents_1e9173734c6f1400__e9ff7fabcef5",
+    "bindingdb_patents_1f43878841238246__2fef7a243800",
+    "bindingdb_patents_202c296e5729056b__84457bbf05dc",
+    "bindingdb_patents_217cc5616e55117b__01696c87368d",
+    "bindingdb_patents_23480e13b1d599e0__da5b42581205",
+    "bindingdb_patents_23be7c8f85892cab__edb3130a391b",
+    "bindingdb_patents_2439f88cf83d5087__4d3307aa18f3",
+    "bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5",
+    "bindingdb_patents_2b708868ce11e534__01f8524ea070",
+    "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+    "bindingdb_patents_2c2e6480152be128__42810bc6cc12",
+    "bindingdb_patents_2d94a70cec9e2abd__0f655717c59f",
+    "bindingdb_patents_2e3e296bc9b3a288__13b99cff16b8",
+    "bindingdb_patents_2fa9b3eda92cfd80__56298af6bf99",
+    "bindingdb_patents_30d4647716da6ea6__c4cc04980421",
+    "bindingdb_patents_3127c86f2b18d8d9__a1e5a64f0b78",
+    "bindingdb_patents_324aa3b0f31f665c__6c65cb677d3b",
+    "bindingdb_patents_324aa3b0f31f665c__9e9bb8ac9449",
+    "bindingdb_patents_3512a7e1a259179f__558f187e519b",
+    "bindingdb_patents_3616fb861a9c2cc9__49c994c5b516",
+    "bindingdb_patents_362a29fda56c988b__24573ca4a54d",
+    "bindingdb_patents_370b07345ce3937e__98e495200f83",
+    "bindingdb_patents_37efa2a7d1082cae__1b7febc66680",
+    "bindingdb_patents_3b2ba80bce41caab__896cf7fde9b6",
+    "bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3",
+    "bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8",
+    "bindingdb_patents_40ae4ef199e5dbe4__13193ab9d943",
+    "bindingdb_patents_41885cfeb1aa62ae__67a4421f26cf",
+    "bindingdb_patents_44b6e83f17dbb5cb__9e9bb8ac9449",
+    "bindingdb_patents_47cbd3c09a1d64d8__5c66037262dc",
+    "bindingdb_patents_47d33d3ba33cab90__2217d35af2fe",
+    "bindingdb_patents_495c736f1aa39a25__d3affc07c7e6",
+    "bindingdb_patents_499cfdcfc9af1f7c__bd662500a2ff",
+    "bindingdb_patents_4a1e2f2b656229f7__c16b823d47d5",
+    "bindingdb_patents_4aa7474cf8af0960__2f1e7bba4bc4",
+    "bindingdb_patents_4aa7474cf8af0960__487672e2d0dc",
+    "bindingdb_patents_4b24553700afee85__7f8c161b7b01",
+    "bindingdb_patents_4ba51e6480b29267__fc5e0317e3ad",
+    "bindingdb_patents_4c5af70a46a893a8__da3c9d1d8b9f",
+    "bindingdb_patents_4d72dfe160f98214__6040aed42b61",
+    "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+    "bindingdb_patents_4f32f9720e8856a2__a5cc1dd214e2",
+    "bindingdb_patents_4f5aa7917815a279__c6256d504751",
+    "bindingdb_patents_4fa5151a154f2442__65537b9e5675",
+    "bindingdb_patents_4fadf2b515d89119__5b11a0512f29",
+    "bindingdb_patents_4fadf2b515d89119__7e544835db97",
+    "bindingdb_patents_5028c555ce024c56__1d04b443161c",
+    "bindingdb_patents_5028c555ce024c56__622b68146351",
+    "bindingdb_patents_502f8e78654efc4d__5b804b2dcf9c",
+    "bindingdb_patents_50587f11cdfc4e3d__74dc11118014",
+    "bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a",
+    "bindingdb_patents_5512469076f7e0b1__f541ec327d83",
+    "bindingdb_patents_55b5260931b700d7__8b973eb4acd8",
+    "bindingdb_patents_59a1196d03be83a6__b55af2a86f88",
+    "bindingdb_patents_5ce1093f98e5ea3f__22246986eea2",
+    "bindingdb_patents_5d4197f4c07f4bf2__17ae779ffb9a",
+    "bindingdb_patents_5e739d9e6b46830b__a4131df1d35d",
+    "bindingdb_patents_5ee6dbfd1335f01d__ea18a895ef7c",
+    "bindingdb_patents_6037cd9554759b59__11373fef6088",
+    "bindingdb_patents_610f5b73a8732c6e__d25ebb023e11",
+    "bindingdb_patents_614dc87f03c5b6ef__f541ec327d83",
+    "bindingdb_patents_62083dda64d75e3f__a8a12d72ebac",
+    "bindingdb_patents_62083dda64d75e3f__acfda7b9de9d",
+    "bindingdb_patents_629164d6b1a64627__1a96987921cc",
+    "bindingdb_patents_629164d6b1a64627__8706672c487b",
+    "bindingdb_patents_64aa18c6a606edfd__1dc86c2844da",
+    "bindingdb_patents_65258b647b3bcf35__1de63499a3cc",
+    "bindingdb_patents_65258b647b3bcf35__2d8e000617f5",
+    "bindingdb_patents_657cffc0df78d160__c4349843ad19",
+    "bindingdb_patents_660837729591dcbd__b575393ab92e",
+    "bindingdb_patents_67056e0541dd2074__f10f856faf9d",
+    "bindingdb_patents_68eb518faeee0dfe__b85e0bdf9a9e",
+    "bindingdb_patents_6b94b477e47e69f7__cdbd538f57d7",
+    "bindingdb_patents_6d58595b462765cc__376dbbcf6c36",
+    "bindingdb_patents_6d5b88d4d3e3884a__84666364e5d6",
+    "bindingdb_patents_76e30a0d876475b9__36f2f7414d45",
+    "bindingdb_patents_7b0d02faa8b2e6ad__f73f97c6269b",
+    "bindingdb_patents_8ab6d765dca7665b__2345c6d3706b",
+    "bindingdb_patents_8ab6d765dca7665b__fdca467c1bcc",
+    "bindingdb_patents_99fa3e1f84962929__128e68e5b911",
+    "bindingdb_patents_a220d23028784dd6__2febea235346",
+    "bindingdb_patents_a220d23028784dd6__dc237da7cdde",
+    "bindingdb_patents_b3d4788c46a5ee6a__6cb378350f3d",
+    "bindingdb_patents_b3d4788c46a5ee6a__b5c5afa60593",
+    "bindingdb_patents_b3d4788c46a5ee6a__d706f6a65a43",
+    "bindingdb_patents_c80cf23dd239fa78__9df30d234739",
+    "bindingdb_patents_f440e5ee1bcfec62__18286183fbde",
+    "validation_4OBZ-2S4_d1c95b590a60__9d887055cbb7",
+    "validation_4ZTL-4S1_41e9662a85ee__c27d9237984a",
+    "validation_5DIA-5E6_94f9e29a1085__aff407f810a8"
+  ],
+  "canonical_included": [
+    "GC4_CatS_f2046a8fb04a__693632996641",
+    "bindingdb_articles_4df888214ae9f3c3__a740e4e06eee",
+    "bindingdb_articles_e9335a0f93df3e7c__efe7e798db70",
+    "bindingdb_articles_f702cc02131ca2dc__7edf53104dcc",
+    "bindingdb_patents_016844caf2b92fc4__07b137d348ba",
+    "bindingdb_patents_08b14672510da8aa__aa003a3b4a8b",
+    "bindingdb_patents_09782a99b6a7445d__19ae41d50642",
+    "bindingdb_patents_09d9a4dd5ff7c4ca__54e2f3eb3011",
+    "bindingdb_patents_0b30d535e0cc6cc1__40b68a4dc1ba",
+    "bindingdb_patents_0b3b90c0db5d18aa__57ee0ec76797",
+    "bindingdb_patents_0b85b4e506735299__8087f04324ee",
+    "bindingdb_patents_0b928afb02e3f901__a7f9f974e714",
+    "bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8",
+    "bindingdb_patents_0e6389c38303c2ce__e9f87e0d7af3",
+    "bindingdb_patents_11d71f8bd0ce340e__82d6c767705e",
+    "bindingdb_patents_11e9681a4a8ebe9e__b03db44cc7fb",
+    "bindingdb_patents_13c7abdaa3acdbb9__4ba8c7265577",
+    "bindingdb_patents_14874d412d1c2b69__24b2fc78b96a",
+    "bindingdb_patents_148b070602b16f31__5587a6289dc6",
+    "bindingdb_patents_17fc3e97698f0d0f__a66801843729",
+    "bindingdb_patents_183d4d7bc57325a4__023d6bd64b50",
+    "bindingdb_patents_183d4d7bc57325a4__b3666fd44a04",
+    "bindingdb_patents_1b0883040dbd8506__059055a23d13",
+    "bindingdb_patents_1b2ca57bbc96dac5__11b1ffeec7a8",
+    "bindingdb_patents_1b51bd832d1bf058__ccbc10ea04da",
+    "bindingdb_patents_1c43e5836d853976__26d647fbb388",
+    "bindingdb_patents_1c469893c88fa0a1__dc0845c802bc",
+    "bindingdb_patents_1d09464dda1574c7__d67a00369083",
+    "bindingdb_patents_1d27d25b075e3379__182b35e9b5bb",
+    "bindingdb_patents_1d27d25b075e3379__e440e02cf846",
+    "bindingdb_patents_1e59e44eda0d7f2d__ccb832f1ee12",
+    "bindingdb_patents_1e9173734c6f1400__e9ff7fabcef5",
+    "bindingdb_patents_1f43878841238246__2fef7a243800",
+    "bindingdb_patents_202c296e5729056b__84457bbf05dc",
+    "bindingdb_patents_217cc5616e55117b__01696c87368d",
+    "bindingdb_patents_23480e13b1d599e0__da5b42581205",
+    "bindingdb_patents_23be7c8f85892cab__edb3130a391b",
+    "bindingdb_patents_2439f88cf83d5087__4d3307aa18f3",
+    "bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5",
+    "bindingdb_patents_2b708868ce11e534__01f8524ea070",
+    "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+    "bindingdb_patents_2c2e6480152be128__42810bc6cc12",
+    "bindingdb_patents_2d94a70cec9e2abd__0f655717c59f",
+    "bindingdb_patents_2e3e296bc9b3a288__13b99cff16b8",
+    "bindingdb_patents_2fa9b3eda92cfd80__56298af6bf99",
+    "bindingdb_patents_30d4647716da6ea6__c4cc04980421",
+    "bindingdb_patents_3127c86f2b18d8d9__a1e5a64f0b78",
+    "bindingdb_patents_324aa3b0f31f665c__6c65cb677d3b",
+    "bindingdb_patents_324aa3b0f31f665c__9e9bb8ac9449",
+    "bindingdb_patents_3512a7e1a259179f__558f187e519b",
+    "bindingdb_patents_3616fb861a9c2cc9__49c994c5b516",
+    "bindingdb_patents_362a29fda56c988b__24573ca4a54d",
+    "bindingdb_patents_370b07345ce3937e__98e495200f83",
+    "bindingdb_patents_37efa2a7d1082cae__1b7febc66680",
+    "bindingdb_patents_3b2ba80bce41caab__896cf7fde9b6",
+    "bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3",
+    "bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8",
+    "bindingdb_patents_40ae4ef199e5dbe4__13193ab9d943",
+    "bindingdb_patents_41885cfeb1aa62ae__67a4421f26cf",
+    "bindingdb_patents_44b6e83f17dbb5cb__9e9bb8ac9449",
+    "bindingdb_patents_47cbd3c09a1d64d8__5c66037262dc",
+    "bindingdb_patents_47d33d3ba33cab90__2217d35af2fe",
+    "bindingdb_patents_495c736f1aa39a25__d3affc07c7e6",
+    "bindingdb_patents_499cfdcfc9af1f7c__bd662500a2ff",
+    "bindingdb_patents_4a1e2f2b656229f7__c16b823d47d5",
+    "bindingdb_patents_4aa7474cf8af0960__2f1e7bba4bc4",
+    "bindingdb_patents_4aa7474cf8af0960__487672e2d0dc",
+    "bindingdb_patents_4b24553700afee85__7f8c161b7b01",
+    "bindingdb_patents_4ba51e6480b29267__fc5e0317e3ad",
+    "bindingdb_patents_4c5af70a46a893a8__da3c9d1d8b9f",
+    "bindingdb_patents_4d72dfe160f98214__6040aed42b61",
+    "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+    "bindingdb_patents_4f32f9720e8856a2__a5cc1dd214e2",
+    "bindingdb_patents_4f5aa7917815a279__c6256d504751",
+    "bindingdb_patents_4fa5151a154f2442__65537b9e5675",
+    "bindingdb_patents_4fadf2b515d89119__5b11a0512f29",
+    "bindingdb_patents_4fadf2b515d89119__7e544835db97",
+    "bindingdb_patents_5028c555ce024c56__1d04b443161c",
+    "bindingdb_patents_5028c555ce024c56__622b68146351",
+    "bindingdb_patents_502f8e78654efc4d__5b804b2dcf9c",
+    "bindingdb_patents_50587f11cdfc4e3d__74dc11118014",
+    "bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a",
+    "bindingdb_patents_5512469076f7e0b1__f541ec327d83",
+    "bindingdb_patents_55b5260931b700d7__8b973eb4acd8",
+    "bindingdb_patents_59a1196d03be83a6__b55af2a86f88",
+    "bindingdb_patents_5ce1093f98e5ea3f__22246986eea2",
+    "bindingdb_patents_5d4197f4c07f4bf2__17ae779ffb9a",
+    "bindingdb_patents_5e739d9e6b46830b__a4131df1d35d",
+    "bindingdb_patents_5ee6dbfd1335f01d__ea18a895ef7c",
+    "bindingdb_patents_6037cd9554759b59__11373fef6088",
+    "bindingdb_patents_610f5b73a8732c6e__d25ebb023e11",
+    "bindingdb_patents_614dc87f03c5b6ef__f541ec327d83",
+    "bindingdb_patents_62083dda64d75e3f__a8a12d72ebac",
+    "bindingdb_patents_62083dda64d75e3f__acfda7b9de9d",
+    "bindingdb_patents_629164d6b1a64627__1a96987921cc",
+    "bindingdb_patents_629164d6b1a64627__8706672c487b",
+    "bindingdb_patents_64aa18c6a606edfd__1dc86c2844da",
+    "bindingdb_patents_65258b647b3bcf35__1de63499a3cc",
+    "bindingdb_patents_65258b647b3bcf35__2d8e000617f5",
+    "bindingdb_patents_657cffc0df78d160__c4349843ad19",
+    "bindingdb_patents_660837729591dcbd__b575393ab92e",
+    "bindingdb_patents_67056e0541dd2074__f10f856faf9d",
+    "bindingdb_patents_68eb518faeee0dfe__b85e0bdf9a9e",
+    "bindingdb_patents_6b94b477e47e69f7__cdbd538f57d7",
+    "bindingdb_patents_6d58595b462765cc__376dbbcf6c36",
+    "bindingdb_patents_6d5b88d4d3e3884a__84666364e5d6",
+    "bindingdb_patents_76e30a0d876475b9__36f2f7414d45",
+    "bindingdb_patents_7b0d02faa8b2e6ad__f73f97c6269b",
+    "bindingdb_patents_8ab6d765dca7665b__2345c6d3706b",
+    "bindingdb_patents_8ab6d765dca7665b__fdca467c1bcc",
+    "bindingdb_patents_99fa3e1f84962929__128e68e5b911",
+    "bindingdb_patents_a220d23028784dd6__2febea235346",
+    "bindingdb_patents_a220d23028784dd6__dc237da7cdde",
+    "bindingdb_patents_c80cf23dd239fa78__9df30d234739",
+    "bindingdb_patents_f440e5ee1bcfec62__18286183fbde",
+    "validation_4ZTL-4S1_41e9662a85ee__c27d9237984a",
+    "validation_5DIA-5E6_94f9e29a1085__aff407f810a8"
+  ],
+  "user_exclusions": [
+    "bindingdb_patents_b3d4788c46a5ee6a__6cb378350f3d",
+    "bindingdb_patents_b3d4788c46a5ee6a__b5c5afa60593",
+    "bindingdb_patents_b3d4788c46a5ee6a__d706f6a65a43",
+    "validation_4OBZ-2S4_d1c95b590a60__9d887055cbb7"
+  ],
+  "deduplicated_environments": [
+    "bindingdb_patents_04a9bdb907adee2f__1dde38949ad3",
+    "bindingdb_patents_1e866b21e0d84112__ee3bd7f40da5",
+    "bindingdb_patents_1f478f191dd6df5f__1b7febc66680",
+    "bindingdb_patents_1f5ed2867a4cd812__2ad86e890ca7",
+    "bindingdb_patents_21fcb543841e5b2e__db5ec7259474",
+    "bindingdb_patents_2bc79d45da7518bb__d2bb128534a5",
+    "bindingdb_patents_490e81e530b2dc42__4592c5a1bd72",
+    "bindingdb_patents_54d3b0d66615e7e5__c5df3a76b3c1",
+    "bindingdb_patents_5c3d72700040ea9d__673a11e9b23c",
+    "bindingdb_patents_5d6d5d51ff2f39f0__812b73425466",
+    "bindingdb_patents_81a5a17683547ceb__fc1f8f2c88ae",
+    "bindingdb_patents_9388c97b0ef68ebf__2a68beb2213c",
+    "bindingdb_patents_fc6d2e14e8df6f96__ef411e440976"
+  ],
+  "protein_context_exclusions": {
+    "bindingdb_patents_5d9c30b6db5ba0f6__a0b1666a2684": {
+      "assay": "PRC2 complex activity",
+      "compounds": 210,
+      "reason": "The five-subunit PRC2 potency assay has only three sequences in its source metadata. The exact AEBP component and recombinant protein forms are unresolved.",
+      "evidence": [
+        "https://paperclip.gxl.ai/citations/patents/US-9580437-B2#L651-L656"
+      ],
+      "decision": "User approved removal on 2026-12-07."
+    },
+    "validation_4PHW-2W1_9d5a3444e5bb__d8772c0abeb4": {
+      "assay": "PDE10A structural-validation set",
+      "compounds": 123,
+      "reason": "The potency assay does not establish the exact PDE10A species, isoform, or reagent. The linked human crystal structure describes the crystallographic construct only.",
+      "evidence": [
+        "https://www.rcsb.org/structure/4PHW",
+        "https://bpsbioscience.com/research-areas/phosphodiesterase/enzymes"
+      ],
+      "decision": "User approved removal on 2026-12-07."
+    }
+  },
+  "familiar_first": [
+    "GC4_CatS_f2046a8fb04a__693632996641",
+    "bindingdb_articles_4df888214ae9f3c3__a740e4e06eee",
+    "bindingdb_articles_e9335a0f93df3e7c__efe7e798db70",
+    "bindingdb_patents_016844caf2b92fc4__07b137d348ba",
+    "bindingdb_patents_08b14672510da8aa__aa003a3b4a8b",
+    "bindingdb_patents_09782a99b6a7445d__19ae41d50642",
+    "bindingdb_patents_0b3b90c0db5d18aa__57ee0ec76797",
+    "bindingdb_patents_0b85b4e506735299__8087f04324ee",
+    "bindingdb_patents_0b928afb02e3f901__a7f9f974e714",
+    "bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8",
+    "bindingdb_patents_11e9681a4a8ebe9e__b03db44cc7fb",
+    "bindingdb_patents_13c7abdaa3acdbb9__4ba8c7265577",
+    "bindingdb_patents_14874d412d1c2b69__24b2fc78b96a",
+    "bindingdb_patents_148b070602b16f31__5587a6289dc6",
+    "bindingdb_patents_17fc3e97698f0d0f__a66801843729"
+  ],
+  "remaining_canonical": [
+    "bindingdb_articles_f702cc02131ca2dc__7edf53104dcc",
+    "bindingdb_patents_09d9a4dd5ff7c4ca__54e2f3eb3011",
+    "bindingdb_patents_0b30d535e0cc6cc1__40b68a4dc1ba",
+    "bindingdb_patents_0e6389c38303c2ce__e9f87e0d7af3",
+    "bindingdb_patents_11d71f8bd0ce340e__82d6c767705e",
+    "bindingdb_patents_183d4d7bc57325a4__023d6bd64b50",
+    "bindingdb_patents_183d4d7bc57325a4__b3666fd44a04",
+    "bindingdb_patents_1b0883040dbd8506__059055a23d13",
+    "bindingdb_patents_1b2ca57bbc96dac5__11b1ffeec7a8",
+    "bindingdb_patents_1b51bd832d1bf058__ccbc10ea04da",
+    "bindingdb_patents_1c43e5836d853976__26d647fbb388",
+    "bindingdb_patents_1c469893c88fa0a1__dc0845c802bc",
+    "bindingdb_patents_1d09464dda1574c7__d67a00369083",
+    "bindingdb_patents_1d27d25b075e3379__182b35e9b5bb",
+    "bindingdb_patents_1d27d25b075e3379__e440e02cf846",
+    "bindingdb_patents_1e59e44eda0d7f2d__ccb832f1ee12",
+    "bindingdb_patents_1e9173734c6f1400__e9ff7fabcef5",
+    "bindingdb_patents_1f43878841238246__2fef7a243800",
+    "bindingdb_patents_202c296e5729056b__84457bbf05dc",
+    "bindingdb_patents_217cc5616e55117b__01696c87368d",
+    "bindingdb_patents_23480e13b1d599e0__da5b42581205",
+    "bindingdb_patents_23be7c8f85892cab__edb3130a391b",
+    "bindingdb_patents_2439f88cf83d5087__4d3307aa18f3",
+    "bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5",
+    "bindingdb_patents_2b708868ce11e534__01f8524ea070",
+    "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+    "bindingdb_patents_2c2e6480152be128__42810bc6cc12",
+    "bindingdb_patents_2d94a70cec9e2abd__0f655717c59f",
+    "bindingdb_patents_2e3e296bc9b3a288__13b99cff16b8",
+    "bindingdb_patents_2fa9b3eda92cfd80__56298af6bf99",
+    "bindingdb_patents_30d4647716da6ea6__c4cc04980421",
+    "bindingdb_patents_3127c86f2b18d8d9__a1e5a64f0b78",
+    "bindingdb_patents_324aa3b0f31f665c__6c65cb677d3b",
+    "bindingdb_patents_324aa3b0f31f665c__9e9bb8ac9449",
+    "bindingdb_patents_3512a7e1a259179f__558f187e519b",
+    "bindingdb_patents_3616fb861a9c2cc9__49c994c5b516",
+    "bindingdb_patents_362a29fda56c988b__24573ca4a54d",
+    "bindingdb_patents_370b07345ce3937e__98e495200f83",
+    "bindingdb_patents_37efa2a7d1082cae__1b7febc66680",
+    "bindingdb_patents_3b2ba80bce41caab__896cf7fde9b6",
+    "bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3",
+    "bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8",
+    "bindingdb_patents_40ae4ef199e5dbe4__13193ab9d943",
+    "bindingdb_patents_41885cfeb1aa62ae__67a4421f26cf",
+    "bindingdb_patents_44b6e83f17dbb5cb__9e9bb8ac9449",
+    "bindingdb_patents_47cbd3c09a1d64d8__5c66037262dc",
+    "bindingdb_patents_47d33d3ba33cab90__2217d35af2fe",
+    "bindingdb_patents_495c736f1aa39a25__d3affc07c7e6",
+    "bindingdb_patents_499cfdcfc9af1f7c__bd662500a2ff",
+    "bindingdb_patents_4a1e2f2b656229f7__c16b823d47d5",
+    "bindingdb_patents_4aa7474cf8af0960__2f1e7bba4bc4",
+    "bindingdb_patents_4aa7474cf8af0960__487672e2d0dc",
+    "bindingdb_patents_4b24553700afee85__7f8c161b7b01",
+    "bindingdb_patents_4ba51e6480b29267__fc5e0317e3ad",
+    "bindingdb_patents_4c5af70a46a893a8__da3c9d1d8b9f",
+    "bindingdb_patents_4d72dfe160f98214__6040aed42b61",
+    "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+    "bindingdb_patents_4f32f9720e8856a2__a5cc1dd214e2",
+    "bindingdb_patents_4f5aa7917815a279__c6256d504751",
+    "bindingdb_patents_4fa5151a154f2442__65537b9e5675",
+    "bindingdb_patents_4fadf2b515d89119__5b11a0512f29",
+    "bindingdb_patents_4fadf2b515d89119__7e544835db97",
+    "bindingdb_patents_5028c555ce024c56__1d04b443161c",
+    "bindingdb_patents_5028c555ce024c56__622b68146351",
+    "bindingdb_patents_502f8e78654efc4d__5b804b2dcf9c",
+    "bindingdb_patents_50587f11cdfc4e3d__74dc11118014",
+    "bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a",
+    "bindingdb_patents_5512469076f7e0b1__f541ec327d83",
+    "bindingdb_patents_55b5260931b700d7__8b973eb4acd8",
+    "bindingdb_patents_59a1196d03be83a6__b55af2a86f88",
+    "bindingdb_patents_5ce1093f98e5ea3f__22246986eea2",
+    "bindingdb_patents_5d4197f4c07f4bf2__17ae779ffb9a",
+    "bindingdb_patents_5e739d9e6b46830b__a4131df1d35d",
+    "bindingdb_patents_5ee6dbfd1335f01d__ea18a895ef7c",
+    "bindingdb_patents_6037cd9554759b59__11373fef6088",
+    "bindingdb_patents_610f5b73a8732c6e__d25ebb023e11",
+    "bindingdb_patents_614dc87f03c5b6ef__f541ec327d83",
+    "bindingdb_patents_62083dda64d75e3f__a8a12d72ebac",
+    "bindingdb_patents_62083dda64d75e3f__acfda7b9de9d",
+    "bindingdb_patents_629164d6b1a64627__1a96987921cc",
+    "bindingdb_patents_629164d6b1a64627__8706672c487b",
+    "bindingdb_patents_64aa18c6a606edfd__1dc86c2844da",
+    "bindingdb_patents_65258b647b3bcf35__1de63499a3cc",
+    "bindingdb_patents_65258b647b3bcf35__2d8e000617f5",
+    "bindingdb_patents_657cffc0df78d160__c4349843ad19",
+    "bindingdb_patents_660837729591dcbd__b575393ab92e",
+    "bindingdb_patents_67056e0541dd2074__f10f856faf9d",
+    "bindingdb_patents_68eb518faeee0dfe__b85e0bdf9a9e",
+    "bindingdb_patents_6b94b477e47e69f7__cdbd538f57d7",
+    "bindingdb_patents_6d58595b462765cc__376dbbcf6c36",
+    "bindingdb_patents_6d5b88d4d3e3884a__84666364e5d6",
+    "bindingdb_patents_76e30a0d876475b9__36f2f7414d45",
+    "bindingdb_patents_7b0d02faa8b2e6ad__f73f97c6269b",
+    "bindingdb_patents_8ab6d765dca7665b__2345c6d3706b",
+    "bindingdb_patents_8ab6d765dca7665b__fdca467c1bcc",
+    "bindingdb_patents_99fa3e1f84962929__128e68e5b911",
+    "bindingdb_patents_a220d23028784dd6__2febea235346",
+    "bindingdb_patents_a220d23028784dd6__dc237da7cdde",
+    "bindingdb_patents_c80cf23dd239fa78__9df30d234739",
+    "bindingdb_patents_f440e5ee1bcfec62__18286183fbde",
+    "validation_4ZTL-4S1_41e9662a85ee__c27d9237984a",
+    "validation_5DIA-5E6_94f9e29a1085__aff407f810a8"
+  ],
+  "nominal_rollouts": 1404,
+  "inputs": {
+    "GC4_CatS_f2046a8fb04a__693632996641": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/GC4_CatS_f2046a8fb04a__693632996641/row.private.json",
+      "input_sha256": "5ac255a8b87753d6d10aa37e5fa3230c74cf2ae27ecf3763e05194528c1ebdc8",
+      "graph_sha256": "8dd5dc761cde6357991100188213ab005324efddc0808374b1807e8a0399f4a2",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_articles_4df888214ae9f3c3__a740e4e06eee": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_articles_4df888214ae9f3c3__a740e4e06eee/row.private.json",
+      "input_sha256": "4aaeb6dccfccd10ec4d7dc774ebfc8ad5b3f30701c6179804785a7db548204b0",
+      "graph_sha256": "3421bad3bf70b1a5b962c86ee2c010fedde4a1ad1817b159aee9c100b0af552c",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_articles_e9335a0f93df3e7c__efe7e798db70": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_articles_e9335a0f93df3e7c__efe7e798db70/row.private.json",
+      "input_sha256": "1092fb8e5d846f12d7a050e7c3535ffd65288a79056470e889ef800b5632cbe2",
+      "graph_sha256": "f90d7b9bd7a72e8bf845c2dc4634c1c83324b0e0fb012dbc060a7caf163e3afe",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_articles_f702cc02131ca2dc__7edf53104dcc": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_articles_f702cc02131ca2dc__7edf53104dcc/row.private.json",
+      "input_sha256": "c056dc1d54c97a2a26df8ea5615f2a57a066811abde7805856238645a35036c8",
+      "graph_sha256": "d2be7a55c1e17dace1efa2a0f99faf682dad8eba888bb4ea2486827c6afe9462",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_016844caf2b92fc4__07b137d348ba": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_016844caf2b92fc4__07b137d348ba/row.private.json",
+      "input_sha256": "2a8b5039457c7b382dcac9ea94ceaff8ff9d3343f4fc02b2c2a6465c6d2a17d4",
+      "graph_sha256": "2ca92d6edfcedc53b348dfe13c43cd8ad893375d9dffc07e98b8957cabcf85ca",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_08b14672510da8aa__aa003a3b4a8b": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_08b14672510da8aa__aa003a3b4a8b/row.private.json",
+      "input_sha256": "5fe2f51f89911229c38f7a8a3670b1ff5c3909f3a54b3177b0f0d982a2dfac2d",
+      "graph_sha256": "8e60f66e24db89ac248fa73ad56aae30478043448f3888ce8d3df55e6d17e1fd",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_09782a99b6a7445d__19ae41d50642": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_09782a99b6a7445d__19ae41d50642/row.private.json",
+      "input_sha256": "81b59dbef5bc508a30f88effd859b42ba25c2002180dbc97a7923810cd8a7083",
+      "graph_sha256": "058c63c50bfb586d5dcded382c013e76312d85c9b316550f9f2b88c30a5caacb",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_09d9a4dd5ff7c4ca__54e2f3eb3011": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_09d9a4dd5ff7c4ca__54e2f3eb3011/row.private.json",
+      "input_sha256": "d0c0d6bf852472c5c80e8428d6ae3603b0ef37c6420c9bdac082fe28f2ae215c",
+      "graph_sha256": "47d18fee5a44055bdc323c87a38a57f1f8b71b1875f532b7e439e4f591cbf3d4",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_0b30d535e0cc6cc1__40b68a4dc1ba": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_0b30d535e0cc6cc1__40b68a4dc1ba/row.private.json",
+      "input_sha256": "d0edd1b0966fb5bbc69cfcf652841e488890d2cffe2293ccc7515255fa6d79b0",
+      "graph_sha256": "cf32bf0927e598ec64d2029a79c202957dfa6956da78292024eaf2213a499cf9",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_0b3b90c0db5d18aa__57ee0ec76797": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_0b3b90c0db5d18aa__57ee0ec76797/row.private.json",
+      "input_sha256": "dd3b3a6a5c19a930c850ca701e80406870755e6117cb0f2357f23b86aec0abfe",
+      "graph_sha256": "81318f5996aab3ab4df78e008297250311d57698fc634f8b932001a4b1d12cd4",
+      "status": "approved_potency_revision"
+    },
+    "bindingdb_patents_0b85b4e506735299__8087f04324ee": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_0b85b4e506735299__8087f04324ee/row.private.json",
+      "input_sha256": "bb76ba8ee0197e8e00ea8f2d92bdfac3b506e497561d7e5c279406b58896a5e2",
+      "graph_sha256": "a8b86068f1976142383c8b10c11056f8dec8e7a3674272b1f744d4e8c43a0c24",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_0b928afb02e3f901__a7f9f974e714": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_0b928afb02e3f901__a7f9f974e714/row.private.json",
+      "input_sha256": "bbedf11d68a29402c9bcc40612deaaf1673ae55952043a5b05e1b8797a57330e",
+      "graph_sha256": "9416ceefeedccdf3c9bd4c5fdb09e28bb210e18cb39005e11764300247547c68",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8/row.private.json",
+      "input_sha256": "983dd7ff2eb1977da3a6270b79cc5307bfa02afe61dd4d0333a4bb36141a178b",
+      "graph_sha256": "9ced67d29a05fdcc077070f9b253fe69ca96b3862811bb11f5dc1fa46740ad86",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_0e6389c38303c2ce__e9f87e0d7af3": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_0e6389c38303c2ce__e9f87e0d7af3/row.private.json",
+      "input_sha256": "cc66798d001d141afd6cd163fff758ef25b2d145cdd3360cb9f1925fb0b441a3",
+      "graph_sha256": "4f78cb8b9df105b835c1942f23df48123f60c688f6cfcd004e4f6e0d7f0cb564",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_11d71f8bd0ce340e__82d6c767705e": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_11d71f8bd0ce340e__82d6c767705e/row.private.json",
+      "input_sha256": "130c080a4db0d8d29629b1a47b9f88ab151b3e50e75e9a2951c9ed7ec818eefb",
+      "graph_sha256": "b6c7dc9d8660c849a5ef811da6e1e31327322ecea1cea1e9115536f86f43fd50",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_11e9681a4a8ebe9e__b03db44cc7fb": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_11e9681a4a8ebe9e__b03db44cc7fb/row.private.json",
+      "input_sha256": "ce977c416d4deac259ed0902cde36549c4c525a3c22094faaa3ba03f2b5abdd2",
+      "graph_sha256": "b94e9882231c012343f05387043d0a3971c88fc1aa5cec9515e39e2c7a884eb7",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_13c7abdaa3acdbb9__4ba8c7265577": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_13c7abdaa3acdbb9__4ba8c7265577/row.private.json",
+      "input_sha256": "283f5ab5d777a7b68f5446af16d0a7d8df226d88c1683ca91b9745989d3110b2",
+      "graph_sha256": "859bc69251a60a06732963f3080171fad1096d558221c08287eec124b22b5263",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_14874d412d1c2b69__24b2fc78b96a": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_14874d412d1c2b69__24b2fc78b96a/row.private.json",
+      "input_sha256": "56c98b84e31d7a019dfe641f7aa1d88b02242cacae60d9e859df04cdb897dd1f",
+      "graph_sha256": "da839160466eb38606969a6a07547a83c1dd020ceb37cec02480d721d5ff9b74",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_148b070602b16f31__5587a6289dc6": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_148b070602b16f31__5587a6289dc6/row.private.json",
+      "input_sha256": "d1ee67028721ca6be02b86fc52929dbcfd245fcdc42b18f557d1793a75d035b3",
+      "graph_sha256": "df1429e201529b392bae6c61a6a4f60cd3e06ede279ad89402831abc74b17519",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_17fc3e97698f0d0f__a66801843729": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_17fc3e97698f0d0f__a66801843729/row.private.json",
+      "input_sha256": "0de752e0090225e6903b1da1eaa03e281df5ab1d6279d2f1e43666e3d375b15f",
+      "graph_sha256": "2c0f469df9a97fbe7b02d5c9e07b16548c828b1238698eeddfd46b63a278a860",
+      "status": "corrected_context"
+    },
+    "bindingdb_patents_183d4d7bc57325a4__023d6bd64b50": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_183d4d7bc57325a4__023d6bd64b50/row.private.json",
+      "input_sha256": "6eecf57fca9b7114364779ab9669eff46f4b52554d2c092e0ddcb4cd02074021",
+      "graph_sha256": "1ae59c3eb69e0dd78257052ffde2be9422f23621fbbbe66e8773818ad1501ea4",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_183d4d7bc57325a4__b3666fd44a04": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_183d4d7bc57325a4__b3666fd44a04/row.private.json",
+      "input_sha256": "15376af66597b835295c2ecc65847a9bb8152726e63b61b1979ef2a9171217ad",
+      "graph_sha256": "a3f93a6ca64d9bbf7d7b3942335b5c3ca6a75f08bc04a9a4a5186aca82efdeda",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_1b0883040dbd8506__059055a23d13": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_1b0883040dbd8506__059055a23d13/row.private.json",
+      "input_sha256": "2c69ed0b2f15eb87cc0dbbdb50ce5be9fd479f1e5ba7ec5c68d211beb1ec8718",
+      "graph_sha256": "1149e055bd9f0bbb3f40cbaf0242cc65eca1c735f00df088b3324b009444c97e",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_1b2ca57bbc96dac5__11b1ffeec7a8": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_1b2ca57bbc96dac5__11b1ffeec7a8/row.private.json",
+      "input_sha256": "bfdcf9eff44bb61fd60d031837d1394b8b86515a23f3a840033b2e472a8eea86",
+      "graph_sha256": "a33d3fcd97348015027953e7121a689a46037bc280900c7ecb436bce8fae64c9",
+      "status": "approved_cellular_assay"
+    },
+    "bindingdb_patents_1b51bd832d1bf058__ccbc10ea04da": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_1b51bd832d1bf058__ccbc10ea04da/row.private.json",
+      "input_sha256": "7a2021d0425e8445917fa742c854fbf0e1b77ee53c276dfaa2c51a33e72e3900",
+      "graph_sha256": "de6eb9f9b96ba30ee365694414f34e538482abf3fdc4bf28028a579b45a5c456",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_1c43e5836d853976__26d647fbb388": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_1c43e5836d853976__26d647fbb388/row.private.json",
+      "input_sha256": "ece2f4bc2473b9ba31fff17e2b698380a28ec98e26636da0a6b63bdb40f7fbde",
+      "graph_sha256": "85803d953cd668cd8e51b96c9442fb4849d755aae01d7da0d6c9929ded478f73",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_1c469893c88fa0a1__dc0845c802bc": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_1c469893c88fa0a1__dc0845c802bc/row.private.json",
+      "input_sha256": "a33e778830afb44958439860fed4ee8d1550057c4a9b0284cb35195ddcb6a436",
+      "graph_sha256": "e7bcf55adbdb6e4417874955ce4e6ae5d87992dbc3d52fd27bf0fa105537524e",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_1d09464dda1574c7__d67a00369083": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_1d09464dda1574c7__d67a00369083/row.private.json",
+      "input_sha256": "cd6edcc41393834167ed2034d7b66ba7c42dc93961f219661b62826999902132",
+      "graph_sha256": "971670314a36b287916e18f917a9f3e73a7087815c3cc70f91e8a9e570d0e3b9",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_1d27d25b075e3379__182b35e9b5bb": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_1d27d25b075e3379__182b35e9b5bb/row.private.json",
+      "input_sha256": "ca25a62195c7edbd316f8705c04d692aedddd958c65b3cfd53d5f1c86c82adbe",
+      "graph_sha256": "8ef9b27e973a8f64a68b0d2704f2c868ef7d9af4a6f118f5f956815fec91f5e5",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_1d27d25b075e3379__e440e02cf846": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_1d27d25b075e3379__e440e02cf846/row.private.json",
+      "input_sha256": "bc9249f1c3e72f4155a49eb259c6f91b4be5855641cf1b24a13d7d3ffcf13707",
+      "graph_sha256": "d8213dbf7dbc6b7842eda571c05b9c99db67a2675b9e328c03961669a7c74236",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_1e59e44eda0d7f2d__ccb832f1ee12": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_1e59e44eda0d7f2d__ccb832f1ee12/row.private.json",
+      "input_sha256": "551424a851032d6c27bc0c9c5c0c254d60fdcf45f5096727f45856c6088ac814",
+      "graph_sha256": "9bb81b98a0e99a6d18a1e61a2033ac35cbf7a8e4d52be086a78cb817241959e3",
+      "status": "corrected_context"
+    },
+    "bindingdb_patents_1e9173734c6f1400__e9ff7fabcef5": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_1e9173734c6f1400__e9ff7fabcef5/row.private.json",
+      "input_sha256": "f8dd2f09d64f0a85fd80a3a2784a1b47484b23f85f43670d69ec1d7c124b74f4",
+      "graph_sha256": "92f43dd6be6e0eff97ace9a55381565b6091cb72baee94c6aa5bb1485f81c262",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_1f43878841238246__2fef7a243800": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_1f43878841238246__2fef7a243800/row.private.json",
+      "input_sha256": "d2664a1c79f605b92c4f327e4a128e582d42d04911fd1d2d03cad5b79f841d29",
+      "graph_sha256": "47d27af7017850a856810db21518f4abdb074cc29a50cda2cc6b6390a3f80100",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_202c296e5729056b__84457bbf05dc": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_202c296e5729056b__84457bbf05dc/row.private.json",
+      "input_sha256": "1564aabe1b85c2f083a667d6b0a613bdb34fe82eedf2d8276d72dc95dbd6bf90",
+      "graph_sha256": "ae8eb7babea5c0482adaa6d87cc6a84596750e20cc24bc4e59f366897859e4ca",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_217cc5616e55117b__01696c87368d": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_217cc5616e55117b__01696c87368d/row.private.json",
+      "input_sha256": "09c458467999ecdfdcacb84e9b4039e9340899357d6ccc709cce8a5dd85303a4",
+      "graph_sha256": "6bd93eef8ffbc7816ec44868114acd4b0a969ae9f73575a8bb8758c3f2cb492c",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_23480e13b1d599e0__da5b42581205": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_23480e13b1d599e0__da5b42581205/row.private.json",
+      "input_sha256": "180c1c32e15841821d5c2c0e34ba69458db0f899ede0b42a42f1ba8ecf8040d9",
+      "graph_sha256": "d1d1de561728d869e8216a58cf5d833155714c4245803b0f2e09d0cc2518867b",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_23be7c8f85892cab__edb3130a391b": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_23be7c8f85892cab__edb3130a391b/row.private.json",
+      "input_sha256": "c5cca3c5ade783af186ea9d6b68f782c34638866e2767f65e5b648b265f0cbe4",
+      "graph_sha256": "b18f0717815b36f82bd50adfda658b1ea03c56ceb62fa3f00a65d8b6a7b96864",
+      "status": "corrected_context"
+    },
+    "bindingdb_patents_2439f88cf83d5087__4d3307aa18f3": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_2439f88cf83d5087__4d3307aa18f3/row.private.json",
+      "input_sha256": "97bf6682520268e88a69717283c654c6ad68fe94aeb9afc9f797cfe7dd718d7b",
+      "graph_sha256": "1e1f136667032704389b6503130a2e4c9f24930bbb37cb5357d6683fb19de268",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5/row.private.json",
+      "input_sha256": "9b793be06826411fa7b76b339f6a428ee71cd43bf9f627e0a91eb18cd434bdd2",
+      "graph_sha256": "1730065f3f562b2f9dc755a7c28bc62a6a55d8a0de4b19366dc1146563866ae9",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_2b708868ce11e534__01f8524ea070": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_2b708868ce11e534__01f8524ea070/row.private.json",
+      "input_sha256": "2ff80e02e6b292bc9d81a54a9d105a55a142ab4566cedc74597b12503f10b20d",
+      "graph_sha256": "af4a6067e76c0cc6c0f031d4e7d4df2a2fd14b3712c7648c0956257d3ea4785f",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_2be92c1081f010a9__e81757f544af": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_2be92c1081f010a9__e81757f544af/row.private.json",
+      "input_sha256": "f0122a17f55c6978ed37a6ea44a8d5a0789c69fcc88b79cb3c88e8642326a308",
+      "graph_sha256": "125433974af99240b205909f40d5e68a6c8623436eadd1aea6738a0abe9353b5",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_2c2e6480152be128__42810bc6cc12": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_2c2e6480152be128__42810bc6cc12/row.private.json",
+      "input_sha256": "14f471b2d68add38ee2f6f210002a06328a298da983ac4ed986fff85dc63e137",
+      "graph_sha256": "50c7c0e042e1122f42d63ad34aff610ca9b3672cee2ea8f7f07114d4fdcb2ade",
+      "status": "corrected_context"
+    },
+    "bindingdb_patents_2d94a70cec9e2abd__0f655717c59f": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_2d94a70cec9e2abd__0f655717c59f/row.private.json",
+      "input_sha256": "4b104cbe3fa2e2248851c56acef80bfef8f9a448c68ec9d535c2e16f833cfa1c",
+      "graph_sha256": "db65a3fc766118cae88eb8049112a5e19a4e6bd855c112bf3bdf9cb3ac4eeac9",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_2e3e296bc9b3a288__13b99cff16b8": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_2e3e296bc9b3a288__13b99cff16b8/row.private.json",
+      "input_sha256": "7dc13ff14799f549c2a2d77cd1295d4846d20a831443dee2eb554eeab709d255",
+      "graph_sha256": "0e5beb1ae1c6d43d29e46215deb803083044dce25478411a6ede7581373e0f0a",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_2fa9b3eda92cfd80__56298af6bf99": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_2fa9b3eda92cfd80__56298af6bf99/row.private.json",
+      "input_sha256": "58a1acdd0d794ba67a29672672298a70d3650c6a6a44a42720f6ec490400ca3c",
+      "graph_sha256": "f227247222be36032f00be181bb6e7c5cd35c49e290d586a55ad9e939acceb50",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_30d4647716da6ea6__c4cc04980421": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_30d4647716da6ea6__c4cc04980421/row.private.json",
+      "input_sha256": "c510845ed3a0f40bdf881d015921c63d8a51dbd11eab6f3d0231d3677990db89",
+      "graph_sha256": "fc65c7530ef6bf9b27cc84089782c4c19c0a8d19f35d6a6e97ab5354e1708469",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_3127c86f2b18d8d9__a1e5a64f0b78": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_3127c86f2b18d8d9__a1e5a64f0b78/row.private.json",
+      "input_sha256": "53397bca8fc0ba6a9822bdb619bc17d6ebc934057626a5f38d02d6b682f4b04c",
+      "graph_sha256": "e3ac5d9949e5df6f0253ee084fd14a9fbc9e2cc0183627c7db797b96f1fa31e1",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_324aa3b0f31f665c__6c65cb677d3b": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_324aa3b0f31f665c__6c65cb677d3b/row.private.json",
+      "input_sha256": "0ac1acb58baea102c1a0f7a60c17a19ff760d43a392a0d42e88c644281a121c1",
+      "graph_sha256": "6d7a233ce5692e2798a26384e2abb5796364df49f7a524db9c4541dbad710949",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_324aa3b0f31f665c__9e9bb8ac9449": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_324aa3b0f31f665c__9e9bb8ac9449/row.private.json",
+      "input_sha256": "dea8e3e247a9eadc5da8d27eed98abb09b39d918ff0ae3a43bb93e7209c32823",
+      "graph_sha256": "231f155add66989efbe591966ffce32f129648add737f91b58f850b20b87d819",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_3512a7e1a259179f__558f187e519b": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_3512a7e1a259179f__558f187e519b/row.private.json",
+      "input_sha256": "9043ccc0ff04b9f6a9407d861ff365224e6710fa998e9f9d7ffd0945be8cd7a5",
+      "graph_sha256": "dd554185da3ddd8889473863df8ad282409e319092b946a304940563a3f8bc7c",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_3616fb861a9c2cc9__49c994c5b516": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_3616fb861a9c2cc9__49c994c5b516/row.private.json",
+      "input_sha256": "69c754b5e1019e5c9e11e8d1be465f04422450794b76f0fb56ec727ae846b8d2",
+      "graph_sha256": "4a86c30f90c59c000287657acc343564d90e881f41abe4da79b7447046fdaace",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_362a29fda56c988b__24573ca4a54d": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_362a29fda56c988b__24573ca4a54d/row.private.json",
+      "input_sha256": "fb3ea9f530e62eeee717e95c356055ecbf0c209a243cefeda9459d86a21185ed",
+      "graph_sha256": "7433e3b87f0bf93a503ee6233fc7c7b78eac11a22d217a2dd4c8df7b32802573",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_370b07345ce3937e__98e495200f83": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_370b07345ce3937e__98e495200f83/row.private.json",
+      "input_sha256": "620262c18c5a2b1ad645bd506ef6c801c6c541977e7b19750f4b2a40ff1e323e",
+      "graph_sha256": "7897070a49bb5278d30241f823ba1711f354d5d3f250c01a1ac0c59ac9b148e8",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_37efa2a7d1082cae__1b7febc66680": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_37efa2a7d1082cae__1b7febc66680/row.private.json",
+      "input_sha256": "4ae1ff942a9af130bc50233eed96b265f548975a21335fc5b584066fdee9e383",
+      "graph_sha256": "ad2f6c8eb3ba25bd364556f352d11c3d214ad4c2c9469951f2ef40f46af46b28",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_3b2ba80bce41caab__896cf7fde9b6": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_3b2ba80bce41caab__896cf7fde9b6/row.private.json",
+      "input_sha256": "5948ee993cb4ab101ac55d19a5ea56040beb6edd7d7f9cbea5ed187af35dbe0c",
+      "graph_sha256": "0b1609c6c1fc553cd0835b7823241279f248add394e4cd3368d3d80f2ab55ae9",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3/row.private.json",
+      "input_sha256": "e16c6450a0e6b4b6a279dcd825ea972b1980f84a40590d365b8c3d0e3bf89d18",
+      "graph_sha256": "bf05cf6f0aa5bdbd28b5c378911da9717ecc5af6aab9f7f492376eb28f217d21",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8/row.private.json",
+      "input_sha256": "b969df30cf9309d1805fb9af67d4b208622f365f4637525c81a0d198903dc60a",
+      "graph_sha256": "df670a2e871dafc88c3fc498f172dd160cf064aaaf8a6005f39ac14a385ef665",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_40ae4ef199e5dbe4__13193ab9d943": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_40ae4ef199e5dbe4__13193ab9d943/row.private.json",
+      "input_sha256": "cd44422eb8e612ce64fb09a0863b3fb2cd5c5a4f926cf0bc92e5c013fe428974",
+      "graph_sha256": "f9cda5297e8356353e031ff84fe8c5b3291ab9082e25dca67ac606647aab053e",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_41885cfeb1aa62ae__67a4421f26cf": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_41885cfeb1aa62ae__67a4421f26cf/row.private.json",
+      "input_sha256": "4a79238f767dcd50785093bd1fe38697c2c9d94bfd8996c16dbb5856354d0fb1",
+      "graph_sha256": "5257405001fee1a083b8eca4bc3c35cbfa4f4d1dbe6b2deed18ccfc434e1d6f3",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_44b6e83f17dbb5cb__9e9bb8ac9449": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_44b6e83f17dbb5cb__9e9bb8ac9449/row.private.json",
+      "input_sha256": "543ec3b67d793f0e64a9c345214070a9685795fcedc4d2c384609f3f69c1408c",
+      "graph_sha256": "1656490fbb2833bb2ba47df7a48e8b0adda19b8dffe18cee40f9770a54fdfa7d",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_47cbd3c09a1d64d8__5c66037262dc": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_47cbd3c09a1d64d8__5c66037262dc/row.private.json",
+      "input_sha256": "52a683c4e13ae88d42d81f4b86dd0f608b29227da3e6070cc5e1a4c234f9a3b0",
+      "graph_sha256": "d4612e71fe4af4634b4e6cd86eef8979f2eceefef2f57a99caff2b2cacac3a0c",
+      "status": "corrected_context"
+    },
+    "bindingdb_patents_47d33d3ba33cab90__2217d35af2fe": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_47d33d3ba33cab90__2217d35af2fe/row.private.json",
+      "input_sha256": "d2c778af7ef53803fff5507b8a1b2aab576205442ec38b62602057f4e7e8cf86",
+      "graph_sha256": "7be5f6ac8352b1aceea1f4854d6e6724e28220b2684cf997145f982470026894",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_495c736f1aa39a25__d3affc07c7e6": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_495c736f1aa39a25__d3affc07c7e6/row.private.json",
+      "input_sha256": "13ca394305000789e680401483f329026fa3b602f97eaedac705212aeb7e01da",
+      "graph_sha256": "9e6a08b633743642b1ef5ca067207dec1a592e8209092cafccc9350ee74c7ae5",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_499cfdcfc9af1f7c__bd662500a2ff": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_499cfdcfc9af1f7c__bd662500a2ff/row.private.json",
+      "input_sha256": "ab774db9aed1b877390161ab1c733970b2fcc3888af87553886d3c15a542cdfe",
+      "graph_sha256": "e9dbc9ed93337e42fd4945e99446bcdd8a568551a2f9ccaffcdb4e6baa7e6381",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_4a1e2f2b656229f7__c16b823d47d5": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_4a1e2f2b656229f7__c16b823d47d5/row.private.json",
+      "input_sha256": "6bd5f973adb4bf9a4cb4c4b15a621fbd90f6cad4ecbd4f9ee5f0efae578a142f",
+      "graph_sha256": "abfe717dee1816c74ca36452ea8bff26ff0eef0d9850bbc00ea82c477cbfa122",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_4aa7474cf8af0960__2f1e7bba4bc4": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_4aa7474cf8af0960__2f1e7bba4bc4/row.private.json",
+      "input_sha256": "db1c57ab71f6dd22a1df7fcbc0fa2ea0cd7c9912b02ddb8e6bcb70cb779cf41b",
+      "graph_sha256": "81b3c96fbce1f3083db52ad4b6f1d42c2a8bff700d5a98a777a3c90e85cd1a37",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_4aa7474cf8af0960__487672e2d0dc": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_4aa7474cf8af0960__487672e2d0dc/row.private.json",
+      "input_sha256": "95d825fd0a09c5d1b4d88f4262f2943a45e3ad6e297dc4407196fd2b321acdd7",
+      "graph_sha256": "ac7ca4541eeec66591ec8f808260e5e68ed8c6fde15eef3bb9704089a37e6c35",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_4b24553700afee85__7f8c161b7b01": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_4b24553700afee85__7f8c161b7b01/row.private.json",
+      "input_sha256": "bcf29c8509aa76776ec7f933196eb4e3d19ec92a160ab2fc3f1e0477b0965963",
+      "graph_sha256": "64359ad26f4c9988c444aa5604493d2527fa8730ac9e7116042a211eef6a133c",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_4ba51e6480b29267__fc5e0317e3ad": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_4ba51e6480b29267__fc5e0317e3ad/row.private.json",
+      "input_sha256": "52ff6f926e194d7eb16713d6cfa49571f432299467e94171d213685461526cfe",
+      "graph_sha256": "9aa393c4aa32668e82c4979d1744f69837da705173e51367803d91baf39a60a7",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_4c5af70a46a893a8__da3c9d1d8b9f": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_4c5af70a46a893a8__da3c9d1d8b9f/row.private.json",
+      "input_sha256": "f466d0c2fa967ea9263e700d91dab6c371fca6541052b741f84c3b4515482c22",
+      "graph_sha256": "8ede6d71c6c124f30a300b287000a4229160a5af4910d56f1db920fa3fc043d4",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_4d72dfe160f98214__6040aed42b61": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_4d72dfe160f98214__6040aed42b61/row.private.json",
+      "input_sha256": "b25ce6dae3b9f8b36805e8c46d8fa756b9c5d848be6edee0bc157b54bcecb942",
+      "graph_sha256": "c991d153050dc33243922c15ab862ac8d781a6194f8c21734f3e18465cbff519",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_4ec9e9075377e23c__dc935098d811": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_4ec9e9075377e23c__dc935098d811/row.private.json",
+      "input_sha256": "9bc79f2e6ae96e5265aaad93ba4e2f6f58aede9e4668b9b28412b16f6634f01b",
+      "graph_sha256": "8c65de6da58590a19afcd6888f5aaae9d73632d3325f83d7cd55d3714cb1ba73",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_4f32f9720e8856a2__a5cc1dd214e2": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_4f32f9720e8856a2__a5cc1dd214e2/row.private.json",
+      "input_sha256": "c301f0fa8028d032ded639ef6d563be1795d5abfeeddbb68589f6659a4d1671c",
+      "graph_sha256": "93396bf6fc4fc04a93e71d2cc668fd09a9a2feb9a53d251861b6b9f541399163",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_4f5aa7917815a279__c6256d504751": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_4f5aa7917815a279__c6256d504751/row.private.json",
+      "input_sha256": "74b60621fca3c4320e40e3de08206100db6f0cc6ebee8637853d986ab92f342d",
+      "graph_sha256": "61b7b3723a8bf1b64f4ef22821c239560cb2ffce429607f3538bd791dd02eb81",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_4fa5151a154f2442__65537b9e5675": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_4fa5151a154f2442__65537b9e5675/row.private.json",
+      "input_sha256": "e139032e177271c6020ad1a3e8eef352a7feb531268ef9e03c1e8ae1ece21835",
+      "graph_sha256": "e0472e1ddfc13998c9cacfb6b2a38c3171fab4eb9869f39eb98ad93ea90d7bac",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_4fadf2b515d89119__5b11a0512f29": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_4fadf2b515d89119__5b11a0512f29/row.private.json",
+      "input_sha256": "62f47e3fa56a866f8c5f24acdca3cb94db49b9251233acc53d5143b6e9211784",
+      "graph_sha256": "de657b748a3ecaaeab31ac8ff79cbffdb8ff57b6a2215d2e6800b3304151f5fc",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_4fadf2b515d89119__7e544835db97": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_4fadf2b515d89119__7e544835db97/row.private.json",
+      "input_sha256": "8579c839201f0510dfb9d2a90148d3e8ee6558768f6746a6517649741395dd1a",
+      "graph_sha256": "e3ec9fe0225dcd29fb15435aac677ee87e86be8fb4ae8430bc65853238ff4afd",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_5028c555ce024c56__1d04b443161c": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_5028c555ce024c56__1d04b443161c/row.private.json",
+      "input_sha256": "a988bcf0d3faacff686a791286d9108062828818d5b32e8262032a6fbee5b2fa",
+      "graph_sha256": "c44a53d244b6ca8c9577f3d98598288fc1fba79e4b30408ed0d4d86e4b266585",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_5028c555ce024c56__622b68146351": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_5028c555ce024c56__622b68146351/row.private.json",
+      "input_sha256": "813f75c0908fd65dd77c6e6bc792521ae4860b7bda12900adf18fe5e9a44fe1e",
+      "graph_sha256": "5328ce229a03a95ec7e3a9fb6a36e62b6491cf396eaf9d41986965913d3cf140",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_502f8e78654efc4d__5b804b2dcf9c": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_502f8e78654efc4d__5b804b2dcf9c/row.private.json",
+      "input_sha256": "d932f3ebb13f3772efb6c7cadeef7e29e17a72e8475d1c209eba11c2cd2c3e3e",
+      "graph_sha256": "a9f761fd2f46f93b64145896aa602208d34d4503dfe5664bb011b5e1a2b4d21b",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_50587f11cdfc4e3d__74dc11118014": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_50587f11cdfc4e3d__74dc11118014/row.private.json",
+      "input_sha256": "c5f2d6e26f331d2740fe0a409f5d6a31d78482f71b1d453e9f30704971763b74",
+      "graph_sha256": "467ef965da1d2db25e60e8d51e00598fef49a4ae0ffef7f562bb9252ad0c9dd2",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a/row.private.json",
+      "input_sha256": "c4d6b993c41d2479c05ee35f6be1c8a17b180b69f9ab4a990169fc3435cba13e",
+      "graph_sha256": "e62b59577bcd2f5950dc891ae48c6f8594bd2f55524be683064aa63af79f9eb9",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_5512469076f7e0b1__f541ec327d83": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_5512469076f7e0b1__f541ec327d83/row.private.json",
+      "input_sha256": "1cee84072c5ece623fd5267bace136160d4671563f0e4728a53ac18d1d598b18",
+      "graph_sha256": "38ea880fd7d38b36cf9fbe4c7089aa6683168a86a0637c291f8e9f4d02f585e1",
+      "status": "corrected_context"
+    },
+    "bindingdb_patents_55b5260931b700d7__8b973eb4acd8": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_55b5260931b700d7__8b973eb4acd8/row.private.json",
+      "input_sha256": "9327a6dc667010467335ba2954b9037ec744d3d16bbd27fa0bca39be17ba3e21",
+      "graph_sha256": "766627a0c1700c2f35cafd9fd14769a9e47884192a58e6a2a73cf2bcd55ab954",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_59a1196d03be83a6__b55af2a86f88": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_59a1196d03be83a6__b55af2a86f88/row.private.json",
+      "input_sha256": "d2aa1b3e3915dfc74255857b16d94284a0b98f1cdeea3cb5158fb77b203511da",
+      "graph_sha256": "1b3ee39c7bb22d17956c4ac74c37d7e6ab07f50f75f84a18c7971e4b86ca83f0",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_5ce1093f98e5ea3f__22246986eea2": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_5ce1093f98e5ea3f__22246986eea2/row.private.json",
+      "input_sha256": "017f06348857cb84020641f886316ab29865872e3b191c9b3ba611453d9794bc",
+      "graph_sha256": "5ce92896c528bd20a423d770627eb8dbaef993fefc458ff574d7c10ae3387c7c",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_5d4197f4c07f4bf2__17ae779ffb9a": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_5d4197f4c07f4bf2__17ae779ffb9a/row.private.json",
+      "input_sha256": "704e755418f72a537a892082b75d3397f953f5803011e0b7169e49f78cdb439a",
+      "graph_sha256": "9ab83e4eaa0f008b2703a21f9c0520d0a0ce346b674f42e9b5d86276ce06e158",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_5e739d9e6b46830b__a4131df1d35d": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_5e739d9e6b46830b__a4131df1d35d/row.private.json",
+      "input_sha256": "d6cadfb1982f6ba9ae75d52c3711d11aee1ad330431134a04bc1278fbda4e782",
+      "graph_sha256": "8d4595e341989531e606d8a561b84f4b69c81689cbaa1a6017d5a63587bc0b65",
+      "status": "approved_cellular_assay"
+    },
+    "bindingdb_patents_5ee6dbfd1335f01d__ea18a895ef7c": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_5ee6dbfd1335f01d__ea18a895ef7c/row.private.json",
+      "input_sha256": "117c06f49a3fc2323c24efdccfcd6d57aff26d4d3cc5f7d6c00825084e2bd8ea",
+      "graph_sha256": "186b8b7e1e68a08df015c354d222f17d0d0833ed97b2dde2d7f7d84d23ef0535",
+      "status": "corrected_context"
+    },
+    "bindingdb_patents_6037cd9554759b59__11373fef6088": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_6037cd9554759b59__11373fef6088/row.private.json",
+      "input_sha256": "fc9501997aa89dc6b7753b8ad63defea327430bf107242479cf54e12c55d3461",
+      "graph_sha256": "1bb507f5a8bec8ae234553ef3a2b975b6c8bf17863e5b088b3dcde58beb30dd4",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_610f5b73a8732c6e__d25ebb023e11": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_610f5b73a8732c6e__d25ebb023e11/row.private.json",
+      "input_sha256": "0d2fca62b41c81180408ab9d590193ade3292848d222cf7b47316d40bdda1670",
+      "graph_sha256": "71ea16dd7f013f34c60b2a867880a1e059c2dfdf608a5bcdc78d7c9313af46f1",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_614dc87f03c5b6ef__f541ec327d83": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_614dc87f03c5b6ef__f541ec327d83/row.private.json",
+      "input_sha256": "ac4f626ec24ff1cfee68dd24aa9c6077cfeef6ea492687817cc218aee685d879",
+      "graph_sha256": "eb2f693fcf315e1b9a7c0761528df3b703cff9de2bc12086899d0e86a57cc8a2",
+      "status": "corrected_context"
+    },
+    "bindingdb_patents_62083dda64d75e3f__a8a12d72ebac": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_62083dda64d75e3f__a8a12d72ebac/row.private.json",
+      "input_sha256": "a3bdd3f136f12d5cb57ab340afbf038e71ede1e34be7fe64077a12562d0bb42a",
+      "graph_sha256": "7e303eb9501db70cf8639661287c37774df3d03f2f9f6b9291c03f292de9597a",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_62083dda64d75e3f__acfda7b9de9d": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_62083dda64d75e3f__acfda7b9de9d/row.private.json",
+      "input_sha256": "a499542db912dbc10d5effa95ab5a58964f53de517579244426e5dd9174be12d",
+      "graph_sha256": "b144512efdcb18bd92b4b50dd442188bcfe4a644a0de35143bc5b3bda986842c",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_629164d6b1a64627__1a96987921cc": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_629164d6b1a64627__1a96987921cc/row.private.json",
+      "input_sha256": "25debaeba670185cc2a3b09869c7fb10d12a266b406e4aa538f61bc8ee92c75b",
+      "graph_sha256": "7b9b0d4041bbbc803d99ea102285a63c5a50ede0b4da268b4ad2765ef62c51bd",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_629164d6b1a64627__8706672c487b": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_629164d6b1a64627__8706672c487b/row.private.json",
+      "input_sha256": "7718d620b2cb720271f0f5b621c02fb7e8cb54e5385b8b04fd4ae136c7385486",
+      "graph_sha256": "88735dcf8fc93dfa7a7f38a5b20df2f1cff8c68daece062a63865cbf9ff5bfcd",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_64aa18c6a606edfd__1dc86c2844da": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_64aa18c6a606edfd__1dc86c2844da/row.private.json",
+      "input_sha256": "af01acbfc42ea58508b976755bcdd5e48472495eb8ca0484a9ffbf2d402ddb56",
+      "graph_sha256": "7c8de1b7eba78eb3fbf21e28335492c376724fdc6471af8e32d5e9709f016443",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_65258b647b3bcf35__1de63499a3cc": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_65258b647b3bcf35__1de63499a3cc/row.private.json",
+      "input_sha256": "3b5abf3adf0ee073147210e821fc47295fa4c950f7a0d50433f719c4b76ca610",
+      "graph_sha256": "c3967fd9077898240865f04c829a67f12b7550ad09e3f4adcd1f674aa21e514f",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_65258b647b3bcf35__2d8e000617f5": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_65258b647b3bcf35__2d8e000617f5/row.private.json",
+      "input_sha256": "e0e7c4e146c7827458dff2fe54682c517232c0570ac19493069ffafd71ef221d",
+      "graph_sha256": "ebdccc2d9985b1d45806e1efca354296d34aa73902a72a966630f8951e4e0984",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_657cffc0df78d160__c4349843ad19": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_657cffc0df78d160__c4349843ad19/row.private.json",
+      "input_sha256": "c86c54b95a5ba689a2cb9e27eaa4e765cff665b1ff93cec20f97a42a90ae56d4",
+      "graph_sha256": "1c8dfc3f1baf805abdc585aa3c2c7229fc91ab327605e75843f8cdeb68a05d16",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_660837729591dcbd__b575393ab92e": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_660837729591dcbd__b575393ab92e/row.private.json",
+      "input_sha256": "9eeae642a71e55f4da527817a99591b38ca6f9371ffc76b8cddf62eff08139fa",
+      "graph_sha256": "52a4d9ae2200e01294be526978443546b845ca79653882bf04fabb0743827c9a",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_67056e0541dd2074__f10f856faf9d": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_67056e0541dd2074__f10f856faf9d/row.private.json",
+      "input_sha256": "7a30665bbaa36ba596cafe62ad45c853d4f7386670ef4d1043d4969a2dbe19be",
+      "graph_sha256": "ec0baf173f37912938635b0a50e90bd1f62a5d350ac9e6970403f4172b8b2678",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_68eb518faeee0dfe__b85e0bdf9a9e": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_68eb518faeee0dfe__b85e0bdf9a9e/row.private.json",
+      "input_sha256": "b15e53da6d9001050d24c065d6d3bff0afd6cb49010d3e224d5c0914e931aa1e",
+      "graph_sha256": "f50d7901827e563add416f4835b038db296cc5ffd5db64d698f237ffebac3fd7",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_6b94b477e47e69f7__cdbd538f57d7": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_6b94b477e47e69f7__cdbd538f57d7/row.private.json",
+      "input_sha256": "533a309d5019831ea6db21a6ffb131e9842bd20d69a20da859112b153b1b36df",
+      "graph_sha256": "d938ce5d9af4a5ed1864220f278576e47ea3c45e1ebf0ad64464c6ca074a457e",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_6d58595b462765cc__376dbbcf6c36": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_6d58595b462765cc__376dbbcf6c36/row.private.json",
+      "input_sha256": "3e0b37c1421cacd30dbf695945b6933d42447c6168f1af38bbf52727cc73c2b4",
+      "graph_sha256": "dff1334628264ec314d3c98efa800c15f636555862ce1caa80fe346a41bf25a5",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_6d5b88d4d3e3884a__84666364e5d6": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_6d5b88d4d3e3884a__84666364e5d6/row.private.json",
+      "input_sha256": "d2ea5e3c6660c0ed158c4736a4661d26c6911bfc20924ed7f5773f99649c582f",
+      "graph_sha256": "d7f46ff9f5fd50df5bea420da24d268dbe10acce08e6a358adb387f425faa6fe",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_76e30a0d876475b9__36f2f7414d45": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_76e30a0d876475b9__36f2f7414d45/row.private.json",
+      "input_sha256": "d8e44fbe58186ff3bb1e1c6236b063509bbd80e71dace22eeeab7d40aee863f8",
+      "graph_sha256": "30945c8a42ae1408880a0843b3e011bab26db14eee60e5122733cd76efbc93d2",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_7b0d02faa8b2e6ad__f73f97c6269b": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_7b0d02faa8b2e6ad__f73f97c6269b/row.private.json",
+      "input_sha256": "efd69a05eadc9fa2753e8f97c3686d0b12e69cd5688df4d3abf7537db3f6f51d",
+      "graph_sha256": "0ebfeb2af6b198b732897376665a738e96ea0856c3dfce5f51608145d526e720",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_8ab6d765dca7665b__2345c6d3706b": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_8ab6d765dca7665b__2345c6d3706b/row.private.json",
+      "input_sha256": "88cb5f6b52dff762a4243edd48923e1a9d829267fb7856e69e9f3160f058a8e8",
+      "graph_sha256": "ef65fd110654652cdf1c62be1c45e487ce0dddc1c319e981d511d5befe1f58ad",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_8ab6d765dca7665b__fdca467c1bcc": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_8ab6d765dca7665b__fdca467c1bcc/row.private.json",
+      "input_sha256": "207c9d8d7a39a321d8d0df99a9f7f208bdef376ff37bfd3f213627a0f5853ea6",
+      "graph_sha256": "25c2cc4f83b0ba9b6de6bad59918e1e677a27b89f72a867226c3aea8a54c9d2c",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_99fa3e1f84962929__128e68e5b911": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_99fa3e1f84962929__128e68e5b911/row.private.json",
+      "input_sha256": "64d2116e245675aa929a0dd2600bb8ba9503fd4fff2b53e08649ddf520080b9f",
+      "graph_sha256": "498945231b853357e9a05171917a205ddb538c17ab6ebdf7cea1bee24f0e8790",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_a220d23028784dd6__2febea235346": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_a220d23028784dd6__2febea235346/row.private.json",
+      "input_sha256": "96b6c430cf5aa8436cf1d2484dc493a207c28f70d2ddc33ff85d671f80323737",
+      "graph_sha256": "1accc5fb9f88455451582e84cd2f7b5830e690e4a3e1b1adbf6273580f22a6bf",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_a220d23028784dd6__dc237da7cdde": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_a220d23028784dd6__dc237da7cdde/row.private.json",
+      "input_sha256": "bb1b9d97f14eb39f6e75cf48c26467b41179e3e815487ed68652562d2e15ef4c",
+      "graph_sha256": "0734c19652299aff70251ff62c8f02ce0c908789f8daafdd7801eed6ea1214ef",
+      "status": "existing_prepared_input"
+    },
+    "bindingdb_patents_c80cf23dd239fa78__9df30d234739": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_c80cf23dd239fa78__9df30d234739/row.private.json",
+      "input_sha256": "6f693b2d9c20be75ec08e10f85b1a9d9477c0f3c9f77d8292b95bb61a50b44e3",
+      "graph_sha256": "588fdbd53dc02e93880fdc172236d2ace4f289ad847ecc9441dc2ddda1f363cc",
+      "status": "corrected_context"
+    },
+    "bindingdb_patents_f440e5ee1bcfec62__18286183fbde": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_f440e5ee1bcfec62__18286183fbde/row.private.json",
+      "input_sha256": "0bb4991fe361cd874e84a781871073fcf3fa87dcb512249af0945791275e2a16",
+      "graph_sha256": "3630444530ac4b61d0704a780d3281b41b924de82593707ace4bba704a0bb447",
+      "status": "existing_prepared_input"
+    },
+    "validation_4ZTL-4S1_41e9662a85ee__c27d9237984a": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/validation_4ZTL-4S1_41e9662a85ee__c27d9237984a/row.private.json",
+      "input_sha256": "1b8c03739169b321aea9c9d1a5ea8e8000d81ba86828255ee7178ba2ad1b09b4",
+      "graph_sha256": "5bf9eb9c7a3c2d0e46460fd7f7330506bfad6ca5a81d3f208a0ff3931e2fe5cb",
+      "status": "existing_prepared_input"
+    },
+    "validation_5DIA-5E6_94f9e29a1085__aff407f810a8": {
+      "approved_input": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/validation_5DIA-5E6_94f9e29a1085__aff407f810a8/row.private.json",
+      "input_sha256": "d1abcb9c2f87b5ef858151e0067369b7332055f2d4033dc7dcde80f70ed36587",
+      "graph_sha256": "0041da191f3fa017d02895d1cb570258840a59ec3d86e13a76f7318beb5ca333",
+      "status": "existing_prepared_input"
+    }
+  },
+  "assay_context_holds": {},
+  "previous_plan_sha256": "cf422dd01ee41d65e0c6fc3887574ed900aef1638ab436372cf03fa9b6224475",
+  "assay_qc_exclusions": {
+    "bindingdb_patents_009b06ec1681382d__415f3a9d5bbe": {
+      "target": "Voltage-dependent calcium channel gamma-8 subunit",
+      "compound_count": 181,
+      "reason": "User removed the GluA1–γ8 fusion assay because the exact cloned sequences are unverified.",
+      "sources": [
+        "https://paperclip.gxl.ai/citations/patents/US-11312712-B2#L2131-L2136"
+      ]
+    },
+    "bindingdb_patents_639e8dfb19dc14c0__4acaf59842fb": {
+      "target": "Influenza A PA endonuclease",
+      "compound_count": 72,
+      "reason": "User removed the view. The deposit labels PB2, and the PA assay source does not assign a strain to these measurements.",
+      "sources": [
+        "https://patents.google.com/patent/US11312727B1/en#description"
+      ]
+    },
+    "bindingdb_patents_6222de3cb1519276__ebdeadb0de04": {
+      "target": "Human GSK3β (supplier-designated H350L)",
+      "compound_count": 249,
+      "reason": "User removed this assay because the supplier's H350L designation could not be mapped to the verified sequence.",
+      "sources": [
+        "https://patents.google.com/patent/US11718603B2/en#description",
+        "https://www.sigmaaldrich.com/US/en/product/mm/14306m",
+        "https://rest.uniprot.org/uniprotkb/P49841.fasta"
+      ]
+    }
+  },
+  "cellular_assay_approvals": {
+    "bindingdb_patents_1b2ca57bbc96dac5__11b1ffeec7a8": {
+      "target": "RSV A2 cellular plaque reduction",
+      "decision": "User approved retention with the cellular plaque-reduction context.",
+      "data_caveat": "Eight deposited example names omit identifying suffixes."
+    },
+    "bindingdb_patents_5e739d9e6b46830b__a4131df1d35d": {
+      "target": "Influenza cellular cytopathic-effect inhibition",
+      "decision": "User approved retention with the cellular cytopathic-effect context."
+    }
+  }
+}

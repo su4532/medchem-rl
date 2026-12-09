@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_09d9a4dd5ff7c4ca:3f3b5b20e1dba70b",
+  "target": "Diacylglycerol O-acyltransferase 2",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_09d9a4dd5ff7c4ca__54e2f3eb3011",
+  "input_sha256": "47d18fee5a44055bdc323c87a38a57f1f8b71b1875f532b7e439e4f591cbf3d4",
+  "original_graph_sha256": "47d18fee5a44055bdc323c87a38a57f1f8b71b1875f532b7e439e4f591cbf3d4",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:96f95db18900307fe87032836171bce53166f8f75f463da337738ad219feeed4",
+  "source_metadata_sha256": "3f3b5b20e1dba70b8a5f516fadf88e115a10700b49d1e13c6f4cdd212a4368da",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9296745/en",
+    "article_doi": "",
+    "patent": "US9296745",
+    "uniprot": [
+      "Q96PD7"
+    ]
+  }
+}

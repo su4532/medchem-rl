@@ -1,0 +1,29 @@
+{
+  "status": "corrected_context",
+  "historical_target": "Presequence protease, mitochondrial",
+  "target": "Human prolyl oligopeptidase (PREP)",
+  "prior_input_sha256": "0e6c2822461c0d8af9481ef6e0903573465bb1d1584fc5eae3a72a30747ef944",
+  "updated_input_sha256": "14f471b2d68add38ee2f6f210002a06328a298da983ac4ed986fff85dc63e137",
+  "graph_sha256": "50c7c0e042e1122f42d63ad34aff610ca9b3672cee2ea8f7f07114d4fdcb2ade",
+  "protein_sequences": [
+    {
+      "role": "assayed_protein",
+      "chain": "PREP",
+      "length": 709,
+      "sha256": "74eea6e20a887bcba53b968fed570d67196a049027fe59a6b1d889b6cca7fd6f"
+    }
+  ],
+  "context_hold": null,
+  "sources": [
+    {
+      "url": "https://patents.google.com/patent/US20230312550A1/en#p-1887"
+    },
+    {
+      "url": "https://resources.rndsystems.com/pdfs/datasheets/4308-se.pdf"
+    },
+    {
+      "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-assay-corrections-20261207/evidence/sequences/P48147.json",
+      "sha256": "974052225fde8a86a66dc0c479579d7dbc2b7100f70ee92bcd8e59fc7da4d0c2"
+    }
+  ]
+}

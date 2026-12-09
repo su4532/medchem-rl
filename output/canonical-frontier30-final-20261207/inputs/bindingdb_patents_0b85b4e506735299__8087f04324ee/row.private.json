@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_0b85b4e506735299__8087f04324ee",
+  "target": "Orexin receptor type 2",
+  "provenance_group": "prov_eeea8f1baa82c2993bd2",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/inkling-frontier-20261204/panel/environments/bindingdb_patents_0b85b4e506735299__8087f04324ee.json.gz",
+  "sha256": "a8b86068f1976142383c8b10c11056f8dec8e7a3674272b1f744d4e8c43a0c24",
+  "start_id": "mol_397bf5321735bd412228",
+  "id_key": "d67293db3913719dbcc887da16458dd60ef1b56cd00d1f29a5275f366cd0dbb2",
+  "public_context": {
+    "program_goal": "Improve measured Ki potency for Orexin receptor type 2.",
+    "assay_description": "Experimental endpoint: Ki for Orexin receptor type 2. Source assay label: Radioligand Binding Assay. Method excerpt: HEK293 stably expressing human orexin 2 receptor (Genebank accession number NM_001526) were grown to confluency in DMEM (Hyclone, cat # SH30022), 10% FBS, 1× Pen/Strep, 1× NaPyruvate, 10 mM HEPES, 600 ug/ml G418 media on 150 cm2 tissue culture plates, washed with 5 mM EDTA in PBS (HyClone Dulbecco's Phosphate Buffered Saline 1× with Calcium and Magnesium, Cat # SH30264.01, hereafter referred to simply as PBS) and scraped into 50 ml tubes. Cells were resuspended in PBS in the presence of 1 tablet of protease inhibitor cocktail (Roche, Cat. #11836145001) per 50 mL. Each cell pellet from a 15 cm plate was resuspended in 10 mL, stored on ice, and homogenized for 45 sec just prior to addition to the reactions. Competition binding experiments in 96 well polypropylene plates were performed using [3H]-EMPA (Moraveck Corporation, specific activity=29.6 Ci/mmol), diluted to a 5 nM concentration in PBS (2 nM final concentration). Compounds were solubilized in 100% DMSO (Acros Organics, Cat. #61042-1000) and tested over a range of 7 concentration (from 0.1 nM to 10 μM). The final concentration of DMSO in the reactions is equal to or less than 0.1%. The total volume of each reaction is 200 μL (20 μL of diluted compounds, 80 μL of [3H]-EMPA diluted in PBS and 100 μL of the cell suspension). Reactions were run for 60 min at room temperature and terminated by filtration through GF/C filter plates (PerkinElmer, Cat. #6005174) presoaked in 0.3% polyethylenimine using the cell harvester (PerkinElmer Filtermate). The plates were washed 3 times by aspirating 30 ml PBS through the plates. Plates were dried in 55° C. oven for 60 min, scintillation fluid was added, and the radioactivity was counted on a Topcount (Packard).",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 444,
+          "amino_acid_sequence": "MSGTKLEDSPPCRNWSSASELNETQEPFLNPTDYDDEEFLRYLWREYLHPKEYEWVLIAGYIIVFVVALIGNVLVCVAVWKNHHMRTVTNYFIVNLSLADVLVTITCLPATLVVDITETWFFGQSLCKVIPYLQTVSVSVSVLTLSCIALDRWYAICHPLMFKSTAKRARNSIVIIWIVSCIIMIPQAIVMECSTVFPGLANKTTLFTVCDERWGGEIYPKMYHICFFLVTYMAPLCLMVLAYLQIFRKLWCRQIPGTSSVVQRKWKPLQPVSQPRGPGQPTKSRMSAVAAEIKQIRARRKTARMLMIVLLVFAICYLPISILNVLKRVFGMFAHTEDRETVYAWFTFSHWLVYANSAANPIIYNFLSGKFREEFKAAFSCCCLGVHHRQEDRLTRGRTSTESRKSLTTQISNFDNISKLSEQVVLTSISTLPAANGAGPLQNW"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 42,
+  "additional_budget": 41
+}

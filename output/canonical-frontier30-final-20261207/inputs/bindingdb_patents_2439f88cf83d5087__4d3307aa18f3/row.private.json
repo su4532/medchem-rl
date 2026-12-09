@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_2439f88cf83d5087__4d3307aa18f3",
+  "target": "Arachidonate 5-lipoxygenase-activating protein",
+  "provenance_group": "prov_d017dda32e3270d2ab32",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_2439f88cf83d5087__4d3307aa18f3.json",
+  "sha256": "1e1f136667032704389b6503130a2e4c9f24930bbb37cb5357d6683fb19de268",
+  "start_id": "mol_b7a05e17d0fe2599b399",
+  "id_key": "81c99d27c385d0ab1645946aa0b5e3d3a45cfef9fff4da83ecd786269904a252",
+  "public_context": {
+    "program_goal": "Improve measured Ki potency for Arachidonate 5-lipoxygenase-activating protein.",
+    "assay_description": "Experimental endpoint: Ki for Arachidonate 5-lipoxygenase-activating protein. Source assay label: Binding Assay. Method excerpt: The assay below is used to test the modulatory activity of compounds against FLAP. Human and mouse FLAP-encoding DNA was amplified by polymerase chain reaction and cloned into pFastBac1 (Invitrogen) with a NH2-terminal 6-His tag for expression in Spodoptera frugiperda (Sf-9) cells. The FLAP binding assay is performed in HTRF format (homogeneous time resolved fluorescence). FLAP-containing membranes (1 ug/well final for human) are incubated in the presence of the HTRF ligand, [5-[({[2-(2-{3-[3-(tert-butylsulfanyl)-1-(4-chlorobenzyl)-5-(quinolin-2-ylmethoxy)-1H-indol-2-yl]-2,2-dimethylpropanoyl}hydrazino)-2-oxoethyl]sulfanyl}acetyl)amino]-2-(6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid] (25 nM final), a terbium labeled anti-His tag antibody (0.5 ng/well final, from Cisbio) and compounds.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 161,
+          "amino_acid_sequence": "MDQETVGNVVLLAIVTLISVVQNGFFAHKVEHESRTQNGRSFQRTGTLAFERVYTANQNCVDAYPTFLAVLWSAGLLCSQVPAAFAGLMYLFVRQKYFVGYLGERTQSTPGYIFGKRIILFLFLMSVAGIFNYYLIFFFGSDFENYIKTISTTISPLLLIP"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 40,
+  "additional_budget": 39
+}

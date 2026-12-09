@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_09d9a4dd5ff7c4ca__54e2f3eb3011",
+  "target": "Diacylglycerol O-acyltransferase 2",
+  "provenance_group": "prov_b5894f7e207ba9c4deb9",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_09d9a4dd5ff7c4ca__54e2f3eb3011.json",
+  "sha256": "47d18fee5a44055bdc323c87a38a57f1f8b71b1875f532b7e439e4f591cbf3d4",
+  "start_id": "mol_6963a20ebb65ebca8d81",
+  "id_key": "4091e79d276834c053897812880a65b588449873531e575bc7f75eb2cea9a107",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Diacylglycerol O-acyltransferase 2.",
+    "assay_description": "Experimental endpoint: IC50 for Diacylglycerol O-acyltransferase 2. Source assay label: In Vitro DGAT2 Assay. Method excerpt: To 1 uL of compounds dissolved in 100% DMSO and spotted at the bottom of each well, 5 uL of 0.04% bovine serum albumin (BSA) (fatty acid free, Sigma Aldrich) was added and the mixture was incubated at room temperature for 20 minutes. To this mixture, 10 uL of hDGAT2 membrane fraction (0.01 mg/mL) diluted in 100 mM Hepes-NaOH, pH 7.4, 20 mM MgCl2 containing 200 nM methyl arachidonyl fluorophosphonate (Cayman Chemical; dried from ethyl acetate stock solution under argon gas and dissolved in DMSO as 5 mM stock) was added. The reaction mixtures were incubated at room temperature for 40 min and the reactions were stopped by addition of 5 uL of 1% H3PO4. After the addition of 45 uL MicroScint-E (Perkin-Elmer), plates were sealed with Top Seal-A covers (Perkin-Elmer) and phase partitioning of substrates and products was achieved using a HT-91100 microplate orbital shaker (Big Bear Automation, Santa Clara, Calif.). Plates were centrifuged at 2,000×g for 1 min in an Allegra 6R Centrifuge (Beckman Coulter) and then were sealed again with fresh covers before reading in a 1450 Microbeta Wallac Trilux Scintillation Counter (Perkin Elmer).",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 388,
+          "amino_acid_sequence": "MKTLIAAYSGVLRGERQAEADRSQRSHGGPALSREGSGRWGTGSSILSALQDLFSVTWLNRSKVEKQLQVISVLQWVLSFLVLGVACSAILMYIFCTDCWLIAVLYFTWLVFDWNTPKKGGRRSQWVRNWAVWRYFRDYFPIQLVKTHNLLTTRNYIFGYHPHGIMGLGAFCNFSTEATEVSKKFPGIRPYLATLAGNFRMPVLREYLMSGGICPVSRDTIDYLLSKNGSGNAIIIVVGGAAESLSSMPGKNAVTLRNRKGFVKLALRHGADLVPIYSFGENEVYKQVIFEEGSWGRWVQKKFQKYIGFAPCIFHGRGLFSSDTWGLVPYSKPITTVVGEPITIPKLEHPTQQDIDLYHTMYMEALVKLFDKHKTKFGLPETEVLEVN"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 39,
+  "additional_budget": 38
+}

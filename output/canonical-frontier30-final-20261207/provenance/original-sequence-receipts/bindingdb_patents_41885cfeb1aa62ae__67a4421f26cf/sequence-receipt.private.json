@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_41885cfeb1aa62ae:ec1f4c7a1b2e84e2",
+  "target": "Transient receptor potential cation channel subfamily V member 1",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_41885cfeb1aa62ae__67a4421f26cf",
+  "input_sha256": "5257405001fee1a083b8eca4bc3c35cbfa4f4d1dbe6b2deed18ccfc434e1d6f3",
+  "original_graph_sha256": "5257405001fee1a083b8eca4bc3c35cbfa4f4d1dbe6b2deed18ccfc434e1d6f3",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:ed2277a5b7e4e7c44a5a8b9cb05f59452041ffcfcca4654de1a91e4705570cda",
+  "source_metadata_sha256": "ec1f4c7a1b2e84e29ca5f9125d9a2bd499b129d7f2c8daae80d8a78b335b3b5d",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9738649/en",
+    "article_doi": "",
+    "patent": "US9738649",
+    "uniprot": [
+      "Q8NER1"
+    ]
+  }
+}

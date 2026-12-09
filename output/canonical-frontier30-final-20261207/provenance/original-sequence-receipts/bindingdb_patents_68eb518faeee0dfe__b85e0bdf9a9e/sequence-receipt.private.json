@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_68eb518faeee0dfe:a8f74d1729f22139",
+  "target": "Poly(ADP-ribose) glycohydrolase",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_68eb518faeee0dfe__b85e0bdf9a9e",
+  "input_sha256": "f50d7901827e563add416f4835b038db296cc5ffd5db64d698f237ffebac3fd7",
+  "original_graph_sha256": "f50d7901827e563add416f4835b038db296cc5ffd5db64d698f237ffebac3fd7",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:f532e7f4d6c8b9272202e054aafb77112260df6c48a2b788fdb1545606d0e879",
+  "source_metadata_sha256": "a8f74d1729f22139ffe543375598b880c057772d795f13f9ce29344c5c9f2b12",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10995073/en",
+    "article_doi": "",
+    "patent": "US10995073",
+    "uniprot": [
+      "Q86W56"
+    ]
+  }
+}

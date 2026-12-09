@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_0b30d535e0cc6cc1__40b68a4dc1ba",
+  "target": "cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A",
+  "provenance_group": "prov_da9c2fbff6d4bb5515c7",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_0b30d535e0cc6cc1__40b68a4dc1ba.json",
+  "sha256": "cf32bf0927e598ec64d2029a79c202957dfa6956da78292024eaf2213a499cf9",
+  "start_id": "mol_612e7beab2382fd09e78",
+  "id_key": "eec413b32d4aa33be7d3e431155e7fe176abe6a0e748241b95ea65d152e19327",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A.",
+    "assay_description": "Experimental endpoint: IC50 for cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A. Source assay label: IMAP TR-FRET assay. Method excerpt: An IMAP TR-FRET assay was used to analyze the enzyme activity (Molecular Devices Corp., Sunnyvale Calif.). 5 uL of serial diluted PDE10A (BPS Bioscience, San Diego, Calif.) or tissue homogenate was incubated with equal volumes of diluted fluorescein labeled cAMP or cGMP for 60 min in 384-well polystyrene assay plates (Corning, Corning, N.Y.) at room temperature. After incubation, the reaction was stopped by adding 60 uL of diluted binding reagents and was incubated for 3 hours to overnight at room temperature. The plates were read on an Envision (Perkin Elmer, Waltham, Mass.) for time resolved fluorescence resonance energy transfer. The data were analyzed with GraphPad Prism (La Jolla, Calif.).Enzyme Inhibition. To check the inhibition profile, 5 uL of serial diluted compounds were incubated with 5 uL of diluted PDE10 enzyme (BPS Bioscience, San Diego, Calif.) or tissue homogenate in a 384-well polystyrene assay plate (Corning, Corning, N.Y.).",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 1055,
+          "amino_acid_sequence": "MASLEEPLAPRPQGPLPAAGDEPGCGPGKLRPEPRLSAAGGGSAAGPGPAPEWPGRGRAERAAPPRPPLSSAGRPSPAGGPGALSARGGGCGWVAARAPLALAFSSRVPSSSPSFFYFWPPPPPPPPSFLPSSSAFHLPVRLPGREGAAAAAAAGGGGDAGGGGGGGQEAAPLSVPTSSSHRGGGGSGGGRRRLFLSPALQGLLLPARAGPRPPPPPRLPLGQAARRAGSPGFPGAGPGGGGQTPRRPQGASFALAAAAALLFGSDMEDGPSNNASCFRRLTECFLSPSLTDEKVKAYLSLHPQVLDEFVSESVSAETVEKWLKRKNNKSEDESAPKEVSRYQDTNMQGVVYELNSYIEQRLDTGGDNQLLLYELSSIIKIATKADGFALYFLGECNNSLCIFTPPGIKEGKPRLIPAGPITQGTTVSAYVAKSRKTLLVEDILGDERFPRGTGLESGTRIQSVLCLPIVTAIGDLIGILELYRHWGKEAFCLSHQEVATANLAWASVAIHQVQVCRGLAKQTELNDFLLDVSKTYFDNIVAIDSLLEHIMIYAKNLVNADRCALFQVDHKNKELYSDLFDIGEEKEGKPVFKKTKEIRFSIEKGIAGQVARTGEVLNIPDAYADPRFNREVDLYTGYTTRNILCMPIVSRGSVIGVVQMVNKISGSAFSKTDENNFKMFAVFCALALHCANMYHRIRHSECIYRVTMEKLSYHSICTSEEWQGLMQFTLPVRLCKEIELFHFDIGPFENMWPGIFVYMVHRSCGTSCFELEKLCRFIMSVKKNYRRVPYHNWKHAVTVAHCMYAILQNNHTLFTDLERKGLLIACLCHDLDHRGFSNSYLQKFDHPLAALYSTSTMEQHHFSQTVSILQLEGHNIFSTLSSSEYEQVLEIIRKAIIATDLALYFGNRKQLEEMYQTGSLNLNNQSHRDRVIGLMMTACDLCSVTKLWPVTKLTANDIYAEFWAEGDEMKKLGIQPIPMMDRDKKDEVPQGQLGFYNAVAIPCYTTLTQILPPTEPLLKACRDNLSQWEKVIRGEETATWISSPSVAQKAAASED"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 28,
+  "additional_budget": 27
+}

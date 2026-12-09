@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_202c296e5729056b:ccf54a944effd84e",
+  "target": "cGMP-inhibited 3',5'-cyclic phosphodiesterase 3B",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_202c296e5729056b__84457bbf05dc",
+  "input_sha256": "ae8eb7babea5c0482adaa6d87cc6a84596750e20cc24bc4e59f366897859e4ca",
+  "original_graph_sha256": "ae8eb7babea5c0482adaa6d87cc6a84596750e20cc24bc4e59f366897859e4ca",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:062376c1fe9a8680bd8951737fc458bfd402da2a7822f51a7388bc14dea87068",
+  "source_metadata_sha256": "ccf54a944effd84e3db175514eac7735c3205149fea0af071c2e8a19aafa9a3a",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US11427553/en",
+    "article_doi": "",
+    "patent": "US11427553",
+    "uniprot": [
+      "Q13370"
+    ]
+  }
+}

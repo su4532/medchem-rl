@@ -1,0 +1,30 @@
+{
+  "environment_id": "bindingdb_patents_495c736f1aa39a25__d3affc07c7e6",
+  "target": "Methylosome protein 50/Protein arginine N-methyltransferase 5",
+  "provenance_group": "prov_6d4c8537cba499b3c439",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl-aditya/rl_rtg_sweep_20261204/panel/environments/bindingdb_patents_495c736f1aa39a25__d3affc07c7e6.json.gz",
+  "sha256": "9e6a08b633743642b1ef5ca067207dec1a592e8209092cafccc9350ee74c7ae5",
+  "start_id": "mol_b73c754e902a8fb33453",
+  "id_key": "beffa6599138f77306e9625b5cd56ae000f13d5c8187e6ede566b2fed6368859",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Methylosome protein 50/Protein arginine N-methyltransferase 5.",
+    "assay_description": "Experimental endpoint: IC50 for Methylosome protein 50/Protein arginine N-methyltransferase 5. Source assay label: PRMT5:MEP50 FlashPlate Assay. Method excerpt: The assay uses purified human, PRMT5 enzyme to convert S-adenosyl-L-[methyl-3H]methionine plus histone H4 L-arginine to S-adenosyl-L-homocysteine plus histone H4 [methyl 3H]-L-arginine. The assay was carried out using Streptavidin-coated FlashPlates (Perkin Elmer), which contained a scintillant embedded in the plastic of the plate. The histone H4 peptide substrate was conjugated with biotin, which binds to the streptavidin-coated well of the plate, placing the H4 peptide in close proximity to the side well and the scintillant. The transfer of the tritiated methyl group from S-adenosyl-L-[methyl-3H]methionine to the bound histone H4 peptide generated a radiolabeled histone H4, which was quantitated by measuring in a scintillation counter to determine the activity of PRMT5 enzyme in the presence and absence of compound. The assay reactions also were conducted in the presence of 20u MTA. Briefly, compounds of the present invention were solubilized in 100% DMSO at a highest concentration of 10 mM. Control samples lacking compound, PRMT5/MEP50 complex or various reaction components also were prepared and processed in parallel with compound test samples. SAH was used as a positive control for assay validation. To measure PRMT5 inhibitory activity, 3 nM PRMT5/MEP50 complex (Reaction Biology Corporation) was preincubated with test compound in assay buffer containing 40 nM histone H4 peptide (amino acids 1-15)-Biotin conjugate for 20 min at room temperature. The enzymatic reaction was initiated by adding 1 μM tritiated S-adenosyl methionine (final concentration) and the reaction is allowed to proceed for 20 min. The reaction was stopped and the amount of bound, tritiated H4 peptide in each sample was determined using a scintillation counter.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "Chain 1: human PRMT5 2-637 (636 aa); chain 2: human MEP50/WDR77 2-342 (341 aa). Supplier describes a 4:4 assembly of four heterodimers; encode the two distinct sequences with stoichiometry metadata, not concatenation. Supplier tags (PRMT5 N-terminal StrepII/FLAG, MEP50 N-terminal His) and linkers are omitted; patent lot/catalog version is not established.",
+      "chains": [
+        {
+          "length": 636,
+          "amino_acid_sequence": "AAMAVGGAGGSRVSSGRDLNCVPEIADTLGAVAKQGFDFLCMPVFHPRFKREFIQEPAKNRPGPQTRSDLLLSGRDWNTLIVGKLSPWIRPDSKVEKIRRNSEAAMLQELNFGAYLGLPAFLLPLNQEDNTNLARVLTNHIHTGHHSSMFWMRVPLVAPEDLRDDIIENAPTTHTEEYSGEEKTWMWWHNFRTLCDYSKRIAVALEIGADLPSNHVIDRWLGEPIKAAILPTSIFLTNKKGFPVLSKMHQRLIFRLLKLEVQFIITGTNHHSEKEFCSYLQYLEYLSQNRPPPNAYELFAKGYEDYLQSPLQPLMDNLESQTYEVFEKDPIKYSQYQQAIYKCLLDRVPEEEKDTNVQVLMVLGAGRGPLVNASLRAAKQADRRIKLYAVEKNPNAVVTLENWQFEEWGSQVTVVSSDMREWVAPEKADIIVSELLGSFADNELSPECLDGAQHFLKDDGVSIPGEYTSFLAPISSSKLYNEVRACREKDRDPEAQFEMPYVVRLHNFHQLSAPQPCFTFSHPNRDPMIDNNRYCTLEFPVEVNTVLHGFAGYFETVLYQDITLSIRPETHSPGMFSWFPILFPIKQPITVREGQTICVRFWRCSNSKKVWYEWAVTAPVCSAIHNPTGRSYTIGL"
+        },
+        {
+          "length": 341,
+          "amino_acid_sequence": "RKETPPPLVPPAAREWNLPPNAPACMERQLEAARYRSDGALLLGASSLSGRCWAGSLWLFKDPCAAPNEGFCSAGVQTEAGVADLTWVGERGILVASDSGAVELWELDENETLIVSKFCKYEHDDIVSTVSVLSSGTQAVSGSKDICIKVWDLAQQVVLSSYRAHAAQVTCVAASPHKDSVFLSCSEDNRILLWDTRCPKPASQIGCSAPGYLPTSLAWHPQQSEVFVFGDENGTVSLVDTKSTSCVLSSAVHSQCVTGLVFSPHSVPFLASLSEDCSLAVLDSSLSELFRSQAHRDFVRDATWSPLNHSLLTTVGWDHQVVHHVVPTEPLPAPGPASVTE"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 54,
+  "additional_budget": 53
+}

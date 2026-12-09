@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_a220d23028784dd6__dc237da7cdde",
+  "target": "Receptor-interacting serine/threonine-protein kinase 1",
+  "provenance_group": "prov_723e92e1259dec39f5d0",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_a220d23028784dd6__dc237da7cdde.json",
+  "sha256": "0734c19652299aff70251ff62c8f02ce0c908789f8daafdd7801eed6ea1214ef",
+  "start_id": "mol_f5230a1553db0cbb7011",
+  "id_key": "2184bf8c5d9990810d9107d41dbd61c33a312bbc7d05ba240c1cc9064241725b",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Receptor-interacting serine/threonine-protein kinase 1.",
+    "assay_description": "Experimental endpoint: IC50 for Receptor-interacting serine/threonine-protein kinase 1. Source assay label: RIPK1 HTRF Binding Assay. Method excerpt: A solution was prepared containing 0.2 nM Anti GST-Tb (Cisbio, 61GSTTLB), 90.6 nM probe and 1 nM His-GST-TVMV-hRIPK1(1-324) in FRET Buffer (20 mM HEPES, 10 mM MgCl2, 0.015% Brij-35, 4 mM DTT, 0.05 mg/mL BSA). Using Formulatrix Tempest, the detection antibody/enzyme/probe solution (2 mL) was dispensed into wells of a 1536 plate (Black Low Binding Polystyrene 1536 Plate (Corning, 3724)) containing 10 nL of compounds of interest at appropriate concentration in DMSO. The plate was incubated at rt for 1 h. FRET was measured using the EnVision plate reader (Excitation: 340 nM, Emission: 520 nM/495 nM). Total signal (0% inhibition) was calculated from wells containing 10 nL DMSO only.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 671,
+          "amino_acid_sequence": "MQPDMSLNVIKMKSSDFLESAELDSGGFGKVSLCFHRTQGLMIMKTVYKGPNCIEHNEALLEEAKMMNRLRHSRVVKLLGVIIEEGKYSLVMEYMEKGNLMHVLKAEMSTPLSVKGRIILEIIEGMCYLHGKGVIHKDLKPENILVDNDFHIKIADLGLASFKMWSKLNNEEHNELREVDGTAKKNGGTLYYMAPEHLNDVNAKPTEKSDVYSFAVVLWAIFANKEPYENAICEQQLIMCIKSGNRPDVDDITEYCPREIISLMKLCWEANPEARPTFPGIEEKFRPFYLSQLEESVEEDVKSLKKEYSNENAVVKRMQSLQLDCVAVPSSRSNSATEQPGSLHSSQGLGMGPVEESWFAPSLEHPQEENEPSLQSKLQDEANYHLYGSRMDRQTKQQPRQNVAYNREEERRRRVSHDPFAQQRPYENFQNTEGKGTAYSSAASHGNAVHQPSGLTSQPQVLYQNNGLYSSHGFGTRPLDPGTAGPRVWYRPIPSHMPSLHNIPVPETNYLGNTPTMPFSSLPPTDESIKYTIYNSTGIQIGAYNYMEIGGTSSSLLDSTNTNFKEEPAAKYQAIFDNTTSLTDKHLDPIRENLGKHWKNCARKLGFTQSQIDEIDHDYERDGLKEKVYQMLQKWVMREGIKGATVGKLAQALHQCSRIDLLSSLIYVSQN"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 162,
+  "additional_budget": 161
+}

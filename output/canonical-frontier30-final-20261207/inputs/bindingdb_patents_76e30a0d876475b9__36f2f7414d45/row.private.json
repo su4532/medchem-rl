@@ -1,0 +1,28 @@
+{
+  "environment_id": "bindingdb_patents_76e30a0d876475b9__36f2f7414d45",
+  "target": "Serine/threonine-protein kinase pim-1",
+  "provenance_group": "prov_c1651c27f0477a71ca18",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_76e30a0d876475b9__36f2f7414d45.json",
+  "sha256": "30945c8a42ae1408880a0843b3e011bab26db14eee60e5122733cd76efbc93d2",
+  "start_id": "mol_fa16dfd397c8df1f4535",
+  "id_key": "1fd647ccbe3a6a1d497c219882df252bf317c829041cef63f1dfc88408c931e6",
+  "public_context": {
+    "program_goal": "Develop small-molecule PIM kinase inhibitors as potential cancer treatments. This environment focuses on human PIM1.",
+    "assay_description": "Biochemical enzyme-inhibition assay: recombinant PIM1 phosphorylates a peptide substrate. Microfluidic electrophoresis separates phosphorylated and unphosphorylated peptide to quantify inhibition. The reported endpoint is Ki derived from enzyme inhibition, rather than a direct binding measurement.",
+    "assay_conditions": "20 pM PIM1, 10 µM ATP and 1 µM peptide; 90 minutes at room temperature.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 313,
+          "amino_acid_sequence": "MLLSKINSLAHLRAAPCNDLHATKLAPGKEKEPLESQYQVGPLLGSGGFGSVYSGIRVSDNLPVAIKHVEKDRISDWGELPNGTRVPMEVVLLKKVSSGFSGVIRLLDWFERPDSFVLILERPEPVQDLFDFITERGALQEELARSFFWQVLEAVRHCHNCGVLHRDIKDENILIDLNRGELKLIDFGSGALLKDTVYTDFDGTRVYSPPEWIRYHRYHGRSAAVWSLGILLYDMVCGDIPFEHDEEIIRGQVFFRQRVSSECQHLIRWCLALRPSDRPTFEEIQNHPWMQDVLLPQETAEIHLHSLSPGPSK"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 112,
+  "additional_budget": 111
+}

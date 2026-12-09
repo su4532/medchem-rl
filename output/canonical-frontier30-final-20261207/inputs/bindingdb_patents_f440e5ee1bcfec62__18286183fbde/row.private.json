@@ -1,0 +1,31 @@
+{
+  "environment_id": "bindingdb_patents_f440e5ee1bcfec62__18286183fbde",
+  "target": "Cyclin-T1/Cyclin-dependent kinase 9",
+  "provenance_group": "prov_1a4af4ce526c36e9becc",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl-aditya/rl_rtg_sweep_20261204/panel/environments/bindingdb_patents_f440e5ee1bcfec62__18286183fbde.json.gz",
+  "sha256": "3630444530ac4b61d0704a780d3281b41b924de82593707ace4bba704a0bb447",
+  "start_id": "mol_28e0c63c19ea0279afc8",
+  "id_key": "d694593db3b2f09e3d970a56aa81235842e5fd5ad5a714574302e73eed5badde",
+  "public_context": {
+    "program_goal": "Develop small-molecule CDK9 inhibitors as potential cancer treatments.",
+    "assay_description": "Biochemical CDK9/cyclin T1 kinase-inhibition assay using LANCE ULight time-resolved fluorescence resonance energy transfer (TR-FRET). Phosphorylation of an MBP peptide is detected with a europium-labelled phospho-specific antibody; concentration-response measurements produce IC50 values.",
+    "assay_conditions": "4 nM CDK9/cyclin T1, 100 nM ULight MBP peptide and 1,000 µM ATP; 30-minute kinase reaction, followed by EDTA stopping and a 1-hour detection incubation.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "Chain 1: human CDK9 1-372, N-terminal GST; chain 2: human Cyclin T1 1-726, His-tagged; CDK9-Cyclin T1 complex with one of each chain per functional heterodimer. Supplied sequences are biological protein portions; fusion tags/linkers are annotated but omitted.",
+      "chains": [
+        {
+          "length": 372,
+          "amino_acid_sequence": "MAKQYDSVECPFCDEVSKYEKLAKIGQGTFGEVFKARHRKTGQKVALKKVLMENEKEGFPITALREIKILQLLKHENVVNLIEICRTKASPYNRCKGSIYLVFDFCEHDLAGLLSNVLVKFTLSEIKRVMQMLLNGLYYIHRNKILHRDMKAANVLITRDGVLKLADFGLARAFSLAKNSQPNRYTNRVVTLWYRPPELLLGERDYGPPIDLWGAGCIMAEMWTRSPIMQGNTEQHQLALISQLCGSITPEVWPNVDNYELYEKLELVKGQKRKVKDRLKAYVRDPYALDLIDKLLVLDPAQRIDSDDALNHDFFWSDPMPSDLKGMLSTHLTSMFEYLAPPRRKGSQITQQSTNQSRNPATTNQTEFERVF"
+        },
+        {
+          "length": 726,
+          "amino_acid_sequence": "MEGERKNNNKRWYFTREQLENSPSRRFGVDPDKELSYRQQAANLLQDMGQRLNVSQLTINTAIVYMHRFYMIQSFTQFPGNSVAPAALFLAAKVEEQPKKLEHVIKVAHTCLHPQESLPDTRSEAYLQQVQDLVILESIILQTLGFELTIDHPHTHVVKCTQLVRASKDLAQTSYFMATNSLHLTTFSLQYTPPVVACVCIHLACKWSNWEIPVSTDGKHWWEYVDATVTLELLDELTHEFLQILEKTPNRLKRIWNWRACEAAKKTKADDRGTDEKTSEQTILNMISQSSSDTTIAGLMSMSTSTTSAVPSLPVSEESSSNLTSVEMLPGKRWLSSQPSFKLEPTQGHRTSENLALTGVDHSLPQDGSNAFISQKQNSKSVPSAKVSLKEYRAKHAEELAAQKRQLENMEANVKSQYAYAAQNLLSHHDSHSSVILKMPIEGSENPERPFLEKADKTALKMRIPVAGGDKAASSKPEEIKMRIKVHAAADKHNSVEDSVTKSREHKEKHKTHPSNHHHHHNHHSHKHSHSQLPVGTGNKRPGDPKHSSQTSNLAHKTYSLSSSFSSSSSTRKRGPSEETGGAVFDHPAKIAKSTKSSSLNFSFPSLPTMGQMPGHSSDTSGLSFSQPSCKTRVPHSKLDKGPTGANGHNTTQTIDYQDTVNMLHSLLSAQGVQPTQPTAFEFVRPYSDYLNPRSGGISSRSGNTDKPRPPPLPSEPPPPLPPLPK"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 296,
+  "additional_budget": 295
+}

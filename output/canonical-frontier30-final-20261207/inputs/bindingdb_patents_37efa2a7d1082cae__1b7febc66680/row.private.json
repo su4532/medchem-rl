@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_37efa2a7d1082cae__1b7febc66680",
+  "target": "Glycogen synthase kinase-3 beta",
+  "provenance_group": "prov_574b1b0b58cd1d94d370",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_37efa2a7d1082cae__1b7febc66680.json",
+  "sha256": "ad2f6c8eb3ba25bd364556f352d11c3d214ad4c2c9469951f2ef40f46af46b28",
+  "start_id": "mol_1237b5c370dcf666bc81",
+  "id_key": "89782f06af6200b919e2e8e89dcea562633a04753337b7317ddb2621c1e36dee",
+  "public_context": {
+    "program_goal": "Improve measured EC50 potency for Glycogen synthase kinase-3 beta.",
+    "assay_description": "Experimental endpoint: EC50 for Glycogen synthase kinase-3 beta. Source assay label: The screening for GSK3beta kinase activity. Method excerpt: Each compound is dissolved in DMSO as a 10 mM stock and used to prepare compound source plates. Serial dilution (1:3, 11-point dose-response curves from 10 μM to 0.0003 μM) and compound transfer was performed using the ECHO 550 (Labcyte, Sunnyvale, Calif.) into 1536-well black-walled round bottom plates (Corning). This is a non-radioactive assay using fluorescence resonance energy transfer (FRET) between coumarin and fluorescein to detect kinase activity which is represented as ratio of coumarin emission/fluorescein emission. Briefly, recombinant GSK3β kinase, ATP and Ser/Thr peptide 09 are prepared in 1× Kinase buffer to final concentrations of 0.04 μg/mL, 46 μM, and 4 μM respectively. The mixture is allowed to incubate with the representative compounds for one hour at room temperature. Unphosphorylated ( 0% Control ) and phosphorylated ( 100% control ) forms of Ser/Thr 18 serve as control reactions. After incubation, diluted Development Buffer is added to the reaction and allowed to further incubate for one hour at room temperature. The plate is read at Ex 400 Em 455 to detect the coumarin signal and Ex 400 Em 520 to measure the signal (EnVision Multilabel Plate Reader, PerkinElmer). The percent phosphorylation is then calculated using the following formula: [1−((Em ratio×F100%)−C100%)/((C0%−C100%)+(Em ratio×(F100%−F0%)))].",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 420,
+          "amino_acid_sequence": "MSGRPRTTSFAESCKPVQQPSAFGSMKVSRDKDGSKVTTVVATPGQGPDRPQEVSYTDTKVIGNGSFGVVYQAKLCDSGELVAIKKVLQDKRFKNRELQIMRKLDHCNIVRLRYFFYSSGEKKDEVYLNLVLDYVPETVYRVARHYSRAKQTLPVIYVKLYMYQLFRSLAYIHSFGICHRDIKPQNLLLDPDTAVLKLCDFGSAKQLVRGEPNVSYICSRYYRAPELIFGATDYTSSIDVWSAGCVLAELLLGQPIFPGDSGVDQLVEIIKVLGTPTREQIREMNPNYTEFKFPQIKAHPWTKVFRPRTPPEAIALCSRLLEYTPTARLTPLEACAHSFFDELRDPNVKLPNGRDTPALFNFTTQELSSNPPLATILIPPHARIQAAASTPTNATAASDANTGDRGQTNNAASASASNST"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 81,
+  "additional_budget": 80
+}

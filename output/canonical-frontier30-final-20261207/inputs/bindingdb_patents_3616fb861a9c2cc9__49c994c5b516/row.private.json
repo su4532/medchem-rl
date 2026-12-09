@@ -1,0 +1,30 @@
+{
+  "environment_id": "bindingdb_patents_3616fb861a9c2cc9__49c994c5b516",
+  "target": "Cyclin-T1/Cyclin-dependent kinase 9",
+  "provenance_group": "prov_4d47dadd762a22c4edf8",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl-aditya/rl_rtg_sweep_20261204/panel/environments/bindingdb_patents_3616fb861a9c2cc9__49c994c5b516.json.gz",
+  "sha256": "4a86c30f90c59c000287657acc343564d90e881f41abe4da79b7447046fdaace",
+  "start_id": "mol_3bdb5167328da88f10a9",
+  "id_key": "f28b5b786d240d1500323025d93d91a6f738dc3b2db3e77c05f8af795e9a082b",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Cyclin-T1/Cyclin-dependent kinase 9.",
+    "assay_description": "Experimental endpoint: IC50 for Cyclin-T1/Cyclin-dependent kinase 9. Source assay label: IMAP Assay. Method excerpt: The final total protein concentration in the assay 4 nM. The 5TAMRA-cdk7tide peptide substrate, 5TAMRA-YSPTSPSYSPTSPSYSTPSPS--COOH, is purchased from Molecular Devices, cat#R7352. The final concentration of peptide substrate is 100 nM. The ATP substrate (Adenosine-5'-triphosphate) is purchased from Roche Diagnostics, cat#1140965. The final concentration of ATP substrate is 6 uM. IMAP (Immobilized Metal Assay for Phosphochemicals) Progressive Binding reagent is purchased from Molecular Devices, cat#R8139. Fluorescence polarization (FP) is used for detection. The 5TAMRA-cdk7tide peptide is phosphorylated by Cdk9/cyclinT1 kinase using the ATP substrate. The Phospho-5TAMRA-cdk7tide peptide substrate is bound to the IMAP Progressive Binding Reagent.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "Chain 1: human CDK9 1-372, C-terminal His6; chain 2: human Cyclin T1 1-726, Untagged; CDK9-Cyclin T1 complex with one of each chain per functional heterodimer. Supplied sequences are biological protein portions; fusion tags/linkers are annotated but omitted.",
+      "chains": [
+        {
+          "length": 372,
+          "amino_acid_sequence": "MAKQYDSVECPFCDEVSKYEKLAKIGQGTFGEVFKARHRKTGQKVALKKVLMENEKEGFPITALREIKILQLLKHENVVNLIEICRTKASPYNRCKGSIYLVFDFCEHDLAGLLSNVLVKFTLSEIKRVMQMLLNGLYYIHRNKILHRDMKAANVLITRDGVLKLADFGLARAFSLAKNSQPNRYTNRVVTLWYRPPELLLGERDYGPPIDLWGAGCIMAEMWTRSPIMQGNTEQHQLALISQLCGSITPEVWPNVDNYELYEKLELVKGQKRKVKDRLKAYVRDPYALDLIDKLLVLDPAQRIDSDDALNHDFFWSDPMPSDLKGMLSTHLTSMFEYLAPPRRKGSQITQQSTNQSRNPATTNQTEFERVF"
+        },
+        {
+          "length": 726,
+          "amino_acid_sequence": "MEGERKNNNKRWYFTREQLENSPSRRFGVDPDKELSYRQQAANLLQDMGQRLNVSQLTINTAIVYMHRFYMIQSFTQFPGNSVAPAALFLAAKVEEQPKKLEHVIKVAHTCLHPQESLPDTRSEAYLQQVQDLVILESIILQTLGFELTIDHPHTHVVKCTQLVRASKDLAQTSYFMATNSLHLTTFSLQYTPPVVACVCIHLACKWSNWEIPVSTDGKHWWEYVDATVTLELLDELTHEFLQILEKTPNRLKRIWNWRACEAAKKTKADDRGTDEKTSEQTILNMISQSSSDTTIAGLMSMSTSTTSAVPSLPVSEESSSNLTSVEMLPGKRWLSSQPSFKLEPTQGHRTSENLALTGVDHSLPQDGSNAFISQKQNSKSVPSAKVSLKEYRAKHAEELAAQKRQLENMEANVKSQYAYAAQNLLSHHDSHSSVILKMPIEGSENPERPFLEKADKTALKMRIPVAGGDKAASSKPEEIKMRIKVHAAADKHNSVEDSVTKSREHKEKHKTHPSNHHHHHNHHSHKHSHSQLPVGTGNKRPGDPKHSSQTSNLAHKTYSLSSSFSSSSSTRKRGPSEETGGAVFDHPAKIAKSTKSSSLNFSFPSLPTMGQMPGHSSDTSGLSFSQPSCKTRVPHSKLDKGPTGANGHNTTQTIDYQDTVNMLHSLLSAQGVQPTQPTAFEFVRPYSDYLNPRSGGISSRSGNTDKPRPPPLPSEPPPPLPPLPK"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 86,
+  "additional_budget": 85
+}

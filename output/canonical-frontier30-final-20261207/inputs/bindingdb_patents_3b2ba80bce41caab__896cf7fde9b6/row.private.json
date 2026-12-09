@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_3b2ba80bce41caab__896cf7fde9b6",
+  "target": "D(3) dopamine receptor",
+  "provenance_group": "prov_6d30583a5560a943c9b6",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_3b2ba80bce41caab__896cf7fde9b6.json",
+  "sha256": "0b1609c6c1fc553cd0835b7823241279f248add394e4cd3368d3d80f2ab55ae9",
+  "start_id": "mol_108a66e3d308fe170fa3",
+  "id_key": "748df86f4e21fbedbc50fecea2efbf526aa813cd8532b0a8789b0fb82bc5dd35",
+  "public_context": {
+    "program_goal": "Improve measured Ki potency for D(3) dopamine receptor.",
+    "assay_description": "Experimental endpoint: Ki for D(3) dopamine receptor. Source assay label: [125I]-7OH-PIPAT Binding Assay. Method excerpt: [125I]-7OH-PIPAT Binding Assay at rat native D3 receptor on membranes from rat ventral striatum. Homogenates from frozen rat brain ventral striatum (nucleus accumbens and olfactory tubercles), were prepared as described by Burris et al. (1994). [125I]-7OH-PIPAT binding assay at D3 receptors was performed in 50 mM Tris-HCl (pH 7.0), 50 mM NaCl, 100 μM Gpp(NH)p (Guanosine 5′-[β,γ-imido]triphosphate) and 0.02% BSA, i.e. conditions which inhibit the [125I]-7-OH-PIPAT binding to D2 and 5HT1A receptors. Compounds of invention were serially diluted in DMSO at 100 fold final concentrations in the assay (1% DMSO final in the assay). The reaction, carried out in a final volume of 200 μl, was initiated by the addition of membrane suspension (about 20 μg/well protein) and lasted 45 min at 37° C. The binding reaction was stopped by rapid filtration through GF/C filterplates pre-soaked in 0.5% polyetylenimmine (PEI) using a Packard cell harvester.",
+    "assayed_protein": {
+      "organism": "Rattus norvegicus",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 446,
+          "amino_acid_sequence": "MAPLSQISTHLNSTCGAENSTGVNRARPHAYYALSYCALILAIIFGNGLVCAAVLRERALQTTTNYLVVSLAVADLLVATLVMPWVVYLEVTGGVWNFSRICCDVFVTLDVMMCTASILNLCAISIDRYTAVVMPVHYQHGTGQSSCRRVALMITAVWVLAFAVSCPLLFGFNTTGDPSICSISNPDFVIYSSVVSFYVPFGVTVLVYARIYIVLRQRQRKRILTRQNSQCISIRPGFPQQSSCLRLHPIRQFSIRARFLSDATGQMEHIEDKQYPQKCQDPLLSHLQPPSPGQTHGGLKRYYSICQDTALRHPSLEGGAGMSPVERTRNSLSPTMAPKLSLEVRKLSNGRLSTSLRLGPLQPRGVPLREKKATQMVVIVLGAFIVCWLPFFLTHVLNTHCQACHVSPELYRATTWLGYVNSALNPVIYTTFNVEFRKAFLKILSC"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 29,
+  "additional_budget": 28
+}

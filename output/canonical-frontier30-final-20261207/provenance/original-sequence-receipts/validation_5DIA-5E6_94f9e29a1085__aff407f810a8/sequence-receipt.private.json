@@ -1,0 +1,52 @@
+{
+  "environment": {
+    "assignment_id": "validation_5DIA-5E6_94f9e29a1085:e5e56b1955a4961e",
+    "binding": "Exact frozen file hash; target-chain candidates linked through source-pool metadata.",
+    "environment_id": "validation_5DIA-5E6_94f9e29a1085__aff407f810a8",
+    "input_path": "medchem-rl-aditya/rl_rtg_sweep_20261204/panel/environments/validation_5DIA-5E6_94f9e29a1085__aff407f810a8.json.gz",
+    "input_sha256": "0041da191f3fa017d02895d1cb570258840a59ec3d86e13a76f7318beb5ca333",
+    "scope": "frozen_benchmark_panel"
+  },
+  "target": "Serine/threonine-protein kinase PIM1",
+  "organism": "Homo sapiens",
+  "context_mode": "protein_sequences",
+  "status": "resolved_by_user",
+  "chains": [
+    {
+      "sequence_id": "sha256:cbbfcc670c8d3cfe5351d9417fad177009931986ab5207bc8bd5898e389de502",
+      "amino_acid_sequence": "MLLSKINSLAHLRAAPCNDLHATKLAPGKEKEPLESQYQVGPLLGSGGFGSVYSGIRVSDNLPVAIKHVEKDRISDWGELPNGTRVPMEVVLLKKVSSGFSGVIRLLDWFERPDSFVLILERPEPVQDLFDFITERGALQEELARSFFWQVLEAVRHCHNCGVLHRDIKDENILIDLNRGELKLIDFGSGALLKDTVYTDFDGTRVYSPPEWIRYHRYHGRSAAVWSLGILLYDMVCGDIPFEHDEEIIRGQVFFRQRVSSECQHLIRWCLALRPSDRPTFEEIQNHPWMQDVLLPQETAEIHLHSLSPGPSK",
+      "length": 313
+    }
+  ],
+  "public_scope": "Researcher-selected human PIM1 reference P11309, residues 1-313. Patent tables report Pim-1 Ki; assay protein was a bacterial fusion with unspecified boundaries/tags. The separate 299-aa crystallographic construct is not substituted.",
+  "issues": [
+    "313_aa_reference_selected_by_user_exact_fusion_construct_unverified"
+  ],
+  "resolution": {
+    "decision": "Use the 313-aa human PIM1 reference as explicitly requested; retain the unspecified bacterial fusion-construct qualification.",
+    "authority": "Explicit user choices in this side conversation on December 6, 2026, following patent and supplier review.",
+    "recorded_date": "2026-12-06",
+    "chains": [
+      {
+        "name": "PIM1",
+        "accession": "P11309",
+        "bounds": [
+          1,
+          313
+        ]
+      }
+    ],
+    "sources": [
+      "https://patents.google.com/patent/US9260425B2/en"
+    ],
+    "sequence_sha256": [
+      "cbbfcc670c8d3cfe5351d9417fad177009931986ab5207bc8bd5898e389de502"
+    ]
+  },
+  "registry_hashes": {
+    "overrides.json": "09a5cd963631e1822da83af10420e8d1213b3d2d06f7b9d250ba43c32b47dc4d",
+    "assignments.json": "f34dc8532777e5262c92ff14af0c9fe9c0fe32c6d83748c33e6c500b87fc64d7",
+    "sequences.json": "ea3384aad32a15d24e2ed7fa30ebb0beff28ee1f8676dcd4fc393673a606a9f7",
+    "environments.jsonl": "e17606d7a02da89b35231007631d659a6b8d45ba5bd801d7b6dc5daf79997627"
+  }
+}

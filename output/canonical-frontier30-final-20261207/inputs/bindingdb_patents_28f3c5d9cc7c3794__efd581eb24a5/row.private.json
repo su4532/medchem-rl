@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5",
+  "target": "cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A",
+  "provenance_group": "prov_504afef528d520d30d12",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5.json",
+  "sha256": "1730065f3f562b2f9dc755a7c28bc62a6a55d8a0de4b19366dc1146563866ae9",
+  "start_id": "mol_8a1ac9c7cd6a49b0958b",
+  "id_key": "08e27f1c7da85826d530bc744689cb7b9505beb2103bae37bf0995765b4fa95f",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A.",
+    "assay_description": "Experimental endpoint: IC50 for cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A. Source assay label: Enzyme Inhibition Assay. Method excerpt: To check the inhibition profile, 5 μL of serial diluted compounds were incubated with 5 μL of diluted PDE10 enzyme (BPS Bioscience, San Diego, Calif.) or tissue homogenate in a 384-well polystyrene assay plate (Corning, Corning, N.Y.) for 30 min at room temperature. After incubation, 10 μL of diluted fluorescein labeled cAMP or cGMP substrate were added and incubated for 60 min at room temperature. The reaction was stopped by adding 60 μL of diluted binding reagents and plates were read on an Envision (Perkin Elmer, Waltham, Mass.) for time resolved fluorescence resonance energy transfer.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 1055,
+          "amino_acid_sequence": "MASLEEPLAPRPQGPLPAAGDEPGCGPGKLRPEPRLSAAGGGSAAGPGPAPEWPGRGRAERAAPPRPPLSSAGRPSPAGGPGALSARGGGCGWVAARAPLALAFSSRVPSSSPSFFYFWPPPPPPPPSFLPSSSAFHLPVRLPGREGAAAAAAAGGGGDAGGGGGGGQEAAPLSVPTSSSHRGGGGSGGGRRRLFLSPALQGLLLPARAGPRPPPPPRLPLGQAARRAGSPGFPGAGPGGGGQTPRRPQGASFALAAAAALLFGSDMEDGPSNNASCFRRLTECFLSPSLTDEKVKAYLSLHPQVLDEFVSESVSAETVEKWLKRKNNKSEDESAPKEVSRYQDTNMQGVVYELNSYIEQRLDTGGDNQLLLYELSSIIKIATKADGFALYFLGECNNSLCIFTPPGIKEGKPRLIPAGPITQGTTVSAYVAKSRKTLLVEDILGDERFPRGTGLESGTRIQSVLCLPIVTAIGDLIGILELYRHWGKEAFCLSHQEVATANLAWASVAIHQVQVCRGLAKQTELNDFLLDVSKTYFDNIVAIDSLLEHIMIYAKNLVNADRCALFQVDHKNKELYSDLFDIGEEKEGKPVFKKTKEIRFSIEKGIAGQVARTGEVLNIPDAYADPRFNREVDLYTGYTTRNILCMPIVSRGSVIGVVQMVNKISGSAFSKTDENNFKMFAVFCALALHCANMYHRIRHSECIYRVTMEKLSYHSICTSEEWQGLMQFTLPVRLCKEIELFHFDIGPFENMWPGIFVYMVHRSCGTSCFELEKLCRFIMSVKKNYRRVPYHNWKHAVTVAHCMYAILQNNHTLFTDLERKGLLIACLCHDLDHRGFSNSYLQKFDHPLAALYSTSTMEQHHFSQTVSILQLEGHNIFSTLSSSEYEQVLEIIRKAIIATDLALYFGNRKQLEEMYQTGSLNLNNQSHRDRVIGLMMTACDLCSVTKLWPVTKLTANDIYAEFWAEGDEMKKLGIQPIPMMDRDKKDEVPQGQLGFYNAVAIPCYTTLTQILPPTEPLLKACRDNLSQWEKVIRGEETATWISSPSVAQKAAASED"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 37,
+  "additional_budget": 36
+}

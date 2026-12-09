@@ -1,0 +1,21 @@
+{
+  "status": "corrected_target_reference_tagged_construct_unverified",
+  "environment_id": "bindingdb_patents_09782a99b6a7445d__19ae41d50642",
+  "historical_target": "Flap endonuclease 1",
+  "target": "Arachidonate 5-lipoxygenase-activating protein (FLAP, ALOX5AP)",
+  "organism": "Homo sapiens",
+  "input_sha256": "058c63c50bfb586d5dcded382c013e76312d85c9b316550f9f2b88c30a5caacb",
+  "sequence_sha256": "79c4fb50b32b27208d2466d10cdcab1cde6127125a76a5a1aecc5fcbb8e2148c",
+  "sources": [
+    {
+      "url": "https://patents.google.com/patent/US9745328B2/en",
+      "sha256": "00ce52f4b89e655c357a214d075a8ebebdd83285eeb549f63ca91e8384b8d21e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20292.fasta",
+      "sha256": "a44b4b0925b018ce9885db619d8be4272e861576174f4f9adcc83829d4d9ae95"
+    }
+  ],
+  "public_scope": "Human wild-type FLAP is the target described by the patent. The supplied sequence is the reviewed 161-residue human ALOX5AP reference (UniProt P20292). The N-terminal His tag, linker, and exact cloned sequence were not reported in full and are unverified.",
+  "decision": "User approved the FLAP correction and labeled reference on 2026-12-07."
+}

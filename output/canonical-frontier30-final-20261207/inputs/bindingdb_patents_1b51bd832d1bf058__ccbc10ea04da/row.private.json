@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_1b51bd832d1bf058__ccbc10ea04da",
+  "target": "Proto-oncogene tyrosine-protein kinase receptor Ret",
+  "provenance_group": "prov_b1fb4b2532bce917d473",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_1b51bd832d1bf058__ccbc10ea04da.json",
+  "sha256": "de6eb9f9b96ba30ee365694414f34e538482abf3fdc4bf28028a579b45a5c456",
+  "start_id": "mol_0899c31951fa8c282df2",
+  "id_key": "a9653a095d74dfb64510d1d6491e1ca0a43888552c30ddb7ba0706aac0a58d0f",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Proto-oncogene tyrosine-protein kinase receptor Ret.",
+    "assay_description": "Experimental endpoint: IC50 for Proto-oncogene tyrosine-protein kinase receptor Ret. Source assay label: Enzyme Assay. Method excerpt: Wildtype and V804M mutant: Compounds of Formula I were screened for their ability to inhibit wildtype and V804M mutant RET kinase using CisBio's HTRF KinEASE -TK assay technology. Briefly, N-terminal GST tagged recombinant human RET cytoplasmic domain (aa 658-end) from Eurofins (0.25 nM RET; Catalog No. 14-570M) or N-terminal GST tagged recombinant human V804M mutant RET cytoplasmic domain (aa 658-end) from Millipore (0.25 nM enzyme; Catalog No. 14-760) was incubated with 250 nM TK-substrate biotin (CisBio, part of Catalog No. 62TK0PEC) and 1 mM ATP along with test compound in a buffer consisting of 25 mM HEPES pH 7.4, 10 mM MgCl2, 0.01% Triton X-100, and 2% DMSO in a volume of 8 μL. Compounds were typically prepared in a threefold serial dilution in DMSO and added to the assay to give the appropriate final concentration. After a 30-minute incubation at 22° C., the reaction was quenched by adding 8 μL of quench solution containing 31.25 nM Sa-XL665 and 1×TK-ab-Cryptate in HTRF detection buffer (all from CisBio, part of Cat. After a 1 hour incubation at 22° C., the extent of reaction was determined using a PerkinElmer EnVision multimode plate reader via HTRF dual wavelength detection, and the percent of control (POC) was calculated using a ratiometric emission factor. 100 POC was determined using no test compounds and 0 POC was determined using pre-quenched control reactions.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 1114,
+          "amino_acid_sequence": "MAKATSGAAGLRLLLLLLLPLLGKVALGLYFSRDAYWEKLYVDQAAGTPLLYVHALRDAPEEVPSFRLGQHLYGTYRTRLHENNWICIQEDTGLLYLNRSLDHSSWEKLSVRNRGFPLLTVYLKVFLSPTSLREGECQWPGCARVYFSFFNTSFPACSSLKPRELCFPETRPSFRIRENRPPGTFHQFRLLPVQFLCPNISVAYRLLEGEGLPFRCAPDSLEVSTRWALDREQREKYELVAVCTVHAGAREEVVMVPFPVTVYDEDDSAPTFPAGVDTASAVVEFKRKEDTVVATLRVFDADVVPASGELVRRYTSTLLPGDTWAQQTFRVEHWPNETSVQANGSFVRATVHDYRLVLNRNLSISENRTMQLAVLVNDSDFQGPGAGVLLLHFNVSVLPVSLHLPSTYSLSVSRRARRFAQIGKVCVENCQAFSGINVQYKLHSSGANCSTLGVVTSAEDTSGILFVNDTKALRRPKCAELHYMVVATDQQTSRQAQAQLLVTVEGSYVAEEAGCPLSCAVSKRRLECEECGGLGSPTGRCEWRQGDGKGITRNFSTCSPSTKTCPDGHCDVVETQDINICPQDCLRGSIVGGHEPGEPRGIKAGYGTCNCFPEEEKCFCEPEDIQDPLCDELCRTVIAAAVLFSFIVSVLLSAFCIHCYHKFAHKPPISSAEMTFRRPAQAFPVSYSSSGARRPSLDSMENQVSVDAFKILEDPKWEFPRKNLVLGKTLGEGEFGKVVKATAFHLKGRAGYTTVAVKMLKENASPSELRDLLSEFNVLKQVNHPHVIKLYGACSQDGPLLLIVEYAKYGSLRGFLRESRKVGPGYLGSGGSRNSSSLDHPDERALTMGDLISFAWQISQGMQYLAEMKLVHRDLAARNILVAEGRKMKISDFGLSRDVYEEDSYVKRSQGRIPVKWMAIESLFDHIYTTQSDVWSFGVLLWEIVTLGGNPYPGIPPERLFNLLKTGHRMERPDNCSEEMYRLMLQCWKQEPDKRPVFADISKDLEKMMVKRRDYLDLAASTPSDSLIYDDGLSEEETPLVDCNNAPLPRALPSTWIENKLYGMSDPNWPGESPVPLTRADGTNTGFPRYPNDSVYANWMLSPSAAKLMDTFDS"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 192,
+  "additional_budget": 191
+}

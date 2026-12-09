@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_55b5260931b700d7:7859a552a670a226",
+  "target": "Casein kinase I isoform delta",
+  "organism": "Human",
+  "environment_id": "bindingdb_patents_55b5260931b700d7__8b973eb4acd8",
+  "input_sha256": "766627a0c1700c2f35cafd9fd14769a9e47884192a58e6a2a73cf2bcd55ab954",
+  "original_graph_sha256": "766627a0c1700c2f35cafd9fd14769a9e47884192a58e6a2a73cf2bcd55ab954",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:7f1f4116d6e914218c8fb5941efe670b856085d636b76dae4968530b6c6c31fd",
+  "source_metadata_sha256": "7859a552a670a226f1dcf8aa98b6202fcaec08062bb57010f86e88ce4da07f28",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9556179/en",
+    "article_doi": "",
+    "patent": "US9556179",
+    "uniprot": [
+      "P48730"
+    ]
+  }
+}

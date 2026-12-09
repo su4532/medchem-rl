@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_23be7c8f85892cab:30b09959787429be",
+  "target": "Flap endonuclease 1",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_23be7c8f85892cab__edb3130a391b",
+  "input_sha256": "b18f0717815b36f82bd50adfda658b1ea03c56ceb62fa3f00a65d8b6a7b96864",
+  "original_graph_sha256": "b18f0717815b36f82bd50adfda658b1ea03c56ceb62fa3f00a65d8b6a7b96864",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:1fe6d6c3964a26f124a2bafda299cc2a0a1fccd9da4ebe27a3c7ffcc27b5fb95",
+  "source_metadata_sha256": "30b09959787429be18615ecb2b2d4cab2f8e6c27e29b6a41a08b9987a93431c6",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9732093/en",
+    "article_doi": "",
+    "patent": "US9732093",
+    "uniprot": [
+      "P39748"
+    ]
+  }
+}

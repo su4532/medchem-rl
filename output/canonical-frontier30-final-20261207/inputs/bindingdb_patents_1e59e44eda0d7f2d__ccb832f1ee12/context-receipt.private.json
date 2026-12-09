@@ -1,0 +1,39 @@
+{
+  "status": "corrected_context",
+  "historical_target": "Cyclin-dependent kinase 9",
+  "target": "Human CDK9 with Cyclin T1",
+  "prior_input_sha256": "a9204f557721e6389d67bb04e4e2341663dafe62c9abf56e33cd76f474178381",
+  "updated_input_sha256": "551424a851032d6c27bc0c9c5c0c254d60fdcf45f5096727f45856c6088ac814",
+  "graph_sha256": "9bb81b98a0e99a6d18a1e61a2033ac35cbf7a8e4d52be086a78cb817241959e3",
+  "protein_sequences": [
+    {
+      "role": "assayed_protein",
+      "chain": "CDK9",
+      "length": 372,
+      "sha256": "2709b182438598d2b9f146586fb2c8549857ef08c97505fddab5a0a8782aaee7"
+    },
+    {
+      "role": "assayed_protein",
+      "chain": "Cyclin T1",
+      "length": 726,
+      "sha256": "7cddb9224d8365b7b8cacec7ab8d651735abffb63fbe3ee06b6c0c99ae9ca842"
+    }
+  ],
+  "context_hold": null,
+  "sources": [
+    {
+      "url": "https://patents.google.com/patent/US9073922B2/en#description"
+    },
+    {
+      "url": "https://www.carnabio.com/output/pdf/news_203_pdf1_en.pdf#page=13"
+    },
+    {
+      "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-assay-corrections-20261207/evidence/sequences/NP_001252.1.fasta",
+      "sha256": "f2b6657db86f4d134904dfe6d43430d0023ad4d18e7a8145e2ce7f2a646bb22a"
+    },
+    {
+      "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-assay-corrections-20261207/evidence/sequences/NP_001231.2.fasta",
+      "sha256": "6c576d09b712b42165f46a4c71e59c51fd52534f907c83ad97264015c9e49100"
+    }
+  ]
+}

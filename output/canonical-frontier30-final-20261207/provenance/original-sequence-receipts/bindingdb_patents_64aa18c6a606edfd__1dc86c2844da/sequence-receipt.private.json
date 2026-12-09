@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_64aa18c6a606edfd:7989ac0c29aada09",
+  "target": "Tyrosine-protein kinase JAK1",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_64aa18c6a606edfd__1dc86c2844da",
+  "input_sha256": "7c8de1b7eba78eb3fbf21e28335492c376724fdc6471af8e32d5e9709f016443",
+  "original_graph_sha256": "7c8de1b7eba78eb3fbf21e28335492c376724fdc6471af8e32d5e9709f016443",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:1c6644344a12e467bac221d095a23fc2da3d2eb868d6085259979d4b76029cba",
+  "source_metadata_sha256": "7989ac0c29aada0919d1ec3efd1bb014f81064cabff9d06f21ec6d9d88486cb3",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9556187/en",
+    "article_doi": "",
+    "patent": "US9556187",
+    "uniprot": [
+      "P23458"
+    ]
+  }
+}
