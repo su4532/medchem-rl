@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_55b5260931b700d7__8b973eb4acd8",
+  "target": "Casein kinase I isoform delta",
+  "provenance_group": "prov_a8709470780b82b48de5",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_55b5260931b700d7__8b973eb4acd8.json",
+  "sha256": "766627a0c1700c2f35cafd9fd14769a9e47884192a58e6a2a73cf2bcd55ab954",
+  "start_id": "mol_4c8a0be173ff803690dc",
+  "id_key": "0658a44c9607443ca1261dedba6ac5a61abff50551454ae0ac9d3bba86dd5800",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Casein kinase I isoform delta.",
+    "assay_description": "Experimental endpoint: IC50 for Casein kinase I isoform delta. Source assay label: Kinase Assay. Method excerpt: The kinase assay was performed in V-bottom 384-well plates. The final assay volume was 30 μl prepared from 15 μl additions of enzyme, substrates (fluoresceinated peptide FL-AHA-KRRRAL-PSER-VASLPGL-OH and ATP) and test compounds in assay buffer (20 mM HEPES pH 7.4, 30 mM MgCl2, 0.015% Brij35 and 4 mM DTT). The reaction was incubated at room temperature for 22 hours and terminated by adding 45 μl of 35 mM EDTA to each sample. The reaction mixture was analyzed on the Caliper LABCHIP 3000 (Caliper, Hopkinton, Mass.) by electrophoretic separation of the unphosphorylated substrate and phosphorylated product. Inhibition data were calculated by comparison of the no enzyme control reactions for 100% inhibition and vehicle-only reactions for 0% inhibition. The final concentration of reagents in the assay were 200 pM CK1ε or CK1δ, 50 μM ATP, 1.5 μM FL-AHA-KRRRAL-PSER-VASLPGL-OH, and 1.6% DMSO. Compounds were dissolved at 10 mM in dimethylsulfoxide (DMSO) and evaluated at eleven concentrations.",
+    "assayed_protein": {
+      "organism": "Human",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 415,
+          "amino_acid_sequence": "MELRVGNRYRLGRKIGSGSFGDIYLGTDIAAGEEVAIKLECVKTKHPQLHIESKIYKMMQGGVGIPTIRWCGAEGDYNVMVMELLGPSLEDLFNFCSRKFSLKTVLLLADQMISRIEYIHSKNFIHRDVKPDNFLMGLGKKGNLVYIIDFGLAKKYRDARTHQHIPYRENKNLTGTARYASINTHLGIEQSRRDDLESLGYVLMYFNLGSLPWQGLKAATKRQKYERISEKKMSTPIEVLCKGYPSEFATYLNFCRSLRFDDKPDYSYLRQLFRNLFHRQGFSYDYVFDWNMLKFGASRAADDAERERRDREERLRHSRNPATRGLPSTASGRLRGTQEVAPPTPLTPTSHTANTSPRPVSGMERERKVSMRLHRGAPVNISSSDLTGRQDTSRMSTSQIPGRVASSGLQSVVHR"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 81,
+  "additional_budget": 80
+}

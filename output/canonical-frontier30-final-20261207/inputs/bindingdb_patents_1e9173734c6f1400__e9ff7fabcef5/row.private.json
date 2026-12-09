@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_1e9173734c6f1400__e9ff7fabcef5",
+  "target": "Tyrosine-protein kinase Fyn",
+  "provenance_group": "prov_6b20905ccd4efd6e7363",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_1e9173734c6f1400__e9ff7fabcef5.json",
+  "sha256": "92f43dd6be6e0eff97ace9a55381565b6091cb72baee94c6aa5bb1485f81c262",
+  "start_id": "mol_b8de581f0ab051e08ef8",
+  "id_key": "f6b52e5f244091572a33f58e2a84761255ae99938203e208cd5ec2994438d714",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Tyrosine-protein kinase Fyn.",
+    "assay_description": "Experimental endpoint: IC50 for Tyrosine-protein kinase Fyn. Source assay label: ADP-Glo Kinase Assay. Method excerpt: The assay procedure determines the IC50 of each potential FYN kinase inhibitor by measuring the enzyme catalyzed ATP-dependent phosphorylation of the FYN substrate peptide. The ADP-Glo Kinase Assay is specifically designed to quantify kinase activity by measuring the ADP produced in the reaction The reaction buffer comprises 40 mM Tris.HCl (pH 7.5), 20 mM MgCl2, 0.1 mg/ml BSA and 5 microM DTT. Individual compounds within the chemical library were dissolved in DMSO at known concentrations. Briefly, 2.5 microliters of reaction buffer containing 3 picograms of FYN kinase and serial dilutions of each potential FYN kinase inhibitor (9 3-fold dilutions of a 10 micromolar top sample) are placed into each well of a 384 well microtiter plate and incubated at room temperature for 30 minutes. An additional 2.5 microliters of reaction buffer containing 100 picograms of the FYN substrate and 12.5 picomoles of ATP are then added to each well and the reaction carried out for 90 minutes at room temperature.",
+    "assayed_protein": {
+      "organism": "Human",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 537,
+          "amino_acid_sequence": "MGCVQCKDKEATKLTEERDGSLNQSSGYRYGTDPTPQHYPSFGVTSIPNYNNFHAAGGQGLTVFGGVNSSSHTGTLRTRGGTGVTLFVALYDYEARTEDDLSFHKGEKFQILNSSEGDWWEARSLTTGETGYIPSNYVAPVDSIQAEEWYFGKLGRKDAERQLLSFGNPRGTFLIRESETTKGAYSLSIRDWDDMKGDHVKHYKIRKLDNGGYYITTRAQFETLQQLVQHYSERAAGLCCRLVVPCHKGMPRLTDLSVKTKDVWEIPRESLQLIKRLGNGQFGEVWMGTWNGNTKVAIKTLKPGTMSPESFLEEAQIMKKLKHDKLVQLYAVVSEEPIYIVTEYMNKGSLLDFLKDGEGRALKLPNLVDMAAQVAAGMAYIERMNYIHRDLRSANILVGNGLICKIADFGLARLIEDNEYTARQGAKFPIKWTAPEAALYGRFTIKSDVWSFGILLTELVTKGRVPYPGMNNREVLEQVERGYRMPCPQDCPISLHELMIHCWKKDPEERPTFEYLQSFLEDYFTATEPQYQPGENL"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 79,
+  "additional_budget": 78
+}

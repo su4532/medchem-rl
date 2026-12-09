@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_0e6389c38303c2ce__e9f87e0d7af3",
+  "target": "Toll-like receptor 7",
+  "provenance_group": "prov_7ae35e1c8903b315521a",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_0e6389c38303c2ce__e9f87e0d7af3.json",
+  "sha256": "4f78cb8b9df105b835c1942f23df48123f60c688f6cfcd004e4f6e0d7f0cb564",
+  "start_id": "mol_5310a91ac7d672da8d06",
+  "id_key": "c9630f452ed2c292d0ab08959f1b5923fdc0f775b1fce6cea1056c0699b845d4",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Toll-like receptor 7.",
+    "assay_description": "Experimental endpoint: IC50 for Toll-like receptor 7. Source assay label: Inhibition of the Activation Assay. Method excerpt: The TLR7/NF-ηB/SEAPorter HEK293 cell was seeded into 96-well microtiter plate at 5×104 cell/90 μL/well, and the place was cultivated at 37° C. in a CO2 incubator overnight. The total volume was adjusted to 110 μL/well, the test samples were incubated in CO2 incubator for 20±1 hours, and then the SEAP activity was measured as activation of TLR7. The SEAP activity was evaluated as follows: p-nitro-phenyl phosphate (pNPP) (Invitrogen) was added to the incubated sample (50 μL/well); after 15 minutes, 4 mol/L sodium hydroxide solution (nacalai tesque) was added thereto (50 μL/well) to quench the reaction; and the absorbance of each sample was measured at 405 nm with microplate reader Elx808 (BioTek).",
+    "assayed_protein": {
+      "organism": "Human",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 1049,
+          "amino_acid_sequence": "MVFPMWTLKRQILILFNIILISKLLGARWFPKTLPCDVTLDVPKNHVIVDCTDKHLTEIPGGIPTNTTNLTLTINHIPDISPASFHRLDHLVEIDFRCNCVPIPLGSKNNMCIKRLQIKPRSFSGLTYLKSLYLDGNQLLEIPQGLPPSLQLLSLEANNIFSIRKENLTELANIEILYLGQNCYYRNPCYVSYSIEKDAFLNLTKLKVLSLKDNNVTAVPTVLPSTLTELYLYNNMIAKIQEDDFNNLNQLQILDLSGNCPRCYNAPFPCAPCKNNSPLQIPVNAFDALTELKVLRLHSNSLQHVPPRWFKNINKLQELDLSQNFLAKEIGDAKFLHFLPSLIQLDLSFNFELQVYRASMNLSQAFSSLKSLKILRIRGYVFKELKSFNLSPLHNLQNLEVLDLGTNFIKIANLSMFKQFKRLKVIDLSVNKISPSGDSSEVGFCSNARTSVESYEPQVLEQLHYFRYDKYARSCRFKNKEASFMSVNESCYKYGQTLDLSKNSIFFVKSSDFQHLSFLKCLNLSGNLISQTLNGSEFQPLAELRYLDFSNNRLDLLHSTAFEELHKLEVLDISSNSHYFQSEGITHMLNFTKNLKVLQKLMMNDNDISSSTSRTMESESLRTLEFRGNHLDVLWREGDNRYLQLFKNLLKLEELDISKNSLSFLPSGVFDGMPPNLKNLSLAKNGLKSFSWKKLQCLKNLETLDLSHNQLTTVPERLSNCSRSLKNLILKNNQIRSLTKYFLQDAFQLRYLDLSSNKIQMIQKTSFPENVLNNLKMLLLHHNRFLCTCDAVWFVWWVNHTEVTIPYLATDVTCVGPGAHKGQSVISLDLYTCELDLTNLILFSLSISVSLFLMVMMTASHLYFWDVWYIYHFCKAKIKGYQRLISPDCCYDAFIVYDTKDPAVTEWVLAELVAKLEDPREKHFNLCLEERDWLPGQPVLENLSQSIQLSKKTVFVMTDKYAKTENFKIAFYLSHQRLMDEKVDVIILIFLEKPFQKSKFLQLRKRLCGSSVLEWPTNPQAHPYFWQCLKNALATDNHVAYSQVFKETV"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 63,
+  "additional_budget": 62
+}

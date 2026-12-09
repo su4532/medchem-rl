@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_3512a7e1a259179f:c61f6e73046468c7",
+  "target": "Bromodomain-containing protein 4 [352-457]",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_3512a7e1a259179f__558f187e519b",
+  "input_sha256": "dd554185da3ddd8889473863df8ad282409e319092b946a304940563a3f8bc7c",
+  "original_graph_sha256": "dd554185da3ddd8889473863df8ad282409e319092b946a304940563a3f8bc7c",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:06e2d8a7a06282bf50f5a538e5cfc233624bcb1b075add7896e9d01853bad39d",
+  "source_metadata_sha256": "c61f6e73046468c779d2d27b023ceacbd5bc92edc7c5ea987e04c1a2abc07287",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9296741/en",
+    "article_doi": "",
+    "patent": "US9296741",
+    "uniprot": [
+      "O60885"
+    ]
+  }
+}

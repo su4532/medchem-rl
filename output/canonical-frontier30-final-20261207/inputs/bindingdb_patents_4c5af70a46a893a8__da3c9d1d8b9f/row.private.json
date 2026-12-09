@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_4c5af70a46a893a8__da3c9d1d8b9f",
+  "target": "Orexin/Hypocretin receptor type 1",
+  "provenance_group": "prov_9d2b71fcf26dfe055b09",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_4c5af70a46a893a8__da3c9d1d8b9f.json",
+  "sha256": "8ede6d71c6c124f30a300b287000a4229160a5af4910d56f1db920fa3fc043d4",
+  "start_id": "mol_bcb57199c8056cd14b79",
+  "id_key": "a9f283cfd67621abd43e64cf06b3cf7a5bd215503c6d14a306b4210fdab7af43",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Orexin/Hypocretin receptor type 1.",
+    "assay_description": "Experimental endpoint: IC50 for Orexin/Hypocretin receptor type 1. Source assay label: In Vitro Assay: Intracellular Calcium Measurements. Method excerpt: In Vitro Assay: Intracellular Calcium Measurements:Chinese hamster ovary (CHO) cells expressing the human orexin-1 receptor and the human orexin-2 receptor, respectively, are grown in culture medium (Ham F-12 with L-Glutamine) containing 300 g/ml G418, 100 U/ml penicillin, 100 g/ml streptomycin and 10% heat inactivated fetal calf serum (FCS). The cells are seeded at 20,000 cells/well into 384-well black clear bottom sterile plates (Greiner). The seeded plates are incubated overnight at 37° C. in 5% CO2. Human orexin-A as an agonist is prepared as 1 mM stock solution in MeOH:water (1:1), diluted in HBSS containing 0.1% bovine serum albumin (BSA), NaHCO3: 0.375 g/l and 20 mM HEPES for use in the assay at a final concentration of 3 nM.Antagonists are prepared as 10 mM stock solution in DMSO, then diluted in 384-well plates using DMSO followed by a transfer of the dilutions into in HBSS containing 0.1% bovine serum albumin (BSA), NaHCO3: 0.375 g/l and 20 mM HEPES. On the day of the assay, 50 μl of staining buffer (HBSS containing 1% FCS, 20 mM HEPES, NaHCO3: 0.375 g/l, 5 mM probenecid (Sigma) and 3 M of the fluorescent calcium indicator fluo-4 AM (1 mM stock solution in DMSO, containing 10% pluronic) is added to each well. The 384-well cell-plates are incubated for 50 min at 37° C. in 5% CO2 followed by equilibration at RT for 30 min before measurement.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 425,
+          "amino_acid_sequence": "MEPSATPGAQMGVPPGSREPSPVPPDYEDEFLRYLWRDYLYPKQYEWVLIAAYVAVFVVALVGNTLVCLAVWRNHHMRTVTNYFIVNLSLADVLVTAICLPASLLVDITESWLFGHALCKVIPYLQAVSVSVAVLTLSFIALDRWYAICHPLLFKSTARRARGSILGIWAVSLAIMVPQAAVMECSSVLPELANRTRLFSVCDERWADDLYPKIYHSCFFIVTYLAPLGLMAMAYFQIFRKLWGRQIPGTTSALVRNWKRPSDQLGDLEQGLSGEPQPRARAFLAEVKQMRARRKTAKMLMVVLLVFALCYLPISVLNVLKRVFGMFRQASDREAVYACFTFSHWLVYANSAANPIIYNFLSGKFREQFKAAFSCCLPGLGPCGSLKAPSPRSSASHKSLSLQSRCSISKISEHVVLTSVTTVLP"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 27,
+  "additional_budget": 26
+}

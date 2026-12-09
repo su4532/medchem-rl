@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_c80cf23dd239fa78:560bd325aa910f4c",
+  "target": "Tumor necrosis factor",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_c80cf23dd239fa78__9df30d234739",
+  "input_sha256": "588fdbd53dc02e93880fdc172236d2ace4f289ad847ecc9441dc2ddda1f363cc",
+  "original_graph_sha256": "588fdbd53dc02e93880fdc172236d2ace4f289ad847ecc9441dc2ddda1f363cc",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:8625b8e5664220caffd8c457d023faa6156bab712d487986eaeab87c99b668e5",
+  "source_metadata_sha256": "560bd325aa910f4c5de84eb4d0560e427991513f14abafc4b991c7c618c2d593",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10336762/en",
+    "article_doi": "",
+    "patent": "US10336762",
+    "uniprot": [
+      "P01375"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_148b070602b16f31__5587a6289dc6",
+  "target": "Lysophosphatidic acid receptor 1",
+  "provenance_group": "prov_2c9208009238800e0f11",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/inkling-frontier-20261204/panel/environments/bindingdb_patents_148b070602b16f31__5587a6289dc6.json.gz",
+  "sha256": "df1429e201529b392bae6c61a6a4f60cd3e06ede279ad89402831abc74b17519",
+  "start_id": "mol_f85d0c2c31f855c4f6b6",
+  "id_key": "f185764632d95a728b1815b0bd517b0bd663ac633ad20621eb779cac5f056632",
+  "public_context": {
+    "program_goal": "Improve measured EC50 potency for Lysophosphatidic acid receptor 1.",
+    "assay_description": "Experimental endpoint: EC50 for Lysophosphatidic acid receptor 1. Source assay label: Calcium Mobilization Assay. Method excerpt: CHO-K1 EDG2 cells (DiscoverX cat #93-0644C2) expressing human LPAR1 (NM_001401.3) were seeded in a total volume of 25 μL of Dulbecco's Modification of Eagle's Medium (DMEM) with 10% Fetal Bovine Serum, 1× PenStrepGlutamine, 300 μg/ml Hygromycin, and 800 μg/ml G418 into 384-well tissue culture plate (Grenier #781091) at 15,000 cells/well and incubated at 37° C. overnight. Prior to testing, 25 μL Calcium Loading Dye Component A (FLIPR Calcium 6 Assay Kit Molecular Device #R8190) and 2.5 mM Probenecid (Invitrogen #P36400, prepared fresh) in Hank's Balanced Salt Solution (Corning #21-023-CV), 20 mM HEPES (Corning #25-060-CI), 0.1% Bovine Serum Albumin (Sigma-Aldrich #A7906-500G) was add to the cells for 60 minutes at 37° C.Agonist dose curves of LPA 18:2 (Avanti Polar Lipids cat #857138, 0.5 nM to 10 μM) were recorded to determine the LPA 18:2 EC80 for subsequent antagonist assays. For agonist dose curves, cells were removed from the incubator 2 hours after dye loading and transferred to the FLIPR Tetra instrument (Molecular Devices, San Jose, CA). Calcium mobilization was monitored for 5 min and 10 μL 6×LPA in HBSS/20 mM Hepes/0.1% bovine serum albumin (BSA) was added to the cells 5 seconds into the assay.To determine the LPAR1 antagonist activity of test compounds, cells were pre-incubated with test compound at a dose range of 0.5 nM to 10 μM, followed by LPA at EC80 concentration (100 nM). After dye loading, cells were removed from the incubator and 0.3 μL of 200× antagonist was added. Cells were incubated for 60 minutes at 37° C. Calcium mobilization was monitored for 3.5 minutes and 10 μL 6× EC80 LPA in HBSS, 20 mM HEPES, and 0.1% BSA was added to the cells 5 seconds into the assay.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 364,
+          "amino_acid_sequence": "MAAISTSIPVISQPQFTAMNEPQCFYNESIAFFYNRSGKHLATEWNTVSKLVMGLGITVCIFIMLANLLVMVAIYVNRRFHFPIYYLMANLAAADFFAGLAYFYLMFNTGPNTRRLTVSTWLLRQGLIDTSLTASVANLLAIAIERHITVFRMQLHTRMSNRRVVVVIVVIWTMAIVMGAIPSVGWNCICDIENCSNMAPLYSDSYLVFWAIFNLVTFVVMVVLYAHIFGYVRQRTMRMSRHSSGPRRNRDTMMSLLKTVVIVLGAFIICWTPGLVLLLLDVCCPQCDVLAYEKFFLLLAEFNSAMNPIIYSYRDKEMSATFRQILCCQRSENPTGPTEGSDRSASSLNHTILAGVHSNDHSVV"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 83,
+  "additional_budget": 82
+}

@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_13c7abdaa3acdbb9__4ba8c7265577",
+  "target": "P2X purinoceptor 3",
+  "provenance_group": "prov_1ca0ef8f25da6acd3a8b",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/inkling-frontier-20261204/panel/environments/bindingdb_patents_13c7abdaa3acdbb9__4ba8c7265577.json.gz",
+  "sha256": "859bc69251a60a06732963f3080171fad1096d558221c08287eec124b22b5263",
+  "start_id": "mol_c27b90257e89b0e05bf0",
+  "id_key": "2768f2afc7d04bf7262ce700c90f2181a864e385f06f9f886bd58b7b47f5de58",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for P2X purinoceptor 3.",
+    "assay_description": "Experimental endpoint: IC50 for P2X purinoceptor 3. Source assay label: Intracellular Calcium Measurement to Assess Antagonist Activity at Human P2X3 and Human P2X2/3 Receptors. Method excerpt: A fluorescent imaging plate reader (FLEX/FLIPR station; Molecular Devices) was used to monitor intracellular calcium levels using the calcium-chelating dye Fluo-4 (Molecular Probes). The excitation and emission wavelengths used to monitor fluorescence were 470-495 nm and 515-575 nm, respectively. Cells expressing purinergic receptors P2X3 (human) or P2X2/3 (human) were plated at a density of 15,000 cells/well in collagen-coated 384-well plates approximately 20 hours before beginning the assay. On the day of the assay, 20 μl of loading buffer (Hank's balanced salt solution, 20 mM HEPES, 0.5 mM CaCl2, 0.5 mM MgCl2, 0.1% BSA, 5 mM probenecid, 10 mM D-glucose monohydrate, 2 μM Fluo-4, and 5 units/mL, hexokinase, pH=7.4) was added and cells dye-loaded for 90 min at 37° C. The dye supernatant was removed and replaced with 45 μl probenecid buffer (Hank's balanced salt solution, 20 mM HEPES, 0.5 mM CaCl2, 0.5 mM MgCl2, 0.1% BSA, 5 mM probenecid, 10 mM D-glucose monohydrate, pH=7.4). The test compound was added in a volume of 5 μl and allowed to incubate for 30 min at 37° C. The final assay DMSO concentration is 1%. The agonist, α,β-Me-ATP, was added in a volume of 20 μl at a concentration representing the EC80 value. The fluorescence was measured for an interval of 90 sec at 2 sec intervals and analyzed based on the increase in peak relative fluorescence units (RFU) compared to the basal fluorescence.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 397,
+          "amino_acid_sequence": "MNCISDFFTYETTKSVVVKSWTIGIINRVVQLLIISYFVGWVFLHEKAYQVRDTAIESSVVTKVKGSGLYANRVMDVSDYVTPPQGTSVFVIITKMIVTENQMQGFCPESEEKYRCVSDSQCGPERLPGGGILTGRCVNYSSVLRTCEIQGWCPTEVDTVETPIMMEAENFTIFIKNSIRFPLFNFEKGNLLPNLTARDMKTCRFHPDKDPFCPILRVGDVVKFAGQDFAKLARTGGVLGIKIGWVCDLDKAWDQCIPKYSFTRLDSVSEKSSVSPGYNFRFAKYYKMENGSEYRTLLKAFGIRFDVLVYGNAGKFNIIPTIISSVAAFTSVGVGTVLCDIILLNFLKGADQYKAKKFEEVNETTLKIAALTNPVYPSDQTTAEKQSTDSGAFSIGH"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 103,
+  "additional_budget": 102
+}

@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_30d4647716da6ea6:de195da6ce152f4f",
+  "target": "Lysine-specific histone demethylase 1A",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_30d4647716da6ea6__c4cc04980421",
+  "input_sha256": "fc65c7530ef6bf9b27cc84089782c4c19c0a8d19f35d6a6e97ab5354e1708469",
+  "original_graph_sha256": "fc65c7530ef6bf9b27cc84089782c4c19c0a8d19f35d6a6e97ab5354e1708469",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:54d4ad68b7f18c59288a5d0ac6b402df893d8aadb55fda3f5e03b57be254e647",
+  "source_metadata_sha256": "de195da6ce152f4f9883e3e5d2362e569968fa6b2fddea87a06227dc82ba6b95",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US11510915/en",
+    "article_doi": "",
+    "patent": "US11510915",
+    "uniprot": [
+      "O60341"
+    ]
+  }
+}

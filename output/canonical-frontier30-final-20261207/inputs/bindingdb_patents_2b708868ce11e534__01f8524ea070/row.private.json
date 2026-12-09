@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_2b708868ce11e534__01f8524ea070",
+  "target": "Serine/threonine-protein kinase pim-1",
+  "provenance_group": "prov_d167c4cde0d683425adb",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_2b708868ce11e534__01f8524ea070.json",
+  "sha256": "af4a6067e76c0cc6c0f031d4e7d4df2a2fd14b3712c7648c0956257d3ea4785f",
+  "start_id": "mol_fd29d08e895ce742c310",
+  "id_key": "85d29b80685f4f93e829752e140b3a472daa5a18cdfab1a0cf0ec7712124bdbd",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Serine/threonine-protein kinase pim-1.",
+    "assay_description": "Experimental endpoint: IC50 for Serine/threonine-protein kinase pim-1. Source assay label: Enzyme Assay. Method excerpt: The assay for the determination of Pim activity is based on the formation of phosphorylated biotinylated-BAD peptide at the Serine 112 residue (S112) and employs HTRF (homogeneous time resolved fluorescence) technology to detect the product in a 96-well plate format. The phosphorylation of biotinylated-BAD (S112) peptide by full length recombinant Pim-1, Pim-2, or Pim-3 protein was detected with streptavidin:Allophycocyanin (APC) conjugate and a europium (Eu) labeled antibody directed against phosphorylated-BAD (S112). The fluorescence is directly proportional to the amount of phosphorylated BAD peptide present in the reaction.Compounds were prepared in DMSO by conducting 3-fold serial dilutions to give a 10-point dosing curve having a high dose of 1 uM. A reference compound was included on each assay plate in order to validate that plate; on",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 313,
+          "amino_acid_sequence": "MLLSKINSLAHLRAAPCNDLHATKLAPGKEKEPLESQYQVGPLLGSGGFGSVYSGIRVSDNLPVAIKHVEKDRISDWGELPNGTRVPMEVVLLKKVSSGFSGVIRLLDWFERPDSFVLILERPEPVQDLFDFITERGALQEELARSFFWQVLEAVRHCHNCGVLHRDIKDENILIDLNRGELKLIDFGSGALLKDTVYTDFDGTRVYSPPEWIRYHRYHGRSAAVWSLGILLYDMVCGDIPFEHDEEIIRGQVFFRQRVSSECQHLIRWCLALRPSDRPTFEEIQNHPWMQDVLLPQETAEIHLHSLSPGPSK"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 66,
+  "additional_budget": 65
+}

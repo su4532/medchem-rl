@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_articles_e9335a0f93df3e7c__efe7e798db70",
+  "target": "cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A",
+  "provenance_group": "prov_f292b63821e9ecfc847b",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/inkling-frontier-20261204/panel/environments/bindingdb_articles_e9335a0f93df3e7c__efe7e798db70.json.gz",
+  "sha256": "f90d7b9bd7a72e8bf845c2dc4634c1c83324b0e0fb012dbc060a7caf163e3afe",
+  "start_id": "mol_dd6df4c05e763d81067e",
+  "id_key": "7d49da71c95546d9e1e8f762d38b28eff835636bba8c19185bfeda70a6847e25",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A.",
+    "assay_description": "Experimental endpoint: IC50 for cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A. Source assay label: PDE10A assay. Method excerpt: Human PDE10A IC50 values were determined by using purified enzyme (Biomol cat. # SE-534) in a scintillation proximity assay (SPA) in 96 well plates (OptiPlate white, Perkin Elmer) and using Yttrium silicate microsphere beads (Y-Si beads, Perkin Elmer). A fixed amount of 2 ng/well human PDE10A enzyme was added and incubated at room temperature for 15 min under agitation. The reaction was started by the addition of the substrate cocktail [3H]cGMP (Perkin Elmer NET337001MC, S.A. 13.5 Ci/mmol) / cGMP at a final concentration of 50 nM and incubated for an additional 15 min. The reaction was stopped by the addition of 0.5 mg/well of Y-Si SPA beads. The plates were shaken for 1 h, followed by a brief centrifugation (170 g for 1 min).",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 779,
+          "amino_acid_sequence": "MRIEERKSQHLTGLTDEKVKAYLSLHPQVLDEFVSESVSAETVEKWLKRKNNKSEDESAPKEVSRYQDTNMQGVVYELNSYIEQRLDTGGDNQLLLYELSSIIKIATKADGFALYFLGECNNSLCIFTPPGIKEGKPRLIPAGPITQGTTVSAYVAKSRKTLLVEDILGDERFPRGTGLESGTRIQSVLCLPIVTAIGDLIGILELYRHWGKEAFCLSHQEVATANLAWASVAIHQVQVCRGLAKQTELNDFLLDVSKTYFDNIVAIDSLLEHIMIYAKNLVNADRCALFQVDHKNKELYSDLFDIGEEKEGKPVFKKTKEIRFSIEKGIAGQVARTGEVLNIPDAYADPRFNREVDLYTGYTTRNILCMPIVSRGSVIGVVQMVNKISGSAFSKTDENNFKMFAVFCALALHCANMYHRIRHSECIYRVTMEKLSYHSICTSEEWQGLMQFTLPVRLCKEIELFHFDIGPFENMWPGIFVYMVHRSCGTSCFELEKLCRFIMSVKKNYRRVPYHNWKHAVTVAHCMYAILQNNHTLFTDLERKGLLIACLCHDLDHRGFSNSYLQKFDHPLAALYSTSTMEQHHFSQTVSILQLEGHNIFSTLSSSEYEQVLEIIRKAIIATDLALYFGNRKQLEEMYQTGSLNLNNQSHRDRVIGLMMTACDLCSVTKLWPVTKLTANDIYAEFWAEGDEMKKLGIQPIPMMDRDKKDEVPQGQLGFYNAVAIPCYTTLTQILPPTEPLLKACRDNLSQWEKVIRGEETATWISSPSVAQKAAASED"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 27,
+  "additional_budget": 26
+}

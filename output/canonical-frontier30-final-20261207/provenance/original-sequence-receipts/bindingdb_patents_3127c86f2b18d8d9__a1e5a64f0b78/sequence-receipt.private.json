@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_3127c86f2b18d8d9:9f3605e2b426491d",
+  "target": "E3 ubiquitin-protein ligase Mdm2 [17-125]",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_3127c86f2b18d8d9__a1e5a64f0b78",
+  "input_sha256": "e3ac5d9949e5df6f0253ee084fd14a9fbc9e2cc0183627c7db797b96f1fa31e1",
+  "original_graph_sha256": "e3ac5d9949e5df6f0253ee084fd14a9fbc9e2cc0183627c7db797b96f1fa31e1",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:a2e7dcc1cb84cb53c95204d4a8a9671469a8202bbe17d31e479fcba1522c9bf0",
+  "source_metadata_sha256": "9f3605e2b426491d94b7a34cce6f3338b4c4340d8f4a1563a982d32a23aaffed",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9540377/en",
+    "article_doi": "",
+    "patent": "US9540377",
+    "uniprot": [
+      "Q00987"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_3b2ba80bce41caab:fea999f95f446c97",
+  "target": "D(3) dopamine receptor",
+  "organism": "Rattus norvegicus",
+  "environment_id": "bindingdb_patents_3b2ba80bce41caab__896cf7fde9b6",
+  "input_sha256": "0b1609c6c1fc553cd0835b7823241279f248add394e4cd3368d3d80f2ab55ae9",
+  "original_graph_sha256": "0b1609c6c1fc553cd0835b7823241279f248add394e4cd3368d3d80f2ab55ae9",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:4627aa2aacf78ad348204fa9834aeeebe7d995207e9d1b24d436a8c888b55377",
+  "source_metadata_sha256": "fea999f95f446c979ffdd64104b0eb57f836d67d1cf2c5e526b56f8256a97335",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10239870/en",
+    "article_doi": "",
+    "patent": "US10239870",
+    "uniprot": [
+      "P19020"
+    ]
+  }
+}

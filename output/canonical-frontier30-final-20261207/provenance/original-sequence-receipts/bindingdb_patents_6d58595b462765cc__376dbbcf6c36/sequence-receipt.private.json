@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_6d58595b462765cc:61d7fea5e98513d2",
+  "target": "5'-nucleotidase",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_6d58595b462765cc__376dbbcf6c36",
+  "input_sha256": "dff1334628264ec314d3c98efa800c15f636555862ce1caa80fe346a41bf25a5",
+  "original_graph_sha256": "dff1334628264ec314d3c98efa800c15f636555862ce1caa80fe346a41bf25a5",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:0e3740730dd7a0bb4d2d5eb050d6f2e5ead1cdfa625f09f6a7ab65acc340055f",
+  "source_metadata_sha256": "61d7fea5e98513d283cf70244ef388e8fd906a011dd98a7f22fd4cc4cbfd9b31",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US20240043427/en",
+    "article_doi": "",
+    "patent": "US20240043427",
+    "uniprot": [
+      "P21589"
+    ]
+  }
+}

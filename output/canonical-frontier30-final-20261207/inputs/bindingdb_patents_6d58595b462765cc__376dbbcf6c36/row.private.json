@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_6d58595b462765cc__376dbbcf6c36",
+  "target": "5'-nucleotidase",
+  "provenance_group": "prov_35fb1059728deec5a437",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_6d58595b462765cc__376dbbcf6c36.json",
+  "sha256": "dff1334628264ec314d3c98efa800c15f636555862ce1caa80fe346a41bf25a5",
+  "start_id": "mol_8fca1bf71944263dd92e",
+  "id_key": "13bf3434a7f83061cf704808df7d0eae40d61449a77b4f737ce1f6699b239cd8",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for 5'-nucleotidase.",
+    "assay_description": "Experimental endpoint: IC50 for 5'-nucleotidase. Source assay label: CD73 Biochemical IC50 Assay. Method excerpt: Compound serial dilutions were pre-spotted into Thermo Nunc assay plate. 50 uL CD73 enzyme buffer (CD73 purchased from R&D system=0.6 nM, 25 mM Tris, pH 7.4, 5 mM MgCl2, 1 mM NaH2PO4) was added into the assay plate and incubate for 15 mins. 50 uL AMP buffer (AMP=30 uM in 25 mM Tris, pH 7.4, 5 mM MgCl2, final AMP=15 uM, 2×Km, final CD73=0.3 nM) was added into assay plate. After incubation for 60 mins, the supernatant (20 uL) was transferred into 384-well NUNC plate pre-filled with 60 uL Quench buffer (80% organic and 20% water+0.1% FA) with internal standard. The plate was spun down at 4500 rpm for 20 mins, then 20 uL of supernatant was transferred to another Nunc plate prefilled with 80 uL of water.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 574,
+          "amino_acid_sequence": "MCPRAARAPATLLLALGAVLWPAAGAWELTILHTNDVHSRLEQTSEDSSKCVNASRCMGGVARLFTKVQQIRRAEPNVLLLDAGDQYQGTIWFTVYKGAEVAHFMNALRYDAMALGNHEFDNGVEGLIEPLLKEAKFPILSANIKAKGPLASQISGLYLPYKVLPVGDEVVGIVGYTSKETPFLSNPGTNLVFEDEITALQPEVDKLKTLNVNKIIALGHSGFEMDKLIAQKVRGVDVVVGGHSNTFLYTGNPPSKEVPAGKYPFIVTSDDGRKVPVVQAYAFGKYLGYLKIEFDERGNVISSHGNPILLNSSIPEDPSIKADINKWRIKLDNYSTQELGKTIVYLDGSSQSCRFRECNMGNLICDAMINNNLRHTDEMFWNHVSMCILNGGGIRSPIDERNNGTITWENLAAVLPFGGTFDLVQLKGSTLKKAFEHSVHRYGQSTGEFLQVGGIHVVYDLSRKPGDRVVKLDVLCTKCRVPSYDPLKMDEVYKVILPNFLANGGDGFQMIKDELLRHDSGDQDINVVSTYISKMKVIYPAVEGRIKFSTGSHCHGSFSLIFLSLWAVIFVLYQ"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 92,
+  "additional_budget": 91
+}

@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_6d5b88d4d3e3884a__84666364e5d6",
+  "target": "Mu-type opioid receptor",
+  "provenance_group": "prov_58c5481b96c308ae2a87",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_6d5b88d4d3e3884a__84666364e5d6.json",
+  "sha256": "d7f46ff9f5fd50df5bea420da24d268dbe10acce08e6a358adb387f425faa6fe",
+  "start_id": "mol_ce056182445d1a29e7a0",
+  "id_key": "0401237aea4039c64e8da184dfd2eba29ea9cbbe163d1ba417ba4537df00d5f8",
+  "public_context": {
+    "program_goal": "Improve measured Ki potency for Mu-type opioid receptor.",
+    "assay_description": "Experimental endpoint: Ki for Mu-type opioid receptor. Source assay label: Human Mu-Opioid Peptide (hMOP) Receptor Binding Assay. Method excerpt: The hMOP receptor binding assay was performed as homogeneous SPA-assay (scintillation proximity assay) using the assay buffer 50 mM TRIS-HCl (pH 7.4) supplemented with 0.052 mg/ml bovine serum albumin (Sigma-Aldrich Co. The final assay volume (250 l/well) included 1 nM of [N-allyl-2.3-3H]naloxone as ligand (PerkinElmer Life Sciences. The test compound was diluted with 25% DMSO in H2O to yield a final 0.5% DMSO concentration. which also served as a respective vehicle control. The assay was started by adding wheat germ agglutinin coated SPA beads (GE Healthcare UK Ltd. After incubation for 90 minutes at RT and centrifugation for 20 minutes at 500 rpm the signal rate was measured by means of a 1450 Microbeta Trilux β-counter (PerkinElmer Life Sciences/Wallac.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 400,
+          "amino_acid_sequence": "MDSSAAPTNASNCTDALAYSSCSPAPSPGSWVNLSHLDGNLSDPCGPNRTDLGGRDSLCPPTGSPSMITAITIMALYSIVCVVGLFGNFLVMYVIVRYTKMKTATNIYIFNLALADALATSTLPFQSVNYLMGTWPFGTILCKIVISIDYYNMFTSIFTLCTMSVDRYIAVCHPVKALDFRTPRNAKIINVCNWILSSAIGLPVMFMATTKYRQGSIDCTLTFSHPTWYWENLLKICVFIFAFIMPVLIITVCYGLMILRLKSVRMLSGSKEKDRNLRRITRMVLVVVAVFIVCWTPIHIYVIIKALVTIPETTFQTVSWHFCIALGYTNSCLNPVLYAFLDENFKRCFREFCIPTSSNIEQQNSTRIRQNTRDHPSTANTVDRTNHQLENLEAETAPLP"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 73,
+  "additional_budget": 72
+}

@@ -1,0 +1,28 @@
+{
+  "environment_id": "bindingdb_patents_c80cf23dd239fa78__9df30d234739",
+  "target": "Human IRAK4 program, monocyte TNF-α response",
+  "provenance_group": "prov_019ff637b4d9a07a7db5",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_c80cf23dd239fa78__9df30d234739.json",
+  "sha256": "588fdbd53dc02e93880fdc172236d2ace4f289ad847ecc9441dc2ddda1f363cc",
+  "start_id": "mol_0aca47bdc05d50a40201",
+  "id_key": "9e7aecbd4b6242544df5bddb0b92486bf935f4a1939101c2242ac606dc37c468",
+  "public_context": {
+    "program_goal": "Improve the cellular EC50 for suppressing TNF-α release in an IRAK4 inhibitor program.",
+    "assay_description": "EC50 for reduced TNF-α concentration in the medium of stimulated human monocytes, measured by TR-FRET immunodetection. IRAK4 is the program target. This endpoint measures the downstream cellular response.",
+    "program_target": {
+      "organism": "Homo sapiens",
+      "construct": "Human IRAK4 reference for the inhibitor program. Cells provide endogenous pathway context.",
+      "sequence_status": "program_target_human_reference",
+      "chains": [
+        {
+          "name": "IRAK4",
+          "length": 460,
+          "amino_acid_sequence": "MNKPITPSTYVRCLNVGLIRKLSDFIDPQEGWKKLAVAIKKPSGDDRYNQFHIRRFEALLQTGKSPTSELLFDWGTTNCTVGDLVDLLIQNEFFAPASLLLPDAVPKTANTLPSKEAITVQQKQMPFCDKDRTLMTPVQNLEQSYMPPDSSSPENKSLEVSDTRFHSFSFYELKNVTNNFDERPISVGGNKMGEGGFGVVYKGYVNNTTVAVKKLAAMVDITTEELKQQFDQEIKVMAKCQHENLVELLGFSSDGDDLCLVYVYMPNGSLLDRLSCLDGTPPLSWHMRCKIAQGAANGINFLHENHHIHRDIKSANILLDEAFTAKISDFGLARASEKFAQTVMTSRIVGTTAYMAPEALRGEITPKSDIYSFGVVLLEIITGLPAVDEHREPQLLLDIKEEIEDEEKTIEDYIDKKMNDADSTSVEAMYSVASQCLHEKKNKRPDIKKVQQLLQEMTAS"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 235,
+  "additional_budget": 234
+}

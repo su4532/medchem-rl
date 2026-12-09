@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_4c5af70a46a893a8:d107ae468514a75d",
+  "target": "Orexin/Hypocretin receptor type 1",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_4c5af70a46a893a8__da3c9d1d8b9f",
+  "input_sha256": "8ede6d71c6c124f30a300b287000a4229160a5af4910d56f1db920fa3fc043d4",
+  "original_graph_sha256": "8ede6d71c6c124f30a300b287000a4229160a5af4910d56f1db920fa3fc043d4",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:4fa99a96e770e04d266b6fbcea85aaa1ec455c0ca9e8601a4cbd726322cd25aa",
+  "source_metadata_sha256": "d107ae468514a75d17363ec36b00e44986acb42415daec70ccd62f7f06a6e1cf",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9242970/en",
+    "article_doi": "",
+    "patent": "US9242970",
+    "uniprot": [
+      "O43613"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_articles_f702cc02131ca2dc:c583628462c90586",
+  "target": "Replicase polyprotein 1ab",
+  "organism": "Severe acute respiratory syndrome coronavirus 2",
+  "environment_id": "bindingdb_articles_f702cc02131ca2dc__7edf53104dcc",
+  "input_sha256": "d2be7a55c1e17dace1efa2a0f99faf682dad8eba888bb4ea2486827c6afe9462",
+  "original_graph_sha256": "d2be7a55c1e17dace1efa2a0f99faf682dad8eba888bb4ea2486827c6afe9462",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:edbd5d8a5deb16bfd31ff3029c7897b816b752cb26cd0dcf23d089dcdd841586",
+  "source_metadata_sha256": "c583628462c90586813b75ff06ae86018fadbfba94dc395f600f0a2c207f189b",
+  "source": {
+    "source_url": "https://doi.org/10.7270/Q2HM5DKZ",
+    "article_doi": "",
+    "patent": "",
+    "uniprot": [
+      "P0DTD1"
+    ]
+  }
+}

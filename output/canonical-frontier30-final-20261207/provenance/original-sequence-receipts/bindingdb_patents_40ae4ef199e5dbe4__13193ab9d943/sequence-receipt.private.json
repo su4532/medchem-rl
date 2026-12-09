@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_40ae4ef199e5dbe4:15720333ed7ef41e",
+  "target": "Isoform A of Ketohexokinase (Peripheral)",
+  "organism": "Human",
+  "environment_id": "bindingdb_patents_40ae4ef199e5dbe4__13193ab9d943",
+  "input_sha256": "f9cda5297e8356353e031ff84fe8c5b3291ab9082e25dca67ac606647aab053e",
+  "original_graph_sha256": "f9cda5297e8356353e031ff84fe8c5b3291ab9082e25dca67ac606647aab053e",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:5cc269b5c5d3661ea7fc860a74bc7b8d7f53551ecf54439a918495c3de885682",
+  "source_metadata_sha256": "15720333ed7ef41eaacca7394a4a98142a6df566fcef25d6a97e8171438e182c",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US12410160/en",
+    "article_doi": "",
+    "patent": "US12410160",
+    "uniprot": [
+      "P50053"
+    ]
+  }
+}

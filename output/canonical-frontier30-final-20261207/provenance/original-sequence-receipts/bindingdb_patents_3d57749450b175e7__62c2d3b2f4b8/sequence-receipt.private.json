@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_3d57749450b175e7:3d57749450b175e7",
+  "target": "Arachidonate 5-lipoxygenase-activating protein",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8",
+  "input_sha256": "df670a2e871dafc88c3fc498f172dd160cf064aaaf8a6005f39ac14a385ef665",
+  "original_graph_sha256": "df670a2e871dafc88c3fc498f172dd160cf064aaaf8a6005f39ac14a385ef665",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:79c4fb50b32b27208d2466d10cdcab1cde6127125a76a5a1aecc5fcbb8e2148c",
+  "source_metadata_sha256": "3d57749450b175e71ec9b38f2a13d40cd0bc22f2cfdb6053fc2b287a6f4644b6",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9079866/en",
+    "article_doi": "",
+    "patent": "US9079866",
+    "uniprot": [
+      "P20292"
+    ]
+  }
+}

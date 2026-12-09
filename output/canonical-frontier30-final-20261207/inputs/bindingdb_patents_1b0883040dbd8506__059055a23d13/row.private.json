@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_1b0883040dbd8506__059055a23d13",
+  "target": "Inhibitor of nuclear factor kappa-B kinase subunit epsilon",
+  "provenance_group": "prov_910c31ef38ce9b2b8742",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_1b0883040dbd8506__059055a23d13.json",
+  "sha256": "1149e055bd9f0bbb3f40cbaf0242cc65eca1c735f00df088b3324b009444c97e",
+  "start_id": "mol_ed926ea3530adc050e35",
+  "id_key": "86b5cb9f600ab93c46e411318503b06e1a3f847694c8666123f1356b16e3093e",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Inhibitor of nuclear factor kappa-B kinase subunit epsilon.",
+    "assay_description": "Experimental endpoint: IC50 for Inhibitor of nuclear factor kappa-B kinase subunit epsilon. Source assay label: Biological Assay for TBK1 and IKKepsilon. Method excerpt: Enzymatic activity of IKKε and TBK1 was measured using a homogeneous time resolved fluorescence resonance energy transfer (TR-FRET) assay that monitors enzyme dependent phosphorylation of a biotinylated serine/threonine peptide substrate. An increase in the amount of phopshorylated peptide results in an increase in TR-FRET signal. Detection reagents for the assay were purchased from Cisbio. TBK1 and IKKε enzymes were assayed under initial rate conditions in the presence of 2×Km ATP (40-80 μM) and 1 μM peptide, hepes (pH 7), 0.1 mM orthovanadate, 0.02% NaN3, 0.01% BSA, 10 mM MgCl2, 0.01% (v/v) tritonX, 1 mM dithiothreitol, 0.5% (v/v) DMSO at the following concentrations for each enzyme: TBK1 at 2.5 mM and IKKε at 0.3 nM. After an assay reaction time of 240 minutes at 25° C., reactions were terminated with EDTA.Amount of phosphorylated peptide was determined by the addition of 125 nM streptavidin XL665 and europium cryptate labeled anti-phospho monoclonal antibody and the resulting TR-FRET signal was recorded on an Envision plate reader (Ex: 340 nm; Em: 615/665 nm; 100 μs delay and 200 μs read window). Data was normalized based on a positive (1 μM Staurosporine) and negative (DMSO) controls and IC50 values calculated from the fit of the dose-response curves to a four-parameter equation.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 716,
+          "amino_acid_sequence": "MQSTANYLWHTDDLLGQGATASVYKARNKKSGELVAVKVFNTTSYLRPREVQVREFEVLRKLNHQNIVKLFAVEETGGSRQKVLVMEYCSSGSLLSVLESPENAFGLPEDEFLVVLRCVVAGMNHLRENGIVHRDIKPGNIMRLVGEEGQSIYKLTDFGAARELDDDEKFVSVYGTEEYLHPDMYERAVLRKPQQKAFGVTVDLWSIGVTLYHAATGSLPFIPFGGPRRNKEIMYRITTEKPAGAIAGAQRRENGPLEWSYTLPITCQLSLGLQSQLVPILANILEVEQAKCWGFDQFFAETSDILQRVVVHVFSLSQAVLHHIYIHAHNTIAIFQEAVHKQTSVAPRHQEYLFEGHLCVLEPSVSAQHIAHTTASSPLTLFSTAIPKGLAFRDPALDVPKFVPKVDLQADYNTAKGVLGAGYQALRLARALLDGQELMFRGLHWVMEVLQATCRRTLEVARTSLLYLSSSLGTERFSSVAGTPEIQELKAAAELRSRLRTLAEVLSRCSQNITETQESLSSLNRELVKSRDQVHEDRSIQQIQCCLDKMNFIYKQFKKSRMRPGLGYNEEQIHKLDKVNFSHLAKRLLQVFQEECVQKYQASLVTHGKRMRVVHETRNHLRLVGCSVAACNTEAQGVQESLSKLLEELSHQLLQDRAKGAQASPPPIAPYPSPTRKDLLLHMQELCEGMKLLASDLLDNNRIIERLNRVPAPPDV"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 30,
+  "additional_budget": 29
+}

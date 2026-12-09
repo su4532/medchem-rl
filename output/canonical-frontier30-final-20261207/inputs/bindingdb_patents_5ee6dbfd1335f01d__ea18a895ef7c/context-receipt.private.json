@@ -1,0 +1,15 @@
+{
+  "status": "corrected_context",
+  "historical_target": "Proto-oncogene Wnt-1",
+  "target": "Wnt pathway reporter in SW480 cells",
+  "prior_input_sha256": "d8a1b81925482e86ecf9b3eecfbf75b097bb9943059d192eb69a611f776e4ba4",
+  "updated_input_sha256": "117c06f49a3fc2323c24efdccfcd6d57aff26d4d3cc5f7d6c00825084e2bd8ea",
+  "graph_sha256": "186b8b7e1e68a08df015c354d222f17d0d0833ed97b2dde2d7f7d84d23ef0535",
+  "protein_sequences": [],
+  "context_hold": null,
+  "sources": [
+    {
+      "url": "https://patents.google.com/patent/US10669240B2/en#description"
+    }
+  ]
+}

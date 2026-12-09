@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_629164d6b1a64627:629164d6b1a64627",
+  "target": "Proteinase-activated receptor 4",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_629164d6b1a64627__8706672c487b",
+  "input_sha256": "88735dcf8fc93dfa7a7f38a5b20df2f1cff8c68daece062a63865cbf9ff5bfcd",
+  "original_graph_sha256": "88735dcf8fc93dfa7a7f38a5b20df2f1cff8c68daece062a63865cbf9ff5bfcd",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:328754f3383a524162cc24314c3b889ba1c937b92acf3da883abecad9c0cb134",
+  "source_metadata_sha256": "629164d6b1a646277c24315533c987fd0b0d574b61854f81b016c98c10cc145e",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9862730/en",
+    "article_doi": "",
+    "patent": "US9862730",
+    "uniprot": [
+      "Q96RI0"
+    ]
+  }
+}

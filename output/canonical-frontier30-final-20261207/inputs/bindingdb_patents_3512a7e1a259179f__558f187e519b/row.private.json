@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_3512a7e1a259179f__558f187e519b",
+  "target": "Bromodomain-containing protein 4 [352-457]",
+  "provenance_group": "prov_09077fd4f4053e5919fb",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_3512a7e1a259179f__558f187e519b.json",
+  "sha256": "dd554185da3ddd8889473863df8ad282409e319092b946a304940563a3f8bc7c",
+  "start_id": "mol_7fd064f631f5dbb728f9",
+  "id_key": "3e6268e1b616c07d596345127aee14d5e307e99885955b183c36277b4db761d6",
+  "public_context": {
+    "program_goal": "Improve measured Ki potency for Bromodomain-containing protein 4 [352-457].",
+    "assay_description": "Experimental endpoint: Ki for Bromodomain-containing protein 4 [352-457]. Source assay label: Bromodomain Domain Binding Assay. Method excerpt: An Alexa647-labeled BET-inhibitor was used as the fluorescent probe in the assay. Compound dilution series were prepared in DMSO via a 3-fold serial dilution from 2.5 mM to 42 nM. Compounds were then diluted 6:100 in assay buffer (20 mM Sodium Phosphate, pH 6.0, 50 mM NaCl, 1 mM Ethylenediaminetetraacetic acid disodium salt dihydrate, 0.01% Triton X-100, 1 mM DL-Dithiothreitol) to yield 3× working solutions. Six microliters (L) of the working solution was then transferred to white, low-volume assay plates (Costar #3673). A 1.5× assay mixture containing His-tagged bromodomain, Europium-conjugated anti-His antibody (Invitrogen PV5596) and the Alexa-647-conjugated probe molecule was also prepared. Twelve L of this solution were added to the assay plate to reach a final volume of 18 L. The final concentration of 1× assay buffer contains 2% DMSO, 50 M-0.85 nM compound, 8 nM His-tagged bromodomain, 1 nM Europium-conjugated anti-His-tag antibody and 100 nM or 30 nM probe (for BDI or BDII, respectively). After a one-hour incubation at room temperature, TR-FRET ratios were determined using an Envision multilabel plate reader (Ex 340, Em 495/520).",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 106,
+          "amino_acid_sequence": "EQLKCCSGILKEMFAKKHAAYAWPFYKPVDVEALGLHDYCDIIKHPMDMSTIKSKLEAREYRDAQEFGADVRLMFSNCYKYNPPDHEVVAMARKLQDVFEMRFAKM"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 83,
+  "additional_budget": 82
+}

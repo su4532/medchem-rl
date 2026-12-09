@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_3127c86f2b18d8d9__a1e5a64f0b78",
+  "target": "E3 ubiquitin-protein ligase Mdm2 [17-125]",
+  "provenance_group": "prov_7da17b63b83a1425415f",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_3127c86f2b18d8d9__a1e5a64f0b78.json",
+  "sha256": "e3ac5d9949e5df6f0253ee084fd14a9fbc9e2cc0183627c7db797b96f1fa31e1",
+  "start_id": "mol_a212feea691524786436",
+  "id_key": "c2c73c53f32e42e69f7e7f13efb5ae51e7133a5aa6ac7c0f0b933df9814e35cd",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for E3 ubiquitin-protein ligase Mdm2 [17-125].",
+    "assay_description": "Experimental endpoint: IC50 for E3 ubiquitin-protein ligase Mdm2 [17-125]. Source assay label: FRET Assay. Method excerpt: An HDM2 FRET assay was developed to assess the compounds' inhibitory activity towards binding of p53 protein. The HDM2 assay buffer contained 1× Phosphate Buffered Saline (Invitrogen, Cat#14190), 0.01% BSA (Jackson ImmunoResearch, Cat#001-000-162), 0.01% Tween-20. In the 1× assay buffer recombinant HDM2 protein, peptide and Lumi4-Tb Cryptate-conjugate mouse anti-6×His antibody (cisbio, Cat# Tb61HISTLB) were added and transferred to ProxiPlate PLUS (PerkinElmer, Cat#6008269), containing compounds so that final DMSO concentration is 0.1%. Final concentrations of reagents in the assay wells are 0.5 nM HDM2, 0.25 nM anti HIS (Tb label) antibody and 3 nM peptide. After two hour incubation at room temperature in a humidified chamber plates were read on EnVision plate reader with the following settings: excitation: UV, 340 nM, two emission filters: 520 nm and 495 nm respectively.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 109,
+          "amino_acid_sequence": "SQIPASEQETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVVVNQQESSDSGTSVSEN"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 147,
+  "additional_budget": 146
+}

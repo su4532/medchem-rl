@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_5ee6dbfd1335f01d:4f852b184859a4bd",
+  "target": "Proto-oncogene Wnt-1",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_5ee6dbfd1335f01d__ea18a895ef7c",
+  "input_sha256": "186b8b7e1e68a08df015c354d222f17d0d0833ed97b2dde2d7f7d84d23ef0535",
+  "original_graph_sha256": "186b8b7e1e68a08df015c354d222f17d0d0833ed97b2dde2d7f7d84d23ef0535",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:1f7437c80e556649737e2e4c8c978891be4f136b327aefd39da0f11afca22149",
+  "source_metadata_sha256": "4f852b184859a4bd164178e65d8585b80b343b250644e2e5ad2863170ab08962",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10669240/en",
+    "article_doi": "",
+    "patent": "US10669240",
+    "uniprot": [
+      "P04628"
+    ]
+  }
+}

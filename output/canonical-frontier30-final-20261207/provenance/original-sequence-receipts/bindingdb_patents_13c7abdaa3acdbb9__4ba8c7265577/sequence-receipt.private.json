@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_13c7abdaa3acdbb9:53e469ee2b0d21c8",
+  "target": "P2X purinoceptor 3",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_13c7abdaa3acdbb9__4ba8c7265577",
+  "input_sha256": "859bc69251a60a06732963f3080171fad1096d558221c08287eec124b22b5263",
+  "original_graph_sha256": "2ab972bd177f7b483b0e1c78960d0caa68f011e244899b23e2bc49b18bd18930",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:0ade5cb5055eb17bde6b4f539f3f72f19246f20d8d5ee17be1f1cfac3fba4f44",
+  "source_metadata_sha256": "53e469ee2b0d21c891d5efcb30554d28fa74583f977669c1ebd6e94da1cb543b",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10183937/en",
+    "article_doi": "",
+    "patent": "US10183937",
+    "uniprot": [
+      "P56373"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_1d09464dda1574c7__d67a00369083",
+  "target": "Prostaglandin E synthase",
+  "provenance_group": "prov_d70df9b95284d53cfd2c",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_1d09464dda1574c7__d67a00369083.json",
+  "sha256": "971670314a36b287916e18f917a9f3e73a7087815c3cc70f91e8a9e570d0e3b9",
+  "start_id": "mol_118368171f8a26e6ace1",
+  "id_key": "7d1589f1bb2a1c5e820de65b92a2e720039be900f8d80c09f25ff7fa941e7ba2",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Prostaglandin E synthase.",
+    "assay_description": "Experimental endpoint: IC50 for Prostaglandin E synthase. Source assay label: Inhibition Assay. Method excerpt: mPGES-1 microsome fractions were prepared from CHO-K1 cells transiently transfected with plasmid encoding the human mPGES-1cDNA. Microsomes were diluted with potassium phosphate buffer containing reduced glutathione (pH7.4), and DMSO containing test compound or DMSO alone was added (such that DMSO final concentration would be 1% in each) and incubated at 4° C. for 20 minutes. Then, the enzymatic reactions were initiated by the addition of PGH2 substrate (final concentration 1 μM) and incubated at 4° C. for 60 seconds. The reaction was terminated by the addition of a citrate solution (final citrate concentration 50 mM) containing ferric chloride (final concentration 1 mg/mL). PGE2 production in the enzyme reaction aliquot was measured using HTRF kit (Cisbio International, catalogue #62P2APEC).",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 152,
+          "amino_acid_sequence": "MPAHSLVMSSPALPAFLLCSTLLVIKMYVVAIITGQVRLRKKAFANPEDALRHGGPQYCRSDPDVERCLRAHRNDMETIYPFLFLGFVYSFLGPNPFVAWMHFLVFLVGRVAHTVAYLGKLRAPIRSVTYTLAQLPCASMALQILWEAARHL"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 63,
+  "additional_budget": 62
+}

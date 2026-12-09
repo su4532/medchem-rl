@@ -1,0 +1,26 @@
+{
+  "environment_id": "validation_5DIA-5E6_94f9e29a1085__aff407f810a8",
+  "target": "Serine/threonine-protein kinase PIM1",
+  "provenance_group": "prov_c1651c27f0477a71ca18",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl-aditya/rl_rtg_sweep_20261204/panel/environments/validation_5DIA-5E6_94f9e29a1085__aff407f810a8.json.gz",
+  "sha256": "0041da191f3fa017d02895d1cb570258840a59ec3d86e13a76f7318beb5ca333",
+  "start_id": "mol_91cba6481c41865b5c7a",
+  "id_key": "731f66bb4e3cf1e8d6ed285f1c92c87a8708333c7c8bae4638d42b0602e3fd8d",
+  "public_context": {
+    "program_goal": "Improve measured Ki potency for Serine/threonine-protein kinase PIM1.",
+    "assay_description": "Experimental endpoint: Ki for Serine/threonine-protein kinase PIM1. Method excerpt: A fluorescent-labeled Pim-specific peptide substrate, was custom synthesized by American Peptide Company (Sunnyvale, Calif.). Reaction Buffer contained 10 mM HEPES, pH 7.2, 10 mM MgCl2, 0.01% Tween 20, 2 mM DTT. Termination Buffer contained 190 mM HEPES, pH 7.2, 0.015% Brij-35, 0.2% Coating Reagent 3 (Caliper Life Sciences, Hopkinton, Mass.), 20 mM EDTA. Separation Buffer contained 100 mM HEPES, pH 7.2, 0.015% Brij-35, 0.1% Coating Reagent 3, 1:200 Coating Reagent 8 (Caliper Life Sciences, Hopkinton, Mass.), 10 mM EDTA and 5% DMSO.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "Researcher-selected human PIM1 reference P11309, residues 1-313. Patent tables report Pim-1 Ki; assay protein was a bacterial fusion with unspecified boundaries/tags. The separate 299-aa crystallographic construct is not substituted.",
+      "chains": [
+        {
+          "length": 313,
+          "amino_acid_sequence": "MLLSKINSLAHLRAAPCNDLHATKLAPGKEKEPLESQYQVGPLLGSGGFGSVYSGIRVSDNLPVAIKHVEKDRISDWGELPNGTRVPMEVVLLKKVSSGFSGVIRLLDWFERPDSFVLILERPEPVQDLFDFITERGALQEELARSFFWQVLEAVRHCHNCGVLHRDIKDENILIDLNRGELKLIDFGSGALLKDTVYTDFDGTRVYSPPEWIRYHRYHGRSAAVWSLGILLYDMVCGDIPFEHDEEIIRGQVFFRQRVSSECQHLIRWCLALRPSDRPTFEEIQNHPWMQDVLLPQETAEIHLHSLSPGPSK"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 81,
+  "additional_budget": 80
+}

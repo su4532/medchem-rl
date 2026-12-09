@@ -1,0 +1,25 @@
+{
+  "status": "approved_cellular_assay",
+  "historical_target": "Nucleoprotein",
+  "target": "RSV A2 cellular plaque reduction",
+  "prior_input_sha256": "9b4a928dd414c12389e71caf4dd331be33cabaea54599f96d9e0d056840631d5",
+  "updated_input_sha256": "bfdcf9eff44bb61fd60d031837d1394b8b86515a23f3a840033b2e472a8eea86",
+  "graph_sha256": "a33d3fcd97348015027953e7121a689a46037bc280900c7ecb436bce8fae64c9",
+  "protein_sequences": [],
+  "context_hold": null,
+  "sources": [
+    {
+      "url": "https://patents.google.com/patent/US20230270751A1/en#h-0132"
+    },
+    {
+      "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-assay-corrections-20261207/evidence/antiviral-column-check.json",
+      "sha256": "112436038e73363890150dd8978282a65880a6ae1c214108d3ba5cacbdb5cf8c"
+    }
+  ],
+  "eligibility_decision": {
+    "target": "RSV A2 cellular plaque reduction",
+    "decision": "User approved retention with the cellular plaque-reduction context.",
+    "data_caveat": "Eight deposited example names omit identifying suffixes."
+  },
+  "prior_receipt_sha256": "f5f6ea11167f51ff13eb710f4790a1e79078fab5450257b6c7d4f793d426552e"
+}

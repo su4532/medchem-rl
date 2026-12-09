@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_3b2f82645a6bd21d:3b2f82645a6bd21d",
+  "target": "Receptor tyrosine-protein kinase erbB-2",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3",
+  "input_sha256": "bf05cf6f0aa5bdbd28b5c378911da9717ecc5af6aab9f7f492376eb28f217d21",
+  "original_graph_sha256": "bf05cf6f0aa5bdbd28b5c378911da9717ecc5af6aab9f7f492376eb28f217d21",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:a5f256fc653515d110f6dd48ad55b8ea21bf6d45af33b7f5c182c6c31455b636",
+  "source_metadata_sha256": "3b2f82645a6bd21dace716cbffd443c0a2aa12f967dcbcfda1bfcdb1075d4326",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US11834453/en",
+    "article_doi": "",
+    "patent": "US11834453",
+    "uniprot": [
+      "P04626"
+    ]
+  }
+}

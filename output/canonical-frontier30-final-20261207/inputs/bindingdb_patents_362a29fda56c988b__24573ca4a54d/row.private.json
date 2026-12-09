@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_362a29fda56c988b__24573ca4a54d",
+  "target": "Diacylglycerol kinase alpha",
+  "provenance_group": "prov_86f68b5e3efb8a37f239",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_362a29fda56c988b__24573ca4a54d.json",
+  "sha256": "7433e3b87f0bf93a503ee6233fc7c7b78eac11a22d217a2dd4c8df7b32802573",
+  "start_id": "mol_c14619de25ddda4d38bd",
+  "id_key": "9fa73ed860d2bd699ef5d28dcab80cce1c6d8c8ed5e35b62fd15738814f65ab5",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Diacylglycerol kinase alpha.",
+    "assay_description": "Experimental endpoint: IC50 for Diacylglycerol kinase alpha. Source assay label: Biochemical DGK IC50 Assays. Method excerpt: The inhibition activities testing for the compound disclosed herein were carried out at room temperature in assay buffer containing 50 mM HEPES, 10 mM MgCl2, 0.01% BSA, 0.1 mM Na3 VO4, 0.005% Tween-20 and 0.01 mM CaCl2. Compounds in DMSO were dispensed into wells of a black 384 well plate (Corning 4514) using D300e digital dispenser (Tecan). The ranges of compounds final concentration were 1.55 10000 nM or 23.3 150000 nM. 3 μL 2× enzyme solution was added to wells. After incubation for 1 hour, 3 μL 2× substates solution containing 160 μM DAG and 280 μM ATP was added to the wells to initiate reaction. After 1 hour reaction, 5 μL ADP-Glo reagent (Promga V9101) was added and incubated for 40 minutes. 10 μL Kinase Detection reagent was added and incubated for 30 minutes. Luminescence was measured on a microplate reader (PHERAstar FSX, BMG labtech). The IC50s are calculated based on inhibition of enzyme activity in the presence of increasing concentrations of compounds.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 735,
+          "amino_acid_sequence": "MAKERGLISPSDFAQLQKYMEYSTKKVSDVLKLFEDGEMAKYVQGDAIGYEGFQQFLKIYLEVDNVPRHLSLALFQSFETGHCLNETNVTKDVVCLNDVSCYFSLLEGGRPEDKLEFTFKLYDTDRNGILDSSEVDKIILQMMRVAEYLDWDVSELRPILQEMMKEIDYDGSGSVSQAEWVRAGATTVPLLVLLGLEMTLKDDGQHMWRPKRFPRPVYCNLCESSIGLGKQGLSCNLCKYTVHDQCAMKALPCEVSTYAKSRKDIGVQSHVWVRGGCESGRCDRCQKKIRIYHSLTGLHCVWCHLEIHDDCLQAVGHECDCGLLRDHILPPSSIYPSVLASGPDRKNSKTSQKTMDDLNLSTSEALRIDPVPNTHPLLVFVNPKSGGKQGQRVLWKFQYILNPRQVFNLLKDGPEIGLRLFKDVPDSRILVCGGDGTVGWILETIDKANLPVLPPVAVLPLGTGNDLARCLRWGGGYEGQNLAKILKDLEMSKVVHMDRWSVEVIPQQTEEKSDPVPFQIINNYFSIGVDASIAHRFHIMREKYPEKFNSRMKNKLWYFEFATSESIFSTCKKLEESLTVEICGKPLDLSNLSLEGIAVLNIPSMHGGSNLWGDTRRPHGDIYGINQALGATAKVITDPDILKTCVPDLSDKRLEVVGLEGAIEMGQIYTKLKNAGRRLAKCSEITFHTTKTLPMQIDGEPWMQTPCTIKITHKNQMPMLMGPPPRSTNFFGFLS"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 28,
+  "additional_budget": 27
+}

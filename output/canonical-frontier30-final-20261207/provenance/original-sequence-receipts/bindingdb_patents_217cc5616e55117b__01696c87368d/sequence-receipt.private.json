@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_217cc5616e55117b:88bb469e2bb959e6",
+  "target": "Endothelial lipase",
+  "organism": "Human",
+  "environment_id": "bindingdb_patents_217cc5616e55117b__01696c87368d",
+  "input_sha256": "6bd93eef8ffbc7816ec44868114acd4b0a969ae9f73575a8bb8758c3f2cb492c",
+  "original_graph_sha256": "6bd93eef8ffbc7816ec44868114acd4b0a969ae9f73575a8bb8758c3f2cb492c",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:5b2bf8da09ea43b32e1c7d516419d5557679d75a918e7373e7c44a84c1ee71c1",
+  "source_metadata_sha256": "88bb469e2bb959e6fd10c6d65d7fd7086e1857cae211c26f08433effaa4eb175",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10173991/en",
+    "article_doi": "",
+    "patent": "US10173991",
+    "uniprot": [
+      "Q9Y5X9"
+    ]
+  }
+}

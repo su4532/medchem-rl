@@ -1,0 +1,16 @@
+{
+  "environment_id": "bindingdb_patents_5ee6dbfd1335f01d__ea18a895ef7c",
+  "target": "Wnt pathway reporter in SW480 cells",
+  "provenance_group": "prov_2f92e4ae13d81fc493f9",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_5ee6dbfd1335f01d__ea18a895ef7c.json",
+  "sha256": "186b8b7e1e68a08df015c354d222f17d0d0833ed97b2dde2d7f7d84d23ef0535",
+  "start_id": "mol_5f362429440ebf4858ef",
+  "id_key": "4aff921bfa8abdcb54cf5ea6b2a277aaea2da2233e70ee62d868a0d9de291e3f",
+  "public_context": {
+    "program_goal": "Improve measured IC50 for suppressing Wnt pathway reporter activity.",
+    "assay_description": "Cellular Wnt pathway activity in SW480 cells, measured with an SP5-driven luciferase reporter. A direct protein target is unassigned."
+  },
+  "budget_percent": 30,
+  "total_budget": 58,
+  "additional_budget": 57
+}

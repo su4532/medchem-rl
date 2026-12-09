@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_5e739d9e6b46830b:38001e1233476cc0",
+  "target": "Transcription initiation factor TFIID subunit 1",
+  "organism": "Human",
+  "environment_id": "bindingdb_patents_5e739d9e6b46830b__a4131df1d35d",
+  "input_sha256": "8d4595e341989531e606d8a561b84f4b69c81689cbaa1a6017d5a63587bc0b65",
+  "original_graph_sha256": "8d4595e341989531e606d8a561b84f4b69c81689cbaa1a6017d5a63587bc0b65",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:a36552c8f3b13fad86f99fde2f517461b6550aa81de417c6efa48913dc468ac9",
+  "source_metadata_sha256": "38001e1233476cc077b21ce641c29bbe64d12ccc296ed9063dfae7617b410416",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10202379/en",
+    "article_doi": "",
+    "patent": "US10202379",
+    "uniprot": [
+      "P21675"
+    ]
+  }
+}

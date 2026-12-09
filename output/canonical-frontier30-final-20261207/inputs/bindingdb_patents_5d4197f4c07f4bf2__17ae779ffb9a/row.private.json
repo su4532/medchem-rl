@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_5d4197f4c07f4bf2__17ae779ffb9a",
+  "target": "Dual specificity calcium/calmodulin-dependent 3',5'-cyclic nucleotide phosphodiesterase 1C",
+  "provenance_group": "prov_f2a38be8d0438bb7b798",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_5d4197f4c07f4bf2__17ae779ffb9a.json",
+  "sha256": "9ab83e4eaa0f008b2703a21f9c0520d0a0ce346b674f42e9b5d86276ce06e158",
+  "start_id": "mol_cb48fc08b4098748bafd",
+  "id_key": "f33679c2848bcb21b03ed27bd2701d3b7beaf2ea8b39fc1ceb8796b6b4c3e063",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Dual specificity calcium/calmodulin-dependent 3',5'-cyclic nucleotide phosphodiesterase 1C.",
+    "assay_description": "Experimental endpoint: IC50 for Dual specificity calcium/calmodulin-dependent 3',5'-cyclic nucleotide phosphodiesterase 1C. Source assay label: Inhibition Assay. Method excerpt: PDE1A, PDE1B and PDE1C assays were performed as follows: the assays were performed in 60 μL samples containing a fixed amount of the PDE1 enzyme (sufficient to convert 20-25% of the cyclic nucleotide substrate), a buffer (50 mM HEPES pH 7.6; 10 mM MgCl2; 0.02% Tween20), 0.1 mg/ml BSA, 15 nM tritium labelled cAMP and varying amounts of inhibitors. Reactions were initiated by addition of the cyclic nucleotide substrate, and reactions were allowed to proceed for 1 hr at room temperature before being terminated through mixing with 20 μL (0.2 mg) yttrium silicate SPA beads (PerkinElmer). The beads were allowed to settle for 1 hr in the dark before the plates were counted in a Wallac 1450 Microbeta counter.",
+    "assayed_protein": {
+      "organism": "Human",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 709,
+          "amino_acid_sequence": "MESPTKEIEEFESNSLKYLQPEQIEKIWLRLRGLRKYKKTSQRLRSLVKQLERGEASVVDLKKNLEYAATVLESVYIDETRRLLDTEDELSDIQSDAVPSEVRDWLASTFTRQMGMMLRRSDEKPRFKSIVHAVQAGIFVERMYRRTSNMVGLSYPPAVIEALKDVDKWSFDVFSLNEASGDHALKFIFYELLTRYDLISRFKIPISALVSFVEALEVGYSKHKNPYHNLMHAADVTQTVHYLLYKTGVANWLTELEIFAIIFSAAIHDYEHTGTTNNFHIQTRSDPAILYNDRSVLENHHLSAAYRLLQDDEEMNILINLSKDDWREFRTLVIEMVMATDMSCHFQQIKAMKTALQQPEAIEKPKALSLMLHTADISHPAKAWDLHHRWTMSLLEEFFRQGDREAELGLPFSPLCDRKSTMVAQSQVGFIDFIVEPTFTVLTDMTEKIVSPLIDETSQTGGTGQRRSSLNSISSSDAKRSGVKTSGSEGSAPINNSVISVDYKSFKATWTEVVHINRERWRAKVPKEEKAKKEAEEKARLAAEEQQKEMEAKSQAEEGASGKAEKKTSGETKNQVNGTRANKSDNPRGKNSKAEKSSGEQQQNGDFKDGKNKTDKKDHSNIGNDSKKTDGTKQRSHGSPAPSTSSTCRLTLPVIKPPLRHFKRPAYASSSYAPSVSKKTDEHPARYKMLDQRIKMKKIQNISHNWNRK"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 58,
+  "additional_budget": 57
+}

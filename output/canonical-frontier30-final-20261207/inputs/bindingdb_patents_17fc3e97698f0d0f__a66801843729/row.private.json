@@ -1,0 +1,16 @@
+{
+  "environment_id": "bindingdb_patents_17fc3e97698f0d0f__a66801843729",
+  "target": "Hepatitis C genotype 1b pseudoparticle entry",
+  "provenance_group": "prov_f01bc472f48e899294fe",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/inkling-frontier-20261204/panel/environments/bindingdb_patents_17fc3e97698f0d0f__a66801843729.json.gz",
+  "sha256": "2c0f469df9a97fbe7b02d5c9e07b16548c828b1238698eeddfd46b63a278a860",
+  "start_id": "mol_6799610408d9a9546e62",
+  "id_key": "8aeeda4ecd9bf1ccc4830403c495b89d4e05f5b2fbbe0353c4004cf2d6f8c0f4",
+  "public_context": {
+    "program_goal": "Improve measured EC50 for inhibiting genotype 1b hepatitis C pseudoparticle entry.",
+    "assay_description": "Cell-based reporter assay of hepatitis C genotype 1b envelope-mediated entry. EC50 measures reduction in the entry reporter signal. A direct protein target is unassigned."
+  },
+  "budget_percent": 30,
+  "total_budget": 71,
+  "additional_budget": 70
+}

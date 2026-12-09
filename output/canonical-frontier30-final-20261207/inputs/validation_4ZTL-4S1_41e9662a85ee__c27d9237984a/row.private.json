@@ -1,0 +1,26 @@
+{
+  "environment_id": "validation_4ZTL-4S1_41e9662a85ee__c27d9237984a",
+  "target": "Interleukin-1 receptor-associated kinase 4",
+  "provenance_group": "prov_8f657091e873730e8cba",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl-aditya/rl_rtg_sweep_20261204/panel/environments/validation_4ZTL-4S1_41e9662a85ee__c27d9237984a.json.gz",
+  "sha256": "5bf9eb9c7a3c2d0e46460fd7f7330506bfad6ca5a81d3f208a0ff3931e2fe5cb",
+  "start_id": "mol_0b5c51dcd7808009c757",
+  "id_key": "ecd31af7bfa6ccc345bfaa6a75f50b5bbd8794a58a84a8f62d5739ae84299a3c",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Interleukin-1 receptor-associated kinase 4.",
+    "assay_description": "Experimental endpoint: IC50 for Interleukin-1 receptor-associated kinase 4. Method excerpt: A 20 ul reaction mixture contains 10 mM TriHCl, pH 7.2, 0.5 nM GST tagged IRAK4 (SignalChem), 100 nM fluorescent peptide substrate (RP7030, Molecular Devices), 100 uM ATP, 1 mM DTT, 1 mM MgCl2, and 0.01% Tween 20. The reaction is initiated by the addition of ATP. After incubation for 30 minutes at 25° C., 60 ul of Progressive IMAP Reagent (Molecular Devices) is added to stop the reaction.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "Researcher-selected full-length human IRAK4 1-460 (Q9NWZ3). Patent assay used GST-tagged IRAK4 from SignalChem; whether the assayed protein was full-length or a catalytic domain is unverified. GST and linkers are omitted.",
+      "chains": [
+        {
+          "length": 460,
+          "amino_acid_sequence": "MNKPITPSTYVRCLNVGLIRKLSDFIDPQEGWKKLAVAIKKPSGDDRYNQFHIRRFEALLQTGKSPTSELLFDWGTTNCTVGDLVDLLIQNEFFAPASLLLPDAVPKTANTLPSKEAITVQQKQMPFCDKDRTLMTPVQNLEQSYMPPDSSSPENKSLEVSDTRFHSFSFYELKNVTNNFDERPISVGGNKMGEGGFGVVYKGYVNNTTVAVKKLAAMVDITTEELKQQFDQEIKVMAKCQHENLVELLGFSSDGDDLCLVYVYMPNGSLLDRLSCLDGTPPLSWHMRCKIAQGAANGINFLHENHHIHRDIKSANILLDEAFTAKISDFGLARASEKFAQTVMTSRIVGTTAYMAPEALRGEITPKSDIYSFGVVLLEIITGLPAVDEHREPQLLLDIKEEIEDEEKTIEDYIDKKMNDADSTSVEAMYSVASQCLHEKKNKRPDIKKVQQLLQEMTAS"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 37,
+  "additional_budget": 36
+}

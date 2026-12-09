@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_0b30d535e0cc6cc1:0b30d535e0cc6cc1",
+  "target": "cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_0b30d535e0cc6cc1__40b68a4dc1ba",
+  "input_sha256": "cf32bf0927e598ec64d2029a79c202957dfa6956da78292024eaf2213a499cf9",
+  "original_graph_sha256": "cf32bf0927e598ec64d2029a79c202957dfa6956da78292024eaf2213a499cf9",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:af1da04ff0aec04b89f2c4605eb222fc00ba4b5fdb08b537f284cac275b33a17",
+  "source_metadata_sha256": "0b30d535e0cc6cc16304846a05e5e5b4f1fcba8b844d643da6e76417ddf22fc1",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US8957073/en",
+    "article_doi": "",
+    "patent": "US8957073",
+    "uniprot": [
+      "Q9Y233"
+    ]
+  }
+}

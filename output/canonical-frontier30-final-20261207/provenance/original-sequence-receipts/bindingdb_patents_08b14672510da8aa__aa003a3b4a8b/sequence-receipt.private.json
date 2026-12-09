@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_08b14672510da8aa:7cb0cb6df0ca13d2",
+  "target": "Metallo-beta-lactamase type 2",
+  "organism": "Klebsiella pneumoniae",
+  "environment_id": "bindingdb_patents_08b14672510da8aa__aa003a3b4a8b",
+  "input_sha256": "8e60f66e24db89ac248fa73ad56aae30478043448f3888ce8d3df55e6d17e1fd",
+  "original_graph_sha256": "957a8d5ebd22d8ab21595c885d244cc2cc79e8cf101fd7043b61790cc6b27d8d",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:e789dada59f2ab0f7f8922804e2c42c298767cdee2e7523abe368dfb9b0b3a69",
+  "source_metadata_sha256": "7cb0cb6df0ca13d25a799b2b080e81baee25d3b967c6236303843fa8aae699be",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10221163/en",
+    "article_doi": "",
+    "patent": "US10221163",
+    "uniprot": [
+      "C7C422"
+    ]
+  }
+}

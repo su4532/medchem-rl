@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_67056e0541dd2074:67056e0541dd2074",
+  "target": "Kappa-type opioid receptor",
+  "organism": "Human",
+  "environment_id": "bindingdb_patents_67056e0541dd2074__f10f856faf9d",
+  "input_sha256": "ec0baf173f37912938635b0a50e90bd1f62a5d350ac9e6970403f4172b8b2678",
+  "original_graph_sha256": "ec0baf173f37912938635b0a50e90bd1f62a5d350ac9e6970403f4172b8b2678",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:945340616bafd8d32b4cdb5a4f6a1f13ee9de829fd7daccf5f63fc94149d6b34",
+  "source_metadata_sha256": "67056e0541dd20743c727110e9d86faeded2dec479722f35a180c96eb607d5f9",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10118915/en",
+    "article_doi": "",
+    "patent": "US10118915",
+    "uniprot": [
+      "P41145"
+    ]
+  }
+}

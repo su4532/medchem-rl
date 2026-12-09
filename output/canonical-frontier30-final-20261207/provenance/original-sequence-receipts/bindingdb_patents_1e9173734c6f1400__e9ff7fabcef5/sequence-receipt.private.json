@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_1e9173734c6f1400:1e9173734c6f1400",
+  "target": "Tyrosine-protein kinase Fyn",
+  "organism": "Human",
+  "environment_id": "bindingdb_patents_1e9173734c6f1400__e9ff7fabcef5",
+  "input_sha256": "92f43dd6be6e0eff97ace9a55381565b6091cb72baee94c6aa5bb1485f81c262",
+  "original_graph_sha256": "92f43dd6be6e0eff97ace9a55381565b6091cb72baee94c6aa5bb1485f81c262",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:a25f82cd1b4be74e9b43bdc43c058fe9ce987dc011b712f1ce43a21e4d45d0a4",
+  "source_metadata_sha256": "1e9173734c6f140044527375742e1585f57926c80889956d4e20aa633eb211f0",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10688093/en",
+    "article_doi": "",
+    "patent": "US10688093",
+    "uniprot": [
+      "P06241"
+    ]
+  }
+}

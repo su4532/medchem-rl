@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_50587f11cdfc4e3d:849088c88912a5ce",
+  "target": "Trace amine-associated receptor 1",
+  "organism": "Rattus norvegicus",
+  "environment_id": "bindingdb_patents_50587f11cdfc4e3d__74dc11118014",
+  "input_sha256": "467ef965da1d2db25e60e8d51e00598fef49a4ae0ffef7f562bb9252ad0c9dd2",
+  "original_graph_sha256": "467ef965da1d2db25e60e8d51e00598fef49a4ae0ffef7f562bb9252ad0c9dd2",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:89619c56ce8bb04b9a0f52b2dc0ceae6e12608d8dfbb3b8af06918d8c7728bbf",
+  "source_metadata_sha256": "849088c88912a5cec29cc52679e5c8a7d94106f68b5dcb273cf18de4edb7082f",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9452980/en",
+    "article_doi": "",
+    "patent": "US9452980",
+    "uniprot": [
+      "Q923Y9"
+    ]
+  }
+}

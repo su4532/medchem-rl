@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_370b07345ce3937e__98e495200f83",
+  "target": "Dual specificity tyrosine-phosphorylation-regulated kinase 1A",
+  "provenance_group": "prov_447330957c0130e387e9",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_370b07345ce3937e__98e495200f83.json",
+  "sha256": "7897070a49bb5278d30241f823ba1711f354d5d3f250c01a1ac0c59ac9b148e8",
+  "start_id": "mol_0047b58a34a82bb985cb",
+  "id_key": "a16d2f009366afb9f362228a1695939f9900ea7bbadeee262e2d71bb425b4d47",
+  "public_context": {
+    "program_goal": "Improve measured EC50 potency for Dual specificity tyrosine-phosphorylation-regulated kinase 1A.",
+    "assay_description": "Experimental endpoint: EC50 for Dual specificity tyrosine-phosphorylation-regulated kinase 1A. Source assay label: Kinase Assay. Method excerpt: This is a non-radioactive assay using fluorescence resonance energy transfer (FRET) between coumarin and fluorescein to detect kinase activity which is represented as a ratio of coumarin emission/fluorescein emission.Briefly, recombinant DYRK1A kinase, ATP and Ser/Thr peptide 18 were prepared in 1× Kinase buffer to final concentrations of 0.19 μg/mL, 30 μM, and 4 μM respectively. The mixture was allowed to incubate with the representative compounds for one hour at room temperature. Unphosphorylated ( 0% Control ) and phosphorylated ( 100% control ) forms of Ser/Thr 18 served as control reactions. Additionally, an 11-point dose-response curve of Staurosporine (1 uM top) was run to serve as a positive compound control.After incubation, Development Reagent A was diluted in Development Buffer then added to the reaction and allowed to further incubate for one hour at room temperature. The plate was read at Ex 400 Em 455 to detect the coumarin signal and Ex 400 Em 520 to measure the signal (EnVision Multilabel Plate Reader, PerkinElmer).",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 763,
+          "amino_acid_sequence": "MHTGGETSACKPSSVRLAPSFSFHAAGLQMAGQMPHSHQYSDRRQPNISDQQVSALSYSDQIQQPLTNQVMPDIVMLQRRMPQTFRDPATAPLRKLSVDLIKTYKHINEVYYAKKKRRHQQGQGDDSSHKKERKVYNDGYDDDNYDYIVKNGEKWMDRYEIDSLIGKGSFGQVVKAYDRVEQEWVAIKIIKNKKAFLNQAQIEVRLLELMNKHDTEMKYYIVHLKRHFMFRNHLCLVFEMLSYNLYDLLRNTNFRGVSLNLTRKFAQQMCTALLFLATPELSIIHCDLKPENILLCNPKRSAIKIVDFGSSCQLGQRIYQYIQSRFYRSPEVLLGMPYDLAIDMWSLGCILVEMHTGEPLFSGANEVDQMNKIVEVLGIPPAHILDQAPKARKFFEKLPDGTWNLKKTKDGKREYKPPGTRKLHNILGVETGGPGGRRAGESGHTVADYLKFKDLILRMLDYDPKTRIQPYYALQHSFFKKTADEGTNTSNSVSTSPAMEQSQSSGTTSSTSSSSGGSSGTSNSGRARSDPTHQHRHSGGHFTAAVQAMDCETHSPQVRQQFPAPLGWSGTEAPTQVTVETHPVQETTFHVAPQQNALHHHHGNSSHHHHHHHHHHHHHGQQALGNRTRPRVYNSPTNSSSTQDSMEVGHSHHSMTSLSSSTTSSSTSSSSTGNQGNQAYQNRPVAANTLDFGQNGAMDVNLTVYSNPRQETGIAGHPTYQFSANTGPAHYMTEGHLTMRQGADREESPMTGVCVQQSPVASS"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 82,
+  "additional_budget": 81
+}

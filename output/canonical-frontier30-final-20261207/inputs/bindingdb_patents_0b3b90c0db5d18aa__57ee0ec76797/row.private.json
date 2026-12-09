@@ -1,0 +1,37 @@
+{
+  "environment_id": "bindingdb_patents_0b3b90c0db5d18aa__57ee0ec76797",
+  "provenance_group": "prov_1c81a83fcbe6a67ee0af",
+  "target": "Isocitrate dehydrogenase [NADP] cytoplasmic [R132H]",
+  "start_id": "mol_155a25fad06a201468e1",
+  "id_key": "af738ee56f8a9e92ee27e1ab62bb18725e1c9fce92e645776daf98da891241d9",
+  "stratum": "gap95",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Isocitrate dehydrogenase [NADP] cytoplasmic [R132H].",
+    "assay_description": "Experimental endpoint: IC50 for Isocitrate dehydrogenase [NADP] cytoplasmic [R132H]. Source assay label: Mutant IDH1 Biochemical Assay: LC-MS Detection of 2-HG. Method excerpt: Mutant IDH1 R132H catalytic activity was monitored using the quantitative liquid chromatography/mass spectrometry (LC-MS) detection of 2-HG, a product of the NADPH-dependent alpha-KG reduction reaction.More specifically, the biochemical reactions were performed at room temperature in 384-well Greiner flat-bottom plates (Costar, Cat. No. 781201) using a final reaction volume of 30 \u03bcL and the following assay buffer conditions: 50 mM HEPES pH 7.4, 10 mM MgCl2, 50 mM KCl, 1 mM DTT, 0.02% BSA, 5 uM NADPH and 100 uM alpha-KG.The final reaction mixture contained 3.3% DMSO and inhibitors with concentrations ranging 0.02-50 \u03bcM. The IDH1 enzyme was used at a final concentration of 0.25 nM. Following 45 minutes incubation, the reaction mixtures were quenched by the addition of 10 \u03bcL of 16% formic acid containing 800 nM of 5-carbon labeled 13C-2-HG). Reaction mixture supernatants were submitted to chromatographic separation on a BiobasicAX column (2.1 mm\u00d720 mm, 5 \u03bcm particle, Thermo Scientific Inc.). Nicotinamide was eluted at 1 ml/min using a 85-5% B gradient over 0.9 minutes (Agilent 1200SL LC system, Thermofisher LX-4 autosampler) and analyzed by multiple reaction monitoring (MRM) on a API4000 QTrap mass spectrometer (ABSciex, Framingham, Mass.) in the positive electrospray ionization (ESI+) mode.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "Human IDH1 R132H: 414-aa protein portion preceded by the patent-specified GPG cloning scar, 417 residues total. His6 purification tag was removed as described in the patent.",
+      "chains": [
+        {
+          "length": 417,
+          "amino_acid_sequence": "GPGMSKKISGGSVVEMQGDEMTRIIWELIKEKLIFPYVELDLHSYDLGIENRDATNDQVTKDAAEAIKKHNVGVKCATITPDEKRVEEFKLKQMWKSPNGTIRNILGGTVFREAIICKNIPRLVSGWVKPIIIGHHAYGDQYRATDFVVPGPGKVEITYTPSDGTQKVTYLVHNFEEGGGVAMGMYNQDKSIEDFAHSSFQMALSKGWPLYLSTKNTILKKYDGRFKDIFQEIYDKQYKSQFEAQKIWYEHRLIDDMVAQAMKSEGGFIWACKNYDGDVQSDSVAQGYGSLGMMTSVLVCPDGKTVEAEAAHGTVTRHYRMYQKGQETSTNPIASIFAWTRGLAHRAKLDNNKELAFFANALEEVSIETIEAGFMTKDLAACIKGLPNVQRSDYLNTFEFMDKLGENLKIKLAQAKL"
+        }
+      ]
+    }
+  },
+  "total_budget": 21,
+  "additional_budget": 20,
+  "file": "environments/bindingdb_patents_0b3b90c0db5d18aa__57ee0ec76797.json.gz",
+  "original_sha256": "e9b3c9575ea2e25ebfe049a014787dd4dad5c87ebdb95ce0f1af544532fde0f1",
+  "sha256": "81318f5996aab3ab4df78e008297250311d57698fc634f8b932001a4b1d12cd4",
+  "nodes": 73,
+  "budgets": {
+    "5": 3,
+    "10": 7,
+    "20": 14,
+    "30": 21,
+    "50": 36
+  },
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/research/2026-12-07-canonical-patent-audit/canonical-revision-20261207/revised-inputs/bindingdb_patents_0b3b90c0db5d18aa__57ee0ec76797/graph.private.json",
+  "budget_percent": 30
+}

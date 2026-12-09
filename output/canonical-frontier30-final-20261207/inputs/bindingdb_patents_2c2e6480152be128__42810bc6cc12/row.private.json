@@ -1,0 +1,28 @@
+{
+  "environment_id": "bindingdb_patents_2c2e6480152be128__42810bc6cc12",
+  "target": "Human prolyl oligopeptidase (PREP)",
+  "provenance_group": "prov_dfabedcae4386236775d",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_2c2e6480152be128__42810bc6cc12.json",
+  "sha256": "50c7c0e042e1122f42d63ad34aff610ca9b3672cee2ea8f7f07114d4fdcb2ade",
+  "start_id": "mol_f536d4ba79048e9d7f98",
+  "id_key": "4ff364816544053086f972a92d9835775e46df1d6be969f26f3e41f4bb6b4842",
+  "public_context": {
+    "program_goal": "Improve measured IC50 for inhibition of human PREP.",
+    "assay_description": "Fluorescent substrate-cleavage inhibition assay using recombinant human PREP (R&D Systems 4308-SE).",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "Reagent protein spans human PREP Leu2–Pro710. The supplier specifies an N-terminal Met and His6 tag. The sequence covers the stated PREP segment, and the tag junction is unverified.",
+      "sequence_status": "supplier_defined_protein_segment",
+      "chains": [
+        {
+          "name": "PREP",
+          "length": 709,
+          "amino_acid_sequence": "LSLQYPDVYRDETAVQDYHGHKICDPYAWLEDPDSEQTKAFVEAQNKITVPFLEQCPIRGLYKERMTELYDYPKYSCHFKKGKRYFYFYNTGLQNQRVLYVQDSLEGEARVFLDPNILSDDGTVALRGYAFSEDGEYFAYGLSASGSDWVTIKFMKVDGAKELPDVLERVKFSCMAWTHDGKGMFYNSYPQQDGKSDGTETSTNLHQKLYYHVLGTDQSEDILCAEFPDEPKWMGGAELSDDGRYVLLSIREGCDPVNRLWYCDLQQESSGIAGILKWVKLIDNFEGEYDYVTNEGTVFTFKTNRQSPNYRVINIDFRDPEESKWKVLVPEHEKDVLEWIACVRSNFLVLCYLHDVKNILQLHDLTTGALLKTFPLDVGSIVGYSGQKKDTEIFYQFTSFLSPGIIYHCDLTKEELEPRVFREVTVKGIDASDYQTVQIFYPSKDGTKIPMFIVHKKGIKLDGSHPAFLYGYGGFNISITPNYSVSRLIFVRHMGGILAVANIRGGGEYGETWHKGGILANKQNCFDDFQCAAEYLIKEGYTSPKRLTINGGSNGGLLVAACANQRPDLFGCVIAQVGVMDMLKFHKYTIGHAWTTDYGCSDSKQHFEWLVKYSPLHNVKLPEADDIQYPSMLLLTADHDDRVVPLHSLKFIATLQYIVGRSRKQSNPLLIHVDTKAGHGAGKPTAKVIEEVSDMFAFIARCLNVDWIP"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 57,
+  "additional_budget": 56
+}

@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_629164d6b1a64627__8706672c487b",
+  "target": "Proteinase-activated receptor 4",
+  "provenance_group": "prov_70b519a14c87c7f1fc6d",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_629164d6b1a64627__8706672c487b.json",
+  "sha256": "88735dcf8fc93dfa7a7f38a5b20df2f1cff8c68daece062a63865cbf9ff5bfcd",
+  "start_id": "mol_7d0d0e9e145b1d58fea6",
+  "id_key": "f728d306b6649eb288a242d68c3cd9da877d0f684d2b3b73917a3e04afdd75b2",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Proteinase-activated receptor 4.",
+    "assay_description": "Experimental endpoint: IC50 for Proteinase-activated receptor 4. Source assay label: FLIPR Assay. Method excerpt: The FLIPR assay is an exemplary in vitro assay for measuring the activity of the PAR4 antagonists of the present invention. In this assay, intracellular calcium mobilization is induced in PAR4 expressing cells by a PAR4 agonist and calcium mobilization is monitored. Additionally, H-Ala-Phe(4-F)-Pro-Gly-Trp-Leu-Val-Lys-Asn-Gly-NH2 has improved agonist activity as compared to AYPGKF with an EC50 that is 10 fold lower than the EC50 for AYPGKF in the FLIPR assay. H-Ala-Phe(4-F)-Pro-Gly-Trp-Leu-Val-Lys-Asn-Gly-NH2 can be synthesized using methods well known to those of skill in the art.The FLIPR assay can also be used as a counterscreen to test agonist activity or PAR1 antagonist activity in a cell line that expresses both PAR1 and PAR4.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 385,
+          "amino_acid_sequence": "MWGRLLLWPLVLGFSLSGGTQTPSVYDESGSTGGGDDSTPSILPAPRGYPGQVCANDSDTLELPDSSRALLLGWVPTRLVPALYGLVLVVGLPANGLALWVLATQAPRLPSTMLLMNLAAADLLLALALPPRIAYHLRGQRWPFGEAACRLATAALYGHMYGSVLLLAAVSLDRYLALVHPLRARALRGRRLALGLCMAAWLMAAALALPLTLQRQTFRLARSDRVLCHDALPLDAQASHWQPAFTCLALLGCFLPLLAMLLCYGATLHTLAASGRRYGHALRLTAVVLASAVAFFVPSNLLLLLHYSDPSPSAWGNLYGAYVPSLALSTLNSCVDPFIYYYVSAEFRDKVRAGLFQRSPGDTVASKASAEGGSRGMGTHSSLLQ"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 72,
+  "additional_budget": 71
+}

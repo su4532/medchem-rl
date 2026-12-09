@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_1e59e44eda0d7f2d:1e59e44eda0d7f2d",
+  "target": "Cyclin-dependent kinase 9",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_1e59e44eda0d7f2d__ccb832f1ee12",
+  "input_sha256": "9bb81b98a0e99a6d18a1e61a2033ac35cbf7a8e4d52be086a78cb817241959e3",
+  "original_graph_sha256": "9bb81b98a0e99a6d18a1e61a2033ac35cbf7a8e4d52be086a78cb817241959e3",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:2709b182438598d2b9f146586fb2c8549857ef08c97505fddab5a0a8782aaee7",
+  "source_metadata_sha256": "1e59e44eda0d7f2dd2b1d092b8b0b970014f70fa08cd865c2a136aeab90569c0",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9073922/en",
+    "article_doi": "",
+    "patent": "US9073922",
+    "uniprot": [
+      "P50750"
+    ]
+  }
+}

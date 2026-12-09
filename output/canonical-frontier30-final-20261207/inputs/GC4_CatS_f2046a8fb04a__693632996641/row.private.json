@@ -1,0 +1,37 @@
+{
+  "environment_id": "GC4_CatS_f2046a8fb04a__693632996641",
+  "provenance_group": "prov_62bee6a66ed6fc4beeb5",
+  "target": "Cathepsin S C25S",
+  "start_id": "mol_114fd435e247157834e6",
+  "id_key": "94fccbba91c4c3128f39761c4608f8f670da919f68ca0b982397e6bab12ef417",
+  "stratum": "gap95",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Cathepsin S C25S.",
+    "assay_description": "Experimental endpoint: IC50 for Cathepsin S C25S. Source assay label: D3R experimental IC50. A detailed method description is not available in this context.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "Human cathepsin S construct for D3R Grand Challenge 4. The assay-linked chain is 218 residues, matching UniProt P25774 residues 115–331 with C139S and an additional N-terminal alanine. The mature-domain mutation is called C25S.",
+      "chains": [
+        {
+          "length": 218,
+          "amino_acid_sequence": "ALPDSVDWREKGCVTEVKYQGSCGASWAFSAVGALEAQLKLKTGKLVSLSAQNLVDCSTEKYGNKGCNGGFMTTAFQYIIDNKGIDSDASYPYKAMDQKCQYDSKYRAATCSKYTELPYGREDVLKEAVANKGPVSVGVDARHPSFFLYRSGVYYEPSCTQNVNHGVLVVGYGDLNGKEYWLVKNSWGHNFGEEGYIRMARNKGNHCGIASFPSYPEI"
+        }
+      ]
+    }
+  },
+  "total_budget": 36,
+  "additional_budget": 35,
+  "file": "environments/GC4_CatS_f2046a8fb04a__693632996641.json.gz",
+  "original_sha256": "182ecdada3bc57b4133cd70abdbaf8b4d6a03b6aa35503022635bc87a44e7bf8",
+  "sha256": "8dd5dc761cde6357991100188213ab005324efddc0808374b1807e8a0399f4a2",
+  "nodes": 120,
+  "budgets": {
+    "5": 6,
+    "10": 12,
+    "20": 24,
+    "30": 36,
+    "50": 60
+  },
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/inkling-frontier-20261204/panel/environments/GC4_CatS_f2046a8fb04a__693632996641.json.gz",
+  "budget_percent": 30
+}

@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_7b0d02faa8b2e6ad__f73f97c6269b",
+  "target": "Prostaglandin E2 receptor EP4 subtype",
+  "provenance_group": "prov_f1c51ffdee2510556418",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_7b0d02faa8b2e6ad__f73f97c6269b.json",
+  "sha256": "0ebfeb2af6b198b732897376665a738e96ea0856c3dfce5f51608145d526e720",
+  "start_id": "mol_1852366084cf658bd26f",
+  "id_key": "1d361021feab7e5d11d6963e5f262b008d578bf345dc32d4adfd2d02d2b100da",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Prostaglandin E2 receptor EP4 subtype.",
+    "assay_description": "Experimental endpoint: IC50 for Prostaglandin E2 receptor EP4 subtype. Source assay label: hEP4 cAMP Assay. Method excerpt: Stock solutions of test compounds are made at a concentration of 10 mM in DMSO, and serially diluted in DMSO to concentrations required for inhibition dose response curves (tested concentration range 30 μM-0.4 nM; 30 μM-0.015 nM or 1 μM-0.01 nM).PGE2 (Cayman 14010, stock solution: 6 μM in DMSO) is used as agonist at 6 nM final concentration, corresponding to EC80.Two point five microliters of diluted compounds are transferred into the assay plate. Plate is pre-incubated 45 minutes at room temperature. Subsequently, 2.5 microliters of PGE2 (final conc. 6 nM) are transferred into the assay plate. Plate is incubated 30 minutes at room temperature. Five μl of each donor (anti-cAMP cryptate) and acceptor (cAMP-d2) are added and the plate is incubated another hour at room temperature in the dark and then read using a BMG LABTECH PHERAstar reader (Excitation: 337 nm, Emission: 620 and 665 nm).The obtained Delta F (fluorescence) values (665 nm/620 nM) are converted into % cAMP values using the measurements of the cAMP calibrator provided in the kit. For each compound concentration the percentage of cAMP compared to DMSO control value as average±STDEV (each concentration is measured in duplicate) is calculated.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 488,
+          "amino_acid_sequence": "MSTPGVNSSASLSPDRLNSPVTIPAVMFIFGVVGNLVAIVVLCKSRKEQKETTFYTLVCGLAVTDLLGTLLVSPVTIATYMKGQWPGGQPLCEYSTFILLFFSLSGLSIICAMSVERYLAINHAYFYSHYVDKRLAGLTLFAVYASNVLFCALPNMGLGSSRLQYPDTWCFIDWTTNVTAHAAYSYMYAGFSSFLILATVLCNVLVCGALLRMHRQFMRRTSLGTEQHHAAAAASVASRGHPAASPALPRLSDFRRRRSFRRIAGAEIQMVILLIATSLVVLICSIPLVVRVFVNQLYQPSLEREVSKNPDLQAIRIASVNPILDPWIYILLRKTVLSKAIEKIKCLFCRIGGSRRERSGQHCSDSQRTSSAMSGHSRSFISRELKEISSTSQTLLPDLSLPDLSENGLGGRNLLPGVPGMGLAQEDTTSLRTLRISETSDSSQGQDSESVLLVDEAGGSGRAGPAPKGSSLQVTFPSETLNLSEKCI"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 217,
+  "additional_budget": 216
+}

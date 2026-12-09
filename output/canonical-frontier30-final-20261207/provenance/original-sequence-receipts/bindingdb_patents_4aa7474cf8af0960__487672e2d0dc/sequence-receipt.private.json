@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_4aa7474cf8af0960:8443efe216df8071",
+  "target": "Sodium channel protein type 8 subunit alpha",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_4aa7474cf8af0960__487672e2d0dc",
+  "input_sha256": "ac7ca4541eeec66591ec8f808260e5e68ed8c6fde15eef3bb9704089a37e6c35",
+  "original_graph_sha256": "ac7ca4541eeec66591ec8f808260e5e68ed8c6fde15eef3bb9704089a37e6c35",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:48b7226dc34e609ce66665fa7364fb3124108ada1effd7c7ef61ca7ca51b1974",
+  "source_metadata_sha256": "8443efe216df80719b951046bd509366c5d00c093ba8a73ab061ff5bafcbb2db",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10246453/en",
+    "article_doi": "",
+    "patent": "US10246453",
+    "uniprot": [
+      "Q9UQD0"
+    ]
+  }
+}

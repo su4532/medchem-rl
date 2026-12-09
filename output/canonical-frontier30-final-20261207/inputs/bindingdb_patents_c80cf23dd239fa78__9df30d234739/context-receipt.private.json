@@ -1,0 +1,26 @@
+{
+  "status": "corrected_context",
+  "historical_target": "Tumor necrosis factor",
+  "target": "Human IRAK4 program, monocyte TNF-α response",
+  "prior_input_sha256": "8c5b6147fd3a3dd56df5815df0667ec51fbbf883b2cfcd5e89b2895a1a838b7f",
+  "updated_input_sha256": "6f693b2d9c20be75ec08e10f85b1a9d9477c0f3c9f77d8292b95bb61a50b44e3",
+  "graph_sha256": "588fdbd53dc02e93880fdc172236d2ace4f289ad847ecc9441dc2ddda1f363cc",
+  "protein_sequences": [
+    {
+      "role": "program_target",
+      "chain": "IRAK4",
+      "length": 460,
+      "sha256": "d1e98792da352b2d83ccca532e6144d5e51ae1b39a9c272494a4c18a7d3ec3fd"
+    }
+  ],
+  "context_hold": null,
+  "sources": [
+    {
+      "url": "https://patents.google.com/patent/US10336762B2/en#description"
+    },
+    {
+      "path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/protein_sequences/evidence/review-20261206/Q9NWZ3.json",
+      "sha256": "ebdd7750618da57eabc4b6a0262b47f4f9058e156f49cd945325ad585d81195a"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_8ab6d765dca7665b:17f4c7571338f550",
+  "target": "Orexin receptor type 2",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_8ab6d765dca7665b__fdca467c1bcc",
+  "input_sha256": "25c2cc4f83b0ba9b6de6bad59918e1e677a27b89f72a867226c3aea8a54c9d2c",
+  "original_graph_sha256": "25c2cc4f83b0ba9b6de6bad59918e1e677a27b89f72a867226c3aea8a54c9d2c",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:e6a80905b838e43a89b0ad4e131b00b60220ad862701cd82a95e3ce4070fa1db",
+  "source_metadata_sha256": "17f4c7571338f550556b7c3c02120bbf7a264a6aeb061f6adf5805a7729b48d6",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9732075/en",
+    "article_doi": "",
+    "patent": "US9732075",
+    "uniprot": [
+      "O43614"
+    ]
+  }
+}

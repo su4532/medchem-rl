@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_660837729591dcbd:660837729591dcbd",
+  "target": "Potassium channel subfamily K member 3",
+  "organism": "Human",
+  "environment_id": "bindingdb_patents_660837729591dcbd__b575393ab92e",
+  "input_sha256": "52a4d9ae2200e01294be526978443546b845ca79653882bf04fabb0743827c9a",
+  "original_graph_sha256": "52a4d9ae2200e01294be526978443546b845ca79653882bf04fabb0743827c9a",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:7960e9cf1aca3a128f8499714b480e1bfa7940bba066f62f5e848bf0671233b0",
+  "source_metadata_sha256": "660837729591dcbda231bb0cc877c289bbade9570009a94f6a5d35ad4fce574d",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9284333/en",
+    "article_doi": "",
+    "patent": "US9284333",
+    "uniprot": [
+      "O14649"
+    ]
+  }
+}

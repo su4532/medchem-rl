@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_4fadf2b515d89119__7e544835db97",
+  "target": "WD repeat-containing protein 5",
+  "provenance_group": "prov_6de758da9daad83aa5bf",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_4fadf2b515d89119__7e544835db97.json",
+  "sha256": "e3ec9fe0225dcd29fb15435aac677ee87e86be8fb4ae8430bc65853238ff4afd",
+  "start_id": "mol_83b33404b6e28725d971",
+  "id_key": "c78b678048e5b64696031520c3f109299d32b861aeba31331ab70879902507b2",
+  "public_context": {
+    "program_goal": "Improve measured Kd potency for WD repeat-containing protein 5.",
+    "assay_description": "Experimental endpoint: Kd for WD repeat-containing protein 5. Source assay label: Surface Plasmon Resonance (SPR) Assay. Method excerpt: Exemplary compounds of the application were dissolved in 100% DMSO at 10 mM, assayed fresh, and then stored at −20° C. for repeat studies and other experiments. The purified WDR5 protein has a molecular weight of 41976 Da.SPR studies were performed using a Biacore T200 instrument (GE Health Sciences Inc.). The running buffer used was HBS-EP (20 mM Hepes pH 7.4, 150 mM NaCl, 3 mM EDTA, 0.05% P-20) plus 5% DMSO with a flow rate of 40 μl/min. For SPR analysis, 5 different concentrations of each exemplary compound of the application were sprayed into 96 or 384 well plates using an HP D300 digital dispenser.",
+    "assayed_protein": {
+      "organism": "Homo sapiens",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 334,
+          "amino_acid_sequence": "MATEEKKPETEAARAQPTPSSSATQSKPTPVKPNYALKFTLAGHTKAVSSVKFSPNGEWLASSSADKLIKIWGAYDGKFEKTISGHKLGISDVAWSSDSNLLVSASDDKTLKIWDVSSGKCLKTLKGHSNYVFCCNFNPQSNLIVSGSFDESVRIWDVKTGKCLKTLPAHSDPVSAVHFNRDGSLIVSSSYDGLCRIWDTASGQCLKTLIDDDNPPVSFVKFSPNGKYILAATLDNTLKLWDYSKGKCLKTYTGHKNEKYCIFANFSVTGGKWIVSGSEDNLVYIWNLQTKEIVQKLQGHTDVVISTACHPTENIIASAALENDKTIKLWKSDC"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 96,
+  "additional_budget": 95
+}

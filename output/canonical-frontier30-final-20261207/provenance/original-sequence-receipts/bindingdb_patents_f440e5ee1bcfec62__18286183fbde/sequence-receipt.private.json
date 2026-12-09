@@ -1,0 +1,71 @@
+{
+  "environment": {
+    "assignment_id": "bindingdb_patents_f440e5ee1bcfec62:b54515121e13b5a7",
+    "binding": "Exact frozen file hash; target-chain candidates linked through source-pool metadata.",
+    "environment_id": "bindingdb_patents_f440e5ee1bcfec62__18286183fbde",
+    "input_path": "medchem-rl-aditya/rl_rtg_sweep_20261204/panel/environments/bindingdb_patents_f440e5ee1bcfec62__18286183fbde.json.gz",
+    "input_sha256": "3630444530ac4b61d0704a780d3281b41b924de82593707ace4bba704a0bb447",
+    "scope": "frozen_benchmark_panel"
+  },
+  "target": "Cyclin-T1/Cyclin-dependent kinase 9",
+  "organism": "Homo sapiens",
+  "context_mode": "protein_sequences",
+  "status": "verified_reference_construct_reconstruction",
+  "chains": [
+    {
+      "sequence_id": "sha256:2709b182438598d2b9f146586fb2c8549857ef08c97505fddab5a0a8782aaee7",
+      "amino_acid_sequence": "MAKQYDSVECPFCDEVSKYEKLAKIGQGTFGEVFKARHRKTGQKVALKKVLMENEKEGFPITALREIKILQLLKHENVVNLIEICRTKASPYNRCKGSIYLVFDFCEHDLAGLLSNVLVKFTLSEIKRVMQMLLNGLYYIHRNKILHRDMKAANVLITRDGVLKLADFGLARAFSLAKNSQPNRYTNRVVTLWYRPPELLLGERDYGPPIDLWGAGCIMAEMWTRSPIMQGNTEQHQLALISQLCGSITPEVWPNVDNYELYEKLELVKGQKRKVKDRLKAYVRDPYALDLIDKLLVLDPAQRIDSDDALNHDFFWSDPMPSDLKGMLSTHLTSMFEYLAPPRRKGSQITQQSTNQSRNPATTNQTEFERVF",
+      "length": 372
+    },
+    {
+      "sequence_id": "sha256:7cddb9224d8365b7b8cacec7ab8d651735abffb63fbe3ee06b6c0c99ae9ca842",
+      "amino_acid_sequence": "MEGERKNNNKRWYFTREQLENSPSRRFGVDPDKELSYRQQAANLLQDMGQRLNVSQLTINTAIVYMHRFYMIQSFTQFPGNSVAPAALFLAAKVEEQPKKLEHVIKVAHTCLHPQESLPDTRSEAYLQQVQDLVILESIILQTLGFELTIDHPHTHVVKCTQLVRASKDLAQTSYFMATNSLHLTTFSLQYTPPVVACVCIHLACKWSNWEIPVSTDGKHWWEYVDATVTLELLDELTHEFLQILEKTPNRLKRIWNWRACEAAKKTKADDRGTDEKTSEQTILNMISQSSSDTTIAGLMSMSTSTTSAVPSLPVSEESSSNLTSVEMLPGKRWLSSQPSFKLEPTQGHRTSENLALTGVDHSLPQDGSNAFISQKQNSKSVPSAKVSLKEYRAKHAEELAAQKRQLENMEANVKSQYAYAAQNLLSHHDSHSSVILKMPIEGSENPERPFLEKADKTALKMRIPVAGGDKAASSKPEEIKMRIKVHAAADKHNSVEDSVTKSREHKEKHKTHPSNHHHHHNHHSHKHSHSQLPVGTGNKRPGDPKHSSQTSNLAHKTYSLSSSFSSSSSTRKRGPSEETGGAVFDHPAKIAKSTKSSSLNFSFPSLPTMGQMPGHSSDTSGLSFSQPSCKTRVPHSKLDKGPTGANGHNTTQTIDYQDTVNMLHSLLSAQGVQPTQPTAFEFVRPYSDYLNPRSGGISSRSGNTDKPRPPPLPSEPPPPLPPLPK",
+      "length": 726
+    }
+  ],
+  "public_scope": "Chain 1: human CDK9 1-372, N-terminal GST; chain 2: human Cyclin T1 1-726, His-tagged; CDK9-Cyclin T1 complex with one of each chain per functional heterodimer. Supplied sequences are biological protein portions; fusion tags/linkers are annotated but omitted.",
+  "issues": [
+    "supplier_fusion_tag_and_linker_sequences_not_included"
+  ],
+  "resolution": {
+    "decision": "Use both full-length human protein portions for Carna 04-110; record supplier-specific tags without inventing linker sequences.",
+    "authority": "Explicit user choices in this side conversation on December 6, 2026, following patent and supplier review.",
+    "recorded_date": "2026-12-06",
+    "chains": [
+      {
+        "name": "CDK9",
+        "accession": "P50750",
+        "bounds": [
+          1,
+          372
+        ],
+        "tag": "N-terminal GST",
+        "stoichiometry": 1
+      },
+      {
+        "name": "Cyclin T1",
+        "accession": "O60563",
+        "bounds": [
+          1,
+          726
+        ],
+        "tag": "His-tagged",
+        "stoichiometry": 1
+      }
+    ],
+    "sources": [
+      "https://patents.google.com/patent/US9796708/en",
+      "https://www.carnabio.com/output/pdf/ProfilingProfilingBook_en.pdf#page=15"
+    ],
+    "sequence_sha256": [
+      "2709b182438598d2b9f146586fb2c8549857ef08c97505fddab5a0a8782aaee7",
+      "7cddb9224d8365b7b8cacec7ab8d651735abffb63fbe3ee06b6c0c99ae9ca842"
+    ]
+  },
+  "registry_hashes": {
+    "overrides.json": "09a5cd963631e1822da83af10420e8d1213b3d2d06f7b9d250ba43c32b47dc4d",
+    "assignments.json": "f34dc8532777e5262c92ff14af0c9fe9c0fe32c6d83748c33e6c500b87fc64d7",
+    "sequences.json": "ea3384aad32a15d24e2ed7fa30ebb0beff28ee1f8676dcd4fc393673a606a9f7",
+    "environments.jsonl": "e17606d7a02da89b35231007631d659a6b8d45ba5bd801d7b6dc5daf79997627"
+  }
+}

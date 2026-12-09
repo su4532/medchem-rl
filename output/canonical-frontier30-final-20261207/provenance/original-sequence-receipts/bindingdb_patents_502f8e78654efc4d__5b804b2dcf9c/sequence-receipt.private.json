@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_502f8e78654efc4d:3d717d3dbcc9aadd",
+  "target": "Toll-like receptor 7",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_502f8e78654efc4d__5b804b2dcf9c",
+  "input_sha256": "a9f761fd2f46f93b64145896aa602208d34d4503dfe5664bb011b5e1a2b4d21b",
+  "original_graph_sha256": "a9f761fd2f46f93b64145896aa602208d34d4503dfe5664bb011b5e1a2b4d21b",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:3eea137da930d96e7e51d6f68a027b9ced8d98c4baf44a6e450220fc83c678d0",
+  "source_metadata_sha256": "3d717d3dbcc9aadd0c9e18169e5467609ee1ed0f7e2204cfa5eb794e4a597d7c",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10478424/en",
+    "article_doi": "",
+    "patent": "US10478424",
+    "uniprot": [
+      "Q9NYK1"
+    ]
+  }
+}

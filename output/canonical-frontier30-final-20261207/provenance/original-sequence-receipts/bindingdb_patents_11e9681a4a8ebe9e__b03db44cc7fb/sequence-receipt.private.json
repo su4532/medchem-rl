@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_11e9681a4a8ebe9e:43ebd9448b15ebc3",
+  "target": "Diacylglycerol kinase zeta",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_11e9681a4a8ebe9e__b03db44cc7fb",
+  "input_sha256": "b94e9882231c012343f05387043d0a3971c88fc1aa5cec9515e39e2c7a884eb7",
+  "original_graph_sha256": "15e56e183521031938cd496ffb6910b951aaf71f38be3354668efd2c966f315f",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:ab2b0aae5349605576d16e80c36ab9c9efc187bbd6ede17b3387c883d5048e2b",
+  "source_metadata_sha256": "43ebd9448b15ebc3726aecd5790219d45e84704715181e6c3793ab36c5bdc197",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US20250346597/en",
+    "article_doi": "",
+    "patent": "US20250346597",
+    "uniprot": [
+      "Q13574"
+    ]
+  }
+}

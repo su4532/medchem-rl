@@ -1,0 +1,21 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_37efa2a7d1082cae:b4fb11f8dd32ded3",
+  "target": "Glycogen synthase kinase-3 beta",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_37efa2a7d1082cae__1b7febc66680",
+  "input_sha256": "ad2f6c8eb3ba25bd364556f352d11c3d214ad4c2c9469951f2ef40f46af46b28",
+  "original_graph_sha256": "ad2f6c8eb3ba25bd364556f352d11c3d214ad4c2c9469951f2ef40f46af46b28",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:2ca842f3e7a01314833c340d495dc171c89dca6271a7cf89edb90e6194b06fa3",
+  "source_metadata_sha256": "b4fb11f8dd32ded3a36fd028720ba8adf27d233221b24c809d9b7081e8aff7fd",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10287267/en",
+    "article_doi": "",
+    "patent": "US10287267",
+    "uniprot": [
+      "P49841",
+      "Q6FI27"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "environment": {
+    "assignment_id": "bindingdb_patents_657cffc0df78d160:89c50bda4f004d00",
+    "binding": "Exact frozen file hash; target-chain candidates linked through source-pool metadata.",
+    "environment_id": "bindingdb_patents_657cffc0df78d160__c4349843ad19",
+    "input_path": "medchem-rl-aditya/rl_rtg_sweep_20261204/panel/environments/bindingdb_patents_657cffc0df78d160__c4349843ad19.json.gz",
+    "input_sha256": "1c8dfc3f1baf805abdc585aa3c2c7229fc91ab327605e75843f8cdeb68a05d16",
+    "scope": "frozen_benchmark_panel"
+  },
+  "target": "Mast/stem cell growth factor receptor Kit [V654A]",
+  "organism": "Homo sapiens",
+  "context_mode": "protein_sequences",
+  "status": "verified_reference_construct_reconstruction",
+  "chains": [
+    {
+      "sequence_id": "sha256:e1595608a33c798c44537060dd2cde20cace5dd20356b158dfa5e0a7be114612",
+      "amino_acid_sequence": "TYKYLQKPMYEVQWKVVEEINGNNYVYIDPTQLPYDHKWEFPRNRLSFGKTLGAGAFGKVVEATAYGLIKSDAAMTVAVKMLKPSAHLTEREALMSELKVLSYLGNHMNIANLLGACTIGGPTLVITEYCCYGDLLNFLRRKRDSFICSKQEDHAEAALYKNLLHSKESSCSDSTNEYMDMKPGVSYVVPTKADKRRSVRIGSYIERDVTPAIMEDDELALDLEDLLSFSYQVAKGMAFLASKNCIHRDLAARNILLTHGRITKICDFGLARDIKNDSNYVVKGNARLPVKWMAPESIFNCVYTFESDVWSYGIFLWELFSLGSSPYPGMPVDSKFYKMIKEGFRMLSPEHAPAEMYDIMKTCWDADPLKRPTFKQIVQLIEKQISESTNHIYSNLANCSPNRQKPVVDHSVRINSVGSTASSSQPLLVHDDV",
+      "length": 433
+    }
+  ],
+  "public_scope": "Human KIT residues 544-976 with V654A, 433 residues. Assay protein has an N-terminal GST tag; the supplied sequence is the KIT portion and omits unspecified GST/linker sequence.",
+  "issues": [
+    "assay_GST_tag_and_linker_not_included"
+  ],
+  "resolution": {
+    "decision": "Use the patent-specified human KIT protein portion 544-976 with V654A, rather than full-length KIT.",
+    "authority": "Explicit user choices in this side conversation on December 6, 2026, following patent and supplier review.",
+    "recorded_date": "2026-12-06",
+    "chains": [
+      {
+        "name": "KIT V654A",
+        "accession": "P10721",
+        "bounds": [
+          544,
+          976
+        ],
+        "mutations": [
+          "V654A"
+        ],
+        "tag": "N-terminal GST, omitted"
+      }
+    ],
+    "sources": [
+      "https://patents.google.com/patent/US20260042753A1/en"
+    ],
+    "sequence_sha256": [
+      "e1595608a33c798c44537060dd2cde20cace5dd20356b158dfa5e0a7be114612"
+    ]
+  },
+  "registry_hashes": {
+    "overrides.json": "09a5cd963631e1822da83af10420e8d1213b3d2d06f7b9d250ba43c32b47dc4d",
+    "assignments.json": "f34dc8532777e5262c92ff14af0c9fe9c0fe32c6d83748c33e6c500b87fc64d7",
+    "sequences.json": "ea3384aad32a15d24e2ed7fa30ebb0beff28ee1f8676dcd4fc393673a606a9f7",
+    "environments.jsonl": "e17606d7a02da89b35231007631d659a6b8d45ba5bd801d7b6dc5daf79997627"
+  }
+}

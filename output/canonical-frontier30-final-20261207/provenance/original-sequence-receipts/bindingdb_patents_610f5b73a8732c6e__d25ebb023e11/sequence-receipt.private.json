@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_610f5b73a8732c6e:141317c6a1f2a08c",
+  "target": "Prostaglandin E2 receptor EP2 subtype",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_610f5b73a8732c6e__d25ebb023e11",
+  "input_sha256": "71ea16dd7f013f34c60b2a867880a1e059c2dfdf608a5bcdc78d7c9313af46f1",
+  "original_graph_sha256": "71ea16dd7f013f34c60b2a867880a1e059c2dfdf608a5bcdc78d7c9313af46f1",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:45183e6a553ea831b8ebd33161ff52536b787b31f7f577f9b5d2e6506d8b9598",
+  "source_metadata_sha256": "141317c6a1f2a08c494501365635db4c183982736f53653e84240fdab5655b4f",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US11839613/en",
+    "article_doi": "",
+    "patent": "US11839613",
+    "uniprot": [
+      "P43116"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_47d33d3ba33cab90:47d33d3ba33cab90",
+  "target": "High affinity nerve growth factor receptor",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_47d33d3ba33cab90__2217d35af2fe",
+  "input_sha256": "7be5f6ac8352b1aceea1f4854d6e6724e28220b2684cf997145f982470026894",
+  "original_graph_sha256": "7be5f6ac8352b1aceea1f4854d6e6724e28220b2684cf997145f982470026894",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:c17cbbd68c27235daefe2b9862da81fedd3a349c2589358be6a4b8f13cd12b63",
+  "source_metadata_sha256": "47d33d3ba33cab903e68c57ff76cb6d6ee6fa9103cb2ecd710305a24d52fa3d6",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US8846698/en",
+    "article_doi": "",
+    "patent": "US8846698",
+    "uniprot": [
+      "P04629"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "environment_id": "bindingdb_patents_67056e0541dd2074__f10f856faf9d",
+  "target": "Kappa-type opioid receptor",
+  "provenance_group": "prov_3dadf3b89975aa1aff69",
+  "path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_67056e0541dd2074__f10f856faf9d.json",
+  "sha256": "ec0baf173f37912938635b0a50e90bd1f62a5d350ac9e6970403f4172b8b2678",
+  "start_id": "mol_973ffd235c6f91cd6200",
+  "id_key": "c2e4751e252e6d986daa6bcfead7945082a3c3fa813fdbc5ce6ef786a85036b1",
+  "public_context": {
+    "program_goal": "Improve measured IC50 potency for Kappa-type opioid receptor.",
+    "assay_description": "Experimental endpoint: IC50 for Kappa-type opioid receptor. Source assay label: enzyme assay. Method excerpt: Well-known assay for kappa opioid receptor",
+    "assayed_protein": {
+      "organism": "Human",
+      "construct": "The sequence is recorded for this target and organism in the assay source metadata. The exact construct used in the assay is unverified.",
+      "sequence_status": "source_recorded_assayed_construct_unverified",
+      "chains": [
+        {
+          "length": 380,
+          "amino_acid_sequence": "MDSPIQIFRGEPGPTCAPSACLPPNSSAWFPGWAEPDSNGSAGSEDAQLEPAHISPAIPVIITAVYSVVFVVGLVGNSLVMFVIIRYTKMKTATNIYIFNLALADALVTTTMPFQSTVYLMNSWPFGDVLCKIVISIDYYNMFTSIFTLTMMSVDRYIAVCHPVKALDFRTPLKAKIINICIWLLSSSVGISAIVLGGTKVREDVDVIECSLQFPDDDYSWWDLFMKICVFIFAFVIPVLIIIVCYTLMILRLKSVRLLSGSREKDRNLRRITRLVLVVVAVFVVCWTPIHIFILVEALGSTSHSTAALSSYYFCIALGYTNSSLNPILYAFLDENFKRCFRDFCFPLKMRMERQSTSRVRNTVQDPAYLRDIDGMNKPV"
+        }
+      ]
+    }
+  },
+  "budget_percent": 30,
+  "total_budget": 34,
+  "additional_budget": 33
+}

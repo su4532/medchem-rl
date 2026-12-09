@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_4ec9e9075377e23c:a932c0437ab3c383",
+  "target": "Rho-associated protein kinase 2",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+  "input_sha256": "8c65de6da58590a19afcd6888f5aaae9d73632d3325f83d7cd55d3714cb1ba73",
+  "original_graph_sha256": "8c65de6da58590a19afcd6888f5aaae9d73632d3325f83d7cd55d3714cb1ba73",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:2674aa9015e37da743be74d67bce80b3cb35df6161e9182af9b87d25cb645d52",
+  "source_metadata_sha256": "a932c0437ab3c38380e52a4e71a100a206bce2905d198cfe255ad7d8e915014b",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US9458110/en",
+    "article_doi": "",
+    "patent": "US9458110",
+    "uniprot": [
+      "O75116"
+    ]
+  }
+}

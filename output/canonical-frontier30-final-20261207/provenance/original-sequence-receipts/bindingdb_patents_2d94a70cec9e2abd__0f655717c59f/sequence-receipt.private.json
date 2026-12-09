@@ -1,0 +1,20 @@
+{
+  "status": "source_recorded_assayed_construct_unverified",
+  "registry_assignment_id": "bindingdb_patents_2d94a70cec9e2abd:b28c3354c0085b8c",
+  "target": "Toll-like receptor 8",
+  "organism": "Homo sapiens",
+  "environment_id": "bindingdb_patents_2d94a70cec9e2abd__0f655717c59f",
+  "input_sha256": "db65a3fc766118cae88eb8049112a5e19a4e6bd855c112bf3bdf9cb3ac4eeac9",
+  "original_graph_sha256": "db65a3fc766118cae88eb8049112a5e19a4e6bd855c112bf3bdf9cb3ac4eeac9",
+  "decision": "User approved labeled source-recorded sequences on 2026-12-07.",
+  "sequence_id": "sha256:6e4cfb2991dbf1a983f4709781db5da383101532e39b404912a5528f75e51d17",
+  "source_metadata_sha256": "b28c3354c0085b8c33c6cdcdfb052eccdc1ae0b83a9da1acee03660e29a5f719",
+  "source": {
+    "source_url": "https://patents.google.com/patent/US10730877/en",
+    "article_doi": "",
+    "patent": "US10730877",
+    "uniprot": [
+      "Q9NR97"
+    ]
+  }
+}
