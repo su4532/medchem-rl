@@ -1,11 +1,37 @@
 """File-based broker CLI; private environment/state files never go to a policy."""
 import argparse
-import fcntl
+from contextlib import contextmanager
 import json
 from pathlib import Path
 
 from .data import save
 from .environment import Episode, InvalidAction, parse
+
+
+@contextmanager
+def exclusive_lock(stream):
+    """Hold a one-byte advisory lock on Unix or Windows for this process."""
+    try:
+        import fcntl
+    except ImportError:
+        import msvcrt
+        stream.seek(0, 2)
+        if stream.tell() == 0:
+            stream.write("\0")
+            stream.flush()
+        stream.seek(0)
+        msvcrt.locking(stream.fileno(), msvcrt.LK_LOCK, 1)
+        try:
+            yield
+        finally:
+            stream.seek(0)
+            msvcrt.locking(stream.fileno(), msvcrt.LK_UNLCK, 1)
+    else:
+        fcntl.flock(stream, fcntl.LOCK_EX)
+        try:
+            yield
+        finally:
+            fcntl.flock(stream, fcntl.LOCK_UN)
 
 
 def main():
@@ -28,8 +54,8 @@ def main():
     args.state.parent.mkdir(parents=True, exist_ok=True)
     # Serialize retries and stale-revision checks across independent CLI workers.
     with Path(str(args.state) + ".lock").open("a+") as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX)
-        execute(args, p)
+        with exclusive_lock(lock):
+            execute(args, p)
 
 
 def execute(args, p):

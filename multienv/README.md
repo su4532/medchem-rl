@@ -166,7 +166,7 @@ Reuse a request ID only for retrying the identical action. A committed retry
 returns the original response without another charge, including after disk
 resume. A different action under that ID is rejected. Revisions reject stale
 actions. State restoration replays accepted events against the pinned data hash.
-The macOS/Linux CLI locks each state file across read/validate/write to serialize
+The CLI locks each state file across read/validate/write on macOS, Linux, and Windows to serialize
 concurrent retries; separate episodes use separate state paths.
 `observe` restores the public observation. `evaluate` writes private metrics
 and the CLI permits it only after termination.

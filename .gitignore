@@ -12,6 +12,10 @@ auth.json
 credentials.json
 .env
 llmproxy-key
+/output/figure7-139-*.private/
+/output/figure4-paper-five-*.private/
+/output/figure5-paper-five-*.private/
+/output/figure6-paper-baselines-*.private/
 *.pem
 *.key
 
