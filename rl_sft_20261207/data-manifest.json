@@ -1,0 +1,30 @@
+{
+ "stats": {
+  "episodes_seen": 1504,
+  "episodes_kept": 415,
+  "groups_not_train": 10,
+  "train_turns": 1046,
+  "train_tokens": 5218153,
+  "heldout_turns": 188,
+  "heldout_tokens": 1095241,
+  "campaigns": 53,
+  "elite_turns": 610
+ },
+ "args": {
+  "splits": "rl_followup_20261206/panel/splits.json",
+  "out": "/home/adityashah/cluster-results/local/medchem-rl/sft-20261207/data",
+  "max_out": 2048,
+  "max_in": 24000,
+  "turns_per_episode": 8,
+  "val_campaigns": 6,
+  "seed": 0
+ },
+ "heldout_campaigns": [
+  "bindingdb_patents_0b85b4e506735299__8087f04324ee",
+  "bindingdb_patents_4aa7474cf8af0960__2f1e7bba4bc4",
+  "bindingdb_patents_4fadf2b515d89119__5b11a0512f29",
+  "bindingdb_patents_5512469076f7e0b1__f541ec327d83",
+  "bindingdb_patents_6037cd9554759b59__11373fef6088",
+  "bindingdb_patents_c80cf23dd239fa78__9df30d234739"
+ ]
+}

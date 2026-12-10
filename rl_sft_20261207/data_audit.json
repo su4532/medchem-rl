@@ -1,0 +1,7 @@
+{
+ "prompts_audited": 1875,
+ "prompts_with_leak_terms": 0,
+ "examples": [],
+ "max_output_tokens": 1912,
+ "note": "The word \"hidden\" appears in every prompt because the benchmark task text states the pool-wide optimum is hidden; that is the environment's own wording, not a leaked label."
+}

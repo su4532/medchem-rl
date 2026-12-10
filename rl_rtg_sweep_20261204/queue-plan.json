@@ -1,0 +1,115 @@
+{
+  "parent_run": "/home/adityashah/cluster-results/local/medchem-rl/rtg-full-20261203/full",
+  "initial_checkpoint": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/weights/initial",
+  "initial_sampler": "tinker://3cfff649-4160-5db0-92ee-799caea7374c:train:0/sampler_weights/policy-4ff4678b721cbaf0",
+  "diagnostic_old_best_checkpoint": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/weights/group-058",
+  "diagnostic_old_best_sampler": "tinker://3d916ee4-001c-5840-a8ee-d9c193ff146f:train:0/sampler_weights/policy-81699a0bf06977f8",
+  "screen_campaigns": [
+    "bindingdb_patents_0e7f8ab29765a143__32b9c78a7432",
+    "bindingdb_patents_4d72dfe160f98214__6040aed42b61",
+    "bindingdb_patents_6d7841f9c3a5dd31__123b23595673",
+    "bindingdb_patents_c80cf23dd239fa78__9df30d234739",
+    "bindingdb_patents_4ba51e6480b29267__fc5e0317e3ad",
+    "bindingdb_patents_639e8dfb19dc14c0__4acaf59842fb",
+    "bindingdb_patents_3512a7e1a259179f__558f187e519b",
+    "bindingdb_patents_6037cd9554759b59__11373fef6088",
+    "bindingdb_patents_370b07345ce3937e__98e495200f83",
+    "bindingdb_articles_f702cc02131ca2dc__7edf53104dcc",
+    "bindingdb_patents_b3d4788c46a5ee6a__b5c5afa60593",
+    "bindingdb_patents_2b708868ce11e534__01f8524ea070",
+    "bindingdb_patents_2be92c1081f010a9__e81757f544af",
+    "bindingdb_patents_4fa5151a154f2442__65537b9e5675",
+    "bindingdb_patents_1f5ed2867a4cd812__2ad86e890ca7",
+    "bindingdb_patents_499cfdcfc9af1f7c__bd662500a2ff"
+  ],
+  "candidates": [
+    {
+      "name": "10pct_low_lr",
+      "config": "configs/10pct_low_lr.json",
+      "allowance_percent": 10,
+      "learning_rate": 3e-06,
+      "credit": "reward_to_go",
+      "normalization": "none",
+      "exploration_guidance": false
+    },
+    {
+      "name": "10pct_original_lr",
+      "config": "configs/10pct_original_lr.json",
+      "allowance_percent": 10,
+      "learning_rate": 1e-05,
+      "credit": "reward_to_go",
+      "normalization": "none",
+      "exploration_guidance": false
+    },
+    {
+      "name": "5pct_low_lr",
+      "config": "configs/5pct_low_lr.json",
+      "allowance_percent": 5,
+      "learning_rate": 3e-06,
+      "credit": "reward_to_go",
+      "normalization": "none",
+      "exploration_guidance": false
+    },
+    {
+      "name": "10pct_terminal",
+      "config": "configs/10pct_terminal.json",
+      "allowance_percent": 10,
+      "learning_rate": 3e-06,
+      "credit": "terminal",
+      "normalization": "none",
+      "exploration_guidance": false
+    },
+    {
+      "name": "10pct_standardized",
+      "config": "configs/10pct_standardized.json",
+      "allowance_percent": 10,
+      "learning_rate": 3e-06,
+      "credit": "reward_to_go",
+      "normalization": "std",
+      "exploration_guidance": false
+    },
+    {
+      "name": "10pct_exploration",
+      "config": "configs/10pct_exploration.json",
+      "allowance_percent": 10,
+      "learning_rate": 3e-06,
+      "credit": "reward_to_go",
+      "normalization": "none",
+      "exploration_guidance": true
+    }
+  ],
+  "screen_groups": 16,
+  "screen_evaluation_seeds": [
+    22261204,
+    22261205
+  ],
+  "confirmation_seeds": [
+    22261207,
+    22261208,
+    22261209,
+    22261210,
+    22261211
+  ],
+  "test_seeds": [
+    24261211,
+    24261212,
+    24261213,
+    24261214,
+    24261215
+  ],
+  "promotion": "After all six screens, promote the largest positive full-validation recall gain over its MATCHED untrained baseline; restore its best checkpoint and optimizer, complete the remaining campaign pass, then fresh-seed confirmation. Final new holdout is used once only after positive confirmation.",
+  "new_holdout": [
+    "bindingdb_patents_09782a99b6a7445d__19ae41d50642",
+    "bindingdb_patents_148b070602b16f31__5587a6289dc6",
+    "bindingdb_patents_1d27d25b075e3379__182b35e9b5bb",
+    "bindingdb_patents_1e9173734c6f1400__e9ff7fabcef5",
+    "bindingdb_patents_23be7c8f85892cab__edb3130a391b",
+    "bindingdb_patents_324aa3b0f31f665c__6c65cb677d3b",
+    "bindingdb_patents_3d57749450b175e7__62c2d3b2f4b8",
+    "bindingdb_patents_40ae4ef199e5dbe4__13193ab9d943",
+    "bindingdb_patents_4c5af70a46a893a8__da3c9d1d8b9f",
+    "bindingdb_patents_d4b0b670b5fdaf75__a53ff640ed85"
+  ],
+  "original_test_policy": "Already reported original test is excluded from new-run training and all candidate ranking.",
+  "initial_state_policy": "All candidates start from original untrained weights AND zero-update optimizer, never from an old trained checkpoint that saw the new holdout."
+}
