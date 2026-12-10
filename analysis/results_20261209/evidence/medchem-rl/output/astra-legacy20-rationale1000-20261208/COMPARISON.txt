@@ -1,0 +1,26 @@
+Astra low, 1,000-character rationale cap, versus historical one-hop runs
+
+New rollout progress: 80/80
+20 matched environments at 30% budget including the supplied starting assay.
+Elite recall averages repeats within each environment, then weights environments equally.
+Legacy prompt context is reproduced without protein sequences for this comparison.
+
+Condition | Rollouts | Starting recall % | Final recall %
+Astra low, old one-sentence rule | 80 | 0.00 | 59.93
+Astra high | 80 | 0.00 | 57.75
+Luna low | 80 | 0.00 | 33.76
+Luna high | 80 | 0.00 | 37.44
+Inkling 2 Mini | 160 | 0.00 | 39.22
+Random | 160 | 0.00 | 25.48
+Astra low, new rule | 80 | 0.00 | 60.14
+
+Comparator | New minus historical recall (pp) | 95% paired interval (pp)
+Astra low, old one-sentence rule | +0.21 | [-2.12, +2.43]
+Astra high | +2.39 | [-1.70, +8.38]
+Luna low | +26.37 | [+12.07, +41.94]
+Luna high | +22.70 | [+10.32, +35.80]
+Inkling 2 Mini | +20.92 | [+8.79, +34.02]
+Random | +34.66 | [+19.96, +49.48]
+
+Intervals use 50,000 paired bootstrap resamples across environments.
+Historical sampling dates differ. Cross-model comparisons also differ in model or effort.

@@ -1,0 +1,16 @@
+{
+  "status": "in_progress",
+  "comparison_status": "awaiting_matched_control",
+  "planned_episodes": 50,
+  "completed_episodes": 0,
+  "baseline_episodes": 0,
+  "paired_environments": 0,
+  "assay_budget_percent": 10,
+  "total_allowance_including_starts": 1603,
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "aggregation": "Equal weight to each of the 50 patent families; paired comparison with a separately authorized no-reference 10% control",
+  "primary_metric": "elite_recall_percent",
+  "policy_failures": 0,
+  "interpretation": "Oracle-informed diagnostic; matched 10% control required; one rollout per environment"
+}

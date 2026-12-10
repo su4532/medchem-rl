@@ -1,0 +1,14 @@
+Full-frontier one-hop, staged multi-hop and random comparison
+
+Snapshot Unix time: 1796463963.1565068
+Mean elite recall; all conditions start at 0%; 20 targets, eight repeats.
+* Provisional one-hop value: missing rollouts are not zero-filled.
+
+Budget | Random % | One-hop % | Multi-hop % | One-hop complete
+5% | 3.15 | 4.74 | 4.61 | 160/160
+10% | 6.64 | 9.36 | 11.12 | 160/160
+20% | 15.19 | 26.41 | 26.14 | 160/160
+30% | 25.48 | 39.22 | 44.03 | 160/160
+50% | 45.60 | 67.97* | 64.66 | 157/160
+
+One-hop full frontier versus staged exact 1-3 hop interface; visibility and decision structure also differ

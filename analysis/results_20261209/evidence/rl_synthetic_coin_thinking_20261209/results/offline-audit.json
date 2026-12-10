@@ -1,0 +1,29 @@
+{
+  "checks": [
+    {
+      "mode": "direct",
+      "label": "A",
+      "completion_tokens": 1,
+      "mask_alignment": true
+    },
+    {
+      "mode": "direct",
+      "label": "B",
+      "completion_tokens": 1,
+      "mask_alignment": true
+    },
+    {
+      "mode": "thinking",
+      "label": "A",
+      "completion_tokens": 13,
+      "mask_alignment": true
+    },
+    {
+      "mode": "thinking",
+      "label": "B",
+      "completion_tokens": 13,
+      "mask_alignment": true
+    }
+  ],
+  "truncated_and_invalid_rejected": true
+}

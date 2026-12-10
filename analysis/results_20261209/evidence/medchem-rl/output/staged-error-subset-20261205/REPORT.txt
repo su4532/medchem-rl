@@ -1,0 +1,24 @@
+Staged elite-recall subsets: completion and strict zero-invalid-action diagnostics
+
+Mean over retained rollouts within target, then equal weighting across targets
+At each budget/filter all three staged models use the same intersection of targets with at least one retained rollout each; repeats are independently sampled and not paired by repeat number
+Conditional survivor analysis; the target cohort varies by budget. Filtering on outcome-dependent completion does not identify error-free counterfactual policy performance.
+Recovered provider interruptions do not count as policy errors. Assay budgets include the supplied start.
+
+Subset | budget | shared targets | Inkling recall % (n) | Astra low recall % (n) | Luna low recall % (n)
+full_budget | 5% | 20 | 4.6122 (160) | 4.0368 (80) | 3.4375 (71)
+full_budget | 10% | 18 | 11.4468 (144) | 24.8797 (72) | 9.2794 (61)
+full_budget | 20% | 16 | 21.8929 (128) | 44.1178 (64) | 18.5807 (45)
+full_budget | 30% | 11 | 34.3158 (88) | 55.2320 (44) | 30.0000 (25)
+full_budget | 50% | 3 | 59.1667 (24) | 78.3333 (12) | 53.3333 (7)
+zero_invalid_actions | 5% | 20 | 4.6122 (159) | 4.0368 (80) | 5.9375 (63)
+zero_invalid_actions | 10% | 14 | 5.5463 (110) | 20.4576 (56) | 4.6205 (44)
+zero_invalid_actions | 20% | 12 | 24.8205 (92) | 49.0321 (48) | 20.2257 (22)
+zero_invalid_actions | 30% | 6 | 46.2457 (48) | 64.4531 (24) | 37.0370 (9)
+zero_invalid_actions | 50% | 1 | 100.0000 (8) | 75.0000 (4) | 100.0000 (3)
+
+All means use equal target weighting; rollout-weighted means are retained separately for diagnosis.
+At 50%, seven full-budget Luna staged rollouts cover three targets. Only three have zero invalid actions, all on Metallo-beta-lactamase type 2.
+Raw transition-count validation covered 50 episode traces. No benchmark/source/oracle files were modified.
+
+Starting recall and signed changes are retained in every per-model and per-target result row in subset-results.json.

@@ -1,0 +1,177 @@
+[
+  {
+    "update": 5,
+    "checkpoint": "tinker://b96ab8aa-cd41-56fe-862d-0d2c5eac4b9b:train:0/weights/group-005",
+    "seeds": [
+      821100000,
+      821100001,
+      821100002,
+      821100003,
+      821100004,
+      821100005,
+      821100006,
+      821100007
+    ],
+    "per_seed_recall_percent": [
+      43.75,
+      31.25,
+      25.0,
+      31.25,
+      31.25,
+      43.75,
+      43.75,
+      31.25
+    ],
+    "mean_recall_percent": 35.15625
+  },
+  {
+    "update": 10,
+    "checkpoint": "tinker://b96ab8aa-cd41-56fe-862d-0d2c5eac4b9b:train:0/weights/group-010",
+    "seeds": [
+      821100000,
+      821100001,
+      821100002,
+      821100003,
+      821100004,
+      821100005,
+      821100006,
+      821100007
+    ],
+    "per_seed_recall_percent": [
+      25.0,
+      31.25,
+      31.25,
+      31.25,
+      31.25,
+      43.75,
+      31.25,
+      31.25
+    ],
+    "mean_recall_percent": 32.03125
+  },
+  {
+    "update": 15,
+    "checkpoint": "tinker://b96ab8aa-cd41-56fe-862d-0d2c5eac4b9b:train:0/weights/group-015",
+    "seeds": [
+      821100000,
+      821100001,
+      821100002,
+      821100003,
+      821100004,
+      821100005,
+      821100006,
+      821100007
+    ],
+    "per_seed_recall_percent": [
+      37.5,
+      0.0,
+      37.5,
+      43.75,
+      43.75,
+      37.5,
+      25.0,
+      37.5
+    ],
+    "mean_recall_percent": 32.8125
+  },
+  {
+    "update": 20,
+    "checkpoint": "tinker://b96ab8aa-cd41-56fe-862d-0d2c5eac4b9b:train:0/weights/group-020",
+    "seeds": [
+      821100000,
+      821100001,
+      821100002,
+      821100003,
+      821100004,
+      821100005,
+      821100006,
+      821100007
+    ],
+    "per_seed_recall_percent": [
+      43.75,
+      31.25,
+      25.0,
+      25.0,
+      43.75,
+      31.25,
+      25.0,
+      43.75
+    ],
+    "mean_recall_percent": 33.59375
+  },
+  {
+    "update": 25,
+    "checkpoint": "tinker://b96ab8aa-cd41-56fe-862d-0d2c5eac4b9b:train:0/weights/group-025",
+    "seeds": [
+      821100000,
+      821100001,
+      821100002,
+      821100003,
+      821100004,
+      821100005,
+      821100006,
+      821100007
+    ],
+    "per_seed_recall_percent": [
+      43.75,
+      37.5,
+      25.0,
+      31.25,
+      25.0,
+      31.25,
+      43.75,
+      37.5
+    ],
+    "mean_recall_percent": 34.375
+  },
+  {
+    "update": 30,
+    "checkpoint": "tinker://b96ab8aa-cd41-56fe-862d-0d2c5eac4b9b:train:0/weights/group-030",
+    "seeds": [
+      821100000,
+      821100001,
+      821100002,
+      821100003,
+      821100004,
+      821100005,
+      821100006,
+      821100007
+    ],
+    "per_seed_recall_percent": [
+      31.25,
+      43.75,
+      43.75,
+      31.25,
+      37.5,
+      37.5,
+      25.0,
+      31.25
+    ],
+    "mean_recall_percent": 35.15625
+  },
+  {
+    "update": 35,
+    "checkpoint": "tinker://b96ab8aa-cd41-56fe-862d-0d2c5eac4b9b:train:0/weights/group-035",
+    "seeds": [
+      821100000,
+      821100001,
+      821100002,
+      821100003,
+      821100004,
+      821100005,
+      821100006,
+      821100007
+    ],
+    "per_seed_recall_percent": [
+      31.25,
+      0.0,
+      43.75,
+      43.75,
+      12.5,
+      43.75,
+      37.5,
+      25.0
+    ],
+    "mean_recall_percent": 29.6875
+  }
+]

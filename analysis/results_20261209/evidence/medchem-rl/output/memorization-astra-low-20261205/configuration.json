@@ -1,0 +1,506 @@
+{
+  "protocol": "astra-low-memorization-five-20261205-v1",
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "environments": [
+    {
+      "key": "env-1",
+      "environment_id": "validation_5DIA-5E6_94f9e29a1085__aff407f810a8",
+      "target": "Serine/threonine-protein kinase PIM",
+      "endpoint": "Ki",
+      "nodes": 271,
+      "provenance_group": "prov_c1651c27f0477a71ca18",
+      "source_path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/validation_5DIA-5E6_94f9e29a1085__aff407f810a8.json",
+      "source_sha256": "1a017a656a97db592ed375936b3311a99fec6d90692d080cec1c8add78f3993f"
+    },
+    {
+      "key": "env-2",
+      "environment_id": "bindingdb_patents_657cffc0df78d160__c4349843ad19",
+      "target": "Mast/stem cell growth factor receptor Kit [V654A]",
+      "endpoint": "IC50 (nM)",
+      "nodes": 159,
+      "provenance_group": "prov_1a5a8e23ec8c0e42aea8",
+      "source_path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_657cffc0df78d160__c4349843ad19.json",
+      "source_sha256": "ff9e3a0edf9af2296bd114011f9ed31a1fc1d7cb45b8db198b90248f62bb45ab"
+    },
+    {
+      "key": "env-3",
+      "environment_id": "bindingdb_patents_4ba51e6480b29267__fc5e0317e3ad",
+      "target": "Poly [ADP-ribose] polymerase 1",
+      "endpoint": "Ki (nM)",
+      "nodes": 383,
+      "provenance_group": "prov_d22b24639e7ef1df9537",
+      "source_path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_4ba51e6480b29267__fc5e0317e3ad.json",
+      "source_sha256": "9aa393c4aa32668e82c4979d1744f69837da705173e51367803d91baf39a60a7"
+    },
+    {
+      "key": "env-4",
+      "environment_id": "bindingdb_patents_81a5a17683547ceb__fc1f8f2c88ae",
+      "target": "Toll-like receptor 9",
+      "endpoint": "IC50 (nM)",
+      "nodes": 901,
+      "provenance_group": "prov_08b45f5c969ce79f9311",
+      "source_path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_81a5a17683547ceb__fc1f8f2c88ae.json",
+      "source_sha256": "eb1bcb03d369cb7e647b73c602273f428e9d81200a5d32e293c2896964e19657"
+    },
+    {
+      "key": "env-5",
+      "environment_id": "GC4_CatS_f2046a8fb04a__693632996641",
+      "target": "Cathepsin S C25S",
+      "endpoint": "IC50",
+      "nodes": 120,
+      "provenance_group": "prov_62bee6a66ed6fc4beeb5",
+      "source_path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/GC4_CatS_f2046a8fb04a__693632996641.json",
+      "source_sha256": "210888a4206a07dcf61c225c96b1d00580fe8078f99d6b3837b7ff7e916383cc"
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "env-1-value-01",
+      "environment": "env-1",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-3-value-06",
+      "environment": "env-3",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-3-value-08",
+      "environment": "env-3",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-4-value-09",
+      "environment": "env-4",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-2-value-09",
+      "environment": "env-2",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-5-value-02",
+      "environment": "env-5",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-5-value-08",
+      "environment": "env-5",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-3-recall-3",
+      "environment": "env-3",
+      "kind": "recall",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-5-value-04",
+      "environment": "env-5",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-3-value-09",
+      "environment": "env-3",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-3-recall-2",
+      "environment": "env-3",
+      "kind": "recall",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-5-recall-3",
+      "environment": "env-5",
+      "kind": "recall",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-4-value-06",
+      "environment": "env-4",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-4-value-01",
+      "environment": "env-4",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-2-value-01",
+      "environment": "env-2",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-5-value-05",
+      "environment": "env-5",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-3-value-03",
+      "environment": "env-3",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-1-recall-1",
+      "environment": "env-1",
+      "kind": "recall",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-2-value-05",
+      "environment": "env-2",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-5-recall-2",
+      "environment": "env-5",
+      "kind": "recall",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-1-value-04",
+      "environment": "env-1",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-4-recall-3",
+      "environment": "env-4",
+      "kind": "recall",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-3-value-02",
+      "environment": "env-3",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-4-value-02",
+      "environment": "env-4",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-3-value-04",
+      "environment": "env-3",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-3-value-07",
+      "environment": "env-3",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-4-value-04",
+      "environment": "env-4",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-1-recall-3",
+      "environment": "env-1",
+      "kind": "recall",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-2-recall-3",
+      "environment": "env-2",
+      "kind": "recall",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-2-value-08",
+      "environment": "env-2",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-1-value-10",
+      "environment": "env-1",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-1-recall-2",
+      "environment": "env-1",
+      "kind": "recall",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-1-value-07",
+      "environment": "env-1",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-4-value-03",
+      "environment": "env-4",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-3-value-10",
+      "environment": "env-3",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-5-value-03",
+      "environment": "env-5",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-4-value-10",
+      "environment": "env-4",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-2-value-10",
+      "environment": "env-2",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-1-value-05",
+      "environment": "env-1",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-2-recall-2",
+      "environment": "env-2",
+      "kind": "recall",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-2-value-07",
+      "environment": "env-2",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-2-value-03",
+      "environment": "env-2",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-5-value-09",
+      "environment": "env-5",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-4-recall-2",
+      "environment": "env-4",
+      "kind": "recall",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-5-value-06",
+      "environment": "env-5",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-5-value-01",
+      "environment": "env-5",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-1-value-02",
+      "environment": "env-1",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-1-value-06",
+      "environment": "env-1",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-5-value-07",
+      "environment": "env-5",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-2-recall-1",
+      "environment": "env-2",
+      "kind": "recall",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-2-value-04",
+      "environment": "env-2",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-2-value-02",
+      "environment": "env-2",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-2-value-06",
+      "environment": "env-2",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-3-value-05",
+      "environment": "env-3",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-1-value-08",
+      "environment": "env-1",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-3-value-01",
+      "environment": "env-3",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-4-recall-1",
+      "environment": "env-4",
+      "kind": "recall",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-1-value-09",
+      "environment": "env-1",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-3-recall-1",
+      "environment": "env-3",
+      "kind": "recall",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-4-value-08",
+      "environment": "env-4",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-4-value-07",
+      "environment": "env-4",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-1-value-03",
+      "environment": "env-1",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-4-value-05",
+      "environment": "env-4",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-5-value-10",
+      "environment": "env-5",
+      "kind": "value"
+    },
+    {
+      "job_id": "env-5-recall-1",
+      "environment": "env-5",
+      "kind": "recall",
+      "repeat": 1
+    }
+  ],
+  "planned_calls": 65,
+  "value_calls": 50,
+  "recall_calls": 15,
+  "recall_repeats": 3,
+  "concurrency": 5,
+  "selection": "First five unique targets and provenance groups by SHA256(memorization-five-v1/20261205/ + environment_id) among the 139 full-pool qualifying views; fixed before inference",
+  "compound_selection": "Ten exact-valued compounds per environment by SHA256 of seed/environment/canonical SMILES; independent of potency",
+  "source_screen_sha256": "01eb220c0c38ba6a439183ede1cf523dcccbd895c5f4df344b84417a698e743d",
+  "source_files": {
+    "launch.sh": "73d189f41006c87f905f5fb1a7619a58ec805d774afb0b7d4a5ac2ba3654338f",
+    "README.md": "c5e14ff702ac37dcd72b8b3f584c1fc3e49651737caa412e5abf64368cb28469",
+    "source/protocol.py": "8218cb60eedf21085402477d5a9d8d392a497aca160a4f224e55eab3e8763b6e",
+    "source/run.py": "6324cbf6f6ee7f47d5e34634195ff77b0479335d98ba14987e4087c8891bf14f",
+    "source/transport.py": "8f4a0494a81cbf62efe102880e5842075b05558c8a703ef0573fc647991263b6"
+  },
+  "sdk_version": "0.168.0",
+  "public_sha256": {
+    "env-1-recall-1.json": "738ccd853bef8110bc9cbbb0a9a0257165a6de53f26a0e341324c5f873cd1933",
+    "env-1-recall-2.json": "738ccd853bef8110bc9cbbb0a9a0257165a6de53f26a0e341324c5f873cd1933",
+    "env-1-recall-3.json": "738ccd853bef8110bc9cbbb0a9a0257165a6de53f26a0e341324c5f873cd1933",
+    "env-1-value-01.json": "ccfb028c4ca320b23ddc2ece1957795f2351a82151189e4431a6c7d91d8efc9e",
+    "env-1-value-02.json": "db0b40d6f479e45d2e741612563d7361c3fd41cf46ff33a145ba73d556e5713b",
+    "env-1-value-03.json": "739d5d539e1bd7ec2482e6c34b7fc03da98f3cbd3769df10a485fb27a18d1825",
+    "env-1-value-04.json": "88d9abd1d4a65ee70288c9d371fd6a118659a1f86ccb6d0df46ac5d19a618a2d",
+    "env-1-value-05.json": "ea1cca86cfb03f7db0a9145615b088ef51b54fb3a3e8756fcb301309eb618512",
+    "env-1-value-06.json": "3da2932e7f6f7247e6e5fb79cb9709d44e19a7661b78da5ed0554425a36697a4",
+    "env-1-value-07.json": "151619b2b617d09918bbfe43d1e4c305d43ea9f2cce41377f0f25796698a75db",
+    "env-1-value-08.json": "113a07dcadf999b2945e9b22abe94093ea52aca27b45d8763d558a89507c5628",
+    "env-1-value-09.json": "29420792bf0851f6a6e5594336104086d7fdaa89c8e762e01b766404254d423d",
+    "env-1-value-10.json": "96ea42ba441af7681d9630eec1a39bfe3b2e6c2169916fb3b11c5e36e87603b1",
+    "env-2-recall-1.json": "3bd94acfbf36ed88237d34ac65aa06f3c01071c6e5c5ccd55cf9b1649aa71f70",
+    "env-2-recall-2.json": "3bd94acfbf36ed88237d34ac65aa06f3c01071c6e5c5ccd55cf9b1649aa71f70",
+    "env-2-recall-3.json": "3bd94acfbf36ed88237d34ac65aa06f3c01071c6e5c5ccd55cf9b1649aa71f70",
+    "env-2-value-01.json": "6f571519982a5bb5c4343ff17511b250617d2c16966792f2e0255d3b123c76e9",
+    "env-2-value-02.json": "43df40cface1d96727c2a9c5f73cb739784c03222b0881bd57cae609270dbde4",
+    "env-2-value-03.json": "efec80a9e0b596333d6d44f34d423781fd9ff2bcbb33823cbef3dc96ab3f22ec",
+    "env-2-value-04.json": "b1bf0f7e3afda0933f3bbf44d12ababcef55991721ce302fd6736a2237d44308",
+    "env-2-value-05.json": "e7e6486f97ab5b32d7e8a114014b9ed007b84c0516bbfcdb373af6a17c1db116",
+    "env-2-value-06.json": "7bb5406657f5b5ec6108bdb9c7d6c5e604aa245efab9df0d8aee56f4326ff0a9",
+    "env-2-value-07.json": "bf787f89e5ce841f34406d9c1f2f0a2ce869be98856c27f5bf15b6b2d57d9fb4",
+    "env-2-value-08.json": "e8c8a5a17732b420b867ff71a3a2ab8bdd585fbf4da924465a170919fbae8b52",
+    "env-2-value-09.json": "b4d1abd5342a61043cb048cc47300e1496482ffad4a3c52950ed67de6cd3e74d",
+    "env-2-value-10.json": "0324a5864ff31cf88fc112a8150000e7945fe8c90d3ae2e4ce5e69d6d11d2aa3",
+    "env-3-recall-1.json": "ec8c53bad74646953ea6e52becc7ad40ad7b912b67324420d53f2b084b67f871",
+    "env-3-recall-2.json": "ec8c53bad74646953ea6e52becc7ad40ad7b912b67324420d53f2b084b67f871",
+    "env-3-recall-3.json": "ec8c53bad74646953ea6e52becc7ad40ad7b912b67324420d53f2b084b67f871",
+    "env-3-value-01.json": "a145b2160b6205617eaedb4dfd17dea1709b4ccb2b0384f211ef51e0033b5b24",
+    "env-3-value-02.json": "58a95312e96f39f91ccc97c9cb44274e7d94a6e97b7d88f40dbdf847d4dc9fcf",
+    "env-3-value-03.json": "dd6f01a1375fe4a0c89117f8ad5744fb30c616cf11374b1deccf092dfae67a8a",
+    "env-3-value-04.json": "80897740aa2531bd1ae8fea35ccc3460936a628682a9c7e1f32790abb30ec0e9",
+    "env-3-value-05.json": "83b723ca78fa54d3b4bf7d476ca63d369bfb4bebc60ca450aaed3c8e85efe5eb",
+    "env-3-value-06.json": "272723ad89895cfe6463c5927d4fa952951d137d1957dac4362ffd91d30a2f75",
+    "env-3-value-07.json": "372ab7c663072c6a58ac2c265de054cc7d52ca1d17b5c536a8a42bb369f58659",
+    "env-3-value-08.json": "dff439b6d87bbb61b716ccfaa516c5af7fb901f2ce834acee0d58c465f1cba44",
+    "env-3-value-09.json": "aa18b04a0a2ad445334726792ab750fde00a0354a8b2aa678404b683901729b5",
+    "env-3-value-10.json": "45ce6997905a40c54f11d0287a5733ef3640e49c124b15c8c579b096a2659f12",
+    "env-4-recall-1.json": "59cb3aeb4fbdedec87a79e278c4af48ea658780940444dad4e89a26d9e4ea703",
+    "env-4-recall-2.json": "59cb3aeb4fbdedec87a79e278c4af48ea658780940444dad4e89a26d9e4ea703",
+    "env-4-recall-3.json": "59cb3aeb4fbdedec87a79e278c4af48ea658780940444dad4e89a26d9e4ea703",
+    "env-4-value-01.json": "ac033f90ccd1f530702b4543c43ef953ff5fd1f8e82f6297d19b340caa4c5f28",
+    "env-4-value-02.json": "ecd65efa1dcdb8865fb49d62b853134bceb0c75a851590f40940832b967b2351",
+    "env-4-value-03.json": "ae00a897a86ab4c1c8be6047a192fcb89533f825184b221028d15bd3151fd7b8",
+    "env-4-value-04.json": "6e51d731a7d3be591ca7cde6526391a961963e7b9bbd5318ef6b89a35e254521",
+    "env-4-value-05.json": "fa31d78a0c52bf68a9110d148953d8532f2996d0c24a9898f3d8b715c9f9c86a",
+    "env-4-value-06.json": "6f7c93c18b730b29d34d253334a1b8748af530931546f7e43d8e32960bcad998",
+    "env-4-value-07.json": "4efbc8ec2f1a0ec38f5166fd6365af0bb1274f2a47b965d0f808319e67f3b91f",
+    "env-4-value-08.json": "64a31949876bc2730056593debc1df079440e08bf2cae4d33e85db2321db4edf",
+    "env-4-value-09.json": "7b4fdde9036394d078c4951aac7d9b8b82945d419f560122c44ada630e0603d0",
+    "env-4-value-10.json": "921fb1aea2eb6968a216b2b09249901a9b104f1d62952d821941e4c3906ef916",
+    "env-5-recall-1.json": "e451fb6f1e8dbc64f76ebb043d3e0826be7f743e9210ff9326198d0b89525a12",
+    "env-5-recall-2.json": "e451fb6f1e8dbc64f76ebb043d3e0826be7f743e9210ff9326198d0b89525a12",
+    "env-5-recall-3.json": "e451fb6f1e8dbc64f76ebb043d3e0826be7f743e9210ff9326198d0b89525a12",
+    "env-5-value-01.json": "7c5863ece61e521e0a10e1aeee52879d021877f8de4e99db4c28a6733305241e",
+    "env-5-value-02.json": "43242b34c759675e88ec8225d2374b77fb2baafaa0ff51bfcc9e36d6e42546ea",
+    "env-5-value-03.json": "d2038adf8724760704d6876bb605f5c801c81ce74c98ee9680b389533ec18bca",
+    "env-5-value-04.json": "3d2746d74b09a401b192b000e124fed59c75795fd3dd5c668d434f8c1445df5e",
+    "env-5-value-05.json": "69c29b782569c3591be087a6930b28f4e11b40d2f91cd6ea2e4ec50c930c647e",
+    "env-5-value-06.json": "539e12a6ed7db6bf97906162761f3aad65dfa42de32a29fb1156b8d9f2db39b6",
+    "env-5-value-07.json": "4c4fd2c524b7296dd8e40c763ea3e38da70b6e849190fcaf508018f6aff36e52",
+    "env-5-value-08.json": "8320df78af28d00d095cd5748fef8cbbac2c41f76873a8a1a62610b644ca2129",
+    "env-5-value-09.json": "606d0aaa2c39cb9e0916a934876670eda7d84b886486a568a2570fb9b09a5d03",
+    "env-5-value-10.json": "722f3034efd9a21ffda1b57a691a42ae85579a21b74b3933bc623866e58a0b52"
+  },
+  "private_sha256": {
+    "env-1-sample.json": "09dd3e6e8894173dc359bb24f1a5c82c1539860e92e3e65d529938b86e374dc1",
+    "env-1.json": "2b3236bcf23adb5348ec902acecf42061a4f300e4e8df112f683cea8f3177ff7",
+    "env-2-sample.json": "beafb9259152f521e0fb7dd1f058b4a50bb057d7457962be20df8129701e1b50",
+    "env-2.json": "8e262ae91a9ea14e2ff75f43419c8704f70a91718853cef973403ce1d433f3c2",
+    "env-3-sample.json": "54a34aeba6581e462268aafdc136e785470185d3fe3011dbc9386b308f951cd4",
+    "env-3.json": "12cc5ea490c9f330ac5522c98026f67e5fd6757d101dfb8c5f5fdc508d093991",
+    "env-4-sample.json": "b5a875e4b055af0e2ba3cfa192583908e6ab3101e95a1991f9e74032c074adca",
+    "env-4.json": "39db52d5604d03cfb629768ec1c18a2e494fd23c7fb49c5fdad31ee636c994aa",
+    "env-5-sample.json": "9976a4dd643410223d4233539cc9aa5fddea2beac16bbc7bba48f994b806d022",
+    "env-5.json": "f7cd567412ec30d40ffbcf0f6018dcc3cf5e3c53d9abaadf78d1097604bd0934"
+  },
+  "runtime_sha256": {
+    "instructions.txt": "40c0b73eae88244cc2dea8cbc0d4831bfe96830c90d545648a8206f11de55e5a",
+    "model-catalog.json": "3995da68e238e5af1255344aaaaf43a6da87332282403a633de9ea9d83dfa701",
+    "settings.json": "231fb4f88a02c4aa05746fa6c1878e4f9229784ed16f58db246f842185d51d69"
+  },
+  "interpretation": "Retrieval-free numerical prediction and elicited ligand recall are diagnostics, not proof of training membership or causal benchmark advantage. Recall is scored after inference; unresolved claims are not false labels.",
+  "freshness": "Fresh persistent tool-free thread per call; no previous answers, evaluator labels, source identifiers or inherited AGENTS. Official AsyncCodex and existing subscription sign-in. No provider seed/output-token cap.",
+  "external_sha256": {
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/harness/isolated_codex.py": "6354133d334553c2bc149a15c24ca4cfa290a11a2673ecb41888909752135abf",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/reviewer-settings.json": "1b676e9340c24c70012a863f7aa9c185f4c0c853d8d4992eed65f49302fbb883",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/reviewer-model-catalog.json": "6d17ef6c5e6b0a097ffade899cccb6511a1869b195370a476cc3d706ae0e4a76"
+  }
+}

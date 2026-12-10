@@ -1,0 +1,14 @@
+{
+  "episodes": 8,
+  "elite_recall_percent": 28.90625,
+  "starting_elite_recall_percent": 0.0,
+  "training_reward": 0.3336408772491364,
+  "elite_training_reward": 0.2890625,
+  "auxiliary_reward": 0.04457837724913636,
+  "pactivity_gain": 2.7215358322347605,
+  "elite_recovered": 4.625,
+  "measurements": 29,
+  "terminations": {
+    "budget_exhausted": 8
+  }
+}

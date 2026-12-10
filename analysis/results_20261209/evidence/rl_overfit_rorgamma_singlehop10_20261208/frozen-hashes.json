@@ -1,0 +1,20 @@
+{
+  "configuration.json": "e4fd535b8de1a56145d60e84fde35098c7ac62768c8536cdb13caf3c621c1991",
+  "README.md": "baca701e592c885389c9e852455d9012af0ebadaa1dc7c1cccfceaa7dfc55a93",
+  "preflight.json": "94cf1ab52d754769b5d8392b1171f58127f5528ccfc63c52e316603512fbbfdf",
+  "operations/supervise.py": "757cec43fad5960209bc1c4cf1370402aab50e073093a32b730f711d03cc4d63",
+  "source/common.py": "e9881b94f8ba7a1372ee75daad68f04f381b9572ef58775553b6d3cac56feda6",
+  "source/credit.py": "5326f1ffde48f79d4bec8d2c998705b5772362a26162296cce612e600423fae8",
+  "source/environment.py": "6f75d3eb7a69cdc9606c120638c5539e94f51064683b6701cfbaa91a1c9dcd2c",
+  "source/integration.py": "aece9f7df4dc7817c5048c51b0de867d70c901f4bbe53202aca4ec1c3953b469",
+  "source/native.py": "8205d883c40145b399cedc3bb5de3536e5f0c8ad1b1c2c831b714f8e299c60bc",
+  "source/parent_environment.py": "2c25e20eeeca5beeb8ba7d0748e45791ee2b910dc2eb5013b53d2175ef781c15",
+  "source/preflight.py": "dfc98014f47174b04f92c1918f643146db76eeed7d1eace5094c1531234c57fd",
+  "source/provider.py": "fa093bc6c7a3c1f6d315e2a8e85e966b2b59719ecc48647247fce9a73d928600",
+  "source/run.py": "d7a5b8de94be9eb3aa01beeb1d43326a9395250261b838963b6bcf84c0bfd209",
+  "source/schedule.py": "3af3cab38a663b354134e608528b4fbbced7baba6ec657b7982505670e6b5f8f",
+  "private/all-elites-route.json": "1e88d7ac49132e2ae9e3cbd5a96b8409018a01a9ce9f7df84da7ce6fcb16eaee",
+  "private/environment.json": "90b3db6515a6abfce3e0f446f5ec8963f6f31ff44307655fa5de4e0bb89348b2",
+  "private/provenance.json": "567cb04ef8a95599c9657f7af2f85cf8afd0b24c435de85d9eb917348533f867",
+  "private/row.json": "3f02a14ebbc53f0befa7a8d8c3d7e9433e5f2f31169575792f0b61254431c4d0"
+}

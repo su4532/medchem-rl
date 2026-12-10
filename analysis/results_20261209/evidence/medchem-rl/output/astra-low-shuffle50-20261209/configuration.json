@@ -1,0 +1,314 @@
+{
+  "run_id": "astra-low-shuffle50-20261209",
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "service_tier": "priority",
+  "environments": 50,
+  "permutations": [
+    1,
+    2,
+    3
+  ],
+  "episodes": 150,
+  "budget_percent": 30,
+  "expected_valid_decisions": 14394,
+  "max_attempts": 43182,
+  "wall_hours": 96,
+  "concurrency": 4,
+  "upstream_interval_seconds": 1,
+  "random_trials_per_environment": 1000,
+  "bootstrap_resamples": 50000,
+  "bootstrap_seed": 20261209,
+  "observation": "Exact approved canonical full-frontier prompts including approved sequence/assay context",
+  "permutation": "Independent uniform non-start record permutation per environment and replicate, fixed throughout the episode",
+  "score": "Full-pool exact threefold elite recall in original and shuffled worlds; distinct measured identities only",
+  "aggregation": "Mean replicates within environment, then equally weight the 50 distinct patent families",
+  "source_panel_sha256": "7f5a4a32292f093f72f8e52fbb0550b55b53ff2d31d6ed45d53448f22a0d2155",
+  "canonical_plan_sha256": "7c32b8edc1aced5b73cd295a05b36386f533e53e7437b5a63a36ffeb8a58cb60",
+  "canonical_baseline": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207",
+  "inputs": {
+    "bindingdb_patents_f440e5ee1bcfec62__18286183fbde": {
+      "1": "5c7954e8b6a896e1e787ac3008f20366acbb6e21b3b22c8852321cd3e4e39ba1",
+      "2": "3c0ba2c5e8b71574c141f1323ab7d08a8089bd328c11a826dbffddf855b9383c",
+      "3": "5b1502887ceb3bc1762641a5b079b7c5e8eaedb8d889d13761b0909233f5405f"
+    },
+    "bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a": {
+      "1": "ce768f5a9582887a6a55a2d0bb920e92f83dec304a58d81164779b4bb592e7a9",
+      "2": "bc59143c425b48244588f51d3e9aac12709a0fb71138fd018fa28910865af4c5",
+      "3": "ca205a5b1056baa45eb59c0bbebf0279519d9e8379a1ab57137fcc92dc31ddb8"
+    },
+    "bindingdb_patents_c80cf23dd239fa78__9df30d234739": {
+      "1": "3b39b3d86cd8a21eb9026d39dacd0c9a992982c5376b24dd2e1f300259ccb5e6",
+      "2": "ff811572654ea246455a22a1014a2a367555aa1a636e4dfa60f7043c4ba35e52",
+      "3": "e3e9eac43a87499b10107da7b806db920b96dfcaa5a1493fe1afa1a8314dae1e"
+    },
+    "bindingdb_patents_1f43878841238246__2fef7a243800": {
+      "1": "e9ad08fad7bbc85dd88311104ffecd5020f6a919624b312a6e79b9a7edda11d0",
+      "2": "fee0a0416968d5f88153c75aeac3c0b73bd8b3d7a326a52e76080c20c3a3eae5",
+      "3": "8a4a8efc0bc6362c3aa757629c038f1f4a0943e9035ddc9b51ccf8e2b8a2612c"
+    },
+    "bindingdb_patents_7b0d02faa8b2e6ad__f73f97c6269b": {
+      "1": "f0d8ef36720c61c96681c2f3b87ab8dd04da47f73636708c4ed5455a48be1300",
+      "2": "0480821625b5c5e4114cb883272ccb7fbe12695c988dc8704fa5ca39faf03694",
+      "3": "2378f2b6faa66702c1b098354a8ddfb8c15af6f89aa30fff22196b44fb2e341f"
+    },
+    "bindingdb_patents_99fa3e1f84962929__128e68e5b911": {
+      "1": "c4c2671dbf260d25922601ed02601207ad50ef8706045e677c416eb2410f0b29",
+      "2": "9c9c18bb4fcac6042304105c8b8b63e56d7af1119ca6f4c933796b4b9b5c6859",
+      "3": "648c224f813d40fe4591eca748214fb91c1429aa3c723908d5607aa0051d2047"
+    },
+    "bindingdb_patents_1b51bd832d1bf058__ccbc10ea04da": {
+      "1": "56f1e0e9b465d91aaba5cc480e7c6e1f33159f519057e4823d9643460fe828b1",
+      "2": "4d9a547c667dc7ef3478f55876db23c84282b2ea01ef4f07e4f0993f5452b08c",
+      "3": "60664f1da998e84ad683873f04745421e07431f283cd1911342ebd921cd58ff5"
+    },
+    "bindingdb_patents_a220d23028784dd6__dc237da7cdde": {
+      "1": "9b993d24055ab8d5ef0f9cea12e7f458db63587c2b6cf5ee70a9daaa039fce2a",
+      "2": "b21feb31422ed0a8e0df81713bf3c775d184bbe79d1fa448342a71fd5d9cc838",
+      "3": "6738fb77b33dd7aaf85b899b6991ae216b0ba448e0995676f61837f53b60e5fd"
+    },
+    "bindingdb_patents_3127c86f2b18d8d9__a1e5a64f0b78": {
+      "1": "9f4c8a1f922d2784f155bf834a6c7456ad66d832d7e63e4e164040274e3bc082",
+      "2": "dbdd31b6d1a5da95284bae366abcbb982db1eb1d1570d1b0c86bd962584c9faf",
+      "3": "caaf50add4c6f42b2b4fc6a96ff29d1141df06af2b1acc44bb01f69b254797c7"
+    },
+    "bindingdb_patents_1c469893c88fa0a1__dc0845c802bc": {
+      "1": "121633e64dedf2555e88ddfc23091b4707bacc0fd5ef06c78407612680b2fa1a",
+      "2": "c4b72d5831671d0a494fafa2758c04a85bdb853803476eb55b5120120be3037c",
+      "3": "55448a8c801618c1b116411d347a5fa03809d7d7178bf9bdd748b37a5c154394"
+    },
+    "bindingdb_patents_76e30a0d876475b9__36f2f7414d45": {
+      "1": "02ca7cd1470eb235681241324df99383e0fa6bcc7b4b1d5b787ee42eeb074065",
+      "2": "48d0c0ee37980c1b13ad2a72d9f6c21cbf840a69459a794a4accddf798bb976a",
+      "3": "d577901326dce111a2e2db28a78451abdda1f8b6e71d7ac280498025b50d23c3"
+    },
+    "bindingdb_patents_13c7abdaa3acdbb9__4ba8c7265577": {
+      "1": "9d4a274311089376add876a27c59104675fd700f91c101c252ab0cd4431195b4",
+      "2": "5ef977a845ef84f78c973f0d1514b844fbf509a71ae57f697fc90c0fb1b02814",
+      "3": "25b976de42f886816aed4ea103aa2d1c7de4f0d4c2d2c4f5b2a507baa5dc8ef9"
+    },
+    "bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3": {
+      "1": "2c45ad0938f75d9d6474b0fa9422f36da9466ae1c09b959fbcfd6c71d53a0328",
+      "2": "20d2aaa87973b9027196fd31b0bd67640ee2f7fe863bbbe714f86c513883d0ad",
+      "3": "4240dbaead9c8b49f8163968a4aead8da0ebdd0486aab316f06e116ee81c5ed3"
+    },
+    "bindingdb_patents_4fadf2b515d89119__7e544835db97": {
+      "1": "873cbd9294e9191ae61e095e1a569a9c0d467aa21fa4530c5debe16407a6c9f8",
+      "2": "497f20f59b0775f636f565a6f8d58aa8279aff55a5be613523d7f20bbd433a1f",
+      "3": "937b56dcfc6a0c0aaa625344e69bee4dc8d361ef9f05064e1dbce9154dc21287"
+    },
+    "bindingdb_patents_4d72dfe160f98214__6040aed42b61": {
+      "1": "b81c1cb9072a6a04bd7fd84257120798308f96a4c91ad5c9d32cae373ffefa1c",
+      "2": "4dab043b5e6a9f668941ba19505cdb0379c58b8368bd71393fe9a7f2e65258d6",
+      "3": "91458184f5894ced04c1ec97511a4148248cf4374f7dc1fabb220dfa154a6965"
+    },
+    "bindingdb_patents_47d33d3ba33cab90__2217d35af2fe": {
+      "1": "186d4d71e5436b33144e0289962442e04281779b4be45c8dea08ba9946c17e64",
+      "2": "1d0221b7a84ba2c9ae8a5629bdef895e927a2e439307a97906622d24c417d4dc",
+      "3": "caae0b5c8d03eaea0e3414d212430201e163c11bfeaa271583d968f28353e667"
+    },
+    "bindingdb_patents_6d58595b462765cc__376dbbcf6c36": {
+      "1": "8655ae841d3a0b57cfd1ad7c3c977872693dadcf0edd82132e9d261e95392737",
+      "2": "375c6cdc324864780bb0599436879b1d6a482e0fb38a6bef34e4afe711513fd5",
+      "3": "378bab7e7873b3692b7e6937bd90cf3776d1139f54841a45109516a6629398ab"
+    },
+    "bindingdb_patents_3616fb861a9c2cc9__49c994c5b516": {
+      "1": "38379085587ec0c1d0997f87fc28a9d1880565dbad5d1b031b37c2e40b026585",
+      "2": "8575144f5a6a6926969b648f67bae58188abaf4f55e81d3dff2e7c8d7f6c684f",
+      "3": "0d363891f8807735b5518b0865df0b552a5cf00480c637be04c7c366e46b7263"
+    },
+    "bindingdb_patents_41885cfeb1aa62ae__67a4421f26cf": {
+      "1": "38c40bf48987aaa220e367e0251bebe3e27d0164f70e21264c7713c8dd255d72",
+      "2": "7bb5325c8f75a78d6c88e8a64e8ab8203c95b06b8e0713d5eed7f5fc04b6e569",
+      "3": "413ca2269f4511c56636194cc97bce3d2f35f2cb6d054890b8a990f396b8ed5e"
+    },
+    "bindingdb_patents_148b070602b16f31__5587a6289dc6": {
+      "1": "9703c1a801873c39a44737c7306932b69d3b25479a3d7194cda5baa57e673af3",
+      "2": "2cb844cdbdc476f3defefed111ae3df7803180a6e9728eef8e90a3bdd0faca25",
+      "3": "cd52954eaa91941a865b301126face8aca8a738459751d80f6c91c46b1152b24"
+    },
+    "bindingdb_patents_3512a7e1a259179f__558f187e519b": {
+      "1": "8c31c69b5756f4deff99a7c3a5c0f788e6ca1e12182b99d67ecce530d0adb35f",
+      "2": "301cf147e0fa127527f42d5767fe44c242f4286c78a975b6a0f4d144ca047895",
+      "3": "825e16b2a6e8588a4535574aded622cf2398be88899d59344e752c1e9f7dbf32"
+    },
+    "bindingdb_patents_370b07345ce3937e__98e495200f83": {
+      "1": "7e9cdffec5ce7f95ff1ea3cafb91c0e8277a9e65d33b2ef9d148730e7821959e",
+      "2": "b9c811c8f4bd8e16ea36bd20efb233b0830a5a69261d147f453755485d8f22a2",
+      "3": "78f29070eb0c7ac4b90fcb317f46613a399f9d08a1a777dd4e9ab59f81ff9e57"
+    },
+    "bindingdb_patents_23be7c8f85892cab__edb3130a391b": {
+      "1": "0dc8599c68e34eb01b2e2c7da77aa88fa6973e5324125511cd3ceca68e2c9a17",
+      "2": "3b60ded110011228f8d902f11489b499777de30f1487a16a32527a3380d49dcd",
+      "3": "b584d1050c3dc4afb5ea932412af2f10fa17ae0b0e632067c239ed23f81a79b7"
+    },
+    "bindingdb_patents_1e9173734c6f1400__e9ff7fabcef5": {
+      "1": "76081f21aa79b141412d1388cc4d539d5c5140737b1a1e548d4f0282f60c0fd9",
+      "2": "e8f0397030ad52e70fd013213f0faf574671cc51decc5c95ed3221acce2cd955",
+      "3": "bbf7795750abef5458f1933412aa7b96440af48e17f6c73a0f7a407d57cd8797"
+    },
+    "bindingdb_patents_8ab6d765dca7665b__2345c6d3706b": {
+      "1": "918a2c8244d3b810c6e997c2d13f5dfbe062e7b523374b13954dd98896d9cf6e",
+      "2": "e7738f7e0b5c555a51aba2bc21ee18a8448ad40a843eb768b905b0a30e1188ce",
+      "3": "ebb6e150767aef5bd07cacc9dcf32283e6382890667b4dc7a6c9d4187358350b"
+    },
+    "bindingdb_patents_40ae4ef199e5dbe4__13193ab9d943": {
+      "1": "2530d2551010f2ea69b7c69df15206918780a3376029c32cdc80b21542a188b9",
+      "2": "3be04fca0dd81cc7f9c5c051c38b3c91736ca875e48dde611b0cf8f86d7dd7aa",
+      "3": "254b1d1b88665a32deced908051616028aaa0edd858606ce910f96112a23feb8"
+    },
+    "bindingdb_patents_50587f11cdfc4e3d__74dc11118014": {
+      "1": "d191b153c7bdb54bb62970b59b0b1cc2f6a33cdcff591543baaf6b8eab7b528f",
+      "2": "3c74349ada7fb1a2d12d9197f033db98204c03d241db412a0471c4952dd6e1e0",
+      "3": "35c03b05c941a456f447a5574ded160378a180e5635e1782c9c151fb1daa5022"
+    },
+    "bindingdb_patents_6d5b88d4d3e3884a__84666364e5d6": {
+      "1": "5e65b4caad59f8c9f9dfed799bb62f812b5f3c0a2c73416edeb9d5714c08c80d",
+      "2": "af9e2e22bb2f7269cd5ca6189d570a07b02d996c498cf7dcc7e7ec411f3e297e",
+      "3": "577fff3d45eb62b1f8defce6119c3828fca7db03b4c78aeaca0af1f4739f53b3"
+    },
+    "bindingdb_patents_629164d6b1a64627__8706672c487b": {
+      "1": "d03daf52fabe3b7016077b1f64dd251818e6a9663087c9889b92c75c82a0b4d5",
+      "2": "2bcf27ff923bbce3ebe4af532b0c87510b87f183006abdd540a1129abf5fa359",
+      "3": "237873f9a5c20f9bbc5a21d48fa35d7351d75f36009b39783cc3645ddd413b2b"
+    },
+    "bindingdb_patents_202c296e5729056b__84457bbf05dc": {
+      "1": "c560b22463bdd6b769a94c4d85e9dd9759ad78af60a96e51f0893ecc12e0b607",
+      "2": "4c0999387a8e99c56e2afa7a5e19dc03031c13b9fa7e2fb89bfec484857e3d17",
+      "3": "58f307ba95caa116e5b89a2c694b5346d7785a6d2a12f44d1b769df0771a99f1"
+    },
+    "bindingdb_patents_64aa18c6a606edfd__1dc86c2844da": {
+      "1": "9f0e2e0c8fc6ce4a27a03ba2f2b5c806b3905de501e5f86a7e1422f40f6615e1",
+      "2": "40d40c7dfb8d7e225746be394346c032b53e5f3636531fd87665a59eeb29f0c8",
+      "3": "b22d4d3b1290b5b3b799b3968881fe0876ae786e2519cedd3570387966a7814c"
+    },
+    "bindingdb_patents_1d27d25b075e3379__e440e02cf846": {
+      "1": "7690cd7a24a383fc806c0260a0497d68090b5f794fffb7e5eb10ec5f5f8385fd",
+      "2": "af7a07cfa5d6b01904abdf2f8c6b2aaaffa8e51d4798a32da7af04a507057058",
+      "3": "c73141b782c46e53c77e3187c7b69873200a50d58cbca5066f88cdb7d347c23f"
+    },
+    "bindingdb_patents_2b708868ce11e534__01f8524ea070": {
+      "1": "9be328ee4dccacd13d36e8593663b0b79c27a1d4a57a0ab878199f1968d73627",
+      "2": "8d15de87d8415dce65f8635accf1f6ab0a19bd9e580190e593a8c82c5a2fd957",
+      "3": "0caeedf7e111b3151349f313947a8246c3eeedc9d0718e2c262f361f6d43ba42"
+    },
+    "bindingdb_patents_4fa5151a154f2442__65537b9e5675": {
+      "1": "da4ca7fcb016b5d340c1a60dae1172bd537f0bbfe9d775171763016219147007",
+      "2": "7f1fc696ec5b88a55cd317a39eb19213fce3c524709c2dab238ade679056c0be",
+      "3": "2b83b277ca62a2f09f33aaa5499d9cb33a7b64242682f77b81bc1a3e220f280e"
+    },
+    "bindingdb_patents_1d09464dda1574c7__d67a00369083": {
+      "1": "1667b2055fa9102f38bf7cd37d067b9faad32475298cd75bdcb50b8df3ca1bb6",
+      "2": "14f6ee4620e39403e6a141ff4bb615d78fbd81497d5d37877026025b3a91a649",
+      "3": "0d6da5fbb476f8c3191c79e77d5250d592ba02fb082836f5ef7b6750a4ec3d6d"
+    },
+    "bindingdb_patents_0e6389c38303c2ce__e9f87e0d7af3": {
+      "1": "4af764cdc59c6ea5a206ffa4c5003252162c7bab7dab904d8767c29fed53e01e",
+      "2": "e1a1c9e5db7a37cbe1dbae5f00bb142fe42180007c9df3860f355cb3f9ddc9c9",
+      "3": "548e43e82de653c6fc8d20fd8d393388024d2d15f22c6135e93f720906d8219e"
+    },
+    "bindingdb_patents_5ee6dbfd1335f01d__ea18a895ef7c": {
+      "1": "90a89e9eab8c790a0e5efc94b24fe487c2ded25d32269eef894b9604dc476928",
+      "2": "9aaba234a17208d800d99309d6fb02e373e92fd85ce43c24a796ede67da4e91b",
+      "3": "47a390acfaeafeb68a9b3daf51bbde20d8963234d9bc2f46ba895da5e341f86a"
+    },
+    "bindingdb_patents_5d4197f4c07f4bf2__17ae779ffb9a": {
+      "1": "9e8c6c611d2d5487a7c102a873a89b21c632f53ba47b48c6f2efca4dd16c8782",
+      "2": "8870c82f64a2328429a573ea7e6af4766400d7ffa0e9607d43544114ad4d86b9",
+      "3": "896aed2dce9c397984f5bf3dbff4c556f7217da36f0a188d92a2c4b0d42a6b6f"
+    },
+    "bindingdb_patents_68eb518faeee0dfe__b85e0bdf9a9e": {
+      "1": "c90b7feeaaa9580b95d82e8550a832c4a92f24db41e6c4e94b4b89c58f6d4366",
+      "2": "fcc233d2a50dfa75874bdf85c788fbfc870469bb3a97609859016a9b4f56d683",
+      "3": "e5bb4b15ee9fcf87e896ad342e875b979b8fc4e9119b8f66d232472485f18892"
+    },
+    "bindingdb_patents_660837729591dcbd__b575393ab92e": {
+      "1": "20abd24424cdd1e8c9abffadbb3094eb70517af7b56839dd7233a7beadea310f",
+      "2": "6dd8848d4f097c5040e53a7cd51ed4beb86062df83e5ddd98909b93c6b243d09",
+      "3": "42e0845273240d56de39315045da4493a3e84625dd05c8200257cd7e84f14fdd"
+    },
+    "bindingdb_patents_495c736f1aa39a25__d3affc07c7e6": {
+      "1": "d57ef7dc743f35337e07a7434c4becc8501f6a3af96db00c102f723d3e7da033",
+      "2": "966e3bfdf1c641f19c7613b028c9f2e4ee71f8c68f835c4cbbe5aa6a1401de8a",
+      "3": "bfd7fe82f2c3ded898f663a5325aae7a2bc754e09e843110f27da1012bd20961"
+    },
+    "bindingdb_patents_6b94b477e47e69f7__cdbd538f57d7": {
+      "1": "1f96c7e18022da26adf70c812a0232b0acd727bc2196a7225d175df1238738b7",
+      "2": "b281edac9ac4a1aab0f48db96edd6c685a71cf6ab666a717e4d52c70303f1ae1",
+      "3": "1fc773abc92e77745634ac3c4d190dc870f38721e9bef4b1bea7071d5c43abc9"
+    },
+    "bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8": {
+      "1": "e59b560cd0fc8f45d7b46671a83cd540f3f7f020ffb67143540b4c90242cd301",
+      "2": "fd13426d77bfef590c35558a9240e3445df7163f74aed34b0e3c6b137d50a0ba",
+      "3": "4b58badb7845ac3ea66b1aa23fce6e2d0813efc9636ffffb9a00a6cd7df924de"
+    },
+    "bindingdb_patents_324aa3b0f31f665c__6c65cb677d3b": {
+      "1": "b5ef01a72b4d4465c186df083305c44bf8c8484931fff3b2633fd166ad82f2c9",
+      "2": "64f53e3ca4659f4df03747498ae52efc6437adde8920572d6abb69518a161227",
+      "3": "1f209e841bfce4cba65a997ee194182d07ab68dcbbf350ea34fe398d18a92f1d"
+    },
+    "bindingdb_patents_4aa7474cf8af0960__2f1e7bba4bc4": {
+      "1": "11e4244248663544472f127d0bd85ce95ef2629cc0d2e4d880b32c7f9d554e17",
+      "2": "bb00dd970863fc9c41c9e505c32e11c8ae17405c482f0454147b92ed3ff63b57",
+      "3": "f2d2968357821786cd5ea8bbba15c4ad3a4019ebfeca2b959a73efeeac3e9e40"
+    },
+    "bindingdb_patents_0b85b4e506735299__8087f04324ee": {
+      "1": "cba02a1b0464970d164a8c3155ad61ac470f48bb435cec01da6a0912be5ab7fc",
+      "2": "077ab8b81b5a3c68781bec3f410ce548e15fbaa0b42b02c3a91d3bdc250b8023",
+      "3": "f1962f04c55ba2c48f2e9a671435bb0060a6adf63f7da1ba0161e9d908c6e587"
+    },
+    "bindingdb_patents_2439f88cf83d5087__4d3307aa18f3": {
+      "1": "256590d1d0595bd298375710f7a0da0660860a78ab4401bd64d1c43eaee2f733",
+      "2": "c795830ba67f14ed591568d9307057927b2d10f93e62f0c4cdfd2e6cc2753dd8",
+      "3": "59b50f06493163c3c93b3a91fcc7d80964625ba47762bd4b68732df74691250c"
+    },
+    "bindingdb_patents_09d9a4dd5ff7c4ca__54e2f3eb3011": {
+      "1": "1fdff6b39cf979ca74cf27849a8fb5a97fd7b6e664b487692a301f3df2281063",
+      "2": "a7206bb530ef40c7ee63cdf814cd6588e38abfa0f3e9d6677f84a6d8a68dd2af",
+      "3": "5ce0948790fe05ab2163583eebb3d921a92a136681bdf17f27e16401a03adfd3"
+    },
+    "bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5": {
+      "1": "129ecb5f46d8232155ad661a7ebc5567e48510f7bde47cfa52e88771c60565ab",
+      "2": "3147536d87e5e041daf303b33e86c4b8004cf0fb28ed607c2aee4532746e3f57",
+      "3": "79e440a48d594fd5d19b8e4ffdc70a177a753067eae21b789e70ea1dee4b8652"
+    },
+    "bindingdb_patents_016844caf2b92fc4__07b137d348ba": {
+      "1": "9098451e84fe83c79ae2d821ff96e9fa11a23058efaba207bf6b4032c5c21b7b",
+      "2": "65fac1ea53a273e0443091efb4e2eff7ca329877e57f7319bd569b04b4650bb0",
+      "3": "4891c73bd98040f3748da6d8e6e72ee557afbb6716989b9224230826fd9cb2b1"
+    }
+  },
+  "sources": {
+    "harness/isolated_codex.py": "6354133d334553c2bc149a15c24ca4cfa290a11a2673ecb41888909752135abf",
+    "medchem-rl/astra_shuffle50_20261209/README.txt": "c5120132d94a021760ea4a48093b0d31a60226625a739177d0e5f814a08be4f3",
+    "medchem-rl/astra_shuffle50_20261209/source/analysis.py": "167122a45e970a9a6018837978ca938dce672b52e62ea9a47d2b9b651e2fc9ef",
+    "medchem-rl/astra_shuffle50_20261209/source/common.py": "31499431d5738de5e155741874953d795da2e7cc129a99822446bfd52907bb48",
+    "medchem-rl/astra_shuffle50_20261209/source/environment.py": "6f75d3eb7a69cdc9606c120638c5539e94f51064683b6701cfbaa91a1c9dcd2c",
+    "medchem-rl/astra_shuffle50_20261209/source/parent_environment.py": "2c25e20eeeca5beeb8ba7d0748e45791ee2b910dc2eb5013b53d2175ef781c15",
+    "medchem-rl/astra_shuffle50_20261209/source/prepare.py": "013baba9ec525ca9f63190262bbd8f8ff595bf8a606d4c16bdce642373e554a9",
+    "medchem-rl/astra_shuffle50_20261209/source/protocol.py": "d0685f29594522029851422ebd354e596931ff825a0b5d84bb3a3960025ae046",
+    "medchem-rl/astra_shuffle50_20261209/source/run.py": "f1579103c16a5dbf86cf2f0ddb101f9a6eafebc56b8ad200a084f58070da9ed6",
+    "medchem-rl/astra_shuffle50_20261209/source/runtime-template/reviewer-model-catalog.json": "6d17ef6c5e6b0a097ffade899cccb6511a1869b195370a476cc3d706ae0e4a76",
+    "medchem-rl/astra_shuffle50_20261209/source/runtime-template/reviewer-settings.json": "1b676e9340c24c70012a863f7aa9c185f4c0c853d8d4992eed65f49302fbb883",
+    "medchem-rl/astra_shuffle50_20261209/source/storage.py": "63483621fbe64fa9f56d4deb7e21f777756685de36db8539d422ada7266a986e",
+    "medchem-rl/astra_shuffle50_20261209/source/test_control.py": "90363ac666a36809f085a8e896d983eb8db5dd1004b4683feb5a12ff3d04b504",
+    "medchem-rl/astra_shuffle50_20261209/source/transport.py": "ef19d094d4a90f0d7393a927ca1efa146f88ba7d65fae272ab23d2059a873070"
+  },
+  "parent_sources": {
+    "environment.py": "6f75d3eb7a69cdc9606c120638c5539e94f51064683b6701cfbaa91a1c9dcd2c",
+    "parent_environment.py": "2c25e20eeeca5beeb8ba7d0748e45791ee2b910dc2eb5013b53d2175ef781c15",
+    "protocol.py": "91f4e00b105a30d1c61c69007d7e95dff1a871c385fe13e4f80cc2b038de9925",
+    "transport.py": "8addf4a13f36faf2dd848069d05c57dc455a0358830c37d6d083c7f1dd9bb5cf"
+  },
+  "source_changes": [
+    "Protocol repository path and transport template path only; environment and prompt text identical",
+    "New orchestration, permutation, scoring, audits and verified compression"
+  ],
+  "sdk_version": "0.168.0",
+  "python": "3.11.8 | packaged by conda-forge | (main, Feb 16 2024, 20:49:36) [Clang 16.0.6 ]",
+  "limitations": [
+    "Three permutations with one model rollout each confound within-world rollout and permutation variation",
+    "Previously inspected panel selected for size and at least four exact elites",
+    "Paired effect does not distinguish memorization from chemical generalization"
+  ]
+}

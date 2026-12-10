@@ -1,0 +1,53 @@
+{
+  "version": "elite-recall-catalog-visibility-v1",
+  "environment": {
+    "environment_id": "bindingdb_patents_4ec9e9075377e23c__dc935098d811",
+    "provenance_group": "prov_b1a2b76104d8bbf337dd",
+    "target": "Rho-associated protein kinase 2",
+    "start_id": "mol_b4805b7245df68bffa51",
+    "id_key": "fbfa1cb66b31444c439311a4b106718015b8cb4907ba93384c45332f69b2da23",
+    "stratum": "gap95",
+    "public_context": {
+      "program_goal": "Improve measured IC50 potency for Rho-associated protein kinase 2.",
+      "assay_description": "Experimental endpoint: IC50 for Rho-associated protein kinase 2. Source assay label: In Vitro Assay. Method excerpt: The effectiveness of compounds of the present invention as ROCK inhibitors can be determined in a 30 μL assay containing 20 mM HEPES, pH 7.5, 20 mM MgCl2, 0.015% Brij-35, 4 mM DTT, 5 μM ATP and 1.5 μM peptide substrate (FITC-AHA-AKRRRLSSLRA-OH). Compounds were dissolved in DMSO so that the final concentration of DMSO was <2%, and the reaction was initiated with Rho kinase variants. After incubation, the reaction was terminated by the addition of EDTA and the phosphorylated and non-phosphorylated peptides separated using a LABCHIP 3000 Reader (Caliper Life Sciences). Controls consisted of assays that did not contain compound, and backgrounds consisted of assays that contained enzyme and substrate but had EDTA from the beginning of the reaction to inhibit kinase activity."
+    },
+    "total_budget": 4,
+    "additional_budget": 3,
+    "file": "environments/bindingdb_patents_4ec9e9075377e23c__dc935098d811.json.gz",
+    "original_sha256": "7eee3f8550f5d50ba4564dda0cc78553745d347af9f68a3177d8224e45ce3d4b",
+    "sha256": "f79a8d2581e3e02357610cd941195a8bd6a016f1f3a847a9807cda184cf3fa4a"
+  },
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "arms": [
+    "local_hopping",
+    "full_catalog_preview"
+  ],
+  "rollouts_per_arm": 1,
+  "nodes": 80,
+  "total_budget": 4,
+  "additional_budget": 3,
+  "primary_metric": "elite_recall_percent",
+  "selection": "Established ROCK2 environment, chosen before these model outcomes; no unseen-data claim.",
+  "treatment": "Only full_catalog_preview adds a stable complete ID/SMILES list and its eligibility note at every stage and correction.",
+  "action_protocol": "Two stages: measured branch and exact shortest-path distance 1-3, then one legal unmeasured endpoint; no STOP or first-hit ending.",
+  "history": "Fresh durable thread per attempt; complete acquired ledger and one prospective rationale per accepted decision only.",
+  "provider_sampling_seed": null,
+  "id_order_seed": 20261203,
+  "sdk_version": "0.168.0",
+  "source_environment_sha256": "f79a8d2581e3e02357610cd941195a8bd6a016f1f3a847a9807cda184cf3fa4a",
+  "source_files": {
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/elite_catalog_control/README.md": "59c634aa404c50b3597ea7b13ad8bcfa55e8e250bd20cab8702455cffd6a208e",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/elite_catalog_control/launch.sh": "3df80fe2c8d127275faeff5c0ce64604656fff3c597578ef24071d3cceea6ecf",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/elite_catalog_control/protocol.py": "a8f0aca978f744c49a5743f0356c23a295335c4e559ce9f902d2cd12ad6ec3f4",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/elite_catalog_control/run.py": "574c286549c8de1e74500ff4648ac51ffc4dce6e5c608dab6fc6ebf58d23998d",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/elite_catalog_control/test_control.py": "32fd8fb1bd704b8195cfbe4d4adb22a581d4ae6a4a2cd93e92d54eecabed22c0",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/elite_catalog_control/transport.py": "cf6185c36e435404eb0a7eabd924dc65c74b61beac9438c481a3f4d4f1f5a2c5",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/reviewer-model-catalog.json": "6d17ef6c5e6b0a097ffade899cccb6511a1869b195370a476cc3d706ae0e4a76",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/reviewer-settings.json": "1b676e9340c24c70012a863f7aa9c185f4c0c853d8d4992eed65f49302fbb883",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/harness/isolated_codex.py": "6354133d334553c2bc149a15c24ca4cfa290a11a2673ecb41888909752135abf",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/rl_elite_recall_20261201/source/environment.py": "cb464bcf0ff0491b4c5fefaa19342c8d13c3ca090826a1031a2bd11c01524f27"
+  },
+  "independent_call_format": "Tool-free JSON actions in both fresh conditions, using the existing elite-recall parser.",
+  "interpretation": "One matched environment and one rollout per arm are a pilot, not evidence of general superiority or removal of historical-selection bias."
+}

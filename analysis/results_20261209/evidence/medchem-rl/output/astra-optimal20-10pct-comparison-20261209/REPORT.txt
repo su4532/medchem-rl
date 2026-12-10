@@ -1,0 +1,7 @@
+Astra light: matched optimal-molecule-context pilot
+
+RUNNING: 20 environments, 2 conditions, 40 rollouts total.
+Assay allowance: floor(0.10*N), including the supplied starting measurement.
+563 total measurements / 543 new assays per condition.
+Scientific-contract tests, SDK wire audits and live canaries passed for both arms.
+Scores are pending; paired completion will refresh this report automatically.

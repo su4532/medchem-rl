@@ -1,0 +1,17 @@
+Uniform-random full-frontier baseline
+
+Status: complete; 800/800 episodes; zero provider calls.
+20 distinct protein targets, five budgets, eight rollout seeds; allowance includes supplied start.
+Elite recall: exact full-pool 3-fold elites; target means equally weighted after averaging repeats.
+Random policy: uniformly choose a distinct eligible frontier compound, not a parent then neighbor.
+
+Budget | random start % | random final % | change pp | within-target SD pp | Inkling final % | Inkling minus random pp
+5% | 0.000 | 3.149 | 3.149 | 12.642 | 4.741 | 1.593
+10% | 0.000 | 6.642 | 6.642 | 13.617 | 9.357 | 2.715
+20% | 0.000 | 15.190 | 15.190 | 19.986 | 26.409 | 11.218
+30% | 0.000 | 25.480 | 25.480 | 23.865 | pending | pending
+50% | 0.000 | 45.600 | 45.600 | 29.268 | pending | pending
+
+Inkling comparisons remain pending until every rollout at that budget finishes.
+See summary.json for per-target counts, assay use, any-elite hit rates and panel-repeat SD.
+Matched seeds across random budget conditions yield common trajectory prefixes; no model inference or answer reuse.

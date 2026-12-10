@@ -1,0 +1,37 @@
+{
+  "parent_run": "/Users/linair23/Desktop/projects/medchem-llm/rl_overfit_p2x3_bonus30_20261205",
+  "requested_at": 1796550431.042847,
+  "resume_checkpoint": "tinker://101666de-800a-54e8-9c09-d4743a966182:train:0/weights/group-002",
+  "initial_checkpoint": "tinker://101666de-800a-54e8-9c09-d4743a966182:train:0/weights/initial",
+  "inherited_optimizer_updates": 2,
+  "inherited_groups": 2,
+  "parent_frozen_hashes": {
+    "source/common.py": "a2dd55a0d358ecad736f509cc212a57f01f2cba1067fcf2ba8c979348e856ed8",
+    "source/credit.py": "5326f1ffde48f79d4bec8d2c998705b5772362a26162296cce612e600423fae8",
+    "source/environment.py": "cb464bcf0ff0491b4c5fefaa19342c8d13c3ca090826a1031a2bd11c01524f27",
+    "source/provider.py": "fa093bc6c7a3c1f6d315e2a8e85e966b2b59719ecc48647247fce9a73d928600",
+    "source/run.py": "df7b7b29c8427652d05201403bbb928bc7870367e8d74c3061ebdb3134ceaf2d",
+    "source/test_sanity.py": "7aa0ab299a0462a92e58d1ad672ef5568ff429a3d6b1cf9cfe7d911f4dd93189",
+    "watch_run.py": "e1a924ee2ef064a87dd5c2aae1f5516b960d33946e0d85b4c0486ab9e3f26129",
+    "audit_results.py": "3ea342c4cee1db7f3ad4399b74ae74f90ad67ae75855bcc5211b2a7839c75328",
+    "configuration.json": "dc70e93344b533b288702c0212e90068f7d9ac0b2fc5d9b7a08bc9d38f202d7a",
+    "private/all-elites-route.json": "0d1d03e447cc85c581c8e67303dc3aca2580176374e290b5a8d009a19446b425",
+    "private/environment.json": "7f0ef56561b73a8d0f782ceb1a949507f7c61ed0abc070337afa6252ffd8549f",
+    "private/initial-wire-audit.json": "de376640c881e4bdfd541c1b78174add82f078f8cd3467d1e7763abe7f74e61e",
+    "private/row.json": "4e4718ae9c69751778ec4b8b5fd09275f4e4fbf3699636a3e7ed177c3a575c72",
+    "private/sequence-provenance.json": "445ffc40e79472f9a829a0c43e047b38fbf651f73a636be94f093adc097f4cba"
+  },
+  "borrowed_sampler_paths": {
+    "tinker://101666de-800a-54e8-9c09-d4743a966182:train:0/weights/initial": "tinker://101666de-800a-54e8-9c09-d4743a966182:train:0/sampler_weights/policy-275426d35c76020f",
+    "tinker://101666de-800a-54e8-9c09-d4743a966182:train:0/weights/group-002": "tinker://101666de-800a-54e8-9c09-d4743a966182:train:0/sampler_weights/policy-bd5c17fcf74ee812"
+  },
+  "inherited_usage": {
+    "started_at": 1796543020.915509,
+    "sample_calls": 2943,
+    "completion_tokens": 1868736,
+    "reserved_tokens": 0
+  },
+  "initial_sampler_note": "Borrowed parent untrained sampler; original optimizer state was already pruned by parent. Resume restores the committed update-2 weights and optimizer.",
+  "seed_change_note": "Keep parent group-0/1 seeds; new groups use a separate seed namespace so 100-group allowance cannot overlap fixed evaluation seeds.",
+  "evidence_note": "Inherited completed training and baseline files are hard-linked to save disk; existing evidence is read-only to the continuation. Parent partial update-2 evaluation remains preserved only in parent and is not used for selection."
+}

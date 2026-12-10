@@ -1,0 +1,15 @@
+{
+  "status": "in_progress",
+  "planned_episodes": 50,
+  "completed_episodes": 0,
+  "baseline_episodes": 50,
+  "paired_environments": 0,
+  "assay_budget_percent": 30,
+  "total_allowance_including_starts": 4848,
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "aggregation": "Equal weight to each of the 50 patent families; paired canonical seed 1 comparison",
+  "primary_metric": "elite_recall_percent",
+  "policy_failures": 0,
+  "interpretation": "Oracle-informed diagnostic; baseline historical; one rollout per environment"
+}

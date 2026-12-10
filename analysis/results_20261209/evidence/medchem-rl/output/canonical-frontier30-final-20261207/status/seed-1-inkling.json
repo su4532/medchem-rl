@@ -1,0 +1,27 @@
+{
+  "arm": "inkling",
+  "seed": 1,
+  "status": "interrupted",
+  "time": 1796687343.746665,
+  "pid": 1868,
+  "phase": "familiar",
+  "completed": 0,
+  "expected": 15,
+  "failures": {
+    "GC4_CatS_f2046a8fb04a__693632996641": "TimeoutError: ",
+    "bindingdb_articles_4df888214ae9f3c3__a740e4e06eee": "TimeoutError: ",
+    "bindingdb_articles_e9335a0f93df3e7c__efe7e798db70": "TimeoutError: ",
+    "bindingdb_patents_016844caf2b92fc4__07b137d348ba": "TimeoutError: ",
+    "bindingdb_patents_08b14672510da8aa__aa003a3b4a8b": "TimeoutError: ",
+    "bindingdb_patents_09782a99b6a7445d__19ae41d50642": "TimeoutError: ",
+    "bindingdb_patents_0b3b90c0db5d18aa__57ee0ec76797": "TimeoutError: ",
+    "bindingdb_patents_0b85b4e506735299__8087f04324ee": "TimeoutError: ",
+    "bindingdb_patents_0b928afb02e3f901__a7f9f974e714": "TimeoutError: ",
+    "bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8": "TimeoutError: ",
+    "bindingdb_patents_11e9681a4a8ebe9e__b03db44cc7fb": "TimeoutError: ",
+    "bindingdb_patents_13c7abdaa3acdbb9__4ba8c7265577": "TimeoutError: ",
+    "bindingdb_patents_14874d412d1c2b69__24b2fc78b96a": "TimeoutError: ",
+    "bindingdb_patents_148b070602b16f31__5587a6289dc6": "TimeoutError: ",
+    "bindingdb_patents_17fc3e97698f0d0f__a66801843729": "TimeoutError: "
+  }
+}

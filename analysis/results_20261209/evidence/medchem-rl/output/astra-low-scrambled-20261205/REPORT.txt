@@ -1,0 +1,16 @@
+Astra low: shuffled assay feedback at 50% total assay allowance
+
+Status: complete; 80/80 terminal episodes; 20/20 targets.
+One fixed non-start record permutation per target; four rollouts; supplied start unchanged.
+Same measured identities scored independently against full-pool exact elites in both worlds.
+No model training; assay-value adaptation is within an episode.
+Policy failures retain measured recovery; infrastructure interruptions are excluded, never zero-filled.
+
+Scoring world | starting recall % | final recall % | signed change pp
+shuffled_world | 0.000 | 42.788 | 42.788
+true_world | 0.000 | 50.434 | 50.434
+
+Final comparisons and 95% paired target-bootstrap intervals: dual-world-statistics.json
+Figure: dual_world_comparison.png and .svg
+One-hop random results from previous runs are not used as this staged control.
+Randomized labels remove chemical signal; one permutation per target limits inference.

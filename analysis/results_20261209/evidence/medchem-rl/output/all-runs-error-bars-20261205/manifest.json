@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "finished_unix": 1796532766.1469061,
+  "all_original_rollouts_retained": 4000,
+  "targets_per_point": 20,
+  "plotted_intervals": 45,
+  "resamples_per_budget": 50000,
+  "live_model_calls": 0,
+  "reused_bootstrap_source_sha256": "dfbb5c9b7384e42f3a575f05656fe13f6692f3db50d462fee7000ad96aff01d0",
+  "original_benchmark_and_oracle_artifacts_unchanged": true,
+  "source_sha256": {
+    "all_runs.py": "db42c48efd5abb695ab8db675fe011492c6ef6b1aeb14b5fc16f35a04b787df8"
+  },
+  "artifacts": {
+    "all-runs-with-ci.json": "5f8fe1336c9b225783e315fcd0c705fc4da7ad5c4de29db79d4479b2de2fcb98",
+    "README.md": "221348cb056d1d024fee71f924e7d96cc46156c22d8c8b8c9860d3c3bde85c6f",
+    "REPORT.txt": "a8e6afbf674a5ecdb31ad7b83447f5a9c6fd5c0ddb6cd476d65cf37daa33024c",
+    "all_runs_with_error_bars.png": "35fc72e1ed7a27a8d9cee66110cc412d1fa420b727d2035541bd6f087180e151",
+    "all_runs_with_error_bars.svg": "c7f50f6ec22333d888d54e140c75285eedba1ceb545d141083fbad16a428b85c"
+  }
+}

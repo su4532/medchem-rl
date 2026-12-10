@@ -1,0 +1,188 @@
+{
+  "results": [
+    {
+      "status": "complete",
+      "mode": "thinking",
+      "rewarded": "A",
+      "optimizer_steps": 8,
+      "ending": "optimizer_budget",
+      "before": {
+        "n": 128,
+        "counts": {
+          "B": 40,
+          "A": 88
+        },
+        "heads_rate": 0.6875,
+        "tails_rate": 0.3125,
+        "invalid": 0,
+        "thinking_fraction": 1.0,
+        "mean_thinking_tokens": 509.9140625,
+        "mean_completion_tokens": 517.921875,
+        "truncated": 0
+      },
+      "after": {
+        "n": 128,
+        "counts": {
+          "B": 25,
+          "A": 103
+        },
+        "heads_rate": 0.8046875,
+        "tails_rate": 0.1953125,
+        "invalid": 0,
+        "thinking_fraction": 1.0,
+        "mean_thinking_tokens": 395.8828125,
+        "mean_completion_tokens": 403.8828125,
+        "truncated": 0
+      },
+      "comparison": {
+        "start_reward_rate": 0.6875,
+        "final_reward_rate": 0.8046875,
+        "change_pp": 11.71875,
+        "towards": 31,
+        "away": 16,
+        "paired_exact_p": 0.03998605682605216,
+        "n": 128
+      },
+      "history": [
+        {
+          "step": 1,
+          "training_selected_counts": {
+            "B": 12,
+            "A": 20
+          },
+          "all_drawn_counts": {
+            "B": 12,
+            "A": 20
+          },
+          "training_reward": 0.625,
+          "all_drawn_reward": 0.625,
+          "mean_thinking_tokens": 489.21875,
+          "max_likelihood_error": 0.0,
+          "grad_l2": 0.05426115170121193,
+          "version": "75867db2-7180-51b3-a011-9045f6050436:train:0/thinking-reward-A/after-step-1"
+        },
+        {
+          "step": 2,
+          "training_selected_counts": {
+            "A": 24,
+            "B": 8
+          },
+          "all_drawn_counts": {
+            "A": 24,
+            "B": 8
+          },
+          "training_reward": 0.75,
+          "all_drawn_reward": 0.75,
+          "mean_thinking_tokens": 410.96875,
+          "max_likelihood_error": 0.0,
+          "grad_l2": 0.05924827232956886,
+          "version": "75867db2-7180-51b3-a011-9045f6050436:train:0/thinking-reward-A/after-step-2"
+        },
+        {
+          "step": 3,
+          "training_selected_counts": {
+            "B": 16,
+            "A": 16
+          },
+          "all_drawn_counts": {
+            "B": 16,
+            "A": 16
+          },
+          "training_reward": 0.5,
+          "all_drawn_reward": 0.5,
+          "mean_thinking_tokens": 526.53125,
+          "max_likelihood_error": 0.0,
+          "grad_l2": 0.06273435056209564,
+          "version": "75867db2-7180-51b3-a011-9045f6050436:train:0/thinking-reward-A/after-step-3"
+        },
+        {
+          "step": 4,
+          "training_selected_counts": {
+            "A": 19,
+            "B": 13
+          },
+          "all_drawn_counts": {
+            "A": 19,
+            "B": 13
+          },
+          "training_reward": 0.59375,
+          "all_drawn_reward": 0.59375,
+          "mean_thinking_tokens": 477.46875,
+          "max_likelihood_error": 0.0,
+          "grad_l2": 0.06159447133541107,
+          "version": "75867db2-7180-51b3-a011-9045f6050436:train:0/thinking-reward-A/after-step-4"
+        },
+        {
+          "step": 5,
+          "training_selected_counts": {
+            "A": 20,
+            "B": 12
+          },
+          "all_drawn_counts": {
+            "A": 20,
+            "B": 12
+          },
+          "training_reward": 0.625,
+          "all_drawn_reward": 0.625,
+          "mean_thinking_tokens": 397.65625,
+          "max_likelihood_error": 0.0,
+          "grad_l2": 0.05316220223903656,
+          "version": "75867db2-7180-51b3-a011-9045f6050436:train:0/thinking-reward-A/after-step-5"
+        },
+        {
+          "step": 6,
+          "training_selected_counts": {
+            "A": 25,
+            "B": 7
+          },
+          "all_drawn_counts": {
+            "A": 33,
+            "B": 7
+          },
+          "training_reward": 0.78125,
+          "all_drawn_reward": 0.825,
+          "mean_thinking_tokens": 426.75,
+          "max_likelihood_error": 0.0,
+          "grad_l2": 0.05347383767366409,
+          "version": "75867db2-7180-51b3-a011-9045f6050436:train:0/thinking-reward-A/after-step-6"
+        },
+        {
+          "step": 7,
+          "training_selected_counts": {
+            "A": 21,
+            "B": 11
+          },
+          "all_drawn_counts": {
+            "A": 21,
+            "B": 11
+          },
+          "training_reward": 0.65625,
+          "all_drawn_reward": 0.65625,
+          "mean_thinking_tokens": 444.6875,
+          "max_likelihood_error": 0.0,
+          "grad_l2": 0.06116082891821861,
+          "version": "75867db2-7180-51b3-a011-9045f6050436:train:0/thinking-reward-A/after-step-7"
+        },
+        {
+          "step": 8,
+          "training_selected_counts": {
+            "B": 9,
+            "A": 23
+          },
+          "all_drawn_counts": {
+            "B": 9,
+            "A": 23
+          },
+          "training_reward": 0.71875,
+          "all_drawn_reward": 0.71875,
+          "mean_thinking_tokens": 381.40625,
+          "max_likelihood_error": 0.0,
+          "grad_l2": 0.04659084975719452,
+          "version": "75867db2-7180-51b3-a011-9045f6050436:train:0/thinking-reward-A/after-step-8"
+        }
+      ],
+      "checkpoint": null,
+      "checkpoint_note": "Ephemeral weights; raw evidence and sampler receipts retained"
+    }
+  ]
+}

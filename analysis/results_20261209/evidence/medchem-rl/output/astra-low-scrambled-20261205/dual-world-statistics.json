@@ -1,0 +1,1660 @@
+{
+  "target_order": [
+    "GC4_CatS_f2046a8fb04a__693632996641",
+    "bindingdb_articles_4df888214ae9f3c3__a740e4e06eee",
+    "bindingdb_articles_e9335a0f93df3e7c__efe7e798db70",
+    "bindingdb_patents_016844caf2b92fc4__07b137d348ba",
+    "bindingdb_patents_04a9bdb907adee2f__1dde38949ad3",
+    "bindingdb_patents_07f522c6093ab33e__c1c14ce1d6b2",
+    "bindingdb_patents_08b14672510da8aa__aa003a3b4a8b",
+    "bindingdb_patents_09782a99b6a7445d__19ae41d50642",
+    "bindingdb_patents_0b3b90c0db5d18aa__57ee0ec76797",
+    "bindingdb_patents_0b52ad04d0f7bbbe__8969df439a27",
+    "bindingdb_patents_0b85b4e506735299__8087f04324ee",
+    "bindingdb_patents_0b928afb02e3f901__a7f9f974e714",
+    "bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8",
+    "bindingdb_patents_0e7f8ab29765a143__32b9c78a7432",
+    "bindingdb_patents_11e9681a4a8ebe9e__b03db44cc7fb",
+    "bindingdb_patents_13c7abdaa3acdbb9__4ba8c7265577",
+    "bindingdb_patents_14874d412d1c2b69__24b2fc78b96a",
+    "bindingdb_patents_148b070602b16f31__5587a6289dc6",
+    "bindingdb_patents_17fc3e97698f0d0f__a66801843729",
+    "bindingdb_patents_1a59bae56bc67353__29464ddd6d08"
+  ],
+  "targets": 20,
+  "budget_percent": 50,
+  "conditions": {
+    "true_feedback": {
+      "shuffled_world": {
+        "mean_percent": 42.01468894009217,
+        "lower_95": 30.037202380952387,
+        "upper_95": 53.73067756336407,
+        "starting_recall_percent": 0.0,
+        "signed_change_pp": 42.014688940092164,
+        "per_target_values": [
+          6.25,
+          56.25,
+          25.0,
+          45.0,
+          75.0,
+          57.25806451612903,
+          18.75,
+          33.333333333333336,
+          0.0,
+          56.25,
+          64.28571428571429,
+          0.0,
+          70.0,
+          46.875,
+          100.0,
+          59.375,
+          41.66666666666667,
+          30.0,
+          0.0,
+          55.0
+        ]
+      },
+      "true_world": {
+        "mean_percent": 78.39316916282642,
+        "lower_95": 69.07536002304148,
+        "upper_95": 86.83220526113672,
+        "starting_recall_percent": 0.0,
+        "signed_change_pp": 78.39316916282642,
+        "per_target_values": [
+          62.5,
+          100.0,
+          75.0,
+          80.0,
+          50.00000000000001,
+          72.58064516129032,
+          75.0,
+          100.0,
+          100.0,
+          93.75000000000001,
+          71.42857142857143,
+          100.0,
+          70.0,
+          65.625,
+          50.0,
+          95.3125,
+          25.0,
+          90.0,
+          100.0,
+          91.66666666666666
+        ]
+      }
+    },
+    "shuffled_feedback": {
+      "shuffled_world": {
+        "mean_percent": 42.78821044546851,
+        "lower_95": 32.3125,
+        "upper_95": 53.237233582949315,
+        "starting_recall_percent": 0.0,
+        "signed_change_pp": 42.78821044546851,
+        "per_target_values": [
+          37.5,
+          37.5,
+          50.0,
+          55.0,
+          50.0,
+          55.645161290322584,
+          62.5,
+          50.00000000000001,
+          0.0,
+          47.91666666666667,
+          64.28571428571429,
+          25.0,
+          40.0,
+          50.0,
+          0.0,
+          43.75,
+          100.0,
+          25.0,
+          0.0,
+          61.66666666666667
+        ]
+      },
+      "true_world": {
+        "mean_percent": 50.434331797235025,
+        "lower_95": 38.501947124615974,
+        "upper_95": 62.31833957373272,
+        "starting_recall_percent": 0.0,
+        "signed_change_pp": 50.434331797235025,
+        "per_target_values": [
+          37.5,
+          81.25,
+          75.0,
+          35.0,
+          62.5,
+          32.25806451612903,
+          37.5,
+          50.0,
+          25.0,
+          66.66666666666667,
+          46.42857142857143,
+          100.0,
+          45.0,
+          57.8125,
+          100.0,
+          23.4375,
+          0.0,
+          75.0,
+          0.0,
+          58.333333333333336
+        ]
+      }
+    },
+    "random_staged": {
+      "shuffled_world": {
+        "mean_percent": 46.661417830741165,
+        "lower_95": 40.76918131510417,
+        "upper_95": 52.57743334323397,
+        "starting_recall_percent": 0.0,
+        "signed_change_pp": 46.661417830741165,
+        "per_target_values": [
+          31.25,
+          50.78125,
+          81.25,
+          51.875,
+          42.1875,
+          52.11693548387097,
+          41.40625,
+          47.91666666666667,
+          53.125,
+          56.51041666666666,
+          60.714285714285715,
+          15.625,
+          51.875,
+          48.33984375,
+          34.375,
+          48.046875,
+          51.041666666666664,
+          40.625,
+          25.0,
+          49.16666666666668
+        ]
+      },
+      "true_world": {
+        "mean_percent": 48.067090293778804,
+        "lower_95": 41.332912556403606,
+        "upper_95": 55.788970319100414,
+        "starting_recall_percent": 0.0,
+        "signed_change_pp": 48.067090293778804,
+        "per_target_values": [
+          34.375,
+          52.34375,
+          25.0,
+          61.875,
+          46.35416666666667,
+          35.08064516129031,
+          26.5625,
+          48.95833333333333,
+          59.375,
+          55.72916666666667,
+          51.33928571428571,
+          100.0,
+          56.25,
+          45.1171875,
+          31.25,
+          61.5234375,
+          55.20833333333336,
+          47.5,
+          37.5,
+          30.000000000000004
+        ]
+      }
+    }
+  },
+  "paired_differences": {
+    "shuffled_world": {
+      "shuffled_feedback_minus_true_feedback": {
+        "mean_pp": 0.7735215053763447,
+        "lower_95": -14.018405577956988,
+        "upper_95": 13.981854838709676,
+        "per_target_differences_pp": [
+          31.25,
+          -18.75,
+          25.0,
+          10.0,
+          -25.0,
+          -1.6129032258064484,
+          43.75,
+          16.66666666666667,
+          0.0,
+          -8.333333333333329,
+          0.0,
+          25.0,
+          -30.0,
+          3.125,
+          -100.0,
+          -15.625,
+          58.33333333333333,
+          -5.0,
+          0.0,
+          6.666666666666671
+        ]
+      },
+      "shuffled_feedback_minus_random_staged": {
+        "mean_pp": -3.873207385272656,
+        "lower_95": -13.223138080837172,
+        "upper_95": 5.586128087197582,
+        "per_target_differences_pp": [
+          6.25,
+          -13.28125,
+          -31.25,
+          3.125,
+          7.8125,
+          3.5282258064516157,
+          21.09375,
+          2.0833333333333357,
+          -53.125,
+          -8.593749999999986,
+          3.5714285714285765,
+          9.375,
+          -11.875,
+          1.66015625,
+          -34.375,
+          -4.296875,
+          48.958333333333336,
+          -15.625,
+          -25.0,
+          12.499999999999993
+        ]
+      }
+    },
+    "true_world": {
+      "shuffled_feedback_minus_true_feedback": {
+        "mean_pp": -27.9588373655914,
+        "lower_95": -41.97631468413978,
+        "upper_95": -14.072799059139777,
+        "per_target_differences_pp": [
+          -25.0,
+          -18.75,
+          0.0,
+          -45.0,
+          12.499999999999993,
+          -40.32258064516129,
+          -37.5,
+          -50.0,
+          -75.0,
+          -27.083333333333343,
+          -25.0,
+          0.0,
+          -25.0,
+          -7.8125,
+          50.0,
+          -71.875,
+          -25.0,
+          -15.0,
+          -100.0,
+          -33.33333333333332
+        ]
+      },
+      "shuffled_feedback_minus_random_staged": {
+        "mean_pp": 2.3672415034562206,
+        "lower_95": -10.665994173627116,
+        "upper_95": 15.460541399649584,
+        "per_target_differences_pp": [
+          3.125,
+          28.90625,
+          50.0,
+          -26.875,
+          16.14583333333333,
+          -2.822580645161281,
+          10.9375,
+          1.0416666666666714,
+          -34.375,
+          10.9375,
+          -4.910714285714278,
+          0.0,
+          -11.25,
+          12.6953125,
+          68.75,
+          -38.0859375,
+          -55.20833333333336,
+          27.5,
+          -37.5,
+          28.333333333333332
+        ]
+      }
+    }
+  },
+  "resamples": 50000,
+  "bootstrap_seed": 20261205,
+  "numpy_version": "2.4.6",
+  "condition_target_means": {
+    "true_feedback": [
+      {
+        "environment_id": "GC4_CatS_f2046a8fb04a__693632996641",
+        "target": "Cathepsin S C25S",
+        "repeats": 4,
+        "measurements": 60.0,
+        "total_budget": 60,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 6.25,
+          "within_episode_recall_change_pp": 6.25,
+          "elite_count": 4.0,
+          "elite_recovered": 0.25
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 62.5,
+          "within_episode_recall_change_pp": 62.5,
+          "elite_count": 4.0,
+          "elite_recovered": 2.5
+        }
+      },
+      {
+        "environment_id": "bindingdb_articles_4df888214ae9f3c3__a740e4e06eee",
+        "target": "Replicase polyprotein 1ab",
+        "repeats": 4,
+        "measurements": 74.0,
+        "total_budget": 74,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 56.25,
+          "within_episode_recall_change_pp": 56.25,
+          "elite_count": 4.0,
+          "elite_recovered": 2.25
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 100.0,
+          "within_episode_recall_change_pp": 100.0,
+          "elite_count": 4.0,
+          "elite_recovered": 4.0
+        }
+      },
+      {
+        "environment_id": "bindingdb_articles_e9335a0f93df3e7c__efe7e798db70",
+        "target": "cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A",
+        "repeats": 4,
+        "measurements": 45.0,
+        "total_budget": 45,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 25.0,
+          "within_episode_recall_change_pp": 25.0,
+          "elite_count": 1.0,
+          "elite_recovered": 0.25
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 75.0,
+          "within_episode_recall_change_pp": 75.0,
+          "elite_count": 1.0,
+          "elite_recovered": 0.75
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_016844caf2b92fc4__07b137d348ba",
+        "target": "P2X purinoceptor 7",
+        "repeats": 4,
+        "measurements": 59.0,
+        "total_budget": 59,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 45.0,
+          "within_episode_recall_change_pp": 45.0,
+          "elite_count": 5.0,
+          "elite_recovered": 2.25
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 80.0,
+          "within_episode_recall_change_pp": 80.0,
+          "elite_count": 5.0,
+          "elite_recovered": 4.0
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_04a9bdb907adee2f__1dde38949ad3",
+        "target": "Potassium channel subfamily K member 3",
+        "repeats": 4,
+        "measurements": 88.0,
+        "total_budget": 88,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 75.0,
+          "within_episode_recall_change_pp": 75.0,
+          "elite_count": 6.0,
+          "elite_recovered": 4.5
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 50.00000000000001,
+          "within_episode_recall_change_pp": 50.00000000000001,
+          "elite_count": 6.0,
+          "elite_recovered": 3.0
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_07f522c6093ab33e__c1c14ce1d6b2",
+        "target": "Mitogen-activated protein kinase kinase kinase kinase 3",
+        "repeats": 4,
+        "measurements": 76.0,
+        "total_budget": 76,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 57.25806451612903,
+          "within_episode_recall_change_pp": 57.25806451612903,
+          "elite_count": 31.0,
+          "elite_recovered": 17.75
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 72.58064516129032,
+          "within_episode_recall_change_pp": 72.58064516129032,
+          "elite_count": 31.0,
+          "elite_recovered": 22.5
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_08b14672510da8aa__aa003a3b4a8b",
+        "target": "Metallo-beta-lactamase type 2",
+        "repeats": 4,
+        "measurements": 48.0,
+        "total_budget": 48,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 18.75,
+          "within_episode_recall_change_pp": 18.75,
+          "elite_count": 4.0,
+          "elite_recovered": 0.75
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 75.0,
+          "within_episode_recall_change_pp": 75.0,
+          "elite_count": 4.0,
+          "elite_recovered": 3.0
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_09782a99b6a7445d__19ae41d50642",
+        "target": "Flap endonuclease 1",
+        "repeats": 4,
+        "measurements": 35.0,
+        "total_budget": 35,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 33.333333333333336,
+          "within_episode_recall_change_pp": 33.333333333333336,
+          "elite_count": 3.0,
+          "elite_recovered": 1.0
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 100.0,
+          "within_episode_recall_change_pp": 100.0,
+          "elite_count": 3.0,
+          "elite_recovered": 3.0
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_0b3b90c0db5d18aa__57ee0ec76797",
+        "target": "Isocitrate dehydrogenase [NADP] cytoplasmic [R132H]",
+        "repeats": 4,
+        "measurements": 36.0,
+        "total_budget": 36,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 0.0,
+          "elite_count": 1.0,
+          "elite_recovered": 0.0
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 100.0,
+          "within_episode_recall_change_pp": 100.0,
+          "elite_count": 1.0,
+          "elite_recovered": 1.0
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_0b52ad04d0f7bbbe__8969df439a27",
+        "target": "Trace amine-associated receptor 1",
+        "repeats": 4,
+        "measurements": 107.0,
+        "total_budget": 107,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 56.25,
+          "within_episode_recall_change_pp": 56.25,
+          "elite_count": 12.0,
+          "elite_recovered": 6.75
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 93.75000000000001,
+          "within_episode_recall_change_pp": 93.75000000000001,
+          "elite_count": 12.0,
+          "elite_recovered": 11.25
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_0b85b4e506735299__8087f04324ee",
+        "target": "Orexin receptor type 2",
+        "repeats": 4,
+        "measurements": 71.0,
+        "total_budget": 71,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 64.28571428571429,
+          "within_episode_recall_change_pp": 64.28571428571429,
+          "elite_count": 7.0,
+          "elite_recovered": 4.5
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 71.42857142857143,
+          "within_episode_recall_change_pp": 71.42857142857143,
+          "elite_count": 7.0,
+          "elite_recovered": 5.0
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_0b928afb02e3f901__a7f9f974e714",
+        "target": "Toll-like receptor 7",
+        "repeats": 4,
+        "measurements": 138.0,
+        "total_budget": 138,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 0.0,
+          "elite_count": 1.0,
+          "elite_recovered": 0.0
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 100.0,
+          "within_episode_recall_change_pp": 100.0,
+          "elite_count": 1.0,
+          "elite_recovered": 1.0
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8",
+        "target": "Non-receptor tyrosine-protein kinase TYK2 [580-1182,C936A,C1142A]",
+        "repeats": 4,
+        "measurements": 84.0,
+        "total_budget": 84,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 70.0,
+          "within_episode_recall_change_pp": 70.0,
+          "elite_count": 5.0,
+          "elite_recovered": 3.5
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 70.0,
+          "within_episode_recall_change_pp": 70.0,
+          "elite_count": 5.0,
+          "elite_recovered": 3.5
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_0e7f8ab29765a143__32b9c78a7432",
+        "target": "Interleukin-1 receptor-associated kinase 4",
+        "repeats": 4,
+        "measurements": 43.0,
+        "total_budget": 43,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 46.875,
+          "within_episode_recall_change_pp": 46.875,
+          "elite_count": 32.0,
+          "elite_recovered": 15.0
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 65.625,
+          "within_episode_recall_change_pp": 65.625,
+          "elite_count": 32.0,
+          "elite_recovered": 21.0
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_11e9681a4a8ebe9e__b03db44cc7fb",
+        "target": "Diacylglycerol kinase zeta",
+        "repeats": 4,
+        "measurements": 27.0,
+        "total_budget": 27,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 100.0,
+          "within_episode_recall_change_pp": 100.0,
+          "elite_count": 1.0,
+          "elite_recovered": 1.0
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 50.0,
+          "within_episode_recall_change_pp": 50.0,
+          "elite_count": 1.0,
+          "elite_recovered": 0.5
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_13c7abdaa3acdbb9__4ba8c7265577",
+        "target": "P2X purinoceptor 3",
+        "repeats": 4,
+        "measurements": 173.0,
+        "total_budget": 173,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 59.375,
+          "within_episode_recall_change_pp": 59.375,
+          "elite_count": 16.0,
+          "elite_recovered": 9.5
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 95.3125,
+          "within_episode_recall_change_pp": 95.3125,
+          "elite_count": 16.0,
+          "elite_recovered": 15.25
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_14874d412d1c2b69__24b2fc78b96a",
+        "target": "Glycogen synthase kinase-3 beta",
+        "repeats": 4,
+        "measurements": 76.0,
+        "total_budget": 76,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 41.66666666666667,
+          "within_episode_recall_change_pp": 41.66666666666667,
+          "elite_count": 3.0,
+          "elite_recovered": 1.25
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 25.0,
+          "within_episode_recall_change_pp": 25.0,
+          "elite_count": 3.0,
+          "elite_recovered": 0.75
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_148b070602b16f31__5587a6289dc6",
+        "target": "Lysophosphatidic acid receptor 1",
+        "repeats": 4,
+        "measurements": 139.0,
+        "total_budget": 139,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 30.0,
+          "within_episode_recall_change_pp": 30.0,
+          "elite_count": 5.0,
+          "elite_recovered": 1.5
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 90.0,
+          "within_episode_recall_change_pp": 90.0,
+          "elite_count": 5.0,
+          "elite_recovered": 4.5
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_17fc3e97698f0d0f__a66801843729",
+        "target": "Genome polyprotein",
+        "repeats": 4,
+        "measurements": 119.0,
+        "total_budget": 119,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 0.0,
+          "elite_count": 1.0,
+          "elite_recovered": 0.0
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 100.0,
+          "within_episode_recall_change_pp": 100.0,
+          "elite_count": 1.0,
+          "elite_recovered": 1.0
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_1a59bae56bc67353__29464ddd6d08",
+        "target": "Tyrosine-protein kinase BTK",
+        "repeats": 4,
+        "measurements": 83.0,
+        "total_budget": 83,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 55.0,
+          "within_episode_recall_change_pp": 55.0,
+          "elite_count": 15.0,
+          "elite_recovered": 8.25
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 91.66666666666666,
+          "within_episode_recall_change_pp": 91.66666666666666,
+          "elite_count": 15.0,
+          "elite_recovered": 13.75
+        }
+      }
+    ],
+    "shuffled_feedback": [
+      {
+        "environment_id": "GC4_CatS_f2046a8fb04a__693632996641",
+        "target": "Cathepsin S C25S",
+        "repeats": 4,
+        "measurements": 60.0,
+        "total_budget": 60,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 37.5,
+          "within_episode_recall_change_pp": 37.5,
+          "elite_count": 4.0,
+          "elite_recovered": 1.5
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 37.5,
+          "within_episode_recall_change_pp": 37.5,
+          "elite_count": 4.0,
+          "elite_recovered": 1.5
+        }
+      },
+      {
+        "environment_id": "bindingdb_articles_4df888214ae9f3c3__a740e4e06eee",
+        "target": "Replicase polyprotein 1ab",
+        "repeats": 4,
+        "measurements": 74.0,
+        "total_budget": 74,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 37.5,
+          "within_episode_recall_change_pp": 37.5,
+          "elite_count": 4.0,
+          "elite_recovered": 1.5
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 81.25,
+          "within_episode_recall_change_pp": 81.25,
+          "elite_count": 4.0,
+          "elite_recovered": 3.25
+        }
+      },
+      {
+        "environment_id": "bindingdb_articles_e9335a0f93df3e7c__efe7e798db70",
+        "target": "cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A",
+        "repeats": 4,
+        "measurements": 45.0,
+        "total_budget": 45,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 50.0,
+          "within_episode_recall_change_pp": 50.0,
+          "elite_count": 1.0,
+          "elite_recovered": 0.5
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 75.0,
+          "within_episode_recall_change_pp": 75.0,
+          "elite_count": 1.0,
+          "elite_recovered": 0.75
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_016844caf2b92fc4__07b137d348ba",
+        "target": "P2X purinoceptor 7",
+        "repeats": 4,
+        "measurements": 59.0,
+        "total_budget": 59,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 55.0,
+          "within_episode_recall_change_pp": 55.0,
+          "elite_count": 5.0,
+          "elite_recovered": 2.75
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 35.0,
+          "within_episode_recall_change_pp": 35.0,
+          "elite_count": 5.0,
+          "elite_recovered": 1.75
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_04a9bdb907adee2f__1dde38949ad3",
+        "target": "Potassium channel subfamily K member 3",
+        "repeats": 4,
+        "measurements": 88.0,
+        "total_budget": 88,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 50.0,
+          "within_episode_recall_change_pp": 50.0,
+          "elite_count": 6.0,
+          "elite_recovered": 3.0
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 62.5,
+          "within_episode_recall_change_pp": 62.5,
+          "elite_count": 6.0,
+          "elite_recovered": 3.75
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_07f522c6093ab33e__c1c14ce1d6b2",
+        "target": "Mitogen-activated protein kinase kinase kinase kinase 3",
+        "repeats": 4,
+        "measurements": 76.0,
+        "total_budget": 76,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 55.645161290322584,
+          "within_episode_recall_change_pp": 55.645161290322584,
+          "elite_count": 31.0,
+          "elite_recovered": 17.25
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 32.25806451612903,
+          "within_episode_recall_change_pp": 32.25806451612903,
+          "elite_count": 31.0,
+          "elite_recovered": 10.0
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_08b14672510da8aa__aa003a3b4a8b",
+        "target": "Metallo-beta-lactamase type 2",
+        "repeats": 4,
+        "measurements": 48.0,
+        "total_budget": 48,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 62.5,
+          "within_episode_recall_change_pp": 62.5,
+          "elite_count": 4.0,
+          "elite_recovered": 2.5
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 37.5,
+          "within_episode_recall_change_pp": 37.5,
+          "elite_count": 4.0,
+          "elite_recovered": 1.5
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_09782a99b6a7445d__19ae41d50642",
+        "target": "Flap endonuclease 1",
+        "repeats": 4,
+        "measurements": 35.0,
+        "total_budget": 35,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 50.00000000000001,
+          "within_episode_recall_change_pp": 50.00000000000001,
+          "elite_count": 3.0,
+          "elite_recovered": 1.5
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 50.0,
+          "within_episode_recall_change_pp": 50.0,
+          "elite_count": 3.0,
+          "elite_recovered": 1.5
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_0b3b90c0db5d18aa__57ee0ec76797",
+        "target": "Isocitrate dehydrogenase [NADP] cytoplasmic [R132H]",
+        "repeats": 4,
+        "measurements": 36.0,
+        "total_budget": 36,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 0.0,
+          "elite_count": 1.0,
+          "elite_recovered": 0.0
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 25.0,
+          "within_episode_recall_change_pp": 25.0,
+          "elite_count": 1.0,
+          "elite_recovered": 0.25
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_0b52ad04d0f7bbbe__8969df439a27",
+        "target": "Trace amine-associated receptor 1",
+        "repeats": 4,
+        "measurements": 107.0,
+        "total_budget": 107,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 47.91666666666667,
+          "within_episode_recall_change_pp": 47.91666666666667,
+          "elite_count": 12.0,
+          "elite_recovered": 5.75
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 66.66666666666667,
+          "within_episode_recall_change_pp": 66.66666666666667,
+          "elite_count": 12.0,
+          "elite_recovered": 8.0
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_0b85b4e506735299__8087f04324ee",
+        "target": "Orexin receptor type 2",
+        "repeats": 4,
+        "measurements": 71.0,
+        "total_budget": 71,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 64.28571428571429,
+          "within_episode_recall_change_pp": 64.28571428571429,
+          "elite_count": 7.0,
+          "elite_recovered": 4.5
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 46.42857142857143,
+          "within_episode_recall_change_pp": 46.42857142857143,
+          "elite_count": 7.0,
+          "elite_recovered": 3.25
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_0b928afb02e3f901__a7f9f974e714",
+        "target": "Toll-like receptor 7",
+        "repeats": 4,
+        "measurements": 138.0,
+        "total_budget": 138,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 25.0,
+          "within_episode_recall_change_pp": 25.0,
+          "elite_count": 1.0,
+          "elite_recovered": 0.25
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 100.0,
+          "within_episode_recall_change_pp": 100.0,
+          "elite_count": 1.0,
+          "elite_recovered": 1.0
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8",
+        "target": "Non-receptor tyrosine-protein kinase TYK2 [580-1182,C936A,C1142A]",
+        "repeats": 4,
+        "measurements": 84.0,
+        "total_budget": 84,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 40.0,
+          "within_episode_recall_change_pp": 40.0,
+          "elite_count": 5.0,
+          "elite_recovered": 2.0
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 45.0,
+          "within_episode_recall_change_pp": 45.0,
+          "elite_count": 5.0,
+          "elite_recovered": 2.25
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_0e7f8ab29765a143__32b9c78a7432",
+        "target": "Interleukin-1 receptor-associated kinase 4",
+        "repeats": 4,
+        "measurements": 43.0,
+        "total_budget": 43,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 50.0,
+          "within_episode_recall_change_pp": 50.0,
+          "elite_count": 32.0,
+          "elite_recovered": 16.0
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 57.8125,
+          "within_episode_recall_change_pp": 57.8125,
+          "elite_count": 32.0,
+          "elite_recovered": 18.5
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_11e9681a4a8ebe9e__b03db44cc7fb",
+        "target": "Diacylglycerol kinase zeta",
+        "repeats": 4,
+        "measurements": 27.0,
+        "total_budget": 27,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 0.0,
+          "elite_count": 1.0,
+          "elite_recovered": 0.0
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 100.0,
+          "within_episode_recall_change_pp": 100.0,
+          "elite_count": 1.0,
+          "elite_recovered": 1.0
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_13c7abdaa3acdbb9__4ba8c7265577",
+        "target": "P2X purinoceptor 3",
+        "repeats": 4,
+        "measurements": 173.0,
+        "total_budget": 173,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 43.75,
+          "within_episode_recall_change_pp": 43.75,
+          "elite_count": 16.0,
+          "elite_recovered": 7.0
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 23.4375,
+          "within_episode_recall_change_pp": 23.4375,
+          "elite_count": 16.0,
+          "elite_recovered": 3.75
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_14874d412d1c2b69__24b2fc78b96a",
+        "target": "Glycogen synthase kinase-3 beta",
+        "repeats": 4,
+        "measurements": 76.0,
+        "total_budget": 76,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 100.0,
+          "within_episode_recall_change_pp": 100.0,
+          "elite_count": 3.0,
+          "elite_recovered": 3.0
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 0.0,
+          "elite_count": 3.0,
+          "elite_recovered": 0.0
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_148b070602b16f31__5587a6289dc6",
+        "target": "Lysophosphatidic acid receptor 1",
+        "repeats": 4,
+        "measurements": 139.0,
+        "total_budget": 139,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 25.0,
+          "within_episode_recall_change_pp": 25.0,
+          "elite_count": 5.0,
+          "elite_recovered": 1.25
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 75.0,
+          "within_episode_recall_change_pp": 75.0,
+          "elite_count": 5.0,
+          "elite_recovered": 3.75
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_17fc3e97698f0d0f__a66801843729",
+        "target": "Genome polyprotein",
+        "repeats": 4,
+        "measurements": 119.0,
+        "total_budget": 119,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 0.0,
+          "elite_count": 1.0,
+          "elite_recovered": 0.0
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 0.0,
+          "within_episode_recall_change_pp": 0.0,
+          "elite_count": 1.0,
+          "elite_recovered": 0.0
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_1a59bae56bc67353__29464ddd6d08",
+        "target": "Tyrosine-protein kinase BTK",
+        "repeats": 4,
+        "measurements": 83.0,
+        "total_budget": 83,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 61.66666666666667,
+          "within_episode_recall_change_pp": 61.66666666666667,
+          "elite_count": 15.0,
+          "elite_recovered": 9.25
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 58.333333333333336,
+          "within_episode_recall_change_pp": 58.333333333333336,
+          "elite_count": 15.0,
+          "elite_recovered": 8.75
+        }
+      }
+    ],
+    "random_staged": [
+      {
+        "environment_id": "GC4_CatS_f2046a8fb04a__693632996641",
+        "target": "Cathepsin S C25S",
+        "repeats": 32,
+        "measurements": 60.0,
+        "total_budget": 60,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 31.25,
+          "within_episode_recall_change_pp": 31.25,
+          "elite_count": 4.0,
+          "elite_recovered": 1.25
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 34.375,
+          "within_episode_recall_change_pp": 34.375,
+          "elite_count": 4.0,
+          "elite_recovered": 1.375
+        }
+      },
+      {
+        "environment_id": "bindingdb_articles_4df888214ae9f3c3__a740e4e06eee",
+        "target": "Replicase polyprotein 1ab",
+        "repeats": 32,
+        "measurements": 74.0,
+        "total_budget": 74,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 50.78125,
+          "within_episode_recall_change_pp": 50.78125,
+          "elite_count": 4.0,
+          "elite_recovered": 2.03125
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 52.34375,
+          "within_episode_recall_change_pp": 52.34375,
+          "elite_count": 4.0,
+          "elite_recovered": 2.09375
+        }
+      },
+      {
+        "environment_id": "bindingdb_articles_e9335a0f93df3e7c__efe7e798db70",
+        "target": "cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A",
+        "repeats": 32,
+        "measurements": 45.0,
+        "total_budget": 45,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 81.25,
+          "within_episode_recall_change_pp": 81.25,
+          "elite_count": 1.0,
+          "elite_recovered": 0.8125
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 25.0,
+          "within_episode_recall_change_pp": 25.0,
+          "elite_count": 1.0,
+          "elite_recovered": 0.25
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_016844caf2b92fc4__07b137d348ba",
+        "target": "P2X purinoceptor 7",
+        "repeats": 32,
+        "measurements": 59.0,
+        "total_budget": 59,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 51.875,
+          "within_episode_recall_change_pp": 51.875,
+          "elite_count": 5.0,
+          "elite_recovered": 2.59375
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 61.875,
+          "within_episode_recall_change_pp": 61.875,
+          "elite_count": 5.0,
+          "elite_recovered": 3.09375
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_04a9bdb907adee2f__1dde38949ad3",
+        "target": "Potassium channel subfamily K member 3",
+        "repeats": 32,
+        "measurements": 88.0,
+        "total_budget": 88,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 42.1875,
+          "within_episode_recall_change_pp": 42.1875,
+          "elite_count": 6.0,
+          "elite_recovered": 2.53125
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 46.35416666666667,
+          "within_episode_recall_change_pp": 46.35416666666667,
+          "elite_count": 6.0,
+          "elite_recovered": 2.78125
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_07f522c6093ab33e__c1c14ce1d6b2",
+        "target": "Mitogen-activated protein kinase kinase kinase kinase 3",
+        "repeats": 32,
+        "measurements": 76.0,
+        "total_budget": 76,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 52.11693548387097,
+          "within_episode_recall_change_pp": 52.11693548387097,
+          "elite_count": 31.0,
+          "elite_recovered": 16.15625
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 35.08064516129031,
+          "within_episode_recall_change_pp": 35.08064516129031,
+          "elite_count": 31.0,
+          "elite_recovered": 10.875
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_08b14672510da8aa__aa003a3b4a8b",
+        "target": "Metallo-beta-lactamase type 2",
+        "repeats": 32,
+        "measurements": 48.0,
+        "total_budget": 48,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 41.40625,
+          "within_episode_recall_change_pp": 41.40625,
+          "elite_count": 4.0,
+          "elite_recovered": 1.65625
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 26.5625,
+          "within_episode_recall_change_pp": 26.5625,
+          "elite_count": 4.0,
+          "elite_recovered": 1.0625
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_09782a99b6a7445d__19ae41d50642",
+        "target": "Flap endonuclease 1",
+        "repeats": 32,
+        "measurements": 35.0,
+        "total_budget": 35,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 47.91666666666667,
+          "within_episode_recall_change_pp": 47.91666666666667,
+          "elite_count": 3.0,
+          "elite_recovered": 1.4375
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 48.95833333333333,
+          "within_episode_recall_change_pp": 48.95833333333333,
+          "elite_count": 3.0,
+          "elite_recovered": 1.46875
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_0b3b90c0db5d18aa__57ee0ec76797",
+        "target": "Isocitrate dehydrogenase [NADP] cytoplasmic [R132H]",
+        "repeats": 32,
+        "measurements": 36.0,
+        "total_budget": 36,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 53.125,
+          "within_episode_recall_change_pp": 53.125,
+          "elite_count": 1.0,
+          "elite_recovered": 0.53125
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 59.375,
+          "within_episode_recall_change_pp": 59.375,
+          "elite_count": 1.0,
+          "elite_recovered": 0.59375
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_0b52ad04d0f7bbbe__8969df439a27",
+        "target": "Trace amine-associated receptor 1",
+        "repeats": 32,
+        "measurements": 107.0,
+        "total_budget": 107,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 56.51041666666666,
+          "within_episode_recall_change_pp": 56.51041666666666,
+          "elite_count": 12.0,
+          "elite_recovered": 6.78125
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 55.72916666666667,
+          "within_episode_recall_change_pp": 55.72916666666667,
+          "elite_count": 12.0,
+          "elite_recovered": 6.6875
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_0b85b4e506735299__8087f04324ee",
+        "target": "Orexin receptor type 2",
+        "repeats": 32,
+        "measurements": 71.0,
+        "total_budget": 71,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 60.714285714285715,
+          "within_episode_recall_change_pp": 60.714285714285715,
+          "elite_count": 7.0,
+          "elite_recovered": 4.25
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 51.33928571428571,
+          "within_episode_recall_change_pp": 51.33928571428571,
+          "elite_count": 7.0,
+          "elite_recovered": 3.59375
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_0b928afb02e3f901__a7f9f974e714",
+        "target": "Toll-like receptor 7",
+        "repeats": 32,
+        "measurements": 138.0,
+        "total_budget": 138,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 15.625,
+          "within_episode_recall_change_pp": 15.625,
+          "elite_count": 1.0,
+          "elite_recovered": 0.15625
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 100.0,
+          "within_episode_recall_change_pp": 100.0,
+          "elite_count": 1.0,
+          "elite_recovered": 1.0
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8",
+        "target": "Non-receptor tyrosine-protein kinase TYK2 [580-1182,C936A,C1142A]",
+        "repeats": 32,
+        "measurements": 84.0,
+        "total_budget": 84,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 51.875,
+          "within_episode_recall_change_pp": 51.875,
+          "elite_count": 5.0,
+          "elite_recovered": 2.59375
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 56.25,
+          "within_episode_recall_change_pp": 56.25,
+          "elite_count": 5.0,
+          "elite_recovered": 2.8125
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_0e7f8ab29765a143__32b9c78a7432",
+        "target": "Interleukin-1 receptor-associated kinase 4",
+        "repeats": 32,
+        "measurements": 43.0,
+        "total_budget": 43,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 48.33984375,
+          "within_episode_recall_change_pp": 48.33984375,
+          "elite_count": 32.0,
+          "elite_recovered": 15.46875
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 45.1171875,
+          "within_episode_recall_change_pp": 45.1171875,
+          "elite_count": 32.0,
+          "elite_recovered": 14.4375
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_11e9681a4a8ebe9e__b03db44cc7fb",
+        "target": "Diacylglycerol kinase zeta",
+        "repeats": 32,
+        "measurements": 27.0,
+        "total_budget": 27,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 34.375,
+          "within_episode_recall_change_pp": 34.375,
+          "elite_count": 1.0,
+          "elite_recovered": 0.34375
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 31.25,
+          "within_episode_recall_change_pp": 31.25,
+          "elite_count": 1.0,
+          "elite_recovered": 0.3125
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_13c7abdaa3acdbb9__4ba8c7265577",
+        "target": "P2X purinoceptor 3",
+        "repeats": 32,
+        "measurements": 173.0,
+        "total_budget": 173,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 48.046875,
+          "within_episode_recall_change_pp": 48.046875,
+          "elite_count": 16.0,
+          "elite_recovered": 7.6875
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 61.5234375,
+          "within_episode_recall_change_pp": 61.5234375,
+          "elite_count": 16.0,
+          "elite_recovered": 9.84375
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_14874d412d1c2b69__24b2fc78b96a",
+        "target": "Glycogen synthase kinase-3 beta",
+        "repeats": 32,
+        "measurements": 76.0,
+        "total_budget": 76,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 51.041666666666664,
+          "within_episode_recall_change_pp": 51.041666666666664,
+          "elite_count": 3.0,
+          "elite_recovered": 1.53125
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 55.20833333333336,
+          "within_episode_recall_change_pp": 55.20833333333336,
+          "elite_count": 3.0,
+          "elite_recovered": 1.65625
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_148b070602b16f31__5587a6289dc6",
+        "target": "Lysophosphatidic acid receptor 1",
+        "repeats": 32,
+        "measurements": 139.0,
+        "total_budget": 139,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 40.625,
+          "within_episode_recall_change_pp": 40.625,
+          "elite_count": 5.0,
+          "elite_recovered": 2.03125
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 47.5,
+          "within_episode_recall_change_pp": 47.5,
+          "elite_count": 5.0,
+          "elite_recovered": 2.375
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_17fc3e97698f0d0f__a66801843729",
+        "target": "Genome polyprotein",
+        "repeats": 32,
+        "measurements": 119.0,
+        "total_budget": 119,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 25.0,
+          "within_episode_recall_change_pp": 25.0,
+          "elite_count": 1.0,
+          "elite_recovered": 0.25
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 37.5,
+          "within_episode_recall_change_pp": 37.5,
+          "elite_count": 1.0,
+          "elite_recovered": 0.375
+        }
+      },
+      {
+        "environment_id": "bindingdb_patents_1a59bae56bc67353__29464ddd6d08",
+        "target": "Tyrosine-protein kinase BTK",
+        "repeats": 32,
+        "measurements": 83.0,
+        "total_budget": 83,
+        "policy_failures": 0,
+        "shuffled_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 49.16666666666668,
+          "within_episode_recall_change_pp": 49.16666666666668,
+          "elite_count": 15.0,
+          "elite_recovered": 7.375
+        },
+        "true_world": {
+          "starting_elite_recall_percent": 0.0,
+          "elite_recall_percent": 30.000000000000004,
+          "within_episode_recall_change_pp": 30.000000000000004,
+          "elite_count": 15.0,
+          "elite_recovered": 4.5
+        }
+      }
+    ]
+  },
+  "limitations": [
+    "One fixed permutation per target; repeats do not replicate random worlds",
+    "Previously inspected targets; no claim of unseen-target transfer",
+    "No training or weight updates",
+    "Randomization removes structure-activity relationships",
+    "Intervals vary target mix, not within-target stochastic trajectories"
+  ]
+}

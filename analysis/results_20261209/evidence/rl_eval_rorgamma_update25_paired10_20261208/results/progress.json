@@ -1,0 +1,13 @@
+{
+  "phase": "complete",
+  "paired_seeds": 10,
+  "extra_seeds": [
+    821100008,
+    821100009
+  ],
+  "training_clients_created": 0,
+  "updated_at": 1796738810.9628868,
+  "baseline_rollouts": 10,
+  "checkpoint_rollouts": 10,
+  "checkpoint_update": 25
+}

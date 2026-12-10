@@ -1,0 +1,10 @@
+{
+  "arm": "astra-high",
+  "seed": 3,
+  "status": "running",
+  "time": 1796879388.583243,
+  "pid": 79331,
+  "phase": "canonical",
+  "pending": 46,
+  "ready": 46
+}

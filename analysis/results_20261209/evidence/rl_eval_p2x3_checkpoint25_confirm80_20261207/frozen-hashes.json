@@ -1,0 +1,21 @@
+{
+  "source/provider.py": "fa093bc6c7a3c1f6d315e2a8e85e966b2b59719ecc48647247fce9a73d928600",
+  "source/maintenance.py": "c3ee145cdfab2f5bcc5ed0014fad959e7edfefc9e53d6c5191ea3b111a9892f1",
+  "source/test_confirmation.py": "999b3f694f4506ac9bd8e1cba71acff8dbb3d197b69c21057150da8072166b25",
+  "source/common.py": "a2dd55a0d358ecad736f509cc212a57f01f2cba1067fcf2ba8c979348e856ed8",
+  "source/environment.py": "cb464bcf0ff0491b4c5fefaa19342c8d13c3ca090826a1031a2bd11c01524f27",
+  "source/evaluate.py": "357414ed205f7d2455445ff9c0cc6a64a124ef31f24b53cf7a826221411f18c8",
+  "source/analyze.py": "a27424c9cc4dfff3fcacfd5fbcc94674da5c1387020a289374e615b742126722",
+  "private/row.json": "4e4718ae9c69751778ec4b8b5fd09275f4e4fbf3699636a3e7ed177c3a575c72",
+  "private/environment.json": "7f0ef56561b73a8d0f782ceb1a949507f7c61ed0abc070337afa6252ffd8549f",
+  "operations/preserve_snapshots.py": "bf55d7fda70bd126ace92b9ee37695d9ad3d0d096bebe8668c15b97b7c261f52",
+  "operations/supervise.py": "d1d795235a332a46f5093a86bffeba0fd5b5fa38d5d255dcd465bc0105ccc08e",
+  "configuration.json": "06f7b0edc3027b4eb9b4858671eb7830e1861ec0fe54de9328d8fa7e06bd7c6c",
+  "pairs.json": "2d74ec6fe478ae28ceb750286199e56e7f2145a3f70db4c846127f0aa9e25cc1",
+  "preparation.json": "19f86a937e87e12e7e001737dbcd2f4f245f9b50bbbc7fedaf5c508f1751468d",
+  "snapshots.json": "660194310e63ae819ce2e1f265ebedaa64d3bb15b6af055a08bad02f7d752545",
+  "plan.json": "5bfa695a3a571e0258d04a61caa2376cdb5b1218760add2505cc5145e964512f",
+  "runtime.json": "857c3c994a0ec68f8ae12b72d3f37b30dc2c1754c21b0245c2ef404e1a569fbb",
+  "README.txt": "6d6062c1c797ffd592da121261b7800146a5f62db977399e136f3831ecc64f0d",
+  "audit_results.py": "3ea342c4cee1db7f3ad4399b74ae74f90ad67ae75855bcc5211b2a7839c75328"
+}

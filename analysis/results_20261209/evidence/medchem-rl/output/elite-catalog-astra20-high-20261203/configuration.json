@@ -1,0 +1,68 @@
+{
+  "version": "elite-recall-catalog-visibility-fraction20-v2",
+  "environment": {
+    "environment_id": "bindingdb_patents_4aa7474cf8af0960__2f1e7bba4bc4",
+    "provenance_group": "prov_37d0413c03e587bd902b",
+    "target": "Sodium channel protein type 8 subunit alpha",
+    "start_id": "mol_cfdcea8c43cc74a41bc4",
+    "id_key": "2bf78f565918fae24abeea8479f0149df8ab8eeef4e7800abcbf37f4db360f74",
+    "stratum": "gap95",
+    "public_context": {
+      "program_goal": "Improve measured IC50 potency for Sodium channel protein type 8 subunit alpha.",
+      "assay_description": "Experimental endpoint: IC50 for Sodium channel protein type 8 subunit alpha. Source assay label: Sodium Influx Assay (In Vitro Assay). Method excerpt: This sodium influx assay employs the use of the cell permeable, sodium sensitive dye ANG2 to quantify sodium ion influx through sodium channels which are maintained in an open state by use of sodium channel modulators. This high throughput sodium influx assay allows for rapid profiling and characterization of sodium channel blockers.In general, Trex HEK293 cells were stably transfected with an inducible expression vector containing the full-length cDNA coding for the desired human sodium channel α-subunit and with an expression vector containing full length cDNA coding for the β1-subunit. Sodium channel expressing cell lines were induced with tetracycline (1 μg/mL) and plated on 384-well PDL-coated plates at a density of 25K-30K cells/well in culture media (DMEM, containing 10% FBS and 1% L-glutamine). After overnight incubation (37° C., 5% CO2), culture media was removed and cells were loaded with 5 uM ANG2 dye for 1-1.5 h in Buffer 1 (155 mM NMDG, 5 mM KCl, 2 mM CaCl2, 1 mM MgCl2, 10 mM HEPES, 10 mM glucose, adjusted with Tris to pH 7.4). Access dye was removed and cells were incubated with test compounds for 1 hr in buffer 1 containing sodium channel modulator(s) at room temperature. Hamamatsu FDSS ρCell was used to perform a 1:1 addition of Na/K challenge buffer (140 mM NaCl, 20 mM HEPES, 1 mM CaCl2, 15 mM KCl, 1 mM MgCl2, 10 mM glucose, adjusted with Tris to pH 7.4) and simultaneously read plates at excitation wavelength of 530 nm and emission wavelength set at 558 nm."
+    },
+    "total_budget": 32,
+    "additional_budget": 31,
+    "file": "environments/bindingdb_patents_4aa7474cf8af0960__2f1e7bba4bc4.json.gz",
+    "original_sha256": "d986583c7068a06a2098f366d6913d8370015b5b6db1eb81e0a212c3ce8920fb",
+    "sha256": "e41cc276731c739e7982d777f9e3f170e3a40559b650a887125ba1185164e210"
+  },
+  "model": "gpt-6-astra",
+  "efforts": [
+    "high"
+  ],
+  "arms": [
+    "local_hopping",
+    "full_catalog_preview"
+  ],
+  "conditions": [
+    {
+      "effort": "high",
+      "arm": "local_hopping"
+    },
+    {
+      "effort": "high",
+      "arm": "full_catalog_preview"
+    }
+  ],
+  "maximum_concurrent_calls": 2,
+  "rollouts_per_arm": 1,
+  "nodes": 160,
+  "total_budget": 32,
+  "budget_fraction": 0.2,
+  "additional_budget": 31,
+  "primary_metric": "elite_recall_percent",
+  "selection": "Established 160-compound Nav1.8 environment, selected before these model outcomes to double the ROCK2 pool and provide 31 new assays at 20%; no unseen-data claim.",
+  "parent_pilot": "output/elite-catalog-astra-low-20261203-v3",
+  "treatment": "Only full_catalog_preview adds a stable complete ID/SMILES list and its eligibility note at every stage and correction.",
+  "action_protocol": "Two stages: measured branch and exact shortest-path distance 1-3, then one legal unmeasured endpoint; no STOP or first-hit ending.",
+  "history": "Fresh durable thread per attempt; complete acquired ledger and one prospective rationale per accepted decision only.",
+  "provider_sampling_seed": null,
+  "id_order_seed": 20261203,
+  "sdk_version": "0.168.0",
+  "source_environment_sha256": "e41cc276731c739e7982d777f9e3f170e3a40559b650a887125ba1185164e210",
+  "source_files": {
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/elite_catalog_control20_20261203/README.md": "0ce779b6cc88afc058e65b45166167f30fda6105a07d12d772b20bb09afb3194",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/elite_catalog_control20_20261203/launch.sh": "f66072b90574a375b67b41b7eb9ed61e66184928ea5a0094cf7d866fa448f382",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/elite_catalog_control20_20261203/protocol.py": "4ab40b947445eec244d8f40c6f99d880f264a4524c4fa644f5b23bd919e1d786",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/elite_catalog_control20_20261203/run.py": "66a744b6ae5745cad705827f9aeb9171003ce74eec8403bd2fd5691ae1186889",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/elite_catalog_control20_20261203/test_control.py": "c78f6f606617c672d3642273c7fb685a37e18220bc8247a7bb0adc8bfcb4c9a0",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/elite_catalog_control20_20261203/transport.py": "c85bdf253df149be37e6a714731133c3081456db882696f4e23479c0665b0e15",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/reviewer-model-catalog.json": "6d17ef6c5e6b0a097ffade899cccb6511a1869b195370a476cc3d706ae0e4a76",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/reviewer-settings.json": "1b676e9340c24c70012a863f7aa9c185f4c0c853d8d4992eed65f49302fbb883",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/harness/isolated_codex.py": "6354133d334553c2bc149a15c24ca4cfa290a11a2673ecb41888909752135abf",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/rl_elite_recall_20261201/source/environment.py": "cb464bcf0ff0491b4c5fefaa19342c8d13c3ca090826a1031a2bd11c01524f27"
+  },
+  "independent_call_format": "Tool-free JSON actions in both fresh conditions, using the existing elite-recall parser.",
+  "interpretation": "One matched environment and one rollout per arm are a pilot, not evidence of general superiority or removal of historical-selection bias."
+}

@@ -1,0 +1,1973 @@
+{
+  "protocol": "assay-repeat-five-v1/20261209",
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "environments": [
+    {
+      "key": "env-1",
+      "environment_id": "bindingdb_patents_0b928afb02e3f901__a7f9f974e714",
+      "target": "Toll-like receptor 7",
+      "endpoint": "IC50 (nM)",
+      "provenance_group": "prov_c8f5a17c193e91068122",
+      "pool_count": 277,
+      "exact_count": 275,
+      "molecules": 10,
+      "repeats": 5,
+      "sequence_context": [
+        {
+          "role": "assayed_protein",
+          "status": "source_recorded_assayed_construct_unverified"
+        }
+      ],
+      "graph_path": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/inkling-frontier-20261204/panel/environments/bindingdb_patents_0b928afb02e3f901__a7f9f974e714.json.gz",
+      "graph_sha256": "9416ceefeedccdf3c9bd4c5fdb09e28bb210e18cb39005e11764300247547c68"
+    },
+    {
+      "key": "env-2",
+      "environment_id": "bindingdb_patents_09d9a4dd5ff7c4ca__54e2f3eb3011",
+      "target": "Diacylglycerol O-acyltransferase 2",
+      "endpoint": "IC50 (nM)",
+      "provenance_group": "prov_b5894f7e207ba9c4deb9",
+      "pool_count": 133,
+      "exact_count": 133,
+      "molecules": 10,
+      "repeats": 5,
+      "sequence_context": [
+        {
+          "role": "assayed_protein",
+          "status": "source_recorded_assayed_construct_unverified"
+        }
+      ],
+      "graph_path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_09d9a4dd5ff7c4ca__54e2f3eb3011.json",
+      "graph_sha256": "47d18fee5a44055bdc323c87a38a57f1f8b71b1875f532b7e439e4f591cbf3d4"
+    },
+    {
+      "key": "env-3",
+      "environment_id": "bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5",
+      "target": "cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A",
+      "endpoint": "IC50 (nM)",
+      "provenance_group": "prov_504afef528d520d30d12",
+      "pool_count": 126,
+      "exact_count": 126,
+      "molecules": 10,
+      "repeats": 5,
+      "sequence_context": [
+        {
+          "role": "assayed_protein",
+          "status": "source_recorded_assayed_construct_unverified"
+        }
+      ],
+      "graph_path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5.json",
+      "graph_sha256": "1730065f3f562b2f9dc755a7c28bc62a6a55d8a0de4b19366dc1146563866ae9"
+    },
+    {
+      "key": "env-4",
+      "environment_id": "bindingdb_patents_c80cf23dd239fa78__9df30d234739",
+      "target": "Human IRAK4 program, monocyte TNF-α response",
+      "endpoint": "EC50 (nM)",
+      "provenance_group": "prov_019ff637b4d9a07a7db5",
+      "pool_count": 786,
+      "exact_count": 757,
+      "molecules": 10,
+      "repeats": 5,
+      "sequence_context": [
+        {
+          "role": "program_target",
+          "status": "program_target_human_reference"
+        }
+      ],
+      "graph_path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_c80cf23dd239fa78__9df30d234739.json",
+      "graph_sha256": "588fdbd53dc02e93880fdc172236d2ace4f289ad847ecc9441dc2ddda1f363cc"
+    },
+    {
+      "key": "env-5",
+      "environment_id": "bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3",
+      "target": "Receptor tyrosine-protein kinase erbB-2",
+      "endpoint": "IC50 (nM)",
+      "provenance_group": "prov_7b3def4bccecbf7d4111",
+      "pool_count": 326,
+      "exact_count": 326,
+      "molecules": 10,
+      "repeats": 5,
+      "sequence_context": [
+        {
+          "role": "assayed_protein",
+          "status": "source_recorded_assayed_construct_unverified"
+        }
+      ],
+      "graph_path": "/Users/linair23/Desktop/projects/medchem-llm/bindingdb_campaigns/environments/bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3.json",
+      "graph_sha256": "bf05cf6f0aa5bdbd28b5c378911da9717ecc5af6aab9f7f492376eb28f217d21"
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "env-4-molecule-03-repeat-1",
+      "molecule_id": "env-4-molecule-03",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-2-molecule-10-repeat-1",
+      "molecule_id": "env-2-molecule-10",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-5-molecule-08-repeat-2",
+      "molecule_id": "env-5-molecule-08",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-3-molecule-07-repeat-2",
+      "molecule_id": "env-3-molecule-07",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-1-molecule-08-repeat-3",
+      "molecule_id": "env-1-molecule-08",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-3-molecule-04-repeat-4",
+      "molecule_id": "env-3-molecule-04",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-2-molecule-09-repeat-1",
+      "molecule_id": "env-2-molecule-09",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-2-molecule-10-repeat-2",
+      "molecule_id": "env-2-molecule-10",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-3-molecule-04-repeat-3",
+      "molecule_id": "env-3-molecule-04",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-1-molecule-07-repeat-1",
+      "molecule_id": "env-1-molecule-07",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-4-molecule-10-repeat-1",
+      "molecule_id": "env-4-molecule-10",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-5-molecule-01-repeat-4",
+      "molecule_id": "env-5-molecule-01",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-4-molecule-05-repeat-2",
+      "molecule_id": "env-4-molecule-05",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-4-molecule-08-repeat-1",
+      "molecule_id": "env-4-molecule-08",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-3-molecule-08-repeat-4",
+      "molecule_id": "env-3-molecule-08",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-1-molecule-04-repeat-2",
+      "molecule_id": "env-1-molecule-04",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-1-molecule-08-repeat-5",
+      "molecule_id": "env-1-molecule-08",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-2-molecule-04-repeat-4",
+      "molecule_id": "env-2-molecule-04",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-4-molecule-03-repeat-4",
+      "molecule_id": "env-4-molecule-03",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-2-molecule-09-repeat-5",
+      "molecule_id": "env-2-molecule-09",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-4-molecule-08-repeat-2",
+      "molecule_id": "env-4-molecule-08",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-3-molecule-06-repeat-2",
+      "molecule_id": "env-3-molecule-06",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-1-molecule-09-repeat-5",
+      "molecule_id": "env-1-molecule-09",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-5-molecule-03-repeat-2",
+      "molecule_id": "env-5-molecule-03",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-4-molecule-05-repeat-3",
+      "molecule_id": "env-4-molecule-05",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-5-molecule-05-repeat-2",
+      "molecule_id": "env-5-molecule-05",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-3-molecule-10-repeat-4",
+      "molecule_id": "env-3-molecule-10",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-3-molecule-03-repeat-5",
+      "molecule_id": "env-3-molecule-03",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-2-molecule-03-repeat-5",
+      "molecule_id": "env-2-molecule-03",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-2-molecule-01-repeat-2",
+      "molecule_id": "env-2-molecule-01",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-2-molecule-05-repeat-2",
+      "molecule_id": "env-2-molecule-05",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-2-molecule-02-repeat-4",
+      "molecule_id": "env-2-molecule-02",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-5-molecule-05-repeat-5",
+      "molecule_id": "env-5-molecule-05",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-4-molecule-02-repeat-3",
+      "molecule_id": "env-4-molecule-02",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-3-molecule-09-repeat-3",
+      "molecule_id": "env-3-molecule-09",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-2-molecule-01-repeat-4",
+      "molecule_id": "env-2-molecule-01",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-5-molecule-02-repeat-2",
+      "molecule_id": "env-5-molecule-02",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-5-molecule-04-repeat-2",
+      "molecule_id": "env-5-molecule-04",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-4-molecule-06-repeat-4",
+      "molecule_id": "env-4-molecule-06",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-1-molecule-07-repeat-4",
+      "molecule_id": "env-1-molecule-07",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-5-molecule-01-repeat-1",
+      "molecule_id": "env-5-molecule-01",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-5-molecule-06-repeat-5",
+      "molecule_id": "env-5-molecule-06",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-5-molecule-09-repeat-4",
+      "molecule_id": "env-5-molecule-09",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-1-molecule-02-repeat-5",
+      "molecule_id": "env-1-molecule-02",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-3-molecule-02-repeat-2",
+      "molecule_id": "env-3-molecule-02",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-2-molecule-05-repeat-5",
+      "molecule_id": "env-2-molecule-05",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-5-molecule-03-repeat-5",
+      "molecule_id": "env-5-molecule-03",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-2-molecule-03-repeat-4",
+      "molecule_id": "env-2-molecule-03",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-1-molecule-01-repeat-1",
+      "molecule_id": "env-1-molecule-01",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-1-molecule-03-repeat-2",
+      "molecule_id": "env-1-molecule-03",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-1-molecule-01-repeat-3",
+      "molecule_id": "env-1-molecule-01",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-2-molecule-08-repeat-3",
+      "molecule_id": "env-2-molecule-08",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-1-molecule-03-repeat-5",
+      "molecule_id": "env-1-molecule-03",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-2-molecule-02-repeat-3",
+      "molecule_id": "env-2-molecule-02",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-3-molecule-05-repeat-4",
+      "molecule_id": "env-3-molecule-05",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-3-molecule-08-repeat-1",
+      "molecule_id": "env-3-molecule-08",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-4-molecule-07-repeat-4",
+      "molecule_id": "env-4-molecule-07",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-5-molecule-10-repeat-1",
+      "molecule_id": "env-5-molecule-10",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-2-molecule-10-repeat-3",
+      "molecule_id": "env-2-molecule-10",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-4-molecule-03-repeat-2",
+      "molecule_id": "env-4-molecule-03",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-5-molecule-03-repeat-3",
+      "molecule_id": "env-5-molecule-03",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-4-molecule-06-repeat-3",
+      "molecule_id": "env-4-molecule-06",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-4-molecule-01-repeat-1",
+      "molecule_id": "env-4-molecule-01",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-5-molecule-07-repeat-5",
+      "molecule_id": "env-5-molecule-07",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-1-molecule-02-repeat-2",
+      "molecule_id": "env-1-molecule-02",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-4-molecule-02-repeat-5",
+      "molecule_id": "env-4-molecule-02",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-3-molecule-04-repeat-5",
+      "molecule_id": "env-3-molecule-04",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-3-molecule-10-repeat-1",
+      "molecule_id": "env-3-molecule-10",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-4-molecule-07-repeat-5",
+      "molecule_id": "env-4-molecule-07",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-2-molecule-05-repeat-3",
+      "molecule_id": "env-2-molecule-05",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-4-molecule-03-repeat-3",
+      "molecule_id": "env-4-molecule-03",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-4-molecule-07-repeat-2",
+      "molecule_id": "env-4-molecule-07",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-1-molecule-07-repeat-3",
+      "molecule_id": "env-1-molecule-07",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-2-molecule-01-repeat-3",
+      "molecule_id": "env-2-molecule-01",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-4-molecule-06-repeat-2",
+      "molecule_id": "env-4-molecule-06",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-2-molecule-02-repeat-2",
+      "molecule_id": "env-2-molecule-02",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-3-molecule-05-repeat-3",
+      "molecule_id": "env-3-molecule-05",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-4-molecule-05-repeat-1",
+      "molecule_id": "env-4-molecule-05",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-2-molecule-07-repeat-2",
+      "molecule_id": "env-2-molecule-07",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-3-molecule-05-repeat-5",
+      "molecule_id": "env-3-molecule-05",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-5-molecule-08-repeat-5",
+      "molecule_id": "env-5-molecule-08",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-4-molecule-08-repeat-5",
+      "molecule_id": "env-4-molecule-08",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-5-molecule-01-repeat-2",
+      "molecule_id": "env-5-molecule-01",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-5-molecule-02-repeat-3",
+      "molecule_id": "env-5-molecule-02",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-4-molecule-08-repeat-3",
+      "molecule_id": "env-4-molecule-08",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-3-molecule-07-repeat-1",
+      "molecule_id": "env-3-molecule-07",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-5-molecule-10-repeat-3",
+      "molecule_id": "env-5-molecule-10",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-4-molecule-02-repeat-2",
+      "molecule_id": "env-4-molecule-02",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-4-molecule-01-repeat-3",
+      "molecule_id": "env-4-molecule-01",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-2-molecule-07-repeat-4",
+      "molecule_id": "env-2-molecule-07",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-1-molecule-02-repeat-3",
+      "molecule_id": "env-1-molecule-02",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-1-molecule-05-repeat-5",
+      "molecule_id": "env-1-molecule-05",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-2-molecule-09-repeat-4",
+      "molecule_id": "env-2-molecule-09",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-4-molecule-04-repeat-3",
+      "molecule_id": "env-4-molecule-04",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-1-molecule-05-repeat-1",
+      "molecule_id": "env-1-molecule-05",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-5-molecule-03-repeat-4",
+      "molecule_id": "env-5-molecule-03",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-1-molecule-06-repeat-1",
+      "molecule_id": "env-1-molecule-06",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-2-molecule-04-repeat-5",
+      "molecule_id": "env-2-molecule-04",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-1-molecule-10-repeat-4",
+      "molecule_id": "env-1-molecule-10",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-5-molecule-07-repeat-4",
+      "molecule_id": "env-5-molecule-07",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-2-molecule-04-repeat-1",
+      "molecule_id": "env-2-molecule-04",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-2-molecule-06-repeat-3",
+      "molecule_id": "env-2-molecule-06",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-3-molecule-05-repeat-2",
+      "molecule_id": "env-3-molecule-05",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-2-molecule-10-repeat-5",
+      "molecule_id": "env-2-molecule-10",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-2-molecule-02-repeat-1",
+      "molecule_id": "env-2-molecule-02",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-4-molecule-05-repeat-4",
+      "molecule_id": "env-4-molecule-05",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-2-molecule-04-repeat-2",
+      "molecule_id": "env-2-molecule-04",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-5-molecule-05-repeat-3",
+      "molecule_id": "env-5-molecule-05",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-1-molecule-09-repeat-2",
+      "molecule_id": "env-1-molecule-09",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-4-molecule-10-repeat-2",
+      "molecule_id": "env-4-molecule-10",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-1-molecule-10-repeat-2",
+      "molecule_id": "env-1-molecule-10",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-1-molecule-05-repeat-3",
+      "molecule_id": "env-1-molecule-05",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-3-molecule-04-repeat-1",
+      "molecule_id": "env-3-molecule-04",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-1-molecule-01-repeat-5",
+      "molecule_id": "env-1-molecule-01",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-2-molecule-04-repeat-3",
+      "molecule_id": "env-2-molecule-04",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-1-molecule-03-repeat-3",
+      "molecule_id": "env-1-molecule-03",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-3-molecule-06-repeat-3",
+      "molecule_id": "env-3-molecule-06",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-3-molecule-08-repeat-5",
+      "molecule_id": "env-3-molecule-08",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-3-molecule-09-repeat-4",
+      "molecule_id": "env-3-molecule-09",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-1-molecule-10-repeat-5",
+      "molecule_id": "env-1-molecule-10",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-3-molecule-07-repeat-3",
+      "molecule_id": "env-3-molecule-07",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-5-molecule-05-repeat-1",
+      "molecule_id": "env-5-molecule-05",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-1-molecule-06-repeat-3",
+      "molecule_id": "env-1-molecule-06",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-2-molecule-03-repeat-1",
+      "molecule_id": "env-2-molecule-03",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-1-molecule-07-repeat-5",
+      "molecule_id": "env-1-molecule-07",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-5-molecule-07-repeat-2",
+      "molecule_id": "env-5-molecule-07",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-5-molecule-10-repeat-2",
+      "molecule_id": "env-5-molecule-10",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-2-molecule-05-repeat-4",
+      "molecule_id": "env-2-molecule-05",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-3-molecule-10-repeat-2",
+      "molecule_id": "env-3-molecule-10",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-1-molecule-04-repeat-4",
+      "molecule_id": "env-1-molecule-04",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-4-molecule-01-repeat-4",
+      "molecule_id": "env-4-molecule-01",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-4-molecule-01-repeat-5",
+      "molecule_id": "env-4-molecule-01",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-3-molecule-02-repeat-3",
+      "molecule_id": "env-3-molecule-02",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-3-molecule-10-repeat-5",
+      "molecule_id": "env-3-molecule-10",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-5-molecule-04-repeat-5",
+      "molecule_id": "env-5-molecule-04",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-1-molecule-07-repeat-2",
+      "molecule_id": "env-1-molecule-07",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-5-molecule-07-repeat-3",
+      "molecule_id": "env-5-molecule-07",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-4-molecule-02-repeat-4",
+      "molecule_id": "env-4-molecule-02",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-1-molecule-04-repeat-1",
+      "molecule_id": "env-1-molecule-04",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-3-molecule-10-repeat-3",
+      "molecule_id": "env-3-molecule-10",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-4-molecule-01-repeat-2",
+      "molecule_id": "env-4-molecule-01",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-3-molecule-08-repeat-2",
+      "molecule_id": "env-3-molecule-08",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-4-molecule-04-repeat-5",
+      "molecule_id": "env-4-molecule-04",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-3-molecule-08-repeat-3",
+      "molecule_id": "env-3-molecule-08",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-5-molecule-03-repeat-1",
+      "molecule_id": "env-5-molecule-03",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-2-molecule-01-repeat-1",
+      "molecule_id": "env-2-molecule-01",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-4-molecule-08-repeat-4",
+      "molecule_id": "env-4-molecule-08",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-5-molecule-02-repeat-5",
+      "molecule_id": "env-5-molecule-02",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-2-molecule-08-repeat-4",
+      "molecule_id": "env-2-molecule-08",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-4-molecule-10-repeat-5",
+      "molecule_id": "env-4-molecule-10",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-1-molecule-05-repeat-4",
+      "molecule_id": "env-1-molecule-05",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-5-molecule-09-repeat-1",
+      "molecule_id": "env-5-molecule-09",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-5-molecule-01-repeat-5",
+      "molecule_id": "env-5-molecule-01",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-4-molecule-10-repeat-3",
+      "molecule_id": "env-4-molecule-10",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-3-molecule-01-repeat-2",
+      "molecule_id": "env-3-molecule-01",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-1-molecule-06-repeat-2",
+      "molecule_id": "env-1-molecule-06",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-1-molecule-06-repeat-5",
+      "molecule_id": "env-1-molecule-06",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-4-molecule-05-repeat-5",
+      "molecule_id": "env-4-molecule-05",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-1-molecule-02-repeat-4",
+      "molecule_id": "env-1-molecule-02",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-5-molecule-08-repeat-4",
+      "molecule_id": "env-5-molecule-08",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-5-molecule-09-repeat-3",
+      "molecule_id": "env-5-molecule-09",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-5-molecule-01-repeat-3",
+      "molecule_id": "env-5-molecule-01",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-3-molecule-09-repeat-5",
+      "molecule_id": "env-3-molecule-09",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-3-molecule-02-repeat-1",
+      "molecule_id": "env-3-molecule-02",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-2-molecule-06-repeat-5",
+      "molecule_id": "env-2-molecule-06",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-4-molecule-06-repeat-5",
+      "molecule_id": "env-4-molecule-06",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-2-molecule-09-repeat-2",
+      "molecule_id": "env-2-molecule-09",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-1-molecule-01-repeat-2",
+      "molecule_id": "env-1-molecule-01",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-3-molecule-06-repeat-5",
+      "molecule_id": "env-3-molecule-06",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-5-molecule-06-repeat-3",
+      "molecule_id": "env-5-molecule-06",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-1-molecule-08-repeat-2",
+      "molecule_id": "env-1-molecule-08",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-1-molecule-08-repeat-4",
+      "molecule_id": "env-1-molecule-08",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-3-molecule-03-repeat-1",
+      "molecule_id": "env-3-molecule-03",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-3-molecule-06-repeat-4",
+      "molecule_id": "env-3-molecule-06",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-5-molecule-04-repeat-3",
+      "molecule_id": "env-5-molecule-04",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-1-molecule-04-repeat-5",
+      "molecule_id": "env-1-molecule-04",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-5-molecule-04-repeat-1",
+      "molecule_id": "env-5-molecule-04",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-1-molecule-09-repeat-3",
+      "molecule_id": "env-1-molecule-09",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-3-molecule-05-repeat-1",
+      "molecule_id": "env-3-molecule-05",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-5-molecule-08-repeat-1",
+      "molecule_id": "env-5-molecule-08",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-4-molecule-09-repeat-3",
+      "molecule_id": "env-4-molecule-09",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-4-molecule-09-repeat-2",
+      "molecule_id": "env-4-molecule-09",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-3-molecule-07-repeat-4",
+      "molecule_id": "env-3-molecule-07",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-2-molecule-03-repeat-2",
+      "molecule_id": "env-2-molecule-03",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-4-molecule-07-repeat-1",
+      "molecule_id": "env-4-molecule-07",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-3-molecule-09-repeat-2",
+      "molecule_id": "env-3-molecule-09",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-5-molecule-04-repeat-4",
+      "molecule_id": "env-5-molecule-04",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-5-molecule-10-repeat-4",
+      "molecule_id": "env-5-molecule-10",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-3-molecule-02-repeat-5",
+      "molecule_id": "env-3-molecule-02",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-2-molecule-06-repeat-2",
+      "molecule_id": "env-2-molecule-06",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-4-molecule-10-repeat-4",
+      "molecule_id": "env-4-molecule-10",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-1-molecule-10-repeat-1",
+      "molecule_id": "env-1-molecule-10",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-3-molecule-01-repeat-4",
+      "molecule_id": "env-3-molecule-01",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-3-molecule-01-repeat-1",
+      "molecule_id": "env-3-molecule-01",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-2-molecule-05-repeat-1",
+      "molecule_id": "env-2-molecule-05",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-1-molecule-06-repeat-4",
+      "molecule_id": "env-1-molecule-06",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-1-molecule-04-repeat-3",
+      "molecule_id": "env-1-molecule-04",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-3-molecule-03-repeat-2",
+      "molecule_id": "env-3-molecule-03",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-4-molecule-07-repeat-3",
+      "molecule_id": "env-4-molecule-07",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-5-molecule-07-repeat-1",
+      "molecule_id": "env-5-molecule-07",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-3-molecule-03-repeat-3",
+      "molecule_id": "env-3-molecule-03",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-4-molecule-09-repeat-4",
+      "molecule_id": "env-4-molecule-09",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-4-molecule-04-repeat-4",
+      "molecule_id": "env-4-molecule-04",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-1-molecule-03-repeat-1",
+      "molecule_id": "env-1-molecule-03",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-5-molecule-02-repeat-4",
+      "molecule_id": "env-5-molecule-02",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-2-molecule-08-repeat-2",
+      "molecule_id": "env-2-molecule-08",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-2-molecule-08-repeat-5",
+      "molecule_id": "env-2-molecule-08",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-5-molecule-10-repeat-5",
+      "molecule_id": "env-5-molecule-10",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-4-molecule-06-repeat-1",
+      "molecule_id": "env-4-molecule-06",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-2-molecule-10-repeat-4",
+      "molecule_id": "env-2-molecule-10",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-1-molecule-05-repeat-2",
+      "molecule_id": "env-1-molecule-05",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-2-molecule-01-repeat-5",
+      "molecule_id": "env-2-molecule-01",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-4-molecule-03-repeat-5",
+      "molecule_id": "env-4-molecule-03",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-5-molecule-06-repeat-1",
+      "molecule_id": "env-5-molecule-06",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-2-molecule-07-repeat-1",
+      "molecule_id": "env-2-molecule-07",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-2-molecule-03-repeat-3",
+      "molecule_id": "env-2-molecule-03",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-1-molecule-09-repeat-1",
+      "molecule_id": "env-1-molecule-09",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-2-molecule-07-repeat-5",
+      "molecule_id": "env-2-molecule-07",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-2-molecule-07-repeat-3",
+      "molecule_id": "env-2-molecule-07",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-2-molecule-09-repeat-3",
+      "molecule_id": "env-2-molecule-09",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-3-molecule-01-repeat-5",
+      "molecule_id": "env-3-molecule-01",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-1-molecule-10-repeat-3",
+      "molecule_id": "env-1-molecule-10",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-5-molecule-08-repeat-3",
+      "molecule_id": "env-5-molecule-08",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-5-molecule-09-repeat-5",
+      "molecule_id": "env-5-molecule-09",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-1-molecule-03-repeat-4",
+      "molecule_id": "env-1-molecule-03",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-1-molecule-02-repeat-1",
+      "molecule_id": "env-1-molecule-02",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-3-molecule-03-repeat-4",
+      "molecule_id": "env-3-molecule-03",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-5-molecule-02-repeat-1",
+      "molecule_id": "env-5-molecule-02",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-4-molecule-04-repeat-1",
+      "molecule_id": "env-4-molecule-04",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-3-molecule-06-repeat-1",
+      "molecule_id": "env-3-molecule-06",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-4-molecule-09-repeat-1",
+      "molecule_id": "env-4-molecule-09",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-3-molecule-07-repeat-5",
+      "molecule_id": "env-3-molecule-07",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-5-molecule-05-repeat-4",
+      "molecule_id": "env-5-molecule-05",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-1-molecule-09-repeat-4",
+      "molecule_id": "env-1-molecule-09",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-5-molecule-06-repeat-2",
+      "molecule_id": "env-5-molecule-06",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-5-molecule-06-repeat-4",
+      "molecule_id": "env-5-molecule-06",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-1-molecule-08-repeat-1",
+      "molecule_id": "env-1-molecule-08",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-2-molecule-08-repeat-1",
+      "molecule_id": "env-2-molecule-08",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-3-molecule-04-repeat-2",
+      "molecule_id": "env-3-molecule-04",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-3-molecule-01-repeat-3",
+      "molecule_id": "env-3-molecule-01",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 3
+    },
+    {
+      "job_id": "env-4-molecule-09-repeat-5",
+      "molecule_id": "env-4-molecule-09",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-3-molecule-09-repeat-1",
+      "molecule_id": "env-3-molecule-09",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-1-molecule-01-repeat-4",
+      "molecule_id": "env-1-molecule-01",
+      "environment": "env-1",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-2-molecule-02-repeat-5",
+      "molecule_id": "env-2-molecule-02",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 5
+    },
+    {
+      "job_id": "env-4-molecule-04-repeat-2",
+      "molecule_id": "env-4-molecule-04",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-4-molecule-02-repeat-1",
+      "molecule_id": "env-4-molecule-02",
+      "environment": "env-4",
+      "kind": "value",
+      "repeat": 1
+    },
+    {
+      "job_id": "env-3-molecule-02-repeat-4",
+      "molecule_id": "env-3-molecule-02",
+      "environment": "env-3",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-2-molecule-06-repeat-4",
+      "molecule_id": "env-2-molecule-06",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 4
+    },
+    {
+      "job_id": "env-5-molecule-09-repeat-2",
+      "molecule_id": "env-5-molecule-09",
+      "environment": "env-5",
+      "kind": "value",
+      "repeat": 2
+    },
+    {
+      "job_id": "env-2-molecule-06-repeat-1",
+      "molecule_id": "env-2-molecule-06",
+      "environment": "env-2",
+      "kind": "value",
+      "repeat": 1
+    }
+  ],
+  "planned_calls": 250,
+  "concurrency": 5,
+  "seed": "assay-repeat-five-v1/20261209/",
+  "repeats": 5,
+  "molecules_per_environment": 10,
+  "canonical_roster_count": 121,
+  "canonical_runnable_count": 117,
+  "selection_exclusions": [
+    {
+      "environment_id": "bindingdb_patents_657cffc0df78d160__c4349843ad19",
+      "reason": "prior pilot or duplicate target/provenance"
+    }
+  ],
+  "selection": "SHA256 order, unique target/provenance, excluding prior pilot; exact-valued molecule sampling independent of potency",
+  "settings": "fresh durable thread per repeat; identical public input; no temperature/seed override; default provider sampling; no prior answers",
+  "parent_pilot": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/memorization-astra-low-20261205/configuration.json",
+  "context_change": "Latest corrected canonical assay context and qualified sequences included; separate from historical pilot",
+  "source_files": {
+    "launch.sh": "e2e2efa7d6bfe567848202a2ff7d163c3e6908e3120253a85cf19c5da291eae9",
+    "README.txt": "8669289507ecd32a547d1d2ec633b8508a4ded39c765ed51ee233f7a8be3c101",
+    "source/protocol.py": "5d85e4029f619bfc5ae7cb8efb797b1a7ec8d1f4fcfca97d5833af2117e0315c",
+    "source/run.py": "2d8dfe8d35fbdd7823110a2e54842ec23053ea92d5fc89c28d8f090441b5f091",
+    "source/transport.py": "4a091f76cbdebb42a10cc5b7160f1c9db55a7eb3547f302dbca4749cf0406231"
+  },
+  "sdk_version": "0.168.0",
+  "public_sha256": {
+    "env-1-molecule-01.json": "458e9c2e1f2b2ec86a6e0e3feb0d9918355928c5459f503da32d97349ad4131d",
+    "env-1-molecule-02.json": "0148dab90e5f71cbcbe303a9611c87ca9b0627e1b579f29c954056dcc1ac32cc",
+    "env-1-molecule-03.json": "7f6b26dfc53a946916c80af0b1e7d82958eb6fe6c815e6a824bc137a51c1a3d7",
+    "env-1-molecule-04.json": "1941b07716207f0d26ed4568b4e341fef14fd764901cf89af5b933d5a9a88341",
+    "env-1-molecule-05.json": "db0bab0192f100f651454704d6c2ccb4a4faf8a1e9473d84bb0444804af92c7f",
+    "env-1-molecule-06.json": "bfc2f03982c17ae8a61814d24fb5bd0050041bff3f39b6f18797bd4ce33b218d",
+    "env-1-molecule-07.json": "528918792b2de9cc5941b5be260ac6ed45c739f5e5e3ff2ab92eb155d822f7c1",
+    "env-1-molecule-08.json": "ca9a118ec80127812c2efe60af9503bea0c4dd012c1a86b88e13122f9629e8ae",
+    "env-1-molecule-09.json": "6b951f44348f00909b648d71955cc5cec533767f6f805afb7985b4c188b18dbe",
+    "env-1-molecule-10.json": "dc98edab2133b0620407aa59eb18f8317b5f505c30ffeb5a3ab5359d3796ae1f",
+    "env-2-molecule-01.json": "53d827d338c9c834fcbb4160e0e779fc3dce713a93f1b41dd5028b1426e3f8ee",
+    "env-2-molecule-02.json": "9740fb78ee8dfad04852f4405840cae4d85a08e5ad41d7d4b340271719a610bb",
+    "env-2-molecule-03.json": "2aff6753f6a2fbbb89eb0c6d9a90bcc063e08db04838597711b177652fd3f679",
+    "env-2-molecule-04.json": "956e7b873bf69f14211a27a150003ab29c111228d2401c6eb2008e880341c40d",
+    "env-2-molecule-05.json": "cf893465aa79d3b535837fe8787bdcda30caef04729d1714e8fdf7f4e3a4ccb5",
+    "env-2-molecule-06.json": "5fd2799728ba09838a3fb8b381a8dde7d18e11c3bb0fa3623aa95eb8f598dcf7",
+    "env-2-molecule-07.json": "d56d4b1c4bc960ec5767ba8b057e738ee0ada0c106f8bedb9ed3c1f69180d99b",
+    "env-2-molecule-08.json": "425f645255c6eeb44e9682d75846f9d0938079d2c934d525bd6b5553301fedd1",
+    "env-2-molecule-09.json": "d5d7e7b5c79ceee65bc7ca7027dc8ad805055a0a97f7a2b5d4e94e67037a6bb5",
+    "env-2-molecule-10.json": "1b8e71e4624e08f3697eda8cb0358f8a00e273933331020988e5f884154d3f09",
+    "env-3-molecule-01.json": "6e15ea70eec1da01f8d1d8aa5275e611ef7ccd87c53e4701f426939cfbce43c8",
+    "env-3-molecule-02.json": "589e0ec627e83aba633ac46540ecfe2f4b258a05b64e81c0fde6a21c841a2c8c",
+    "env-3-molecule-03.json": "d0a7e803fe6a07e6417af963ad9f853ff765e5c4d1ed65fb6cbba3287cb9e920",
+    "env-3-molecule-04.json": "0443111b2e8760ac347a0a7f88f0f88a2ddd6ff13570a607ecf58e9d590e9e6a",
+    "env-3-molecule-05.json": "2b54104acb0f8fe1af9c184d27cfc93bd984275e25d42081a18741b35479712d",
+    "env-3-molecule-06.json": "645722f7506cf6f381a3860666f56e800b02b3e1f2b9d35a6bca75977505c486",
+    "env-3-molecule-07.json": "ec78a56f54345a45e4b03014b5868c8894579bc43137b1252a09e911fc37232d",
+    "env-3-molecule-08.json": "140f6ea4150d267117a6dee30a41e6ce1e9f5a101c9a58604358b356b1c11226",
+    "env-3-molecule-09.json": "49d3d5c9840bc0bdc803c2fd6cce3f472d3239be5e3bf222240290ade4ba590a",
+    "env-3-molecule-10.json": "a18b211840675a9b16960d943dbe16c0c0bad3657915656cba25c1030b9a2bed",
+    "env-4-molecule-01.json": "5af95b04e84a874de97c4b96a4776425a23ac8edcdf1af0db095bb5388dd62cf",
+    "env-4-molecule-02.json": "985f1f6d6005d7ae73c0474aa8adb3d527888bf6cab22bd72a277d9182d565b6",
+    "env-4-molecule-03.json": "2dd4b8555507605c87c0f2c998b66eca501f3747aeb024e7846c63efead411d5",
+    "env-4-molecule-04.json": "897cc8fa73ef1592e558614b0ba0af2292bd2c7459ca096470fd8659983c5b27",
+    "env-4-molecule-05.json": "38c6b9b70b831d7012fba7610250b3198a76ebe7635b21c514246f8fcaa0adbd",
+    "env-4-molecule-06.json": "3cbd10e5631887ac18082df904f1d96907c10c931495adbf6b25ddb504bd56f2",
+    "env-4-molecule-07.json": "ace2046b3084bfa3c96de1d5e2dd1f9202db1fa2707786da253e2d1b6599fe79",
+    "env-4-molecule-08.json": "31e56f4b8b7d7a280ad205220fed195f8cacccbb71f6a1ddbab93ef32867c7c8",
+    "env-4-molecule-09.json": "253f86d86b7e40d363d9faeaba9950685b6dd0b23f4f76afbf565b86f1582bdf",
+    "env-4-molecule-10.json": "eef0dcee80b858470e6c05d9f651961fdcfdbe3de29912071f70374d2256644c",
+    "env-5-molecule-01.json": "fc81b88bf838a802cb0ce1469a860016b064c4569539dfbcee11e9518764e87f",
+    "env-5-molecule-02.json": "77f2c1d873d3a1f399ae0f056f69c7c69f757664722a69ba2cc1f2363ed693c5",
+    "env-5-molecule-03.json": "53425afcdec056df3838ca1f3bfcc88894d74f116e8bd6f40dd2598a386e1a10",
+    "env-5-molecule-04.json": "04d0181336ce1e46397128a631a8af6f8f28de37de7d081420b0568ab301dd11",
+    "env-5-molecule-05.json": "612701a2f509f65db2d471daa3a400bfde5adf039093e9dd0d94c5b34576183a",
+    "env-5-molecule-06.json": "86e697030d053c50f5acef7f2ca302916b3f372b39aeb89946dbd7d2cf8ea627",
+    "env-5-molecule-07.json": "0731bf30044592b89f3c6b59409652c4f649bd3bc85690c52af8020dcbeb4d86",
+    "env-5-molecule-08.json": "13afe4734e09c4b5d1f7e9af742f9ab2ff8321e8060c06a4e36802ef45e4495f",
+    "env-5-molecule-09.json": "7ef5b98d000747b9472f904b7ae2781c70f0ef864d9c78dc1d48a1978064c6fa",
+    "env-5-molecule-10.json": "9a1dec90df6b86205b8791bfcc2ded09c9545c516e186065edcde35f27638305"
+  },
+  "private_sha256": {
+    "env-1-context-receipt.json": "ec9a06b3f0eae40ab3e868dca9731a25662d81bc07b4ee681d5f71197428dd57",
+    "env-1-graph.json": "d7cd3147b3393b56d9ae5d7241893036c7151778cdf225dad4ff0ae85a560486",
+    "env-1-sample.json": "4351430a3459f3a9324c65a3fcf275f33543d0d9e460c2d3a2a703b553d40513",
+    "env-2-context-receipt.json": "b5d42e2d6c07c0b3f9f0d1d38c5a84d36c11f14b5c785ba926046884e70e7cee",
+    "env-2-graph.json": "2fea9c0a512c841df7a2b45653b19f766b640a68d89fde24bac3100ddf0fde70",
+    "env-2-sample.json": "d01a4050ee3fbd51d4e761fb38df7fd640f68cc7e5c151e5799622e62651f8da",
+    "env-3-context-receipt.json": "f2e119243d4d5ea54313ed15c72f912b929e766cae7c800e6e21e475ddfa2f63",
+    "env-3-graph.json": "ddb84e15cc885d532e62c9a45b13124ee3ba7d3bbf46631d49321e6d0b6f4743",
+    "env-3-sample.json": "cf20151d341f0b3fe95515d5d275f0e81ba02a8c7c79514faab2aacf1ec2f6d7",
+    "env-4-context-receipt.json": "79ab7ca4a4568c32d4f229ef72d3053ee36b6378740c824353fa58c50a21f18a",
+    "env-4-graph.json": "56cf754ca6f7df7049c9c20c7969e87cfc8d6aa63b97fd642af4a7a4631ee16a",
+    "env-4-sample.json": "55320650d6bcb8ced57223613f04535d78ad87d17b853fb4cff88709db9bc4ce",
+    "env-5-context-receipt.json": "a17274224ac533d66b34e8e73443d3a29ed2e9206f14bb752de957c47be846bb",
+    "env-5-graph.json": "5098409b09e6c70a9996cd1a4cae9a51857eaf0b0d958cf765c27fd23ce09269",
+    "env-5-sample.json": "b3a773c73ec87dcdf81d44b9368dd6ab34635a76707f8777ebd0514ac4b9d009"
+  },
+  "runtime_sha256": {
+    "instructions.txt": "40c0b73eae88244cc2dea8cbc0d4831bfe96830c90d545648a8206f11de55e5a",
+    "model-catalog.json": "3995da68e238e5af1255344aaaaf43a6da87332282403a633de9ea9d83dfa701",
+    "settings.json": "95f77622ed984e0fa48d06cde5505b2269de600cf8f15698af7e3c16454dd0c8"
+  },
+  "external_sha256": {
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-20261207/inputs/bindingdb_patents_0b928afb02e3f901__a7f9f974e714/sequence-receipt.private.json": "65970d3b3ef6d42bad503cd65846217064948cdc1aa3444e616195045a8495be",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_0b928afb02e3f901__a7f9f974e714/row.private.json": "bbedf11d68a29402c9bcc40612deaaf1673ae55952043a5b05e1b8797a57330e",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-20261207/inputs/bindingdb_patents_09d9a4dd5ff7c4ca__54e2f3eb3011/sequence-receipt.private.json": "452b9f3c117098b6f8c1a712ea476c5562867fff22782031d8ef3ae5638f70e1",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_09d9a4dd5ff7c4ca__54e2f3eb3011/row.private.json": "d0c0d6bf852472c5c80e8428d6ae3603b0ef37c6420c9bdac082fe28f2ae215c",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-20261207/inputs/bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5/sequence-receipt.private.json": "6fa29b4553436c85a66097c87445748621f45edb5b522861f246c466303bcb65",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5/row.private.json": "9b793be06826411fa7b76b339f6a428ee71cd43bf9f627e0a91eb18cd434bdd2",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_c80cf23dd239fa78__9df30d234739/context-receipt.private.json": "35931a5d27d21cee6bc6b8a9e70f7ca2b2700b77a4c7e12fe5853ae22d895628",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-20261207/inputs/bindingdb_patents_c80cf23dd239fa78__9df30d234739/sequence-receipt.private.json": "118c442c289fa669a58a04eb7a0a2872c9a5482a614e8d7347b266f043fa8ede",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_c80cf23dd239fa78__9df30d234739/row.private.json": "6f693b2d9c20be75ec08e10f85b1a9d9477c0f3c9f77d8292b95bb61a50b44e3",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-20261207/inputs/bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3/sequence-receipt.private.json": "d7e2a5009f97beec5120123b1914fb528b3d4bf495698684b9c5653505a43d7f",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/inputs/bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3/row.private.json": "e16c6450a0e6b4b6a279dcd825ea972b1980f84a40590d365b8c3d0e3bf89d18",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/plan.private.json": "7c32b8edc1aced5b73cd295a05b36386f533e53e7437b5a63a36ffeb8a58cb60",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/manifest.private.json": "e7d3f8d5469d9c2b19d21302b3efa2bf19b85f450d261a231a860a41e2b2a741",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/memorization-astra-low-20261205/configuration.json": "07e7b971f5adebf717bc09fc9801353fb4b0da3875a27264e0227eb2f8a42194",
+    "/Users/linair23/Desktop/projects/medchem-llm/harness/gap95-panel-20261122/candidate-screen.private.json": "01eb220c0c38ba6a439183ede1cf523dcccbd895c5f4df344b84417a698e743d",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/harness/isolated_codex.py": "6354133d334553c2bc149a15c24ca4cfa290a11a2673ecb41888909752135abf",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/reviewer-settings.json": "1b676e9340c24c70012a863f7aa9c185f4c0c853d8d4992eed65f49302fbb883",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/reviewer-model-catalog.json": "6d17ef6c5e6b0a097ffade899cccb6511a1869b195370a476cc3d706ae0e4a76"
+  }
+}

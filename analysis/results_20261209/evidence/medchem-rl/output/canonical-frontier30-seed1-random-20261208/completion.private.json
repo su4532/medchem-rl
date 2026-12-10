@@ -1,0 +1,66 @@
+{
+  "seed": 1,
+  "frozen_plan_sha256": "7c32b8edc1aced5b73cd295a05b36386f533e53e7437b5a63a36ffeb8a58cb60",
+  "status": "complete",
+  "prepared_environments": 117,
+  "assay_budget_percent_including_start": 30,
+  "benchmark_rollouts": 468,
+  "model_arms": {
+    "astra-low": {
+      "completed_rollouts": 117,
+      "mean_elite_recall_percent": 65.28167807997023,
+      "termination_counts": {
+        "budget_exhausted": 117
+      }
+    },
+    "astra-high": {
+      "completed_rollouts": 117,
+      "mean_elite_recall_percent": 67.51937702819549,
+      "termination_counts": {
+        "budget_exhausted": 117
+      }
+    },
+    "luna-low": {
+      "completed_rollouts": 117,
+      "mean_elite_recall_percent": 32.97731910731585,
+      "termination_counts": {
+        "budget_exhausted": 90,
+        "protocol_failure": 27
+      }
+    },
+    "inkling": {
+      "completed_rollouts": 117,
+      "mean_elite_recall_percent": 45.201979847030806,
+      "termination_counts": {
+        "budget_exhausted": 111,
+        "output_limit": 6
+      }
+    }
+  },
+  "random_rollouts": 117,
+  "random_mean_elite_recall_percent": 24.981717297960493,
+  "local_lossless_compression": [
+    {
+      "receipt": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/continuations/seed-1-apfs-compression-1796741192454125000/summary.private.json",
+      "status": "complete",
+      "seed": 1,
+      "scope": "Completed Codex provider trace files",
+      "verified_files": 13440,
+      "allocated_bytes_saved": 3229831168,
+      "free_bytes_before": 10111213568,
+      "free_bytes_after": 14386016256,
+      "logical_bytes_paths_and_mtime_preserved": true
+    },
+    {
+      "receipt": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/canonical-frontier30-final-20261207/continuations/seed-1-apfs-compression-1796746167701952000/summary.private.json",
+      "status": "complete",
+      "seed": 1,
+      "scope": "Completed Codex provider trace files",
+      "verified_files": 43264,
+      "allocated_bytes_saved": 4298620928,
+      "free_bytes_before": 8091009024,
+      "free_bytes_after": 11256045568,
+      "logical_bytes_paths_and_mtime_preserved": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "status": "running",
+  "environments": 20,
+  "rollouts_per_condition": 20,
+  "total_rollouts": 40,
+  "assay_budget_percent": 10,
+  "total_measurements_per_condition_including_starts": 563,
+  "new_assays_per_condition": 543,
+  "condition_outputs": {
+    "optimal": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/astra-low-optimal20-10pct-20261209",
+    "control": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/astra-low-control20-10pct-20261209"
+  },
+  "selection_seed": 20261209,
+  "updated": 1796880891.6596081,
+  "started": 1796880933.519165
+}

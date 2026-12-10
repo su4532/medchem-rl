@@ -1,0 +1,66 @@
+Canonical 30% assay benchmark panel of 50 large environments
+
+Selected the largest eligible pool in each patent and provenance group.
+Four exact elites is the highest minimum that supports 50 environments.
+Ties favor more elites, then sort by environment ID.
+58 groups qualify at four exact elites and 44 at five.
+The larger CDK9 pool represents two filings with shared priorities and
+124 of the smaller pool's 129 compounds in common.
+
+50 environments from 50 distinct patent families
+Compounds per environment  118–989  |  median 258  |  16,250 entries
+Exact elites per environment  4–20  |  median 7  |  418 entries
+Assay allowance per seed  4,848 including the 50 supplied starts
+Full canonical allowance per seed  8,041
+
+Rank  Compounds  Elites  Assays  Patent publication   Assay target or endpoint
+   1        989      10     296  US9796708B2          Cyclin-T1/Cyclin-dependent kinase 9
+   2        902       7     270  US10478424B2         Toll-like receptor 9
+   3        786      16     235  US10336762B2         Human IRAK4 program, monocyte TNF-α response
+   4        766      10     229  US10660877B2         Toll-like receptor 9
+   5        725      13     217  US12011444B2         Prostaglandin E2 receptor EP4 subtype
+   6        662      20     198  US10730877B2         Toll-like receptor 9
+   7        643      20     192  US10881652B2         Proto-oncogene tyrosine-protein kinase receptor Ret
+   8        543       9     162  US11618753B2         Receptor-interacting serine/threonine-protein kinase 1
+   9        493      15     147  US9540377B2          E3 ubiquitin-protein ligase Mdm2 [17-125]
+  10        406      16     121  US10975068B2         Nuclear receptor ROR-gamma
+  11        375       7     112  US9260425B2          Serine/threonine-protein kinase pim-1
+  12        346      16     103  US10183937B2         P2X purinoceptor 3
+  13        326      13      97  US11834453B2         Receptor tyrosine-protein kinase erbB-2
+  14        322      10      96  US11319299B2         WD repeat-containing protein 5
+  15        320      13      96  US20250051309A1      p38alpha-dependent MK2 activation (coupled biochemical assay)
+  16        314       7      94  US8846698B2          High affinity nerve growth factor receptor
+  17        308       7      92  US20240043427A1      5'-nucleotidase
+  18        289      14      86  US8778951B2          Cyclin-T1/Cyclin-dependent kinase 9
+  19        289       9      86  US9738649B2          Transient receptor potential cation channel subfamily V member 1
+  20        278       5      83  US11912686B2         Lysophosphatidic acid receptor 1
+  21        277       8      83  US9296741B2          Bromodomain-containing protein 4 [352-457]
+  22        275      13      82  US11174244B2         Dual specificity tyrosine-phosphorylation-regulated kinase 1A
+  23        272       4      81  US9732093B2          Human FLAP (ALOX5AP)
+  24        266       6      79  US10688093B2         Tyrosine-protein kinase Fyn
+  25        261       6      78  US9732075B2          Orexin receptor type 2
+  26        255       4      76  US12410160B2         Isoform A of Ketohexokinase (Peripheral)
+  27        245       8      73  US9452980B2          Trace amine-associated receptor 1
+  28        244       4      73  US10807988B2         Mu-type opioid receptor
+  29        242       6      72  US9862730B2          Proteinase-activated receptor 4
+  30        241       9      72  US11427553B2         cGMP-inhibited 3',5'-cyclic phosphodiesterase 3B
+  31        231       4      69  US9556187B2          Tyrosine-protein kinase JAK1
+  32        228       4      68  US12319672B2         Galectin-1
+  33        223       5      66  US9321756B2          Serine/threonine-protein kinase pim-1
+  34        222       5      66  US10807989B2         Mu-type opioid receptor
+  35        213       8      63  US9732066B2          Prostaglandin E synthase
+  36        210       7      63  US10703755B2         Toll-like receptor 7
+  37        196       5      58  US10669240B2         Wnt pathway reporter in SW480 cells
+  38        194       5      58  US10766893B2         Dual specificity calcium/calmodulin-dependent 3',5'-cyclic nucleotide phosphodiesterase 1C
+  39        189       9      56  US10995073B2         Poly(ADP-ribose) glycohydrolase
+  40        182       5      54  US9284333B2          Potassium channel subfamily K member 3
+  41        181       7      54  US11492351B2         Methylosome protein 50/Protein arginine N-methyltransferase 5
+  42        178       8      53  US9346798B2          Sodium channel protein type 9 subunit alpha
+  43        168       5      50  US10981911B2         Non-receptor tyrosine-protein kinase TYK2 [580-1182,C936A,C1142A]
+  44        162       6      48  US9708336B2          VIM-1 metallo-beta-lactamase
+  45        160       5      48  US10246453B2         Sodium channel protein type 8 subunit alpha
+  46        142       7      42  US9611277B2          Orexin receptor type 2
+  47        134       4      40  US9067917B2          Arachidonate 5-lipoxygenase-activating protein
+  48        133       5      39  US9296745B2          Diacylglycerol O-acyltransferase 2
+  49        126       4      37  US8759532B2          cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A
+  50        118       5      35  US9593105B2          P2X purinoceptor 7

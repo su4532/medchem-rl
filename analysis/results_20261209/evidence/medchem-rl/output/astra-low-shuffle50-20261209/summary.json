@@ -1,0 +1,11 @@
+{
+  "status": "provisional",
+  "expected_per_condition": 150,
+  "unshuffled_episodes": 150,
+  "shuffled_episodes": 96,
+  "assay_budget_percent": 30,
+  "environments": 50,
+  "permutations_per_environment": 3,
+  "policy_failures": 0,
+  "statement": "Incomplete episodes are not scored as zero; aggregate comparisons require all planned replicates"
+}

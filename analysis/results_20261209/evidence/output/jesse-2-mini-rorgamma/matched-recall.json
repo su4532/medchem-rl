@@ -1,0 +1,50 @@
+{
+  "assay_cutoff": 22,
+  "assay_allowance": 28,
+  "elite_count": 16,
+  "temperature": 0.2,
+  "effort": 0.05,
+  "max_output_tokens": 8192,
+  "prompt": "assay number shown",
+  "elapsed_seconds": 253.94772679172456,
+  "pairs": [
+    {
+      "seed": 839100000,
+      "untrained": {
+        "seed": 839100000,
+        "assays_used": 22,
+        "recovered": 5,
+        "elite_count": 16,
+        "elite_recall_percent": 31.25,
+        "termination": "evaluation_cutoff"
+      },
+      "overfit": {
+        "assays_used": 22,
+        "recovered": 16,
+        "elite_recall_percent": 100.0
+      }
+    },
+    {
+      "seed": 839200000,
+      "untrained": {
+        "seed": 839200000,
+        "assays_used": 22,
+        "recovered": 4,
+        "elite_count": 16,
+        "elite_recall_percent": 25.0,
+        "termination": "evaluation_cutoff"
+      },
+      "overfit": {
+        "assays_used": 22,
+        "recovered": 16,
+        "elite_recall_percent": 100.0
+      }
+    }
+  ],
+  "means": {
+    "untrained": 28.125,
+    "overfit": 100.0
+  },
+  "improvement_percentage_points": 71.875,
+  "verified": "Replayed archived inputs and legal actions for both arms."
+}

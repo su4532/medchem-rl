@@ -1,5 +1,7 @@
 # MedChem RL
 
+**New results:** [December 9 benchmark, training, transfer, and assay-recall evidence](analysis/results_20261209/README.md), including the completed 600-episode canonical 50-environment comparison and explicitly unfinished follow-ups.
+
 Medicinal chemistry optimization environments, model harnesses, experiment evidence, and viewers for the CSE 599J project by Douglas Lin, Dhanasri Prabhu, Shayaan Uddin, and Aditya Shah.
 
 **New teammate or coding agent?** Start with [onboarding and the repo map](docs/ONBOARDING.md), then [design rationale](docs/DESIGN_RATIONALE.md) and [training infrastructure](docs/TRAINING.md). These explain the main decisions, where the code and evidence live, and which findings remain exploratory.

@@ -1,0 +1,64 @@
+{
+  "protocol": "luna-low-staged-multihop-budget-sweep-20261205-v1",
+  "model": "gpt-6-luna",
+  "effort": "low",
+  "budgets_percent": [
+    5,
+    10,
+    20,
+    30,
+    50
+  ],
+  "targets": 20,
+  "repeats": 4,
+  "episodes": 400,
+  "concurrency": 16,
+  "request_interval_seconds": 1.0,
+  "explicit_429_backoff_seconds": 60,
+  "max_calls": 45000,
+  "wall_hours": 96,
+  "sample_timeout_seconds": 1100,
+  "primary_metric": "elite_recall_percent",
+  "aggregation": "Equal environment weighting after equal repeat weighting",
+  "budget_rule": "floor(percent*N/100) total measurements including the one supplied start",
+  "parent_inkling_run": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/inkling-recovery-sweep-20261204-v2",
+  "source_manifest_sha256": "a13182cf1735434c652dfe156cec9f5c43af689010982e7751883d3e688963c7",
+  "selection": "Exact same 20 environments, starts, ID keys and display ordering as the completed Inkling sweep",
+  "provider_sampling_seed": null,
+  "repeat_identifiers": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "inference": "Official openai-codex AsyncCodex; gpt-6-luna low; fresh persistent thread per decision attempt; no tools or inherited instructions",
+  "completion_limit": "Provider default; SDK turn interface exposes no completion-token parameter; no input truncation or compaction",
+  "history": "Full acquired ledger and one saved prospective rationale per prior accepted decision; no replayed reasoning",
+  "failure_policy": "Three invalid actions end that episode with its measured recovery; uncertain requests stay incomplete and are not duplicated",
+  "sdk_version": "0.168.0",
+  "source_files": {
+    "source/environment.py": "2c25e20eeeca5beeb8ba7d0748e45791ee2b910dc2eb5013b53d2175ef781c15",
+    "source/protocol.py": "c3da4aeceedd194146e98f8e9ff4d33cbe6f850ae6b737bde971b1edde41d807",
+    "source/run.py": "9201fd5e6a55c224d9cc698a4ae86a7361503193abdd4a4f235c39f2f4fff904",
+    "source/test_astra.py": "4183b7ef2f5b413f0f90f2e55b2ecbad05148a978bcaf33ee9d29817eccfd30d",
+    "source/test_pacing.py": "634a9d6f752f8ef03a70ffb503f1f5a9c184fe93e8d94a637a0c5e7c0ffa9d15",
+    "source/transport.py": "12692fde18e152d8e9eabc67904d147f9d4ae29e8fe007a9d2badb911e8e0ee8",
+    "README.md": "ae83e4a4c0505fa8b4e23e0abd77347038b13ad7252077b37836e6f9bc7953e7",
+    "launch.sh": "bb3536ca7046c2e4f4d3e82f070f3587d4178dbbfd70942b483d62adcfd2f492"
+  },
+  "external_source_files": {
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/harness/isolated_codex.py": "6354133d334553c2bc149a15c24ca4cfa290a11a2673ecb41888909752135abf",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/reviewer-settings.json": "1b676e9340c24c70012a863f7aa9c185f4c0c853d8d4992eed65f49302fbb883",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/luna_multihop_20261205/source/model-catalog.json": "f9093a2fa35396464607b392281ff977377d9ca2ff052d48f70b7d6bb1fdfee1"
+  },
+  "runtime_sha256": {
+    "instructions.txt": "964fce558ab6f2289c25e197bf254379ed25dd2c1befc19c7ea91a034d237f6e",
+    "model-catalog.json": "83f2d1661b56d92770e90a7ca4659b94e4d609bb864b6a7eed1c8e06d7db95db",
+    "settings.json": "d5be8631d83efbec8146b877ccabfc60e3c50a42891325975c027c630e25062f"
+  },
+  "parent_source_sha256": {
+    "run.py": "e9fccefd98243b2c98d6a5652cf4415dd772c2c50b445ff0493315c945308bc4",
+    "environment.py": "2c25e20eeeca5beeb8ba7d0748e45791ee2b910dc2eb5013b53d2175ef781c15"
+  },
+  "minimum_valid_action_calls": 28032
+}

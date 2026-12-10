@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "verified": 1796820993.462524,
+  "calls": 1404,
+  "predictions": 14040,
+  "models": {
+    "astra-low": {
+      "state": "complete",
+      "counts": {
+        "complete": 702
+      }
+    },
+    "inkling": {
+      "state": "complete",
+      "counts": {
+        "complete": 702
+      }
+    }
+  },
+  "excluded_interrupted_attempts": 1
+}

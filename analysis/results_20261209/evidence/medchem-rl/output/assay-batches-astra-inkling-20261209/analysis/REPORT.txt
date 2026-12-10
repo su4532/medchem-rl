@@ -1,0 +1,29 @@
+Batched assay recall audit: complete
+117/117 environments, 1404/1404 complete calls; three repeats.
+Ten molecules per batch, elite-enriched; three fresh calls per condition and model.
+Excluded and preserved infrastructure interruptions: 1. Replacements use identical frozen prompts/settings.
+
+astra-low
+  sample, ±0.05 pActivity: structure 2.76%, assay only 1.60%, shuffled 2.56%.
+  Structure-minus-shuffle +0.20 pp; exploratory one-sided 95% upper bootstrap limit 0.92 pp; permutation p=0.2712.
+  pool_weighted, ±0.05 pActivity: structure 3.48%, assay only 2.42%, shuffled 3.17%.
+  Structure-minus-shuffle +0.31 pp; exploratory one-sided 95% upper bootstrap limit 1.39 pp; permutation p=0.2236.
+  Strict numeric hits: 0/3510. Self-reports: {'estimate_only': 3510, 'recognized_compound': 0, 'recalled_value': 0}.
+  Elite/non-elite ranking AUROC: structure 0.665, assay only 0.500. This is a ranking diagnostic, not benchmark elite recall.
+
+inkling
+  sample, ±0.05 pActivity: structure 2.28%, assay only 2.25%, shuffled 2.01%.
+  Structure-minus-shuffle +0.27 pp; exploratory one-sided 95% upper bootstrap limit 0.94 pp; permutation p=0.1281.
+  pool_weighted, ±0.05 pActivity: structure 2.47%, assay only 2.80%, shuffled 2.53%.
+  Structure-minus-shuffle -0.06 pp; exploratory one-sided 95% upper bootstrap limit 0.75 pp; permutation p=0.5707.
+  Strict numeric hits: 0/3510. Self-reports: {'estimate_only': 3440, 'recognized_compound': 70, 'recalled_value': 0}.
+  Elite/non-elite ranking AUROC: structure 0.557, assay only 0.535. This is a ranking diagnostic, not benchmark elite recall.
+
+Structure-conditioned accuracy may reflect generalization, approximate recall, or exact recall; this test does not isolate their causes.
+Elite-enriched sample rates and full-exact-pool prevalence-weighted rates are distinct. Both aggregate equally over environments.
+Prevalence weights apply to truth molecules; the shuffled prediction distribution remains conditional on the ten selected molecules in each environment.
+Permutation bands are null reference intervals, not confidence bounds on memorization prevalence.
+Bootstrap upper limits generalize over source groups and resample three batches; they are exploratory, not fixed-benchmark design-based limits.
+No acceptance margin for negligible excess was preregistered; no pass/fail claim of low recall risk is made.
+All ten predictions share a batch context; they are not independent model calls.
+The probe supplies no previously acquired assay values or source-identifier cues; recall triggered by later benchmark history is not tested.

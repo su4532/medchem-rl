@@ -1,0 +1,21 @@
+environment_id,protein_target,pool_compounds,budget_5pct,budget_10pct,budget_20pct,budget_30pct,budget_50pct
+GC4_CatS_f2046a8fb04a__693632996641,Cathepsin S C25S,120,6,12,24,36,60
+bindingdb_articles_4df888214ae9f3c3__a740e4e06eee,Replicase polyprotein 1ab,148,7,14,29,44,74
+bindingdb_articles_e9335a0f93df3e7c__efe7e798db70,"cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A",91,4,9,18,27,45
+bindingdb_patents_016844caf2b92fc4__07b137d348ba,P2X purinoceptor 7,118,5,11,23,35,59
+bindingdb_patents_04a9bdb907adee2f__1dde38949ad3,Potassium channel subfamily K member 3,176,8,17,35,52,88
+bindingdb_patents_07f522c6093ab33e__c1c14ce1d6b2,Mitogen-activated protein kinase kinase kinase kinase 3,152,7,15,30,45,76
+bindingdb_patents_08b14672510da8aa__aa003a3b4a8b,Metallo-beta-lactamase type 2,97,4,9,19,29,48
+bindingdb_patents_09782a99b6a7445d__19ae41d50642,Flap endonuclease 1,70,3,7,14,21,35
+bindingdb_patents_0b3b90c0db5d18aa__57ee0ec76797,Isocitrate dehydrogenase [NADP] cytoplasmic [R132H],73,3,7,14,21,36
+bindingdb_patents_0b52ad04d0f7bbbe__8969df439a27,Trace amine-associated receptor 1,215,10,21,43,64,107
+bindingdb_patents_0b85b4e506735299__8087f04324ee,Orexin receptor type 2,142,7,14,28,42,71
+bindingdb_patents_0b928afb02e3f901__a7f9f974e714,Toll-like receptor 7,277,13,27,55,83,138
+bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8,"Non-receptor tyrosine-protein kinase TYK2 [580-1182,C936A,C1142A]",168,8,16,33,50,84
+bindingdb_patents_0e7f8ab29765a143__32b9c78a7432,Interleukin-1 receptor-associated kinase 4,87,4,8,17,26,43
+bindingdb_patents_11e9681a4a8ebe9e__b03db44cc7fb,Diacylglycerol kinase zeta,54,2,5,10,16,27
+bindingdb_patents_13c7abdaa3acdbb9__4ba8c7265577,P2X purinoceptor 3,346,17,34,69,103,173
+bindingdb_patents_14874d412d1c2b69__24b2fc78b96a,Glycogen synthase kinase-3 beta,152,7,15,30,45,76
+bindingdb_patents_148b070602b16f31__5587a6289dc6,Lysophosphatidic acid receptor 1,278,13,27,55,83,139
+bindingdb_patents_17fc3e97698f0d0f__a66801843729,Genome polyprotein,238,11,23,47,71,119
+bindingdb_patents_1a59bae56bc67353__29464ddd6d08,Tyrosine-protein kinase BTK,167,8,16,33,50,83

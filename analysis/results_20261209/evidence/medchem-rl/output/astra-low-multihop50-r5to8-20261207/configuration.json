@@ -1,0 +1,76 @@
+{
+  "protocol": "astra-low-staged-multihop50-r5to8-20261207-v1",
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "protein_sequence_context": false,
+  "protein_sequence_exception": "Additional matched replicates of the December 5 no-sequence Astra high versus low comparison; preserve its frozen public context",
+  "baseline_run": "astra-low-budget-20261204-v3",
+  "baseline_repeat_identifiers": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "comparison_dimension": "reasoning_effort",
+  "disk_headroom_gate_bytes": 4294967296,
+  "budgets_percent": [
+    50
+  ],
+  "targets": 20,
+  "repeats": 4,
+  "episodes": 80,
+  "concurrency": 8,
+  "request_interval_seconds": 2.0,
+  "explicit_429_backoff_seconds": 60,
+  "max_calls": 45000,
+  "wall_hours": 96,
+  "sample_timeout_seconds": 1100,
+  "primary_metric": "elite_recall_percent",
+  "aggregation": "Equal environment weighting after equal repeat weighting",
+  "budget_rule": "floor(percent*N/100) total measurements including the one supplied start",
+  "parent_inkling_run": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/inkling-recovery-sweep-20261204-v2",
+  "source_manifest_sha256": "a13182cf1735434c652dfe156cec9f5c43af689010982e7751883d3e688963c7",
+  "selection": "Exact same 20 environments, starts, ID keys and display ordering as the completed Inkling sweep",
+  "provider_sampling_seed": null,
+  "repeat_identifiers": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "inference": "Official openai-codex AsyncCodex; gpt-6-astra low; fresh persistent thread per decision attempt; no tools or inherited instructions",
+  "completion_limit": "Provider default; SDK turn interface exposes no completion-token parameter; no input truncation or compaction",
+  "history": "Full acquired ledger and one saved prospective rationale per prior accepted decision; no replayed reasoning",
+  "failure_policy": "Three invalid actions end that episode with its measured recovery; uncertain requests stay incomplete and are not duplicated",
+  "sdk_version": "0.168.0",
+  "source_files": {
+    "source/environment.py": "2c25e20eeeca5beeb8ba7d0748e45791ee2b910dc2eb5013b53d2175ef781c15",
+    "source/protocol.py": "c3da4aeceedd194146e98f8e9ff4d33cbe6f850ae6b737bde971b1edde41d807",
+    "source/run.py": "667b0d67fb1b2f899179a90cc439a9368c515a2f24a7094dd1bc7bfed66843e5",
+    "source/test_astra.py": "7acaea568cefa5cf419d18fc889b75066c72b7542ef973dbb166e88b550861d7",
+    "source/test_disk_headroom.py": "e8c5a6fb9abc76c8bec8535531c94c6b0f4749d9d6826b8ea0bf02c05e9f62ff",
+    "source/test_pacing.py": "e35a991e04ddddb42a4d0f646fe56e69d0d2ab1a5adf04385d700acf6a0aa542",
+    "source/transport.py": "a0d62db8d4c7a47d78c3505a380bd90d82a65d339d37f5ee3d25e15f9dfa69f6",
+    "README.md": "1942df5e4ac9f4bcdbe4c3af0ea53ca74a6eefdf96ad9f9a9aaec57d71f1dd15",
+    "launch.sh": "bd905847432175b5e281b2c7ba8ab3085ad08c59841b11a5fdc1fca03dfec15f"
+  },
+  "external_source_files": {
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/harness/isolated_codex.py": "6354133d334553c2bc149a15c24ca4cfa290a11a2673ecb41888909752135abf",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/astra_multihop50_r5to8_20261207/source/match.py": "691eacb0a070dfdd5d3481e808ccc5ac2ff247eacd3a996986166a60b2016cd7",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/astra_multihop50_r5to8_20261207/source/report.py": "f966ca57a241a943776464ff13378bc9918f5c0fadee775bbd8709dc7840465d",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/astra_multihop50_r5to8_20261207/source/storage.py": "ebd660cfc3ec2706063e3cf570033ccd9dbad0a3b03b17df9344ba61ba29c4fb",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/astra_multihop50_r5to8_20261207/source/supervise.py": "80a6a76295423945fb52f85557f985f97f421d074ed8c576cd9bba39d9913a46",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/reviewer-settings.json": "1b676e9340c24c70012a863f7aa9c185f4c0c853d8d4992eed65f49302fbb883",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/reviewer-model-catalog.json": "6d17ef6c5e6b0a097ffade899cccb6511a1869b195370a476cc3d706ae0e4a76"
+  },
+  "runtime_sha256": {
+    "instructions.txt": "964fce558ab6f2289c25e197bf254379ed25dd2c1befc19c7ea91a034d237f6e",
+    "model-catalog.json": "3995da68e238e5af1255344aaaaf43a6da87332282403a633de9ea9d83dfa701",
+    "settings.json": "336b918c8c923e22c6f20d7228a1d58bed74787bebe6a8d6a59085f0e6933569"
+  },
+  "parent_source_sha256": {
+    "run.py": "e9fccefd98243b2c98d6a5652cf4415dd772c2c50b445ff0493315c945308bc4",
+    "environment.py": "2c25e20eeeca5beeb8ba7d0748e45791ee2b910dc2eb5013b53d2175ef781c15"
+  },
+  "minimum_valid_action_calls": 12488
+}

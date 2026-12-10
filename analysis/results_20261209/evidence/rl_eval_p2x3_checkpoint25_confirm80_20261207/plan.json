@@ -1,0 +1,50 @@
+{
+  "version": "p2x3-checkpoint25-confirm80-v1",
+  "created_before_new_sampling_at": 1796682609.1057122,
+  "user_instruction": "can we do more replicates of this checkpoint specifically to try to get significance",
+  "checkpoint_update": 25,
+  "paired_seeds": 80,
+  "total_policy_rollouts": 160,
+  "max_concurrent_episodes": 4,
+  "training_clients_to_create": 0,
+  "operation_timeout_seconds": 3600,
+  "assay_budget_percent": 30,
+  "measurement_allowance_including_start": 58,
+  "elite_count": 24,
+  "pool_compounds": 196,
+  "policies": {
+    "baseline": {
+      "sampler": "tinker://2c69a3fb-f865-5404-98ec-5be1aba92923:train:0/sampler_weights/policy-275426d35c76020f",
+      "original_sampler": "tinker://101666de-800a-54e8-9c09-d4743a966182:train:0/sampler_weights/policy-275426d35c76020f",
+      "state": "tinker://101666de-800a-54e8-9c09-d4743a966182:train:0/weights/initial"
+    },
+    "checkpoint25": {
+      "sampler": "tinker://69c6e20c-f4ef-5664-a113-9634316f253a:train:0/sampler_weights/policy-48d97b2e4af18028",
+      "original_sampler": "tinker://90dc9eef-b530-511c-8b8b-171385756251:train:0/sampler_weights/policy-48d97b2e4af18028",
+      "state": "tinker://90dc9eef-b530-511c-8b8b-171385756251:train:0/weights/group-025"
+    }
+  },
+  "preserved_checkpoint25_state": "tinker://66159ad9-7819-5b8c-9941-232422674ca7:train:0/weights/group-025",
+  "primary_metric": "Mean paired difference in elite recall percentage points, checkpoint25 minus untrained",
+  "experimental_unit": "Fresh rollout seed paired across two fixed policies",
+  "primary_test": "Exact paired sign-flip test of summed integer elite-count differences, computed by dynamic programming over all2^80 label swaps; two-sided, ties included",
+  "alpha": 0.05,
+  "family_size": 1,
+  "significance_decision": "Improvement requires positive mean difference and primary two-sided p below0.05 after all80 complete pairs",
+  "assumptions": "Independent seed blocks and within-pair label exchangeability under the null. One environment and one trained checkpoint, not independent environments or independent RL training seeds.",
+  "selection_data_excluded": true,
+  "reserved_final16_seeds_excluded": true,
+  "multiplicity": "One checkpoint fixed before fresh data. The original selection looks are excluded. No other checkpoint is tested on these80 seeds. The original run final16 are separate descriptive/sanity results and are not used as a second chance to reverse this primary decision.",
+  "stopping": "Exactly80 complete pairs. No interim p-values, significance-based stopping, outcome-dependent sample-size changes or discarded protocol/output-limit failures. Infrastructure failures interrupt and resume the same seed/snapshot.",
+  "bootstrap_repetitions": 100000,
+  "bootstrap_seed": 2026120780,
+  "order": "40 baseline-first and40 checkpoint25-first pairs, deterministic shuffled order; four concurrent pairs, at most four model decisions in flight from this evaluation",
+  "sampling_settings": "Identical to frozen P2X3 parent; original provider/environment/common sources copied byte-identically; new seeds only",
+  "unchanged_main_run": true,
+  "audit_remains_paused": true,
+  "provider_route": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "references": [
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.permutation_test.html",
+    "https://www.itl.nist.gov/div898/handbook/prc/section2/prc222.htm"
+  ]
+}
