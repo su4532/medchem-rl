@@ -1,8 +1,0 @@
-{
-  "version": "multienv-separate10pct-astra-low-v1",
-  "requests": 1,
-  "upstream_response_sha256": "bc6156e0ba71bae00f07f18eda29e6990c5a0ea82213ca8b9333505062e89a3e",
-  "prior_hidden_reasoning": 0,
-  "text_unchanged": true,
-  "current_state_role": "developer"
-}

@@ -1,7 +1,0 @@
-{
-  "status": "PASS",
-  "fixture": "Known constant paired differences -25pp and +25pp with exact intervals",
-  "plot_png_svg_generated": true,
-  "fixture_outputs_discarded": true,
-  "live_model_calls": 0
-}

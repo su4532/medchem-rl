@@ -1,3 +1,0 @@
-# Versions exercised by the native PPO transport and offline tests.
-tinker==0.40.1
-torch==2.15.0

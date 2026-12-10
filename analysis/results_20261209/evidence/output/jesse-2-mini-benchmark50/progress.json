@@ -1,1 +1,0 @@
-{"phase":"interrupted","updated_at":1796855487.723616,"expected":50,"completed":49,"failures":{"bindingdb_patents_5193ad7a851c5a33__5ee7629f5b6a":{"error_type":"RuntimeError","detail":"Input fills the model context; no observation truncation allowed"}}}

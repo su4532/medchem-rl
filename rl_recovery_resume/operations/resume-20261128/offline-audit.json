@@ -1,8 +1,0 @@
-{
-  "status": "PASS",
-  "retry_observed_auth_and_network_failures": true,
-  "permanent_denial_not_retried": true,
-  "remaining_requests_identical_to_frozen_controller": true,
-  "requests": 9,
-  "training_milestone": 20
-}

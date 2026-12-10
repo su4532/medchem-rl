@@ -1,8 +1,0 @@
-{
-  "logical_turn": "/Users/linair23/Desktop/projects/medchem-llm/gepa_endpoint10_20261128/episodes/725ba9391f1f4ce91e0ad296dcb09f200523953b7ae3be30259c1744576952cb/turn-000",
-  "selected_attempt": "/Users/linair23/Desktop/projects/medchem-llm/gepa_endpoint10_20261128/operations/restart-20261130/qwen-attempts/47b2602b190fac4fe74a3289ad276ab436630b2032d19efb5c71f23a96d980a4/attempt-001",
-  "attempt_index": 1,
-  "request_sha256": "2fa368e7e464b85b60263779eb92b965a5bab36f4e9cfcfc412d4312580a08d5",
-  "finish_reason": "stop",
-  "new_generation_not_stream_resume": true
-}

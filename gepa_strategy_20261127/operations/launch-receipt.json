@@ -1,9 +1,0 @@
-{
-  "instance_id": "i-08d0721ee9322c332",
-  "status": "awaiting_ssm",
-  "instance_type": "g6e.2xlarge",
-  "compute_price_usd_per_hour": 2.24208,
-  "max_hours": 8,
-  "compute_ceiling_usd": 17.93664,
-  "reason": "g6e.xlarge unavailable in all four offered zones; same GPU and unchanged experiment settings"
-}

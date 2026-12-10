@@ -1,7 +1,0 @@
-{
-  "pid": 8819,
-  "max_wait_hours": 1,
-  "max_allocation_hours": 24,
-  "max_instance_type": "g7e.2xlarge",
-  "checkpoint_updates": 20
-}

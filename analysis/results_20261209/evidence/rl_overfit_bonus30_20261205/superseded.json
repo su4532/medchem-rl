@@ -1,6 +1,0 @@
-{
-  "status": "stopped_at_user_request",
-  "replacement": "P2X3, 196 compounds, 24 elites, 58 measurements, protein sequence included",
-  "requested_at": 1796542449.379776,
-  "preserved": "Frozen source/config, baseline, initial checkpoints and partial first training group"
-}

@@ -1,0 +1,15 @@
+{
+  "paper_revision": "a54c77c35dd949e3668568056522c997ca30d973",
+  "sha256": {
+    "adaptation-recall.pdf": "e9a8cd63101b168960749ec25cc986bb2ebbe07a17233a474cb10bf3a3079308",
+    "assay-feedback-shuffle.pdf": "c3ec32cb239588d19a6ca020bec05d2a00910631a6ccea3200b76248a643d28d",
+    "assay-memorization.pdf": "71b5775209c13d63caad1b88bc5da8ac9699f44d900e232ee01fc377e783ef75",
+    "astra-inkling-tlr9-structures.pdf": "5e9fd84f05d695cbcc4ff4f4353320b6a868c040889e7681b5b96d57620737eb",
+    "astra-inkling-tlr9-trajectory.pdf": "331981ff9bab575c033beda47c5b0c6dcd6e98515090c22bbe0e1f27701f9c4a",
+    "environment-overview.png": "0ecff81b101411f41e5582b4c163b31aa43c066258e4be3e1745380210e4d9e6",
+    "forced-sft-workflow.pdf": "5992faf63fd9161295f0537c8469035b5f6a66ba800aa66d93c40afff90f5dc3",
+    "main-benchmark-results.pdf": "7f8630536e3792e82b34b305ba82ee1bf9ef852618d3c78b73c197ba3ade1256",
+    "sft-then-rl.pdf": "275aa6e52df76fa99380e29739acbde79b7dfb4dd1a2fb7467c8c7490bcde228",
+    "trace-mechanism-five-cases.pdf": "24b27bbb6f13fb6e7c6dea2a1c0e00309341c7d8f8fd3cbc58cc330adf19a669"
+  }
+}

@@ -1,5 +1,0 @@
-{
-  "type": "KeyError",
-  "message": "'content'",
-  "live_incomplete_attempts": "Inspect existing started.json/SDK receipts before resuming; no blind retries."
-}

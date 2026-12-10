@@ -1,9 +1,0 @@
-{
-  "status": "verified",
-  "verified_at": "2026-11-27T01:21:51.428392+00:00",
-  "archive_sha256": "0b39c26a6bef12ab1310cb44d216806f2f33b062aa5f363a8021b2b2b1123f60",
-  "verified_files": 2771,
-  "results_directory": "/Users/linair23/Desktop/projects/medchem-llm/rl_elite_precision/results",
-  "preserved_progress_directory": "/Users/linair23/Desktop/projects/medchem-llm/rl_elite_precision/operations/progress-results-before-snapshot-20261127T012135Z",
-  "frozen_snapshot_directory": "/Users/linair23/Desktop/projects/medchem-llm/rl_elite_precision/artifacts/snapshot-20261127T012135Z"
-}

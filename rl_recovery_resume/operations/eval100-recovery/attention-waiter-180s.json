@@ -1,5 +1,0 @@
-{
-  "type": "TimeoutExpired",
-  "error": "Command '['aws', 'ec2', 'wait', 'instance-terminated', '--instance-ids', 'i-00273705f2e187c6f']' timed out after 180 seconds",
-  "at": 1795931623.752894
-}

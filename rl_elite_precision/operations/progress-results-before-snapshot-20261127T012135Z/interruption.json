@@ -1,5 +1,0 @@
-{
-  "type": "RuntimeError",
-  "error": "Sampling/teacher-forcing likelihood mismatch exceeded audit tolerance",
-  "completed_groups": 11
-}

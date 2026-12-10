@@ -1,5 +1,0 @@
-{
-  "type": "RequestFailedError",
-  "reason": "Request failed: This Session has been marked as expired due to lack of heartbeat activity. for self.request_id='90dc9eef-b530-511c-8b8b-171385756251:train:0:278' and expected type self.model_cls=<class 'tinker.ForwardBackwardOutput'>",
-  "updated_at": 1796696956.08707
-}

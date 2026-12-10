@@ -1,6 +1,0 @@
-{
-  "operations/status_remote.py": "70a68e962aefa0e3dc5b3a5f2bcaa6005b2516ea47f2e5d27e6f8132c1aed010",
-  "operations/resume-20261127-fp32/worker_observed.py": "5f8a9ea49dfcb80532eed3975471806e4560251e5698805817afc56d64e52730",
-  "operations/resume-20261127-fp32/controller_resilient.py": "0beb62aea8dcc9ae35de67c7ad93aa11deb9b843b365b8e4767819be4c76f1d0",
-  "operations/resume-20261127-fp32/run.sh": "98be97b4cc3cb88d3e00853b7f722a4bc14df7b600b6c227a572b43c500a7512"
-}

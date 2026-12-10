@@ -54,7 +54,7 @@ Implemented paired-world tests change unpurchased outcomes while checking that
 the public observation and legal actions remain invariant until purchase. A
 deliberately leaky control must fail that check, and buying the altered result
 must change the observation. Independent replay checks acquired outcomes and
-budgets. The [saved ten-environment validation](../output/multienv-v1-20261130/validation.json)
+budgets. The [saved ten-environment validation](https://github.com/su4532/medchem-rl/blob/archive/pre-presentation-main-20261210/output/multienv-v1-20261130/validation.json)
 records those checks and legal oracle recoveries for its six certifiable cases.
 These checks establish the tested disclosure behavior, not absence of every
 statistical or model-memory cue.
@@ -88,7 +88,7 @@ globally applied "larger is better" rule.
 Censored values remain intervals. Membership is certified only when it holds
 for every value consistent with the bounds. Possible membership is reported
 separately; compatible bounds are intersected and conflicting measurements are
-quarantined instead of averaged. See [multienv's exact ranking definition](../multienv/README.md).
+quarantined instead of averaged. See [multienv's exact ranking definition](https://github.com/su4532/medchem-rl/blob/archive/pre-presentation-main-20261210/multienv/README.md).
 
 The frozen ten-environment panel contains six nonempty certified intersections,
 three censoring-unresolved cases and one empty possible intersection among

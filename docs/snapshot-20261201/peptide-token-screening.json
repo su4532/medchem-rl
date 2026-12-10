@@ -1,8 +1,0 @@
-{
-  "source": "research/2026-11-13-peptide-datasets-10FjIl/round-1/researcher-immune/raw/NetMHCIIpan4.3-training.tar.gz",
-  "source_sha256": "b3602edd48fd34a2d4dcd574bea7781bb75c50f9f4dbc3a2d7178301b735c521",
-  "archive_members_screened": 12,
-  "peptide_sequence_pattern_matches": 21,
-  "findings": [],
-  "method": "AWS-ID-shaped amino acid strings accepted only within the peptide column of peptide/numeric-assay training rows; all other fields, formats and known credential bytes screened."
-}

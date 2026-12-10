@@ -11,4 +11,4 @@
 
 These are descriptive scores, not a paired significance claim. The remaining canonical roster is recorded separately and has uneven seed-3 coverage in this snapshot. Do not pool it into this complete, fixed panel.
 
-See [per-episode counts and budgets](canonical50-episodes.csv), [panel definition](evidence/medchem-rl/output/canonical-frontier30-largest50-20261208/panel.private.json), and [verification](verification.json).
+See [per-episode counts and budgets](canonical50-episodes.csv), [panel definition](evidence/medchem-rl/output/canonical-frontier30-largest50-20261208/panel.private.json), and [snapshot verification](https://github.com/su4532/medchem-rl/blob/archive/pre-presentation-main-20261210/analysis/results_20261209/verification.json).

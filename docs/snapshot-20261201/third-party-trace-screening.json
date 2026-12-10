@@ -1,7 +1,0 @@
-{
-  "source": "research/2026-10-27-halmos-ktkx438x/code-inventory/BOReasoning-raw-sample/results_ablation2x2/tripeptide/agent-gpt-5-4-2026-03-05-default-context-none/trace_bank.jsonl",
-  "source_sha256": "44e0b876f0fe0f566053cbef6815e7d6973f1ef567aab621b32a67363242f7e6",
-  "opaque_encrypted_values": 625,
-  "findings": [],
-  "method": "Screen remaining data after masking encrypted_content and exact duplicate representations of those opaque values; original bytes remain unchanged."
-}

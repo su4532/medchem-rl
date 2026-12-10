@@ -1,8 +1,0 @@
-{
-  "version": "multienv-separate50pct-until-joint-v1",
-  "requests": 1,
-  "upstream_response_sha256": "1c7d2b100e4a1e9377f2f6ed2d87cf4a3e67b5da8f9c45d12933eb9ac4f8edf7",
-  "prior_hidden_reasoning": 0,
-  "text_unchanged": true,
-  "current_state_role": "developer"
-}

@@ -1,5 +1,0 @@
-{
-  "records": 49,
-  "exact_prompt_token_replay": "passed",
-  "context_reset_and_environment_replay": "passed"
-}
