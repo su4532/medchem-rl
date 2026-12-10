@@ -1,0 +1,23 @@
+{
+  "status": "interrupted",
+  "updated": 1796842114.2771,
+  "pid": 71422,
+  "expected_episodes": 150,
+  "terminal_episodes": 96,
+  "by_permutation": {
+    "1": 50,
+    "2": 46,
+    "3": 0
+  },
+  "policy_failures": 0,
+  "committed_calls": 9515,
+  "active": [],
+  "free_gib": 4.735492706298828,
+  "failures": {
+    "2:bindingdb_patents_495c736f1aa39a25__d3affc07c7e6": "Incomplete SDK response; preserve as infrastructure interruption",
+    "2:bindingdb_patents_6b94b477e47e69f7__cdbd538f57d7": "Incomplete SDK response; preserve as infrastructure interruption",
+    "2:bindingdb_patents_324aa3b0f31f665c__6c65cb677d3b": "Incomplete SDK response; preserve as infrastructure interruption",
+    "2:bindingdb_patents_629164d6b1a64627__8706672c487b": "Incomplete SDK response; preserve as infrastructure interruption"
+  },
+  "started": 1796819974.8233652
+}

@@ -1,0 +1,13 @@
+Luna High versus Luna Low · one hop at 30% assay budget
+
+Status: complete · 80/80 new rollouts
+20 matched environments and four independent repeats at 30%.
+Elite recall is the percentage of all exact elites recovered. Budget includes the supplied start.
+Starting recall was 0% in all 20 environments. Policy failures count with the recall achieved.
+
+Interface | Budget | Low recall % | High recall % | High minus Low pp [95% CI]
+onehop | 30% | 33.76 | 37.44 | +3.67 [-3.54, +10.77]
+
+The 95% intervals use 50,000 paired environment bootstrap resamples.
+The intervals reflect across-environment variation in the difference between repeat means.
+See comparison.json for per-environment denominators, budget use, and policy failures.

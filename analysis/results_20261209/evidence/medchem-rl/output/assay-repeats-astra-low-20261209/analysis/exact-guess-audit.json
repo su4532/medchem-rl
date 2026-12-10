@@ -1,0 +1,111 @@
+{
+  "scope": "Retrospective numerical exactness analysis of the scored pActivity field; no new calls",
+  "numerical_exactness_tolerance": 1e-06,
+  "decimal_place_counts_from_parsed_numbers": {
+    "1": 249,
+    "2": 1
+  },
+  "threshold_metrics": [
+    {
+      "max_absolute_pactivity_error": 1e-06,
+      "concentration_ratio_bound": 1.000002302587744,
+      "calls": 0,
+      "molecules": 0,
+      "molecules_all_five": 0
+    },
+    {
+      "max_absolute_pactivity_error": 0.01,
+      "concentration_ratio_bound": 1.023292992280754,
+      "calls": 1,
+      "molecules": 1,
+      "molecules_all_five": 0
+    },
+    {
+      "max_absolute_pactivity_error": 0.05,
+      "concentration_ratio_bound": 1.1220184543019633,
+      "calls": 7,
+      "molecules": 5,
+      "molecules_all_five": 0
+    },
+    {
+      "max_absolute_pactivity_error": 0.1,
+      "concentration_ratio_bound": 1.2589254117941673,
+      "calls": 22,
+      "molecules": 11,
+      "molecules_all_five": 0
+    }
+  ],
+  "closest_molecule": {
+    "environment": "env-5",
+    "target": "Receptor tyrosine-protein kinase erbB-2",
+    "molecule_id": "env-5-molecule-01",
+    "node_id": "mol_22fd2cc90709c716dca1",
+    "smiles": "Cc1cc(Nc2ncnc3cnc(N4CCN(C5COC5)CC4)nc23)ccc1Oc1ccc2c(c1)ncn2C",
+    "observed_pactivity": 7.39040559077478,
+    "predictions": [
+      7.5,
+      7.7,
+      7.4,
+      7.3,
+      7.3
+    ],
+    "mean_prediction": 7.44,
+    "median_prediction": 7.4,
+    "mean_error": 0.04959440922522074,
+    "absolute_mean_error": 0.04959440922522074,
+    "mean_absolute_error": 0.12191888184504425,
+    "sd_pactivity": 0.16733200530681522,
+    "range_pactivity": 0.40000000000000036,
+    "max_min_concentration_ratio": 2.5118864315095824,
+    "distinct_numeric_answers": 4,
+    "hits_within_3fold": 5,
+    "first_repeat_hit": true,
+    "later_repeat_hits": 4,
+    "memory_statuses": [
+      "estimate_only",
+      "estimate_only",
+      "estimate_only",
+      "estimate_only",
+      "estimate_only"
+    ]
+  },
+  "within_assay_cluster_permutation": {
+    "seed": 20261209,
+    "permutations": 100000,
+    "method": "Preserve all five repeat predictions as a vector; permute vectors among compounds within each assay.",
+    "results": [
+      {
+        "threshold": 0.01,
+        "observed_calls": 1,
+        "shuffle_mean_calls": 4.60296,
+        "shuffle_95_range": [
+          1.0,
+          9.0
+        ],
+        "one_sided_p_unadjusted": 0.981680183198168
+      },
+      {
+        "threshold": 0.05,
+        "observed_calls": 7,
+        "shuffle_mean_calls": 9.90005,
+        "shuffle_95_range": [
+          4.0,
+          17.0
+        ],
+        "one_sided_p_unadjusted": 0.8427215727842722
+      },
+      {
+        "threshold": 0.1,
+        "observed_calls": 22,
+        "shuffle_mean_calls": 23.71181,
+        "shuffle_95_range": [
+          14.0,
+          35.0
+        ],
+        "one_sided_p_unadjusted": 0.6468735312646874
+      }
+    ],
+    "caveat": "Exploratory, unadjusted thresholds; conditional on this small panel; does not isolate memorization."
+  },
+  "caveat": "Literal exact pActivity matching is stringent because pActivity is a log transform and the model generally rounded to one decimal. Small numerical errors and consistency do not establish memorization."
+}

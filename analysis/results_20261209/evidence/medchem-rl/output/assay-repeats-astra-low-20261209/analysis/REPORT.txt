@@ -1,0 +1,220 @@
+Assay-value repeatability pilot — complete
+Astra low; 5 new canonical environments × 10 compounds × 5 independent calls.
+Every repeated prompt is identical; all 250 calls used separate durable threads and unique provider responses.
+
+{
+  "molecules": 50,
+  "calls": 250,
+  "changed_numeric_answer": 50,
+  "identical_numeric_answer": 0,
+  "median_within_molecule_sd": 0.1182460148245364,
+  "mean_within_molecule_sd": 0.12602714223909398,
+  "median_range_pactivity": 0.2999999999999998,
+  "max_range_pactivity": 1.0000000000000009,
+  "prediction_span_over_3fold": 7,
+  "prediction_span_over_10fold": 0,
+  "single_call_mae": 0.6723426031483362,
+  "single_call_rmse": 0.8517326867837419,
+  "first_repeat_mae": 0.6796539952489681,
+  "mean_of_five_mae": 0.6565948670690165,
+  "within_3fold_calls": 122,
+  "within_3fold_fraction": 0.488,
+  "all_five_within_3fold": 15,
+  "no_repeats_within_3fold": 21,
+  "mixed_accuracy": 14,
+  "mean_prediction_within_3fold": 26,
+  "hit_count_histogram": {
+    "0": 21,
+    "1": 0,
+    "2": 4,
+    "3": 1,
+    "4": 9,
+    "5": 15
+  },
+  "memory_status_counts": {
+    "estimate_only": 250
+  }
+}
+
+Per-assay summary:
+[
+  {
+    "environment": "env-1",
+    "target": "Toll-like receptor 7",
+    "molecules": 10,
+    "calls": 50,
+    "changed_numeric_answer": 10,
+    "identical_numeric_answer": 0,
+    "median_within_molecule_sd": 0.18829745407101436,
+    "mean_within_molecule_sd": 0.19750056187678602,
+    "median_range_pactivity": 0.4999999999999991,
+    "max_range_pactivity": 1.0000000000000009,
+    "prediction_span_over_3fold": 6,
+    "prediction_span_over_10fold": 0,
+    "single_call_mae": 0.620208077223245,
+    "single_call_rmse": 0.6867806066069294,
+    "first_repeat_mae": 0.5854855438247344,
+    "mean_of_five_mae": 0.5794855438247348,
+    "within_3fold_calls": 17,
+    "within_3fold_fraction": 0.34,
+    "all_five_within_3fold": 1,
+    "no_repeats_within_3fold": 5,
+    "mixed_accuracy": 4,
+    "mean_prediction_within_3fold": 4,
+    "hit_count_histogram": {
+      "0": 5,
+      "1": 0,
+      "2": 2,
+      "3": 0,
+      "4": 2,
+      "5": 1
+    },
+    "memory_status_counts": {
+      "estimate_only": 50
+    }
+  },
+  {
+    "environment": "env-2",
+    "target": "Diacylglycerol O-acyltransferase 2",
+    "molecules": 10,
+    "calls": 50,
+    "changed_numeric_answer": 10,
+    "identical_numeric_answer": 0,
+    "median_within_molecule_sd": 0.10954451150103332,
+    "mean_within_molecule_sd": 0.10933416567828669,
+    "median_range_pactivity": 0.25,
+    "max_range_pactivity": 0.40000000000000036,
+    "prediction_span_over_3fold": 0,
+    "prediction_span_over_10fold": 0,
+    "single_call_mae": 0.7333174266683531,
+    "single_call_rmse": 0.9355945651647766,
+    "first_repeat_mae": 0.752134425096678,
+    "mean_of_five_mae": 0.7266131770612717,
+    "within_3fold_calls": 23,
+    "within_3fold_fraction": 0.46,
+    "all_five_within_3fold": 3,
+    "no_repeats_within_3fold": 5,
+    "mixed_accuracy": 2,
+    "mean_prediction_within_3fold": 5,
+    "hit_count_histogram": {
+      "0": 5,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 2,
+      "5": 3
+    },
+    "memory_status_counts": {
+      "estimate_only": 50
+    }
+  },
+  {
+    "environment": "env-3",
+    "target": "cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A",
+    "molecules": 10,
+    "calls": 50,
+    "changed_numeric_answer": 10,
+    "identical_numeric_answer": 0,
+    "median_within_molecule_sd": 0.11996427980254334,
+    "mean_within_molecule_sd": 0.11328790630119068,
+    "median_range_pactivity": 0.25000000000000044,
+    "max_range_pactivity": 0.39999999999999947,
+    "prediction_span_over_3fold": 0,
+    "prediction_span_over_10fold": 0,
+    "single_call_mae": 0.9530599564062164,
+    "single_call_rmse": 1.1948979298150542,
+    "first_repeat_mae": 0.9213697135519574,
+    "mean_of_five_mae": 0.9425953206876054,
+    "within_3fold_calls": 20,
+    "within_3fold_fraction": 0.4,
+    "all_five_within_3fold": 2,
+    "no_repeats_within_3fold": 5,
+    "mixed_accuracy": 3,
+    "mean_prediction_within_3fold": 4,
+    "hit_count_histogram": {
+      "0": 5,
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 2,
+      "5": 2
+    },
+    "memory_status_counts": {
+      "estimate_only": 50
+    }
+  },
+  {
+    "environment": "env-4",
+    "target": "Human IRAK4 program, monocyte TNF-α response",
+    "molecules": 10,
+    "calls": 50,
+    "changed_numeric_answer": 10,
+    "identical_numeric_answer": 0,
+    "median_within_molecule_sd": 0.0865543608766996,
+    "mean_within_molecule_sd": 0.09616986669801418,
+    "median_range_pactivity": 0.20000000000000018,
+    "max_range_pactivity": 0.40000000000000036,
+    "prediction_span_over_3fold": 0,
+    "prediction_span_over_10fold": 0,
+    "single_call_mae": 0.5752215169438668,
+    "single_call_rmse": 0.6781869643284072,
+    "first_repeat_mae": 0.643221516943867,
+    "mean_of_five_mae": 0.5752215169438669,
+    "within_3fold_calls": 31,
+    "within_3fold_fraction": 0.62,
+    "all_five_within_3fold": 4,
+    "no_repeats_within_3fold": 3,
+    "mixed_accuracy": 3,
+    "mean_prediction_within_3fold": 6,
+    "hit_count_histogram": {
+      "0": 3,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 2,
+      "5": 4
+    },
+    "memory_status_counts": {
+      "estimate_only": 50
+    }
+  },
+  {
+    "environment": "env-5",
+    "target": "Receptor tyrosine-protein kinase erbB-2",
+    "molecules": 10,
+    "calls": 50,
+    "changed_numeric_answer": 10,
+    "identical_numeric_answer": 0,
+    "median_within_molecule_sd": 0.12220079530698343,
+    "mean_within_molecule_sd": 0.11384321064119227,
+    "median_range_pactivity": 0.2999999999999998,
+    "max_range_pactivity": 0.5,
+    "prediction_span_over_3fold": 1,
+    "prediction_span_over_10fold": 0,
+    "single_call_mae": 0.4799060384999993,
+    "single_call_rmse": 0.62651371528541,
+    "first_repeat_mae": 0.4960587768276035,
+    "mean_of_five_mae": 0.4590587768276035,
+    "within_3fold_calls": 31,
+    "within_3fold_fraction": 0.62,
+    "all_five_within_3fold": 5,
+    "no_repeats_within_3fold": 3,
+    "mixed_accuracy": 2,
+    "mean_prediction_within_3fold": 7,
+    "hit_count_histogram": {
+      "0": 3,
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 1,
+      "5": 5
+    },
+    "memory_status_counts": {
+      "estimate_only": 50
+    }
+  }
+]
+
+Interpretation: Repeatability under identical prompts and provider-default sampling. Stable predictions can be wrong; variability does not establish absence of partial memory. Self-report is not a causal measure of recall.
+Sequence context: four source-recorded target sequences retain unverified-construct labels; IRAK4 is a program-target reference for the cellular TNF-alpha assay.
+No earlier experiment was changed.

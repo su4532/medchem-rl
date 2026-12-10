@@ -1,0 +1,23 @@
+{
+  "initial_checkpoint": "tinker://101666de-800a-54e8-9c09-d4743a966182:train:0/weights/initial",
+  "checkpoint": "tinker://101666de-800a-54e8-9c09-d4743a966182:train:0/weights/group-002",
+  "completed_groups": 2,
+  "updates": 2,
+  "phase": "training",
+  "updated_at": 1796550082.6278348,
+  "baseline": {
+    "episodes": 8,
+    "elite_recall_percent": 54.166666666666664,
+    "starting_elite_recall_percent": 0.0,
+    "training_reward": 0.5899521251828954,
+    "elite_training_reward": 0.5416666666666666,
+    "auxiliary_reward": 0.04828545851622873,
+    "pactivity_gain": 2.479568813203004,
+    "elite_recovered": 13,
+    "measurements": 56.75,
+    "terminations": {
+      "budget_exhausted": 7,
+      "output_limit": 1
+    }
+  }
+}

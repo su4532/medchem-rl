@@ -1,0 +1,15 @@
+{
+  "status": "running",
+  "time": 1796881296.920894,
+  "expected_environments": 20,
+  "expected_rollouts": 40,
+  "completed_by_condition": {
+    "optimal": 0,
+    "control": 0
+  },
+  "paired_environments": 0,
+  "states": {
+    "optimal": "running",
+    "control": "running"
+  }
+}

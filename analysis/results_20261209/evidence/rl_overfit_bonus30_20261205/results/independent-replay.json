@@ -1,0 +1,47 @@
+{
+  "status": "pass",
+  "completed_episodes": 8,
+  "results": [
+    {
+      "path": "results/evaluations/base-selection/sample-00",
+      "measurements": 50,
+      "elite_recall_percent": 40.0
+    },
+    {
+      "path": "results/evaluations/base-selection/sample-01",
+      "measurements": 50,
+      "elite_recall_percent": 20.0
+    },
+    {
+      "path": "results/evaluations/base-selection/sample-02",
+      "measurements": 50,
+      "elite_recall_percent": 40.0
+    },
+    {
+      "path": "results/evaluations/base-selection/sample-03",
+      "measurements": 50,
+      "elite_recall_percent": 20.0
+    },
+    {
+      "path": "results/evaluations/base-selection/sample-04",
+      "measurements": 50,
+      "elite_recall_percent": 40.0
+    },
+    {
+      "path": "results/evaluations/base-selection/sample-05",
+      "measurements": 50,
+      "elite_recall_percent": 20.0
+    },
+    {
+      "path": "results/evaluations/base-selection/sample-06",
+      "measurements": 50,
+      "elite_recall_percent": 20.0
+    },
+    {
+      "path": "results/evaluations/base-selection/sample-07",
+      "measurements": 50,
+      "elite_recall_percent": 40.0
+    }
+  ],
+  "scope": "Independent graph-distance, distinct acquisition, reward decomposition and elite-count replay; incomplete episodes excluded."
+}

@@ -1,0 +1,16 @@
+{
+  "status": "held",
+  "model": "claude-opus-5",
+  "seed": 1,
+  "pid": 69558,
+  "total": 15,
+  "finished": 12,
+  "refused": 0,
+  "quota_hold": null,
+  "failures": {
+    "bindingdb_patents_13c7abdaa3acdbb9__4ba8c7265577": "RuntimeError: Claude assistant error or model mismatch: server_error, <synthetic>",
+    "bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8": "RuntimeError: Claude assistant error or model mismatch: server_error, <synthetic>",
+    "bindingdb_patents_0b928afb02e3f901__a7f9f974e714": "RuntimeError: Claude assistant error or model mismatch: server_error, <synthetic>"
+  },
+  "time": 1796789729.057025
+}

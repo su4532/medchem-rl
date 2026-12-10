@@ -1,0 +1,88 @@
+{
+  "source_report_sha256": "1387931ded0761aeff292273a251cd6cacd66a2ebcb16c5455c6ed921c00acff",
+  "zero_definition": "abs(advantage) <= 1e-08; exact zero counts also reported",
+  "scope": "Same 25 saved training groups (updates 3..27), 200 rollouts, common-active assay indices only. One value per rollout per assay; branch/selection/correction calls are not duplicated. Reward, gamma=1, no scaling, and leave-one-out baseline held fixed.",
+  "all_25_groups": {
+    "terminal": {
+      "zero_individual_advantages": 0,
+      "individual_advantages": 8936,
+      "zero_individual_percent": 0.0,
+      "all_eight_zero_assay_steps": 0,
+      "assay_steps": 1117,
+      "all_eight_zero_assay_steps_percent": 0.0,
+      "entire_training_groups_all_zero": 0,
+      "training_groups": 25,
+      "exactly_zero_individual_advantages": 0,
+      "all_eight_zero_step_details": []
+    },
+    "reward_to_go": {
+      "zero_individual_advantages": 43,
+      "individual_advantages": 8936,
+      "zero_individual_percent": 0.4811996418979409,
+      "all_eight_zero_assay_steps": 2,
+      "assay_steps": 1117,
+      "all_eight_zero_assay_steps_percent": 0.17905102954341987,
+      "entire_training_groups_all_zero": 0,
+      "training_groups": 25,
+      "exactly_zero_individual_advantages": 43,
+      "all_eight_zero_step_details": [
+        {
+          "group": "group-005",
+          "optimizer_update": 6,
+          "new_assay_decision_1based": 57,
+          "advantages": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "group": "group-022",
+          "optimizer_update": 23,
+          "new_assay_decision_1based": 57,
+          "advantages": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "update_25": {
+    "terminal": {
+      "zero_individual_advantages": 0,
+      "individual_advantages": 456,
+      "zero_individual_percent": 0.0,
+      "all_eight_zero_assay_steps": 0,
+      "assay_steps": 57,
+      "all_eight_zero_assay_steps_percent": 0.0,
+      "entire_training_groups_all_zero": 0,
+      "training_groups": 1,
+      "exactly_zero_individual_advantages": 0,
+      "all_eight_zero_step_details": []
+    },
+    "reward_to_go": {
+      "zero_individual_advantages": 5,
+      "individual_advantages": 456,
+      "zero_individual_percent": 1.0964912280701755,
+      "all_eight_zero_assay_steps": 0,
+      "assay_steps": 57,
+      "all_eight_zero_assay_steps_percent": 0.0,
+      "entire_training_groups_all_zero": 0,
+      "training_groups": 1,
+      "exactly_zero_individual_advantages": 5,
+      "all_eight_zero_step_details": []
+    }
+  }
+}

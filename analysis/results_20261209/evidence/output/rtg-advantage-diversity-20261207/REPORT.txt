@@ -1,0 +1,39 @@
+REWARD-TO-GO ADVANTAGE COUNTERFACTUAL
+
+Same saved rollouts, reward (elite recall increments plus potency bonus),
+gamma=1, leave-one-out baseline, and no standard-deviation normalization.
+Only credit assignment changes. One value per rollout per assay index.
+
+FOCAL: GROUP-024, USED FOR OPTIMIZER UPDATE 25
+8 rollouts; all completed all 57 new assays (58 measurements including start).
+Mean temporal SD within rollout: 0.000000 -> 0.079813.
+Rollouts with both positive and negative advantages: 0/8 -> 6/8.
+Distinct advantage values per rollout (tolerance 1e-08):
+  Whole episode: [1, 1, 1, 1, 1, 1, 1, 1]
+  Reward-to-go: [51, 48, 49, 49, 50, 48, 48, 47]
+Mean distinct values among eight rollouts per assay: 6.000 -> 6.614.
+Mean across-rollout SD: 0.201931 -> 0.156933 (-22.3%).
+
+ALL 25 NEW COMMITTED GROUPS (200 ROLLOUTS), UPDATES 3..27
+Mean across-rollout SD: 0.189328 -> 0.168004 (-11.3%).
+Groups with increased/decreased SD: 7/18.
+Mean within-rollout temporal SD: 0 -> 0.061841.
+Rollouts with both signs: 0/200 -> 117/200.
+Mean distinct values among eight rollouts per assay: 6.480 -> 6.998.
+Full-budget-only sensitivity (11 groups): across-rollout SD changes -22.0%.
+
+VALIDATION
+Replayed 22149 saved training turns using the frozen credit.py.
+Maximum absolute error against actual saved RTG advantages: 0.
+Input roster and file checksums frozen in inputs.json. All comparison invariants passed.
+
+INTERPRETATION
+RTG supplies time-specific credit: a rollout can be above the group on total
+reward yet below it on remaining reward later. This creates within-rollout
+advantage variation and can separate equal-total-reward rollouts by reward timing.
+It did not increase average dispersion across rollouts in these saved groups.
+This does not demonstrate improved learning, exploration, gradient quality, or
+elite recall. That requires a controlled RTG/no-RTG training ablation evaluated
+on held-fixed paired seeds. No new training or model calls were made here.
+
+Reproduce: pilot/.venv/bin/python output/rtg-advantage-diversity-20261207/analyze.py

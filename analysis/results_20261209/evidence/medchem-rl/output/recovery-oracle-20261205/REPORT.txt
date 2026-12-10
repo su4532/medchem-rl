@@ -1,0 +1,16 @@
+Theoretical optimal elite recall under the original graph and assay rules
+
+200/200 exact optima certified and replayed; all 4,000 model/random rollouts checked below their corresponding oracle.
+Perfect-information oracles know labels in advance; start assay counts toward the fixed allowance.
+The graph-free assay-only ceiling is recorded separately; it is not the plotted graph-constrained optimum.
+
+Assay budget | One-hop optimal recall % | Multihop optimal recall % | Graph-free assay-only ceiling %
+5% | 50.7253 | 77.0133 | 82.8889
+10% | 85.1168 | 93.1905 | 93.3518
+20% | 96.2097 | 97.0161 | 97.1774
+30% | 98.7500 | 98.9062 | 98.9062
+50% | 100.0000 | 100.0000 | 100.0000
+
+Exact labels within log10(3) of the exact pool best, inclusive at 1e-10; censored values excluded.
+Rooted selections, legal complete acquisition trajectories, objective bounds and source hashes are retained in cases/ and oracle-results.json.
+Original benchmark records and model prompts have not been modified.

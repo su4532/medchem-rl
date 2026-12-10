@@ -1,0 +1,140 @@
+{
+  "assays": 6,
+  "paired_seeds": [
+    847640000,
+    847640001,
+    847640002,
+    847640003,
+    847640004,
+    847640005,
+    847640006,
+    847640007
+  ],
+  "fresh_seeds": [
+    847660000,
+    847660001,
+    847660002,
+    847660003,
+    847660004,
+    847660005,
+    847660006,
+    847660007
+  ],
+  "histories": {
+    "history-1": {
+      "split": "train",
+      "remaining_elites": 12,
+      "starting_elites": 4,
+      "legal_frontier": 40,
+      "legal_elite_only_witness": [
+        60,
+        68,
+        79,
+        245,
+        283,
+        177
+      ],
+      "confirmed_recoverable": 6,
+      "prompt_tokens": 5963
+    },
+    "history-2": {
+      "split": "train",
+      "remaining_elites": 10,
+      "starting_elites": 6,
+      "legal_frontier": 58,
+      "legal_elite_only_witness": [
+        60,
+        79,
+        229,
+        245,
+        283,
+        177
+      ],
+      "confirmed_recoverable": 6,
+      "prompt_tokens": 8223
+    },
+    "history-3": {
+      "split": "train",
+      "remaining_elites": 9,
+      "starting_elites": 7,
+      "legal_frontier": 57,
+      "legal_elite_only_witness": [
+        60,
+        79,
+        245,
+        283,
+        177,
+        388
+      ],
+      "confirmed_recoverable": 6,
+      "prompt_tokens": 8281
+    },
+    "history-4": {
+      "split": "eval_only",
+      "remaining_elites": 3,
+      "starting_elites": 13,
+      "legal_frontier": 171,
+      "legal_elite_only_witness": [
+        79,
+        177,
+        275
+      ],
+      "confirmed_recoverable": 3,
+      "prompt_tokens": 19670
+    }
+  },
+  "frozen_parent_manifest": "949a5c96f47e9f3df5c8dcec7f6322bf9e0b4915d22ee538519829c5d78c81d5",
+  "frozen_baseline_sha256": "e0c23ed4dcdabd712ed38634fad0ae291254096b9890fa98c72c99b538456d53",
+  "pilot_sha256": "988284e6f79964657b4639a314bc4c10eb85bc939de7d57678b487ec0361a980",
+  "config": {
+    "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+    "group_size": 8,
+    "rank": 8,
+    "seed": 84761112,
+    "train_mlp": true,
+    "train_attn": true,
+    "train_unembed": false,
+    "learning_rate": 3e-05,
+    "adam_beta1": 0.9,
+    "adam_beta2": 0.999,
+    "adam_eps": 1e-08,
+    "weight_decay": 0.0,
+    "grad_clip_norm": 1.0,
+    "clip": 0.2,
+    "loss_divisor": 16384,
+    "backward_token_budget": 131072,
+    "backward_max_records": 24,
+    "effort": 0.05,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": -1,
+    "max_new_tokens": 4096,
+    "max_sequence_tokens": 65536,
+    "contract": "elite_recall",
+    "target_updates": 30,
+    "max_groups": 54,
+    "eval_checkpoints": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "new_assays": 3,
+    "eval_seeds": [
+      847640000,
+      847640001,
+      847640002,
+      847640003,
+      847640004,
+      847640005,
+      847640006,
+      847640007
+    ],
+    "training_seed_base": 847650000,
+    "operation_timeout_seconds": 3600,
+    "auxiliary_progress_weight": 0.0,
+    "display_name": "RORgamma six-assay base Inkling pilot",
+    "checkpoint_keep_latest": 1
+  },
+  "concurrency": 8
+}

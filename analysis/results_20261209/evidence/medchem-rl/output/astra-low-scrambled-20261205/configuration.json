@@ -1,0 +1,80 @@
+{
+  "protocol": "astra-low-scrambled-feedback-dual-score-50pct-20261205-v1",
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "budgets_percent": [
+    50
+  ],
+  "targets": 20,
+  "repeats": 4,
+  "episodes": 80,
+  "concurrency": 8,
+  "request_interval_seconds": 1.0,
+  "explicit_429_backoff_seconds": 60,
+  "max_calls": 16000,
+  "wall_hours": 96,
+  "sample_timeout_seconds": 1100,
+  "primary_metric": "shuffled_world.elite_recall_percent",
+  "secondary_metric": "true_world.elite_recall_percent",
+  "comparator_files_sha256": {
+    "baseline.private.json": "039a12f9fba6e8e6b323ca1226899e4708f8762e8ccae48afa1ee23d7c34cfb7",
+    "random-control.private.json": "7eca330351a4522e3e2fd31bcdd32c2605112f324e8a185665db7a9e654c2fda"
+  },
+  "permutation_seed": 20261205,
+  "permutations_sha256": "8ba24fef46a4519f9d626a3c9c2fdb8690fad6fa3ea9bc0c679e8ce42970098a",
+  "permutation_scope": "One fixed uniform permutation of complete non-start assay records per environment, shared across repeats",
+  "protein_sequence_context": false,
+  "context_choice": "Matched historical control: shuffle feedback only; preserve the existing public target and assay context",
+  "matched_true_feedback_runs": [
+    "astra-low-budget-20261204-v3"
+  ],
+  "disk_headroom_gate_bytes": 4294967296,
+  "aggregation": "Equal environment weighting after equal repeat weighting",
+  "budget_rule": "floor(percent*N/100) total measurements including the one supplied start",
+  "parent_inkling_run": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/inkling-recovery-sweep-20261204-v2",
+  "source_manifest_sha256": "a13182cf1735434c652dfe156cec9f5c43af689010982e7751883d3e688963c7",
+  "selection": "Exact same 20 environments, starts, ID keys and display ordering as the completed Inkling sweep",
+  "provider_sampling_seed": null,
+  "repeat_identifiers": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "inference": "Official openai-codex AsyncCodex; gpt-6-astra low; fresh persistent thread per decision attempt; no tools or inherited instructions",
+  "completion_limit": "Provider default; SDK turn interface exposes no completion-token parameter; no input truncation or compaction",
+  "history": "Full acquired ledger and one saved prospective rationale per prior accepted decision; no replayed reasoning",
+  "failure_policy": "Three invalid actions end that episode with its measured recovery; uncertain requests stay incomplete and are not duplicated",
+  "sdk_version": "0.168.0",
+  "source_files": {
+    "source/analysis.py": "ff7bf053b6473d0c3cb21a01efd2eb9d1788ce87f9118ac945922b8edfa59562",
+    "source/controls.py": "6cce5de9d258117075170bcf17fc7ac5c344fd33b0fc7430c11745d251c9fefb",
+    "source/environment.py": "2c25e20eeeca5beeb8ba7d0748e45791ee2b910dc2eb5013b53d2175ef781c15",
+    "source/protocol.py": "c3da4aeceedd194146e98f8e9ff4d33cbe6f850ae6b737bde971b1edde41d807",
+    "source/run.py": "40889a1aed658f99905f25309bbb618e1695b7267a0fb262b5b559257a3b0724",
+    "source/storage.py": "cf85ed92e0b46f574dcc7e6f1548c84272256fadc1d1c828a00aae6ab0741848",
+    "source/test_astra.py": "8634b9bfb740bcf4d8107b1b0071754487f8c4b0d4897b5ca32361fe348a12bb",
+    "source/test_controls.py": "7f8f40e95a6815b0408aaa040aab1b56b52c79de44462894bc56c36f0f17afb7",
+    "source/test_pacing.py": "86adc4079e780af86762ea9c3f136ccc000cc8d03a602614c4789c4ad8241f75",
+    "source/test_worlds.py": "5cdf782a8c27257fdb85c7142f356524b7717b64a99f3d01aa3a40704933865d",
+    "source/transport.py": "36c2c984b10616780bfca42e820f9ba504d4acd2e8f9623cf6419a40cd2585b3",
+    "source/worlds.py": "76b7a6a42a136de86348f1c07799248806cbac669de62de7fb20d0c16cb0673c",
+    "README.md": "5727c005b4504d0d65de3a22f8cc3bf8e2bf162dfbc3395bb9d9519ed44232ba",
+    "launch.sh": "d4c7ad772ddd224b1ce3399bae0633c9c9ca53abb8cd23d4d59a808d39e182cc"
+  },
+  "external_source_files": {
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/harness/isolated_codex.py": "6354133d334553c2bc149a15c24ca4cfa290a11a2673ecb41888909752135abf",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/reviewer-settings.json": "1b676e9340c24c70012a863f7aa9c185f4c0c853d8d4992eed65f49302fbb883",
+    "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/gepa_elite_recall5_20261202_v2/reviewer-model-catalog.json": "6d17ef6c5e6b0a097ffade899cccb6511a1869b195370a476cc3d706ae0e4a76"
+  },
+  "runtime_sha256": {
+    "instructions.txt": "964fce558ab6f2289c25e197bf254379ed25dd2c1befc19c7ea91a034d237f6e",
+    "model-catalog.json": "3995da68e238e5af1255344aaaaf43a6da87332282403a633de9ea9d83dfa701",
+    "settings.json": "4ea8b1e66a7416605856f97cc88369b9246d2e545937709153ab02524b8e6dfd"
+  },
+  "parent_source_sha256": {
+    "run.py": "e9fccefd98243b2c98d6a5652cf4415dd772c2c50b445ff0493315c945308bc4",
+    "environment.py": "2c25e20eeeca5beeb8ba7d0748e45791ee2b910dc2eb5013b53d2175ef781c15"
+  },
+  "minimum_valid_action_calls": 12488
+}

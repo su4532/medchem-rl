@@ -1,0 +1,21 @@
+{
+  "stop": false,
+  "reason": null,
+  "update": 35,
+  "mean_recall_percent": 29.6875,
+  "improvement_over_untrained_pp": 0.78125,
+  "plateau_window_updates": [
+    15,
+    20,
+    25,
+    30,
+    35
+  ],
+  "mean_range_pp": 5.46875,
+  "last_vs_first_mean_gain_pp": -3.125,
+  "paired_bootstrap_95_interval_pp": [
+    -12.5,
+    4.6875
+  ],
+  "caveat": "Descriptive stopping rule for this fixed instance and seed set; not proof of convergence or a formal sequential test."
+}

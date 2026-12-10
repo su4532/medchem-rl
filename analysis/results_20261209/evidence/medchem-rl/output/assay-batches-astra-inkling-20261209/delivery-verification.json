@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "analysis_sha256": "48308522656f895446fb3e54ac65c9ecc1b76c62b7a33007fb484717f1c0a746",
+  "independent_scalar_metrics_match": true,
+  "all_three_figures_visually_inspected": true,
+  "artifact_sha256": {
+    "analysis/summary.json": "1bf399312646345ecf6d90962b816d800f34f5ffd8d816e19426870dcb8044ca",
+    "analysis/curves.json": "8fed612aed7c10016080d3903ca59899427976414db31437c4c33de99eb714b6",
+    "analysis/near-exact-controls.png": "5980e4442865bdf7cb36f4754095e87f1c640ef959af197dbea8d95d5b4c77c9",
+    "analysis/consistency-and-accuracy.svg": "bb6067d83ef546035ba6b0f4f373d503dc6cbb4be82e403e731707e25778e11e",
+    "analysis/consistency-and-accuracy.png": "33a8bc9bf24556b529fb04caa4ce3bd356ab3e74800a207f5f144b0af50e294b",
+    "analysis/predictions.csv": "ac049c40363899ace51378cfd8ddf91a082fb0891ba0e6b2962c3669173e1f7a",
+    "analysis/near-exact-controls.svg": "7535e91a530b44dc71e6cbcdf2939acae6570b4c62a235a663aa80827c26d508",
+    "analysis/molecules.json": "da96e69e8aad236ec01088f751129519531a2cce71a5c3ab68bcbc9e9c432c99",
+    "analysis/recall-claims.private.json": "437e031570cd489533efb07c2de4b6eb83f6f0ba47d83c5a60e26985a685be93",
+    "analysis/REPORT.txt": "e3aa0245414c4099d1435f965f726662af718c9df3d7ab9cbf6ec781c5468a11",
+    "analysis/environment-effects.json": "003a9626deb32fc678f6d0ad86e1c6352b9c77097c54d9241f7c249645c334a4",
+    "analysis/excess-tight-match.svg": "074342c3e31aab6954c88890b9c9522ddf6ad9e0d6a3048d7caddde69ced1962",
+    "analysis/excess-tight-match.png": "6d211a9205c7218cd3fb08e5eade76bca5782a5ace6766093f4e972b4ea466b8"
+  },
+  "verified": 1796821044.56731
+}

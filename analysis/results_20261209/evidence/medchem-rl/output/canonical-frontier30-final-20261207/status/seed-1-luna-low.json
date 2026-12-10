@@ -1,0 +1,11 @@
+{
+  "arm": "luna-low",
+  "seed": 1,
+  "status": "complete",
+  "time": 1796715653.8323798,
+  "pid": 36603,
+  "phase": "canonical",
+  "completed": 102,
+  "expected": 102,
+  "failures": {}
+}

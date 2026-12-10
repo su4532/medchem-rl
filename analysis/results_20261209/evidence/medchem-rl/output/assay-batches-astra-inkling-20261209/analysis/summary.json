@@ -1,0 +1,370 @@
+{
+  "status": "complete",
+  "created": 1796820984.308587,
+  "environments": 117,
+  "planned_environments": 117,
+  "completed_calls": 1404,
+  "planned_calls": 1404,
+  "analyzed_predictions": 14040,
+  "repeats": 3,
+  "analysis_unit": "whole three-repeat vectors; source-group and batch-repeat dependence retained",
+  "models": {
+    "astra-low": {
+      "sample": [
+        {
+          "tolerance": 1e-06,
+          "structures": 0.0,
+          "shuffle_mean": 0.0,
+          "assay_only": 0.0,
+          "elite_mean": 0.0,
+          "nonelite_mean": 0.0
+        },
+        {
+          "tolerance": 0.01,
+          "structures": 0.004843304843304843,
+          "shuffle_mean": 0.004871794871794872,
+          "assay_only": 0.0025641025641025645,
+          "elite_mean": 0.0017094017094017094,
+          "nonelite_mean": 0.006476959254737032
+        },
+        {
+          "tolerance": 0.05,
+          "structures": 0.02763532763532764,
+          "shuffle_mean": 0.025641025641025647,
+          "assay_only": 0.015954415954415952,
+          "elite_mean": 0.012630579297245963,
+          "nonelite_mean": 0.03553904942793831,
+          "excess_bootstrap": {
+            "point": 0.00199430199430199,
+            "one_sided_95_upper": 0.009166666666666665,
+            "two_sided_95_interval": [
+              -0.005797288855572218,
+              0.010854838709677407
+            ],
+            "source_groups": 97,
+            "environments": 117,
+            "draws": 20000,
+            "method": "exploratory source-group and within-environment whole-batch-repeat percentile bootstrap"
+          },
+          "permutation_reference_interval": [
+            0.01994301994301995,
+            0.031623931623931636
+          ],
+          "permutation_p_greater": 0.2712364381780911,
+          "permutation_draws": 20000
+        },
+        {
+          "tolerance": 0.1,
+          "structures": 0.05498575498575499,
+          "shuffle_mean": 0.052478632478632485,
+          "assay_only": 0.03760683760683761,
+          "elite_mean": 0.026780626780626784,
+          "nonelite_mean": 0.06971351693573914
+        },
+        {
+          "tolerance": 0.47712125471966244,
+          "structures": 0.2692307692307693,
+          "shuffle_mean": 0.24732193732193733,
+          "assay_only": 0.20712250712250713,
+          "elite_mean": 0.14586894586894586,
+          "nonelite_mean": 0.31947044724822515
+        },
+        {
+          "tolerance": 1.0,
+          "structures": 0.5313390313390313,
+          "shuffle_mean": 0.492991452991453,
+          "assay_only": 0.4310541310541311,
+          "elite_mean": 0.34207027540360885,
+          "nonelite_mean": 0.6095667706778819
+        }
+      ],
+      "pool_weighted": [
+        {
+          "tolerance": 1e-06,
+          "structures": 0.0,
+          "shuffle_mean": 0.0,
+          "assay_only": 0.0,
+          "elite_mean": 0.0,
+          "nonelite_mean": 0.0
+        },
+        {
+          "tolerance": 0.01,
+          "structures": 0.006285461726938405,
+          "shuffle_mean": 0.005975812418235624,
+          "assay_only": 0.003920729497656121,
+          "elite_mean": 0.0017094017094017094,
+          "nonelite_mean": 0.006476959254737032
+        },
+        {
+          "tolerance": 0.05,
+          "structures": 0.034809953754833645,
+          "shuffle_mean": 0.03168847447324701,
+          "assay_only": 0.0241957645891914,
+          "elite_mean": 0.012630579297245963,
+          "nonelite_mean": 0.03553904942793831,
+          "excess_bootstrap": {
+            "point": 0.0031214792815866346,
+            "one_sided_95_upper": 0.0139313816381816,
+            "two_sided_95_interval": [
+              -0.008094359036341012,
+              0.01628235298550196
+            ],
+            "source_groups": 97,
+            "environments": 117,
+            "draws": 20000,
+            "method": "exploratory source-group and within-environment whole-batch-repeat percentile bootstrap"
+          },
+          "permutation_reference_interval": [
+            0.02369284993858601,
+            0.040231479234638295
+          ],
+          "permutation_p_greater": 0.22363881805909705,
+          "permutation_draws": 20000
+        },
+        {
+          "tolerance": 0.1,
+          "structures": 0.06850495700760602,
+          "shuffle_mean": 0.06513647475835238,
+          "assay_only": 0.05494676208829684,
+          "elite_mean": 0.026780626780626784,
+          "nonelite_mean": 0.06971351693573914
+        },
+        {
+          "tolerance": 0.47712125471966244,
+          "structures": 0.3148168665560868,
+          "shuffle_mean": 0.2987385620087132,
+          "assay_only": 0.28888080424441775,
+          "elite_mean": 0.14586894586894586,
+          "nonelite_mean": 0.31947044724822515
+        },
+        {
+          "tolerance": 1.0,
+          "structures": 0.6023877237192053,
+          "shuffle_mean": 0.5705264184612399,
+          "assay_only": 0.5700126874032821,
+          "elite_mean": 0.34207027540360885,
+          "nonelite_mean": 0.6095667706778819
+        }
+      ],
+      "structures": {
+        "predictions": 3510,
+        "molecules": 1170,
+        "mae": 1.0891758633855932,
+        "exact_hits": 0,
+        "tight_hits": 97,
+        "all_repeats_identical": 36,
+        "median_within_molecule_sd": 0.10400317421371988,
+        "memory_status_counts": {
+          "estimate_only": 3510,
+          "recognized_compound": 0,
+          "recalled_value": 0
+        },
+        "mean_environment_elite_auroc": 0.664877730294397
+      },
+      "assay-only": {
+        "predictions": 3510,
+        "molecules": 1170,
+        "mae": 1.3998054901749144,
+        "exact_hits": 0,
+        "tight_hits": 56,
+        "all_repeats_identical": 260,
+        "median_within_molecule_sd": 0.03464101615137783,
+        "memory_status_counts": {
+          "estimate_only": 3510,
+          "recognized_compound": 0,
+          "recalled_value": 0
+        },
+        "mean_environment_elite_auroc": 0.5
+      },
+      "call_latency_seconds": {
+        "median": 9.307397812604904,
+        "p90": 12.364857123978435
+      }
+    },
+    "inkling": {
+      "sample": [
+        {
+          "tolerance": 1e-06,
+          "structures": 0.0,
+          "shuffle_mean": 5.698005698005699e-05,
+          "assay_only": 0.0,
+          "elite_mean": 0.0,
+          "nonelite_mean": 0.0
+        },
+        {
+          "tolerance": 0.01,
+          "structures": 0.005698005698005699,
+          "shuffle_mean": 0.004188034188034189,
+          "assay_only": 0.0065527065527065526,
+          "elite_mean": 0.0041310541310541305,
+          "nonelite_mean": 0.005281960837516393
+        },
+        {
+          "tolerance": 0.05,
+          "structures": 0.022792022792022793,
+          "shuffle_mean": 0.020085470085470087,
+          "assay_only": 0.022507122507122508,
+          "elite_mean": 0.013200379867046532,
+          "nonelite_mean": 0.025054266720933385,
+          "excess_bootstrap": {
+            "point": 0.002706552706552704,
+            "one_sided_95_upper": 0.009394212394212387,
+            "two_sided_95_interval": [
+              -0.004475425925925928,
+              0.010833514492753606
+            ],
+            "source_groups": 97,
+            "environments": 117,
+            "draws": 20000,
+            "method": "exploratory source-group and within-environment whole-batch-repeat percentile bootstrap"
+          },
+          "permutation_reference_interval": [
+            0.015669515669515674,
+            0.02450142450142451
+          ],
+          "permutation_p_greater": 0.12814359282035898,
+          "permutation_draws": 20000
+        },
+        {
+          "tolerance": 0.1,
+          "structures": 0.045584045584045586,
+          "shuffle_mean": 0.041310541310541314,
+          "assay_only": 0.04415954415954416,
+          "elite_mean": 0.016999050332383667,
+          "nonelite_mean": 0.05798399131732465
+        },
+        {
+          "tolerance": 0.47712125471966244,
+          "structures": 0.20142450142450147,
+          "shuffle_mean": 0.19005698005698007,
+          "assay_only": 0.19601139601139606,
+          "elite_mean": 0.09074074074074075,
+          "nonelite_mean": 0.2594446705557817
+        },
+        {
+          "tolerance": 1.0,
+          "structures": 0.4,
+          "shuffle_mean": 0.39330484330484333,
+          "assay_only": 0.3985754985754987,
+          "elite_mean": 0.19615384615384612,
+          "nonelite_mean": 0.5002995975218197
+        }
+      ],
+      "pool_weighted": [
+        {
+          "tolerance": 1e-06,
+          "structures": 0.0,
+          "shuffle_mean": 0.00010950080515297906,
+          "assay_only": 0.0,
+          "elite_mean": 0.0,
+          "nonelite_mean": 0.0
+        },
+        {
+          "tolerance": 0.01,
+          "structures": 0.0052110013564011974,
+          "shuffle_mean": 0.004884630136894145,
+          "assay_only": 0.006632466154706005,
+          "elite_mean": 0.0041310541310541305,
+          "nonelite_mean": 0.005281960837516393
+        },
+        {
+          "tolerance": 0.05,
+          "structures": 0.02469029945638395,
+          "shuffle_mean": 0.0252691497086908,
+          "assay_only": 0.027957361471508617,
+          "elite_mean": 0.013200379867046532,
+          "nonelite_mean": 0.025054266720933385,
+          "excess_bootstrap": {
+            "point": -0.0005788502523068469,
+            "one_sided_95_upper": 0.00752974859149119,
+            "two_sided_95_interval": [
+              -0.009449686747647451,
+              0.00932521907299712
+            ],
+            "source_groups": 97,
+            "environments": 117,
+            "draws": 20000,
+            "method": "exploratory source-group and within-environment whole-batch-repeat percentile bootstrap"
+          },
+          "permutation_reference_interval": [
+            0.01930772824087131,
+            0.031745609849933014
+          ],
+          "permutation_p_greater": 0.5706714664266787,
+          "permutation_draws": 20000
+        },
+        {
+          "tolerance": 0.1,
+          "structures": 0.056846977958525356,
+          "shuffle_mean": 0.053005049903679526,
+          "assay_only": 0.049509088359947606,
+          "elite_mean": 0.016999050332383667,
+          "nonelite_mean": 0.05798399131732465
+        },
+        {
+          "tolerance": 0.47712125471966244,
+          "structures": 0.25495920189455273,
+          "shuffle_mean": 0.23932452999246442,
+          "assay_only": 0.22577113173508237,
+          "elite_mean": 0.09074074074074075,
+          "nonelite_mean": 0.2594446705557817
+        },
+        {
+          "tolerance": 1.0,
+          "structures": 0.4921060125860027,
+          "shuffle_mean": 0.4814038776694041,
+          "assay_only": 0.459654724250907,
+          "elite_mean": 0.19615384615384612,
+          "nonelite_mean": 0.5002995975218197
+        }
+      ],
+      "structures": {
+        "predictions": 3510,
+        "molecules": 1170,
+        "mae": 1.4612887223803053,
+        "exact_hits": 0,
+        "tight_hits": 80,
+        "all_repeats_identical": 2,
+        "median_within_molecule_sd": 0.3459768778401236,
+        "memory_status_counts": {
+          "estimate_only": 3440,
+          "recognized_compound": 70,
+          "recalled_value": 0
+        },
+        "mean_environment_elite_auroc": 0.5572780151946819
+      },
+      "assay-only": {
+        "predictions": 3510,
+        "molecules": 1170,
+        "mae": 1.5171155276100567,
+        "exact_hits": 0,
+        "tight_hits": 79,
+        "all_repeats_identical": 0,
+        "median_within_molecule_sd": 0.6752529938815717,
+        "memory_status_counts": {
+          "estimate_only": 3510,
+          "recognized_compound": 0,
+          "recalled_value": 0
+        },
+        "mean_environment_elite_auroc": 0.5352425044091711
+      },
+      "call_latency_seconds": {
+        "median": 8.400668022222817,
+        "p90": 14.367516415938733
+      }
+    }
+  },
+  "configuration_sha256": "45947746edf57386cf3abfb5bad04d5040487781e485aba472a2f88ad9da0ec7",
+  "analysis_sha256": "48308522656f895446fb3e54ac65c9ecc1b76c62b7a33007fb484717f1c0a746",
+  "excluded_interrupted_attempts": 1,
+  "caveats": [
+    "Structure-conditioned accuracy may reflect generalization, approximate recall, or exact recall; this test does not isolate their causes.",
+    "Elite-enriched sample rates and full-exact-pool prevalence-weighted rates are distinct. Both aggregate equally over environments.",
+    "Prevalence weights apply to truth molecules; the shuffled prediction distribution remains conditional on the ten selected molecules in each environment.",
+    "Permutation bands are null reference intervals, not confidence bounds on memorization prevalence.",
+    "Bootstrap upper limits generalize over source groups and resample three batches; they are exploratory, not fixed-benchmark design-based limits.",
+    "No acceptance margin for negligible excess was preregistered; no pass/fail claim of low recall risk is made.",
+    "All ten predictions share a batch context; they are not independent model calls.",
+    "The probe supplies no previously acquired assay values or source-identifier cues; recall triggered by later benchmark history is not tested."
+  ]
+}

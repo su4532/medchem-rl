@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "native": {
+    "heads_probability": 0.490047815770512,
+    "heads_log_odds_delta": -0.5671500861644745,
+    "request_sizes": [
+      24
+    ],
+    "grad_l2": 0.03828149288892746,
+    "max_completion_likelihood_error": 0.0,
+    "repeated_log_odds_range": 0.0,
+    "sampler": "tinker://4f7a02d1-5528-5cdc-901a-b527d122259a:train:0/sampler_weights/one-heads-update"
+  },
+  "starting_heads_probability": 0.6288615834231421,
+  "callback_updated_heads_probability": 0.17030711200449486,
+  "callback_log_odds_delta": -2.1107883602380753,
+  "callback_pass": false,
+  "lr": 3e-06,
+  "records": 24
+}

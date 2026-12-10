@@ -1,0 +1,12 @@
+SUPERSEDED before live inference: user reduced the pilot to 20 environments, with a matched control (40 rollouts total).
+Replacement: ../astra-optimal20-10pct-comparison-20261209/REPORT.txt
+
+Astra light with optimal-molecule context
+
+Status: in_progress; 0/50 completed; 0 paired environments.
+Assay allowance: floor(0.10*N), including the supplied start; 1,603 total across 50 environments.
+Primary metric: distinct measured exact threefold elites / all exact threefold elites; equal family weight.
+Reference: one best-exact-potency SMILES, context only. One new rollout per environment.
+A matched 10% control is not yet available; the old 30% score is not used as a comparison.
+
+Oracle-informed diagnostic with a matched 10% control when available; single-rollout uncertainty does not separately estimate model sampling variation.

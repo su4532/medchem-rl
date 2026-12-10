@@ -1,0 +1,21 @@
+{
+  "status": "running",
+  "seed": 3,
+  "expected": 117,
+  "completed": {
+    "astra-low": 93,
+    "astra-high": 86,
+    "luna-low": 105,
+    "inkling": 105
+  },
+  "workers": {
+    "astra-low": 79328,
+    "astra-high": 57423,
+    "luna-low": 79335,
+    "inkling": 79338
+  },
+  "holds": {},
+  "free_bytes": 6491537408,
+  "pid": 70233,
+  "time": 1796881487.176319
+}

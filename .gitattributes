@@ -1,3 +1,4 @@
 # Preserve the source record and checksummed generated review output verbatim.
 protein_sequences/evidence/P2X3/Y07683.1.gb -whitespace
 protein_sequences/REVIEW.txt whitespace=-blank-at-eof
+analysis/results_20261209/evidence/** -text -whitespace

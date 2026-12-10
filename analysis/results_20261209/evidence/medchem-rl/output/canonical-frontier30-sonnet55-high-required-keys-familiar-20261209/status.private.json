@@ -1,0 +1,14 @@
+{
+  "status": "held",
+  "model": "claude-sonnet-5-5",
+  "seed": 1,
+  "pid": 11615,
+  "total": 15,
+  "finished": 7,
+  "refused": 0,
+  "quota_hold": null,
+  "failures": {
+    "bindingdb_patents_09782a99b6a7445d__19ae41d50642": "RuntimeError: Claude assistant error or model mismatch: server_error, <synthetic>"
+  },
+  "time": 1796809454.03591
+}

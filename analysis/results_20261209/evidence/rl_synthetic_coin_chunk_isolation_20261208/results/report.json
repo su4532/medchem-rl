@@ -1,0 +1,43 @@
+{
+  "status": "complete",
+  "initial": 0.6288615834231421,
+  "prior_serial_forward_order": 0.4402671357470369,
+  "prior_single_combined_request": 0.7970080893469529,
+  "results": {
+    "first_chunk_only": {
+      "heads_probability": 0.2737476511267445,
+      "heads_log_odds_delta": -1.503026932477951,
+      "request_sizes": [
+        24
+      ],
+      "grad_l2": 0.037890877574682236,
+      "max_completion_likelihood_error": 0.0,
+      "repeated_log_odds_range": 0.0,
+      "sampler": "tinker://6cae177c-edc0-55c9-8e81-a6282f0f25fa:train:0/sampler_weights/one-heads-update"
+    },
+    "last_chunk_only": {
+      "heads_probability": 0.8100552032571854,
+      "heads_log_odds_delta": 0.923032820224762,
+      "request_sizes": [
+        8
+      ],
+      "grad_l2": 0.012757176533341408,
+      "max_completion_likelihood_error": 0.0,
+      "repeated_log_odds_range": 0.0,
+      "sampler": "tinker://e188d0a7-74d3-5ca3-a2cf-65904d037d22:train:0/sampler_weights/one-heads-update"
+    },
+    "reversed_chunks": {
+      "heads_probability": 0.6283419339341864,
+      "heads_log_odds_delta": -0.0022258460521698,
+      "request_sizes": [
+        8,
+        24
+      ],
+      "grad_l2": 0.0507509745657444,
+      "max_completion_likelihood_error": 0.0,
+      "repeated_log_odds_range": 0.0,
+      "sampler": "tinker://3edce75f-8cfd-5793-a763-bffb40bcfe50:train:0/sampler_weights/one-heads-update"
+    }
+  },
+  "threshold": 0.001
+}

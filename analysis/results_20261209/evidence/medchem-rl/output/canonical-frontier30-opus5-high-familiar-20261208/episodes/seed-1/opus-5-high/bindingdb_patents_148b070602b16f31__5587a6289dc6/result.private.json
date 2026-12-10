@@ -1,0 +1,43 @@
+{
+  "reward": 0.0,
+  "training_reward": 0.0,
+  "elite_count": 5,
+  "elite_recovered": 0,
+  "elite_recall_percent": 0.0,
+  "starting_elite_recall_percent": 0.0,
+  "within_episode_recall_change_pp": 0.0,
+  "binary_reward": 0,
+  "success": false,
+  "pactivity_gain": 1.9536744328613969,
+  "first_hit_measurement": null,
+  "measured_node_ids": [
+    "mol_f85d0c2c31f855c4f6b6",
+    "mol_a4a765f4bcacb504dd16",
+    "mol_62a660d0beb418d4c23d",
+    "mol_a7423a80efa36b1f9e7e",
+    "mol_0cb1392efd295ed83068",
+    "mol_b6144c0911737dfc3579",
+    "mol_4aaecec52991e7dde7a5",
+    "mol_0b8695cabb9b6dfd8b01",
+    "mol_9a25250662383567cd65"
+  ],
+  "measurements": 9,
+  "total_budget": 83,
+  "termination": "protocol_failure",
+  "status": "complete",
+  "arm": "opus-5-high",
+  "seed": 1,
+  "environment_id": "bindingdb_patents_148b070602b16f31__5587a6289dc6",
+  "measured_compound_ids": [
+    "mol_f85d0c2c31f855c4f6b6",
+    "mol_a4a765f4bcacb504dd16",
+    "mol_62a660d0beb418d4c23d",
+    "mol_a7423a80efa36b1f9e7e",
+    "mol_0cb1392efd295ed83068",
+    "mol_b6144c0911737dfc3579",
+    "mol_4aaecec52991e7dde7a5",
+    "mol_0b8695cabb9b6dfd8b01",
+    "mol_9a25250662383567cd65"
+  ],
+  "calls": 14
+}

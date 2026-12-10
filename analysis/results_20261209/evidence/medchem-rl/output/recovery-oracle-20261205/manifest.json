@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "finished_unix": 1796526351.390881,
+  "unit_test_methods": 4,
+  "exhaustive_small_graph_comparisons": 240,
+  "certified_optima": 200,
+  "original_environment_replays": 200,
+  "model_rollouts_checked": 4000,
+  "live_model_calls": 0,
+  "certification_methods": {
+    "rooted_connected_selection_milp": 11,
+    "constructive_witness_matches_proven_distance_bound": 189
+  },
+  "original_benchmark_final_artifacts_unchanged": true,
+  "source_sha256": {
+    "run_analysis.py": "8d1de94fdaf7a0658a7b2b1d324c138a28a74891095cb1afa4bae5b4a56bc9fc",
+    "test_oracle.py": "ee16d0c5e9a03cde1e91dd7ebd66e191416b27ac5dc17fca7772503a72b1e8b3",
+    "plot_with_oracles.py": "97b34d7f3f386b76f2519bb216d485a0ad851ce7ea3675c7a9b5354a2e6b20b7",
+    "oracle.py": "94b18a986a9ee69b5da62247f2de86df57ada238d9978bf819aedb49a8e5c80a"
+  },
+  "artifacts": {
+    "oracle-results.json": "425b50624ff6a2b3b96f2700baa3173e7d3349eca388a0ac611185bf4d760575",
+    "REPORT.txt": "78f76fdade4739ba902abceb300c2f114b96d9094d99eac6b0463a3375634f1f",
+    "README.md": "097b8f7e0dca42c1cee4b41f7851e4f3bc498d0f35efa30eb3176261f310876c",
+    "elite_recall_with_optimal.png": "7d5de1cce0a651adcf819e2adabce86c182c27305222cfe1f265c186f3434037",
+    "elite_recall_with_optimal.svg": "381e0d57e9e33187308634ca9f19e68e11949f96f97b14c87e51a8e4a2f50b55"
+  }
+}

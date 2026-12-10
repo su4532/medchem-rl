@@ -1,0 +1,22 @@
+{
+  "configuration.json": "22de44819b075f48cac5f944df3ce02fec40b7a12430e80b7f7aca7f43744f56",
+  "plan.json": "92208e9d142ba67ec106660ba413cdb571214678e79d4672038b609eca387e7c",
+  "preflight.json": "b33a8c0538ee71520d5369054d9af22f0d34808f04eafd8032535569bf52bcb0",
+  "README.md": "ce6b7da940e3df420b0249eb8e8424c9bf3501f48fc4ac356ad33aaae51b606c",
+  "operations/supervise.py": "9686b20e48ab22e6a67c6e4f44f387e588cd2a4d9b808560d0e58d01112539ea",
+  "source/common.py": "c2429aa742b868a9dc146a8775d1340e7554212f084ad749c771fd7d3959e308",
+  "source/credit.py": "5326f1ffde48f79d4bec8d2c998705b5772362a26162296cce612e600423fae8",
+  "source/environment.py": "769338a64c2d46e8a78d15d2e097e0856c6c0fa93c914da0c95892f1c062d4e8",
+  "source/integration.py": "aece9f7df4dc7817c5048c51b0de867d70c901f4bbe53202aca4ec1c3953b469",
+  "source/native.py": "8205d883c40145b399cedc3bb5de3536e5f0c8ad1b1c2c831b714f8e299c60bc",
+  "source/parent_environment.py": "2c25e20eeeca5beeb8ba7d0748e45791ee2b910dc2eb5013b53d2175ef781c15",
+  "source/preflight.py": "9a0a2c5dbb0effbc9c62e276dd5cc9e7960d14faf039225445b8fe437191d8f0",
+  "source/provider.py": "5a32bf6483292d2fcf079386712a448e4ad7a125d0e8f0c362a827f1c7d9ec80",
+  "source/run.py": "93ed80580d0936d598b442ffa81c8e754173f809a70cc252172ed11fcc70e765",
+  "private/graph.json": "71de968c35a3d9a820201ca5e2ea2cffbf03321e2c054a7197b9d3c5d35617ad",
+  "private/provenance.json": "69ca93eabfc1654fbc0feae1232e6db9bc7afc2ba7e60b7d61a1d5896a1554ad",
+  "private/routes.json": "9b993f04fc4d5a2f5392bf9a18a1351c1f5f9b6526e3fe2a1396b55746d4cdef",
+  "private/row.json": "f741e0dde7433ebdcaf780148a82fea23cd64d85c5e4c542d855409b5985fdb8",
+  "private/shared-initial.json": "3fde38ee2511e80458daea60be298af99e3681f36834f407648a13c70e471cb8",
+  "web/walkthrough.json": "bb3dd98d89adf594b30dfc6eebe6eba8106ca30dbc2a41931f9bc0a95073659f"
+}

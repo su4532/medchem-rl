@@ -1,0 +1,9 @@
+{
+  "samples": 64,
+  "designated_hits": 39,
+  "any_elite_hits": 42,
+  "no_assay": 0,
+  "output_limit": 0,
+  "completion_tokens": 58007,
+  "wall_seconds": 64.99818754009902
+}

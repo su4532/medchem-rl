@@ -1,0 +1,146 @@
+{
+  "equal_weight": {
+    "updates": 8,
+    "baseline_exact": 29,
+    "final_exact": 31,
+    "samples": 48,
+    "baseline_probability": 0.5967034027916983,
+    "final_probability": 0.5692002211050534,
+    "trajectory": [
+      {
+        "step": 1,
+        "matched": 6,
+        "exact_probability": 0.38225295749877625
+      },
+      {
+        "step": 2,
+        "matched": 3,
+        "exact_probability": 0.5014525046161831
+      },
+      {
+        "step": 3,
+        "matched": 2,
+        "exact_probability": 0.6853260858234218
+      },
+      {
+        "step": 4,
+        "matched": 3,
+        "exact_probability": 0.5235151643472337
+      },
+      {
+        "step": 5,
+        "matched": 3,
+        "exact_probability": 0.6746869214628666
+      },
+      {
+        "step": 6,
+        "matched": 6,
+        "exact_probability": 0.5314307486222722
+      },
+      {
+        "step": 7,
+        "matched": 5,
+        "exact_probability": 0.5521904116325428
+      },
+      {
+        "step": 8,
+        "matched": 7,
+        "exact_probability": 0.5692002211050534
+      }
+    ],
+    "baseline_position_accuracy": [
+      0.9791666666666666,
+      0.6041666666666666,
+      0.6666666666666666
+    ],
+    "final_position_accuracy": [
+      0.9583333333333334,
+      0.6458333333333334,
+      0.7083333333333334
+    ],
+    "final_counts": {
+      "ABA": 31,
+      "AAB": 13,
+      "AAA": 2,
+      "BAA": 1,
+      "BAB": 1
+    }
+  },
+  "weighted_1_4_2": {
+    "updates": 8,
+    "baseline_exact": 29,
+    "final_exact": 16,
+    "samples": 48,
+    "baseline_probability": 0.5967034027916983,
+    "final_probability": 0.34360757324466634,
+    "trajectory": [
+      {
+        "step": 1,
+        "matched": 6,
+        "exact_probability": 0.6457245685901429
+      },
+      {
+        "step": 2,
+        "matched": 6,
+        "exact_probability": 0.45784666193953866
+      },
+      {
+        "step": 3,
+        "matched": 2,
+        "exact_probability": 0.47788514857102976
+      },
+      {
+        "step": 4,
+        "matched": 2,
+        "exact_probability": 0.6490188273578222
+      },
+      {
+        "step": 5,
+        "matched": 4,
+        "exact_probability": 0.36997142552430484
+      },
+      {
+        "step": 6,
+        "matched": 2,
+        "exact_probability": 0.42010309381371047
+      },
+      {
+        "step": 7,
+        "matched": 2,
+        "exact_probability": 0.6907498798608903
+      },
+      {
+        "step": 8,
+        "matched": 5,
+        "exact_probability": 0.34360757324466634
+      }
+    ],
+    "baseline_position_accuracy": [
+      0.9791666666666666,
+      0.6041666666666666,
+      0.6666666666666666
+    ],
+    "final_position_accuracy": [
+      0.9166666666666666,
+      0.3333333333333333,
+      0.4375
+    ],
+    "final_counts": {
+      "ABA": 16,
+      "AAB": 25,
+      "AAA": 3,
+      "BAB": 2,
+      "BAA": 2
+    }
+  },
+  "same_initial_baseline_tokens_count": 48,
+  "paired_final_exact_match": {
+    "samples": 48,
+    "weighted_only_exact": 0,
+    "equal_only_exact": 15,
+    "weighted_minus_equal_pp": -31.25,
+    "two_sided_exact_p": 6.103515625e-05
+  },
+  "weighted_minus_equal_final_target_probability_pp": -22.559264786038707,
+  "limitation": "One training run per reward rule. Paired sampling uncertainty does not measure variation across training runs."
+}

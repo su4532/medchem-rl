@@ -1,0 +1,11 @@
+Astra low recovery versus assay budget
+
+Status: provisional
+20 distinct protein targets; 4 repeats per environment and budget; maximum 64 in-flight model calls.
+Allowance: floor(percent*N/100), including the supplied starting measurement.
+Primary metric: full-pool exact elite recall; equal environment weighting after repeat means.
+Provisional means exclude missing/infrastructure-interrupted repeats; policy failures remain scored and counted.
+
+Budget | terminal/expected | start recall % | final recall % | change pp | policy failures
+5% | 0/80 | -- | -- | -- | 0
+50% | 0/80 | -- | -- | -- | 0

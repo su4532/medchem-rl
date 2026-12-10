@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "environments": 20,
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "budget_percent": 10,
+  "total_measurements_per_condition": 563,
+  "public_context_difference": "Only optimal_molecule_context with description and SMILES",
+  "same_graph_labels_starts_ids_budgets": true,
+  "selection": {
+    "method": "Fixed random sample of sorted environment IDs without replacement",
+    "seed": 20261209,
+    "count": 20,
+    "parent_count": 50
+  },
+  "live_calls": 0
+}

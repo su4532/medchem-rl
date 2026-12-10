@@ -1,0 +1,126 @@
+{
+  "label": "baseline",
+  "policy_checkpoint": "tinker://b96ab8aa-cd41-56fe-862d-0d2c5eac4b9b:train:0/weights/initial",
+  "paired_seeds": [
+    821100000,
+    821100001,
+    821100002,
+    821100003,
+    821100004,
+    821100005,
+    821100006,
+    821100007,
+    821100008,
+    821100009
+  ],
+  "original_rollouts": 8,
+  "added_rollouts": 2,
+  "total_measurement_allowance": 29,
+  "elite_count": 16,
+  "summary": {
+    "episodes": 10,
+    "elite_recall_percent": 30.0,
+    "starting_elite_recall_percent": 0.0,
+    "training_reward": 0.34457837724913637,
+    "elite_training_reward": 0.3,
+    "auxiliary_reward": 0.04457837724913635,
+    "pactivity_gain": 2.7215358322347605,
+    "elite_recovered": 4.8,
+    "measurements": 29,
+    "terminations": {
+      "budget_exhausted": 10
+    }
+  },
+  "per_seed": [
+    {
+      "seed": 821100000,
+      "path": "/Users/linair23/Desktop/projects/medchem-llm/rl_overfit_rorgamma_singlehop28assays_20261208/results/evaluations/base-selection/sample-00/result.json",
+      "sha256": "32383d8e0313d7adc283f2628786aa176e30b32283bcde4ed3675ee0fd4b85ec",
+      "elite_recovered": 4,
+      "elite_recall_percent": 25.0,
+      "measurements": 29,
+      "termination": "budget_exhausted"
+    },
+    {
+      "seed": 821100001,
+      "path": "/Users/linair23/Desktop/projects/medchem-llm/rl_overfit_rorgamma_singlehop28assays_20261208/results/evaluations/base-selection/sample-01/result.json",
+      "sha256": "e3f0aca472deaf7f570d454cb3bbb73a525bd5488185e7b67801b7ca351b4aaa",
+      "elite_recovered": 6,
+      "elite_recall_percent": 37.5,
+      "measurements": 29,
+      "termination": "budget_exhausted"
+    },
+    {
+      "seed": 821100002,
+      "path": "/Users/linair23/Desktop/projects/medchem-llm/rl_overfit_rorgamma_singlehop28assays_20261208/results/evaluations/base-selection/sample-02/result.json",
+      "sha256": "783b0807df1d890341465eff6de45ebd59b84ffe32d75ab118321b9b6c3519c5",
+      "elite_recovered": 4,
+      "elite_recall_percent": 25.0,
+      "measurements": 29,
+      "termination": "budget_exhausted"
+    },
+    {
+      "seed": 821100003,
+      "path": "/Users/linair23/Desktop/projects/medchem-llm/rl_overfit_rorgamma_singlehop28assays_20261208/results/evaluations/base-selection/sample-03/result.json",
+      "sha256": "2dda38afbc21a441102aa7e19d60138715cf6efb6e20b88bd431c0a3a964deb8",
+      "elite_recovered": 4,
+      "elite_recall_percent": 25.0,
+      "measurements": 29,
+      "termination": "budget_exhausted"
+    },
+    {
+      "seed": 821100004,
+      "path": "/Users/linair23/Desktop/projects/medchem-llm/rl_overfit_rorgamma_singlehop28assays_20261208/results/evaluations/base-selection/sample-04/result.json",
+      "sha256": "f32a9481b5ed7080857d67f68b65d2b972ca257431a1037a18f00c1f51c57a5d",
+      "elite_recovered": 5,
+      "elite_recall_percent": 31.25,
+      "measurements": 29,
+      "termination": "budget_exhausted"
+    },
+    {
+      "seed": 821100005,
+      "path": "/Users/linair23/Desktop/projects/medchem-llm/rl_overfit_rorgamma_singlehop28assays_20261208/results/evaluations/base-selection/sample-05/result.json",
+      "sha256": "b162e86f8e83e65e2d3b19e816c3578b295a39019336b8a7529ea8c3e87e5db4",
+      "elite_recovered": 7,
+      "elite_recall_percent": 43.75,
+      "measurements": 29,
+      "termination": "budget_exhausted"
+    },
+    {
+      "seed": 821100006,
+      "path": "/Users/linair23/Desktop/projects/medchem-llm/rl_overfit_rorgamma_singlehop28assays_20261208/results/evaluations/base-selection/sample-06/result.json",
+      "sha256": "ef29d71927962f5f8eb0b7a578948c80031805da520ebe12deb703d8a90d8254",
+      "elite_recovered": 3,
+      "elite_recall_percent": 18.75,
+      "measurements": 29,
+      "termination": "budget_exhausted"
+    },
+    {
+      "seed": 821100007,
+      "path": "/Users/linair23/Desktop/projects/medchem-llm/rl_overfit_rorgamma_singlehop28assays_20261208/results/evaluations/base-selection/sample-07/result.json",
+      "sha256": "f52dc23fe53fbf24bcb5401b9807cbd814e71160bf88c7e2284224214fc06f72",
+      "elite_recovered": 4,
+      "elite_recall_percent": 25.0,
+      "measurements": 29,
+      "termination": "budget_exhausted"
+    },
+    {
+      "seed": 821100008,
+      "path": "/Users/linair23/Desktop/projects/medchem-llm/rl_eval_rorgamma_update15_paired10_20261208/results/extra/baseline/seed-821100008/result.json",
+      "sha256": "e0bd6501a6d7b2296790e5d7b5a25b66b6c0e9b5c7cf5b4d7a54893aa106b443",
+      "elite_recovered": 6,
+      "elite_recall_percent": 37.5,
+      "measurements": 29,
+      "termination": "budget_exhausted"
+    },
+    {
+      "seed": 821100009,
+      "path": "/Users/linair23/Desktop/projects/medchem-llm/rl_eval_rorgamma_update15_paired10_20261208/results/extra/baseline/seed-821100009/result.json",
+      "sha256": "e4eded41133a52c276b206e505f84412a28f1dae710e52727dc841a18be85b94",
+      "elite_recovered": 5,
+      "elite_recall_percent": 31.25,
+      "measurements": 29,
+      "termination": "budget_exhausted"
+    }
+  ]
+}

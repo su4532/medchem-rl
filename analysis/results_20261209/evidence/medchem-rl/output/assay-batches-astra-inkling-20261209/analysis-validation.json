@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "analysis_sha256": "48308522656f895446fb3e54ac65c9ecc1b76c62b7a33007fb484717f1c0a746",
+  "environments": 117,
+  "sampled_elites": 421,
+  "sampled_nonelites": 749,
+  "checks": [
+    "Perfect unique predictions score 1 versus shuffled .1",
+    "Compound-independent predictions match shuffle expectation under unequal truth weights",
+    "Zero source-group excess returns zero bootstrap upper limit",
+    "All 117 sample elite labels and prevalence weights match full-pool definitions"
+  ]
+}

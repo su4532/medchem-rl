@@ -1,0 +1,5 @@
+{
+  "type": "TinkerError",
+  "reason": "retrieve_futures polling failed for sampling session 4aab21b0-508b-5f2d-b4cc-41a0ff04b651:sample:0 (clone 0): BadRequestError: Error code: 400 - {'error': 'This Session has been marked as expired due to lack of heartbeat activity.'}",
+  "updated_at": 1796697016.936894
+}

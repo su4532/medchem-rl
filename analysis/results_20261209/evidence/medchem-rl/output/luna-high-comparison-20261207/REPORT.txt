@@ -1,0 +1,4 @@
+Luna High versus Luna Low · original one-hop sweep
+
+Stopped during the 5% budget after the scope changed to 30% only.
+The active comparison is in ../luna-high-frontier30-comparison-20261207/REPORT.txt.

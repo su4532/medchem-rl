@@ -1,0 +1,78 @@
+Elite-count-stratified recovery analysis
+
+Completed offline: 4,800 rollouts, nine conditions, five assay budgets, 20 fixed environments.
+Exactly one versus more than one full-pool exact elite; exact pActivity >= pool best exact pActivity - log10(3) - 1e-10; censored excluded
+Average planned repeats within each environment, then equal weighting of environments within the fixed cohort
+Elite-count stratification only; all terminal policy outcomes, corrected actions and error endings retained
+
+At 50% assay budget (starting recall was 0% in every environment):
+Cohort | environments | interface | Astra low recall % | Astra high recall % | high minus low pp [95% CI]
+Exactly one elite | 5 | onehop | 100.00 | 100.00 | +0.00 [+0.00, +0.00]
+Exactly one elite | 5 | multihop | 85.00 | 100.00 | +15.00 [+0.00, +35.00]
+Multiple elites | 15 | onehop | 68.42 | 68.10 | -0.32 [-2.52, +1.47]
+Multiple elites | 15 | multihop | 76.19 | 79.15 | +2.96 [-2.64, +9.52]
+
+Exactly one elite: 5 environments
+Target | pool nodes | elite compounds
+cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A | 91 | 1
+Isocitrate dehydrogenase [NADP] cytoplasmic [R132H] | 73 | 1
+Toll-like receptor 7 | 277 | 1
+Diacylglycerol kinase zeta | 54 | 1
+Genome polyprotein | 238 | 1
+
+All-model final elite recall at 50% assay budget:
+Condition | rollouts | start % | final % | change pp | 95% CI
+random_onehop | 40 | 0.00 | 47.50 | +47.50 | [32.50, 65.00]
+inkling_multihop | 40 | 0.00 | 70.00 | +70.00 | [47.50, 92.50]
+inkling_onehop | 40 | 0.00 | 75.00 | +75.00 | [45.00, 100.00]
+astra_multihop | 20 | 0.00 | 85.00 | +85.00 | [65.00, 100.00]
+astra_onehop | 20 | 0.00 | 100.00 | +100.00 | [100.00, 100.00]
+luna_multihop | 20 | 0.00 | 40.00 | +40.00 | [0.00, 80.00]
+luna_onehop | 20 | 0.00 | 75.00 | +75.00 | [45.00, 100.00]
+high_onehop | 20 | 0.00 | 100.00 | +100.00 | [100.00, 100.00]
+high_multihop | 20 | 0.00 | 100.00 | +100.00 | [100.00, 100.00]
+oracle_onehop | deterministic | 0 | 100.00 | +100.00 | exact fixed cohort
+oracle_multihop | deterministic | 0 | 100.00 | +100.00 | exact fixed cohort
+
+Multiple elites: 15 environments
+Target | pool nodes | elite compounds
+Cathepsin S C25S | 120 | 4
+Replicase polyprotein 1ab | 148 | 4
+P2X purinoceptor 7 | 118 | 5
+Potassium channel subfamily K member 3 | 176 | 6
+Mitogen-activated protein kinase kinase kinase kinase 3 | 152 | 31
+Metallo-beta-lactamase type 2 | 97 | 4
+Flap endonuclease 1 | 70 | 3
+Trace amine-associated receptor 1 | 215 | 12
+Orexin receptor type 2 | 142 | 7
+Non-receptor tyrosine-protein kinase TYK2 [580-1182,C936A,C1142A] | 168 | 5
+Interleukin-1 receptor-associated kinase 4 | 87 | 32
+P2X purinoceptor 3 | 346 | 16
+Glycogen synthase kinase-3 beta | 152 | 3
+Lysophosphatidic acid receptor 1 | 278 | 5
+Tyrosine-protein kinase BTK | 167 | 15
+
+All-model final elite recall at 50% assay budget:
+Condition | rollouts | start % | final % | change pp | 95% CI
+random_onehop | 120 | 0.00 | 44.97 | +44.97 | [39.01, 51.09]
+inkling_multihop | 120 | 0.00 | 62.88 | +62.88 | [48.82, 76.07]
+inkling_onehop | 120 | 0.00 | 65.83 | +65.83 | [52.90, 76.85]
+astra_multihop | 60 | 0.00 | 76.19 | +76.19 | [65.47, 85.65]
+astra_onehop | 60 | 0.00 | 68.42 | +68.42 | [54.28, 80.63]
+luna_multihop | 60 | 0.00 | 28.71 | +28.71 | [19.21, 41.21]
+luna_onehop | 60 | 0.00 | 51.38 | +51.38 | [39.23, 63.03]
+high_onehop | 60 | 0.00 | 68.10 | +68.10 | [53.58, 80.95]
+high_multihop | 60 | 0.00 | 79.15 | +79.15 | [68.60, 88.10]
+oracle_onehop | deterministic | 0 | 100.00 | +100.00 | exact fixed cohort
+oracle_multihop | deterministic | 0 | 100.00 | +100.00 | exact fixed cohort
+
+Staged 50% aggregate high-minus-low decomposition: (5/20)*15.000000 + (15/20)*2.956813 = 5.967610 pp.
+
+95% percentile bootstrap of environment means; 50,000 shared environment resamples within each cohort
+Across-environment target-mix variation with per-environment rollout means held fixed; five-environment cohort is small
+Exact optimal mean for each fixed cohort; oracle lines have no error bars
+Retrospective descriptive stratification; cohorts also differ in pool size, graph geometry and target identity, so this does not isolate a causal effect of elite count
+For single-elite environments, elite recall numerically equals the per-rollout hit rate. For multiple elites, it measures the fraction of all elites recovered.
+condition-summary.csv includes start/final/signed change and intervals for all 90 condition/cohort/budget rows.
+subset-results.json includes per-environment counts, assay use, error endings and paired Astra effort contrasts.
+No new inference or environment/source modification was performed.

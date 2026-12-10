@@ -1,0 +1,14 @@
+{
+  "status": "held",
+  "model": "claude-opus-5",
+  "seed": 1,
+  "pid": 11614,
+  "total": 15,
+  "finished": 1,
+  "refused": 0,
+  "quota_hold": null,
+  "failures": {
+    "GC4_CatS_f2046a8fb04a__693632996641": "RuntimeError: Claude SDK did not finish one turn: success"
+  },
+  "time": 1796812205.163828
+}

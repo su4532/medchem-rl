@@ -1,0 +1,54 @@
+{
+  "protocol": "inkling-full-frontier-onehop-20261204-v1",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "budgets_percent": [
+    5,
+    10,
+    20,
+    30,
+    50
+  ],
+  "targets": 20,
+  "repeats": 8,
+  "episodes": 800,
+  "concurrency": 64,
+  "seed": 20261204,
+  "effort": 0.2,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": -1,
+  "max_new_tokens": 16384,
+  "max_sequence_tokens": 65536,
+  "sample_timeout_seconds": 1800,
+  "max_calls": 90000,
+  "wall_hours": 96,
+  "primary_metric": "elite_recall_percent",
+  "aggregation": "Equal environment weighting after equal repeat weighting",
+  "budget_rule": "floor(percent*N/100) total measurements including the one supplied start",
+  "selection": "Exact frozen parent panel: same 20 distinct protein targets, environment bytes, starts and outcome-independent compound ID keys",
+  "weights": "Frozen base Inkling 2 Mini; no inherited adapter, training or prompt optimization",
+  "action_protocol": "One direct assay selection from the full union of unmeasured one-hop neighbors of all measured compounds; no branch selection, cap or STOP",
+  "history": "Fresh complete public input each assay; append-only acquired ledger with one saved rationale per accepted decision; volatile full frontier/budget/corrections last",
+  "source_manifest_sha256": "a13182cf1735434c652dfe156cec9f5c43af689010982e7751883d3e688963c7",
+  "source_files": {
+    "source/environment.py": "efc2098f43749f4933bd83f75b232aabb3f25d543bf22ecdafa9e493bc42c433",
+    "source/parent_environment.py": "2c25e20eeeca5beeb8ba7d0748e45791ee2b910dc2eb5013b53d2175ef781c15",
+    "source/run.py": "c5cd1dc40959f455fb353d2572d28f81d35e653ac737dc701a4ab02137b384bb",
+    "source/test_frontier.py": "f3238f0850f8e7e2a061d0a09ff1e973a3228a35c64da3e6adf9eece9fcae6ed",
+    "source/worker.py": "8b8635b31b32e7b820530b6441080e08268caf3e7b29c50c998925d86e18f2a0",
+    "README.md": "65234a84920a0ad32ee431bddf2f0e0f74f7188eca290c9d9eeece125081a6db"
+  },
+  "parent_source_sha256": {
+    "environment.py": "2c25e20eeeca5beeb8ba7d0748e45791ee2b910dc2eb5013b53d2175ef781c15",
+    "worker.py": "a27d12e39c1f1f914c4b3daa4b4b1a414b6b3b8b59b0029e5c4764c6d3242d13"
+  },
+  "worker_versions": {
+    "tinker": "0.40.1",
+    "tml-renderers": "0.5.0",
+    "torch": "2.15.0",
+    "numpy": "2.4.6"
+  },
+  "parent_manifest_sha256": "a13182cf1735434c652dfe156cec9f5c43af689010982e7751883d3e688963c7",
+  "cache_layout": "Stable shared system, stable assay context, chronological append-only acquired records, then current frontier and allowance; one base sampler client",
+  "minimum_valid_action_calls": 28032
+}

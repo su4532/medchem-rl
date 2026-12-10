@@ -1,0 +1,16 @@
+Luna low full-frontier one-hop recovery versus assay budget
+
+Status: complete
+20 distinct protein targets; 4 repeats per environment and budget; maximum 16 in-flight model calls.
+Allowance: floor(percent*N/100), including the supplied starting measurement.
+Primary metric: full-pool exact elite recall; equal environment weighting after repeat means.
+Provisional means exclude missing/infrastructure-interrupted repeats; policy failures remain scored and counted.
+
+Budget | terminal/expected | start recall % | final recall % | change pp | policy failures
+5% | 80/80 | 0.000 | 4.349 | 4.349 | 1
+10% | 80/80 | 0.000 | 8.792 | 8.792 | 0
+20% | 80/80 | 0.000 | 17.284 | 17.284 | 4
+30% | 80/80 | 0.000 | 33.762 | 33.762 | 5
+50% | 80/80 | 0.000 | 57.286 | 57.286 | 14
+
+Provider-reported cached input: 74672128 / 132950913 tokens (56.165%).

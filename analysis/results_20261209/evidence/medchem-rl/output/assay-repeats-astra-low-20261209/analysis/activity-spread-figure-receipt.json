@@ -1,0 +1,7 @@
+{
+  "source": "/Users/linair23/Desktop/projects/medchem-llm/medchem-rl/output/assay-repeats-astra-low-20261209/analysis/molecules.json",
+  "source_sha256": "4f388240297fc1c5937342fdfbeab46b3d50e90476fdd65b433a1052a0c14e65",
+  "script_sha256": "e625664ab8d08ca634eb26ec4c9c8b7530818dc8fb7f5b5b5b84d99b44d418b7",
+  "prediction_summary": "Arithmetic mean of five pActivity predictions per molecule; concentration range is 10**(max pActivity - min pActivity).",
+  "scope": "Between-molecule variation within each of the five sampled assays."
+}

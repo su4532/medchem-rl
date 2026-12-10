@@ -1,0 +1,11 @@
+{
+  "arm": "astra-low",
+  "seed": 2,
+  "status": "complete",
+  "time": 1796814803.236892,
+  "pid": 44502,
+  "phase": "canonical",
+  "completed": 102,
+  "expected": 102,
+  "failures": {}
+}

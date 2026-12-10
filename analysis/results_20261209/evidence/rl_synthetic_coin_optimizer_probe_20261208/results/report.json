@@ -1,0 +1,41 @@
+{
+  "status": "complete",
+  "threshold": 0.001,
+  "starting_p_heads": 0.6288615834231421,
+  "previous_native_pipelined": {
+    "conditional_heads": 0.5250068700604213,
+    "head_log_odds_delta": -0.4272250831127167
+  },
+  "original_callback": {
+    "conditional_heads": 0.7232243425868606,
+    "head_log_odds_delta": 0.43317610025405884
+  },
+  "comparisons": {
+    "serial_two_chunks": {
+      "conditional_heads": 0.4402671357470369,
+      "head_log_odds": -0.24007797241210938,
+      "head_log_odds_delta": -0.7674140632152557,
+      "learning_rate": 3e-05,
+      "backward_chunks": 2,
+      "pipeline_depth": 1,
+      "grad_norm": 0.05087012052536011,
+      "checkpoint": {
+        "state": "tinker://01b3f547-f637-545b-a8e1-868dedbc92b3:train:0/weights/after-one-heads-update",
+        "sampler": "tinker://01b3f547-f637-545b-a8e1-868dedbc92b3:train:0/sampler_weights/policy-c087122d339aade3"
+      }
+    },
+    "serial_one_chunk": {
+      "conditional_heads": 0.7970080893469529,
+      "head_log_odds": 1.3676986992359161,
+      "head_log_odds_delta": 0.8403626084327698,
+      "learning_rate": 3e-05,
+      "backward_chunks": 1,
+      "pipeline_depth": 1,
+      "grad_norm": 0.05161811411380768,
+      "checkpoint": {
+        "state": "tinker://67d260f8-b4c8-5efe-99fd-e0d71528beba:train:0/weights/after-one-heads-update",
+        "sampler": "tinker://67d260f8-b4c8-5efe-99fd-e0d71528beba:train:0/sampler_weights/policy-1d3133cbfc5a874c"
+      }
+    }
+  }
+}
