@@ -26,10 +26,10 @@ eight additional assays had largest local-edit components below 30 compounds;
 this bounded pass did not attempt fixed-core qualification on those smaller
 components. Large assay size alone is therefore not a sufficient yield estimate.
 
-See the [combined shortlist and source links](runs/2026-11-13-expanded/combined_shortlist.json),
-[selection](runs/2026-11-13-expanded/selection.json),
-[download status](runs/2026-11-13-expanded/download_status.json), and
-[software versions](runs/2026-11-13-expanded/software.json). The expanded pass uses
+See the combined shortlist and source links (`runs/2026-11-13-expanded/combined_shortlist.json`),
+selection (`runs/2026-11-13-expanded/selection.json`),
+download status (`runs/2026-11-13-expanded/download_status.json`), and
+software versions (`runs/2026-11-13-expanded/software.json`). The expanded pass uses
 the existing project virtualenv with RDKit 2026.09.1; the earlier pass used system
 RDKit 2023.09.6. These are candidate counts, not a controlled version comparison.
 The additional ChEMBL motilin/P-glycoprotein activity request timed out again;
@@ -58,9 +58,9 @@ the laboratory experiments or establish cross-database novelty. The 31-node
 component is below the current catalog's default 50-node sequential screen.
 Components from the same program must stay together in data splits.
 
-- [Draft manifest](runs/2026-11-13/draft_environment_manifest.json)
-- [Independent validation](runs/2026-11-13/draft_audits/validation-summary.json)
-- [Raw/archive and staged-row verification](runs/2026-11-13/verification.json)
+- Draft manifest (`runs/2026-11-13/draft_environment_manifest.json`)
+- Independent validation (`runs/2026-11-13/draft_audits/validation-summary.json`)
+- Raw/archive and staged-row verification (`runs/2026-11-13/verification.json`)
 
 ## Discovery scope and yield
 
@@ -109,7 +109,7 @@ explicitly supplied by each dataset. All three parent DOI/PMID pairs have **zero
 exact matches in local ingested source metadata** (2,655 DOI and 2,636 PMID keys).
 This is a bounded bibliography overlap check, not proof of entirely new chemistry
 or measurements. Raw responses and link evidence are retained in
-[chembl_publication_links.json](runs/2026-11-13/chembl_publication_links.json).
+chembl_publication_links.json (`runs/2026-11-13/chembl_publication_links.json`).
 
 Ghrelin and motilin supplements select compounds active on at least four test
 occasions with standard deviation at most 0.5. They therefore omit failures and
@@ -124,7 +124,7 @@ with identical CIDs and depositor SMILES. **65** shared substances have numerica
 IC50s in both assays; 37 and 24 belong to the two TASK1 draft components. This is
 a concrete selectivity-environment candidate, with missing results retained as
 missing. No categorical inactivity was converted into a numerical bound.
-See [the source join](runs/2026-11-13/task1_task3_source_join.json).
+See the source join (`runs/2026-11-13/task1_task3_source_join.json`).
 
 Use explicit publication/deposition relationships for provenance groups; then
 partition by assay, target/construct/organism, endpoint, units and compatible

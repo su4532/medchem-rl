@@ -60,7 +60,7 @@ displaying a compound never makes it an eligible branch. A newly assayed
 endpoint becomes an eligible branch. Graph distance counts graph edits, which
 need not equal the number of distinct R sites changed. This is a separate action
 protocol from the historical one-hop full-frontier and sampled-menu conditions.
-The existing [exact-jump controller](harness/exact_jump_protocol.py) implements
+The existing [exact-jump controller](https://github.com/su4532/medchem-rl/blob/archive/pre-presentation-main-20261210/harness/exact_jump_protocol.py) implements
 the two-stage graph action mechanics.
 
 ## 3. Require a certified best-versus-P95 potency gap greater than 3×
@@ -99,7 +99,7 @@ A control may pass the gap rule by chance; label the strata by selection policy.
 Choose the start from exact measurements strictly below **100 µM** (`p > 4`).
 Within that eligible population, take the weakest decile by ascending pActivity,
 including ties at rank `ceil(eligible_count/10)`, then use the existing seeded
-selection. [Start preparation](harness/decile_start_prepare.py) defines the
+selection. [Start preparation](https://github.com/su4532/medchem-rl/blob/archive/pre-presentation-main-20261210/harness/decile_start_prepare.py) defines the
 deterministic ranking. Match starts, IDs, graphs, and budgets across conditions
 and repeats. Compounds outside the starting eligibility rule remain assayable.
 

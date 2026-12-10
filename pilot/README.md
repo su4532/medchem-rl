@@ -11,8 +11,8 @@ all labels; it must never be supplied to a policy during evaluation.
 
 | Environment | Compounds | Primary results | Allowed edges | Graph diameter | Fixed scaffold |
 |---|---:|---|---:|---:|---|
-| [JAK1](environments/jak1.json) | 153 | 153 exact biochemical Ki | 1,838 | 8 edits | 12 heavy atoms; 2 variable R positions |
-| [Moonshot Mpro](environments/moonshot.json) | 96 | 88 exact fluorescence IC50; 8 weak-binding bounds | 573 | 4 edits | 14 heavy atoms; 7 variable R positions |
+| JAK1 (`environments/jak1.json`) | 153 | 153 exact biochemical Ki | 1,838 | 8 edits | 12 heavy atoms; 2 variable R positions |
+| Moonshot Mpro (`environments/moonshot.json`) | 96 | 88 exact fluorescence IC50; 8 weak-binding bounds | 573 | 4 edits | 14 heavy atoms; 7 variable R positions |
 
 Both selected series are connected. Diameter is the greatest shortest-path
 distance between two compounds, not the number of historical design rounds.
@@ -27,8 +27,8 @@ The inventory contains 276 HARVEST patent/target/assay groups with at least 100
 supplied structure identifiers, plus two overlapping Moonshot views. These are
 candidate pools, not 278 independent campaigns. Nine candidate graphs were
 screened and five original patents were audited in detail. The remaining groups
-were not individually reviewed. See [the disposition ledger](screening/disposition.json)
-and [selection protocol](screening/selection-protocol.json).
+were not individually reviewed. See the disposition ledger (`screening/disposition.json`)
+and selection protocol (`screening/selection-protocol.json`).
 
 JAK1 comes from [Genentech patent US20110201593A1](https://patents.google.com/patent/US20110201593A1/en).
 The source describes synthesized tricyclic inhibitors and measured SAR. The
@@ -44,7 +44,7 @@ Original systematic names were independently parsed with OPSIN 2.9.0 and matched
 to the extracted structures, including specified stereochemistry. This was not
 an image-by-image manual audit of every patent drawing. Details, exclusions,
 source names, assay conditions, and the other four patent audits are in the
-[patent audit](patent_audit/README.md). RORγ, PARP, and c-Cbl candidates exposed
+patent audit (`patent_audit/README.md`). RORγ, PARP, and c-Cbl candidates exposed
 structure, alias, or value disagreements that require further adjudication;
 they were not silently corrected and included.
 
@@ -114,8 +114,8 @@ value of graph topology alone. RF-UCB uses radius-2, 2,048-bit chiral Morgan
 fingerprints, 128 trees, and mean + 1×tree-prediction standard deviation; it
 omits censored labels and samples randomly until two exact observations exist.
 These are untuned implementation baselines. Settings and environment hashes are
-in [configuration.json](results/baselines/configuration.json), with
-[aggregate results](results/baselines/summary.csv) and complete trajectories.
+in configuration.json (`results/baselines/configuration.json`), with
+aggregate results (`results/baselines/summary.csv`) and complete trajectories.
 
 Two fresh LLM subagents also completed one 20-query episode each, making
 individual decisions and recording short SAR rationales. Their weights remained
@@ -138,8 +138,8 @@ The LLM improved from its starts (JAK1 10.8 nM; Moonshot approximately 3.35 µM)
 but tied the degree baseline on JAK1 and trailed random/RF on Moonshot. **There
 is no consistent LLM advantage in these two smoke tests.** One episode per
 environment cannot estimate efficacy or generalization. See the
-[paired comparison](results/matched-comparison.json) and
-[LLM traces](results/llm).
+paired comparison (`results/matched-comparison.json`) and
+LLM traces (`results/llm`).
 
 Baseline aggregate plots use regret rather than mean gain: some starts are
 censored, making gain undefined for those episodes. Ten random seeds are not
@@ -223,7 +223,7 @@ python3 -m http.server 8768 --bind 127.0.0.1 --directory pilot/view
 ## Validation and interpretation
 
 All **42 unit tests**, **249 final source checks**, and **6,742 edge-endpoint
-reconstruction checks** pass. The [independent audit](results/independent-audit.json)
+reconstruction checks** pass. The independent audit (`results/independent-audit.json`)
 also replayed both LLM trajectories and checked matched starts, query budgets,
 rewards, and frozen environment hashes. It returned a qualified pass with no
 blocking issues. A subsequent runtime guard rejects exact values conflicting

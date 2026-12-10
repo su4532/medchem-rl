@@ -1,0 +1,27 @@
+{
+ "episodes": 208,
+ "terminations": {
+  "output_limit": 63,
+  "budget_exhausted": 145
+ },
+ "truncated_fraction": 0.30288461538461536,
+ "median_budget_used_when_truncated": 0.5,
+ "recall_truncated": 10.21164021164021,
+ "recall_complete": 22.612911589318124,
+ "elites_per_assay_truncated": 0.02697152099206817,
+ "elites_per_assay_complete": 0.10060163757558524,
+ "observed_overall_recall": 18.85675727780991,
+ "projected_overall_recall_without_truncation": 23.98603070576152,
+ "per_turn": {
+  "turns": 7770,
+  "turns_hitting_cap": 26,
+  "turn_truncation_rate": 0.0033462033462033462,
+  "selection_turn_truncation_rate": 0.006701030927835051,
+  "branch_turn_truncation_rate": 0.0,
+  "median_output_tokens": 548.0,
+  "p90_output_tokens": 1567,
+  "p99_output_tokens": 3082,
+  "note": "Truncation is a selection-stage phenomenon; the branch stage never hit the cap. A ~0.7% per-selection-turn rate compounds over ~45 selection turns into ~27% of episodes."
+ },
+ "caveat": "Projection assumes each truncated episode would keep recovering elites at its own observed rate for the unused budget; it is an upper-ish arithmetic bound, not a measured policy result. Truncated episodes also have a lower hit rate, so they may be intrinsically harder."
+}

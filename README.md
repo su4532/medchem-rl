@@ -21,12 +21,17 @@ the fraction of the environment's elite compounds that it recovers.
 From the repository root, using Python 3.10 or later:
 
 ```sh
+scripts/smoke.sh
 python3 -m canonical_frontier30_final_20261207.bundle --validate
 python3 -m canonical_frontier30_final_20261207.bundle --list
 ```
 
-The loader validates the stored inputs and opens the benchmark without model
-calls. The benchmark, scorer, and oracle own the hidden measurements. A
+The smoke checks cover the bundle, legal transitions, paper evidence,
+assay ablations, and GRPO credit and lifecycle using a fake provider.
+The loader opens the benchmark without model calls. To run the optional
+structure and graph tests, install the dependencies in
+[pilot/requirements.txt](pilot/requirements.txt) and run
+`PYTHONPATH=pilot python3 -m unittest discover -s pilot/tests -q`. The benchmark, scorer, and oracle own the hidden measurements. A
 policy may receive only the public observation.
 
 ## Research archives

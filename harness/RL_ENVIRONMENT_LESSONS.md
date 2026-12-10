@@ -3,9 +3,9 @@
 Persisted November 13, 2026 at Douglas's request after inspecting a released
 MiMo V2.6 task and independent online research. Detailed evidence, publication
 limits and search logs are in
-[the research report](../research/2026-11-13-mimo-environment/REPORT.txt).
+the research report (`../research/2026-11-13-mimo-environment/REPORT.txt`).
 The runnable example is described in
-[the viewer README](../output/mimo-environment-viewer-20261113/README.txt).
+the viewer README (`../output/mimo-environment-viewer-20261113/README.txt`).
 These are engineering practices, not evidence that they improve medicinal
 chemistry performance. Preserve frozen experiments and label new protocols.
 

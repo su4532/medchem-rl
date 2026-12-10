@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "date": "2026-12-01",
+  "expected_source_files": 1782827,
+  "included_files": 1782825,
+  "explicitly_omitted_files": 2,
+  "unaccounted_files": 0,
+  "duplicate_paths": 0,
+  "groups": 40,
+  "archive_assets": 117,
+  "archive_bytes": 22060152596,
+  "omissions": [
+    {
+      "path": "research/2026-10-27-halmos-ktkx438x/code-inventory/evidence/code-prefix.gz",
+      "reason": "unreadable_prebuilt_archive"
+    },
+    {
+      "path": "research/2026-10-27-halmos-ktkx438x/code-inventory/evidence/raw-prefix.gz",
+      "reason": "openai_token"
+    }
+  ],
+  "resolved_omissions_in_supplements": [
+    "bindingdb_campaigns/data/raw_sources/GC2_FXR.zip",
+    "bindingdb_campaigns/data/raw_sources/GC3_ABL1.zip",
+    "bindingdb_campaigns/data/raw_sources/GC3_CatS.zip",
+    "bindingdb_campaigns/data/raw_sources/GC3_JAK2_SC2.zip",
+    "bindingdb_campaigns/data/raw_sources/GC3_JAK2_SC3.zip",
+    "bindingdb_campaigns/data/raw_sources/GC3_TIE2.zip",
+    "bindingdb_campaigns/data/raw_sources/GC3_VEGFR2.zip",
+    "bindingdb_campaigns/data/raw_sources/GC3_p38a.zip",
+    "bindingdb_campaigns/data/raw_sources/GC4_BACE1.zip",
+    "bindingdb_campaigns/data/raw_sources/GC4_CatS.zip",
+    "harness/elite10-recovery-only-v2-20261126/episodes/astra-high/repeat-2/bindingdb_patents_5512469076f7e0b1__f541ec327d83/cycle-004/selection/attempt-1/upstream-response.sse",
+    "harness/elite10-recovery-only-v2-20261126/episodes/luna-high/repeat-7/bindingdb_patents_1e9173734c6f1400__e9ff7fabcef5/cycle-000/selection/attempt-1/rollout.jsonl",
+    "harness/elite10-recovery-only-v2-20261126/episodes/luna-high/repeat-7/bindingdb_patents_1e9173734c6f1400__e9ff7fabcef5/cycle-000/selection/attempt-1/upstream-response.sse",
+    "harness/elite8-20261126/episodes/astra-high/repeat-3/bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3/cycle-005/branch/attempt-1/rollout.jsonl",
+    "harness/elite8-20261126/episodes/astra-high/repeat-3/bindingdb_patents_3b2f82645a6bd21d__34aa0b6136e3/cycle-005/branch/attempt-1/upstream-response.sse",
+    "harness/frontier100-rationale-20261115/episodes/rationale_only/repeat-1/gpt-6-luna/bindingdb_patents_50644467f69e10aa__69b44d1ee61f/decision-044/rollout.jsonl",
+    "harness/frontier100-rationale-noref-20261115/episodes/rationale_only/repeat-1/gpt-6-luna/bindingdb_patents_65efc64a6ac49065__d35cf7ed3d65/decision-067/rollout.jsonl",
+    "harness/gap95-pilot-20261122/episodes/gpt-6-astra/repeat-1/bindingdb_patents_657cffc0df78d160__c4349843ad19/cycle-001/selection/attempt-1/rollout.jsonl",
+    "harness/gap95-pilot-20261122/episodes/gpt-6-astra/repeat-1/bindingdb_patents_657cffc0df78d160__c4349843ad19/cycle-001/selection/attempt-1/upstream-response.sse",
+    "harness/luna-retry-high-20261116/episodes/repeat-1/bindingdb_patents_4a1e2f2b656229f7__c16b823d47d5/decision-043/attempt-01/rollout.jsonl",
+    "harness/memory-history-pilot-20261112/replicate-1/luna-high/bindingdb_patents_0b928afb02e3f901__a7f9f974e714/thread-rollout.jsonl",
+    "research/2026-10-27-halmos-ktkx438x/code-inventory/BOReasoning-raw-sample/results_ablation2x2/tripeptide/agent-gpt-5-4-2026-03-05-default-context-none/trace_bank.jsonl",
+    "research/2026-11-13-peptide-datasets-10FjIl/round-1/researcher-immune/raw/NetMHCIIpan4.3-training.tar.gz",
+    "research/2026-11-26-secondary-endpoint-screen/deliverables/secondary_endpoints.sqlite",
+    "research/2026-11-26-secondary-endpoint-screen/moonshot-current-supplementary-tables.zip"
+  ],
+  "verification": "All selected source paths accounted for; every archive checked against local SHA-256; per-file captured hashes included in manifests. Remote asset digest verification is recorded separately.",
+  "new_model_calls": 0,
+  "new_training_jobs": 0
+}
