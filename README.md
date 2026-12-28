@@ -8,6 +8,10 @@ the fraction of the environment's elite compounds that it recovers.
 
 ## Start here
 
+- [Pick up the Inkling RL experiments](experiments/inkling/README.md). Run the
+  offline checks, reproduce the [paired results](docs/INKLING_RL.md), or inspect
+  the single-hop training and evaluation code.
+
 - [Inspect the benchmark offline](canonical_frontier30_final_20261207/README.md).
   The checkout contains 121 curated graphs and the 117 frozen inputs used by
   the sequence-enabled benchmark. The other four graphs are retained for

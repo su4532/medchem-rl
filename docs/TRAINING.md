@@ -1,4 +1,13 @@
-# Paper training code
+# Training on LeadOptBench
+
+## Single-hop Inkling experiments
+
+The [RL handoff](../experiments/inkling/README.md) covers the 20% panel,
+async PPO, repetition and length costs, and offline verification.
+[Results and lessons](INKLING_RL.md) records the comparisons and limitations.
+Keep these runs separate from the paper protocol below.
+
+## Paper training code
 
 The paper's direct Inkling GRPO and SFT comparisons use a separate staged
 graph protocol and 10% validation allowance. The [return-to-go implementation](../rl_rtg_sweep_20261204/source/credit.py)

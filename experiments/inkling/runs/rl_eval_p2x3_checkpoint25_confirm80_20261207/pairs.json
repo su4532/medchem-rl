@@ -1,0 +1,642 @@
+[
+  {
+    "pair": 0,
+    "seed": 925250000,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 1,
+    "seed": 925250001,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 2,
+    "seed": 925250002,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 3,
+    "seed": 925250003,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 4,
+    "seed": 925250004,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 5,
+    "seed": 925250005,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 6,
+    "seed": 925250006,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 7,
+    "seed": 925250007,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 8,
+    "seed": 925250008,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 9,
+    "seed": 925250009,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 10,
+    "seed": 925250010,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 11,
+    "seed": 925250011,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 12,
+    "seed": 925250012,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 13,
+    "seed": 925250013,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 14,
+    "seed": 925250014,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 15,
+    "seed": 925250015,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 16,
+    "seed": 925250016,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 17,
+    "seed": 925250017,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 18,
+    "seed": 925250018,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 19,
+    "seed": 925250019,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 20,
+    "seed": 925250020,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 21,
+    "seed": 925250021,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 22,
+    "seed": 925250022,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 23,
+    "seed": 925250023,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 24,
+    "seed": 925250024,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 25,
+    "seed": 925250025,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 26,
+    "seed": 925250026,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 27,
+    "seed": 925250027,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 28,
+    "seed": 925250028,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 29,
+    "seed": 925250029,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 30,
+    "seed": 925250030,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 31,
+    "seed": 925250031,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 32,
+    "seed": 925250032,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 33,
+    "seed": 925250033,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 34,
+    "seed": 925250034,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 35,
+    "seed": 925250035,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 36,
+    "seed": 925250036,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 37,
+    "seed": 925250037,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 38,
+    "seed": 925250038,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 39,
+    "seed": 925250039,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 40,
+    "seed": 925250040,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 41,
+    "seed": 925250041,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 42,
+    "seed": 925250042,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 43,
+    "seed": 925250043,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 44,
+    "seed": 925250044,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 45,
+    "seed": 925250045,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 46,
+    "seed": 925250046,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 47,
+    "seed": 925250047,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 48,
+    "seed": 925250048,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 49,
+    "seed": 925250049,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 50,
+    "seed": 925250050,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 51,
+    "seed": 925250051,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 52,
+    "seed": 925250052,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 53,
+    "seed": 925250053,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 54,
+    "seed": 925250054,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 55,
+    "seed": 925250055,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 56,
+    "seed": 925250056,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 57,
+    "seed": 925250057,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 58,
+    "seed": 925250058,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 59,
+    "seed": 925250059,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 60,
+    "seed": 925250060,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 61,
+    "seed": 925250061,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 62,
+    "seed": 925250062,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 63,
+    "seed": 925250063,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 64,
+    "seed": 925250064,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 65,
+    "seed": 925250065,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 66,
+    "seed": 925250066,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 67,
+    "seed": 925250067,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 68,
+    "seed": 925250068,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 69,
+    "seed": 925250069,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 70,
+    "seed": 925250070,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 71,
+    "seed": 925250071,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 72,
+    "seed": 925250072,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 73,
+    "seed": 925250073,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 74,
+    "seed": 925250074,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 75,
+    "seed": 925250075,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  },
+  {
+    "pair": 76,
+    "seed": 925250076,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 77,
+    "seed": 925250077,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 78,
+    "seed": 925250078,
+    "order": [
+      "baseline",
+      "checkpoint25"
+    ]
+  },
+  {
+    "pair": 79,
+    "seed": 925250079,
+    "order": [
+      "checkpoint25",
+      "baseline"
+    ]
+  }
+]

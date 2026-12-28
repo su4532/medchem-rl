@@ -1,0 +1,15 @@
+{
+  "pilot_rollouts": 128,
+  "reference_report_sha256": "71840dd96fb49f520755c9972ff3bcd582bb6b7ab18df2e5fd22ff2cdec4605a",
+  "require_verified_stages": 2,
+  "max_lag": 1,
+  "require_faster_completed_assays_per_hour": true,
+  "max_cutoff_increase_pp": 5,
+  "max_recall_drop_pp": 5,
+  "target_updates": 500,
+  "max_additional_pairs": 50,
+  "heldout_targets": 8,
+  "heldout_seeds_each": 8,
+  "assay_budget_percent": 20,
+  "decision_unit": "Both stages pooled. Compare with the verified 16-concurrent run from the same start. Training scores are operational screens only."
+}
