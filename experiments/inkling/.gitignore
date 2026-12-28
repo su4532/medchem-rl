@@ -16,3 +16,5 @@ runs/**/__pycache__/
 *.safetensors
 *.pt
 *.npz
+!runs/README.md
+!runs/rl_eval_p2x3_checkpoint25_confirm80_20261207/pairs.json

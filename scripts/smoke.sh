@@ -11,3 +11,4 @@ PYTHONPATH=rl_rtg_sweep_20261204/source python3 -m unittest -q \
     rl_rtg_sweep_20261204.source.test_credit \
     rl_rtg_sweep_20261204.source.test_recall \
     rl_rtg_sweep_20261204.source.test_training
+(cd experiments/inkling && python3 -B -m unittest -q test_panel test_results)

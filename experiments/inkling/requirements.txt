@@ -1,0 +1,5 @@
+# Direct dependencies of the portable PPO stack. Python 3.11, CPU is enough.
+tinker==0.43.0
+tml-renderers==0.5.0
+torch==2.15.0
+numpy==2.4.6

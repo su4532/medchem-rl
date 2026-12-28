@@ -1,0 +1,377 @@
+{
+  "training_candidates": [
+    "OX2R",
+    "P2X7",
+    "FLAP",
+    "DGAT2",
+    "PDE10A",
+    "IKBKE",
+    "ROCK1",
+    "CDK9-cyclinT1",
+    "TLR9",
+    "MCL1"
+  ],
+  "heldout": [
+    "CatS",
+    "TYK2",
+    "GSK3B",
+    "LIPG",
+    "NaV1.5",
+    "KCNK3",
+    "PRMT5-MEP50",
+    "IRAK4"
+  ],
+  "seed_domains": {
+    "screen": 847800000,
+    "evaluation": 847810000,
+    "training": 847820000
+  },
+  "assay_budget_percent": 20,
+  "heldout_eval_replicates": 8,
+  "train_eval_replicates": 4,
+  "runtime": {
+    "tinker": "0.43.0",
+    "torch": "2.15.0",
+    "numpy": "2.4.6",
+    "tml-renderers": "0.5.0"
+  },
+  "cases": {
+    "OX2R": {
+      "environment_id": "bindingdb_patents_0b85b4e506735299__8087f04324ee",
+      "split": "candidate",
+      "compounds": 142,
+      "total_budget": 28,
+      "new_assays": 27,
+      "elite_count": 7,
+      "all_elites_reachable_in": 19,
+      "input_sha256": "bb76ba8ee0197e8e00ea8f2d92bdfac3b506e497561d7e5c279406b58896a5e2",
+      "canonical_graph_sha256": "a8b86068f1976142383c8b10c11056f8dec8e7a3674272b1f744d4e8c43a0c24",
+      "protein_sequence_sha256": [
+        "e6a80905b838e43a89b0ad4e131b00b60220ad862701cd82a95e3ce4070fa1db"
+      ]
+    },
+    "P2X7": {
+      "environment_id": "bindingdb_patents_016844caf2b92fc4__07b137d348ba",
+      "split": "candidate",
+      "compounds": 118,
+      "total_budget": 23,
+      "new_assays": 22,
+      "elite_count": 5,
+      "all_elites_reachable_in": 8,
+      "input_sha256": "2a8b5039457c7b382dcac9ea94ceaff8ff9d3343f4fc02b2c2a6465c6d2a17d4",
+      "canonical_graph_sha256": "2ca92d6edfcedc53b348dfe13c43cd8ad893375d9dffc07e98b8957cabcf85ca",
+      "protein_sequence_sha256": [
+        "155a223fdcfff03dcbafe49e96681986d306ca27fba7bd88c55e1480c0f59316"
+      ]
+    },
+    "FLAP": {
+      "environment_id": "bindingdb_patents_09782a99b6a7445d__19ae41d50642",
+      "split": "candidate",
+      "compounds": 70,
+      "total_budget": 14,
+      "new_assays": 13,
+      "elite_count": 3,
+      "all_elites_reachable_in": 6,
+      "input_sha256": "81b59dbef5bc508a30f88effd859b42ba25c2002180dbc97a7923810cd8a7083",
+      "canonical_graph_sha256": "058c63c50bfb586d5dcded382c013e76312d85c9b316550f9f2b88c30a5caacb",
+      "protein_sequence_sha256": [
+        "79c4fb50b32b27208d2466d10cdcab1cde6127125a76a5a1aecc5fcbb8e2148c"
+      ]
+    },
+    "DGAT2": {
+      "environment_id": "bindingdb_patents_09d9a4dd5ff7c4ca__54e2f3eb3011",
+      "split": "candidate",
+      "compounds": 133,
+      "total_budget": 26,
+      "new_assays": 25,
+      "elite_count": 5,
+      "all_elites_reachable_in": 9,
+      "input_sha256": "d0c0d6bf852472c5c80e8428d6ae3603b0ef37c6420c9bdac082fe28f2ae215c",
+      "canonical_graph_sha256": "47d18fee5a44055bdc323c87a38a57f1f8b71b1875f532b7e439e4f591cbf3d4",
+      "protein_sequence_sha256": [
+        "96f95db18900307fe87032836171bce53166f8f75f463da337738ad219feeed4"
+      ]
+    },
+    "PDE10A": {
+      "environment_id": "bindingdb_patents_28f3c5d9cc7c3794__efd581eb24a5",
+      "split": "candidate",
+      "compounds": 126,
+      "total_budget": 25,
+      "new_assays": 24,
+      "elite_count": 4,
+      "all_elites_reachable_in": 4,
+      "input_sha256": "9b793be06826411fa7b76b339f6a428ee71cd43bf9f627e0a91eb18cd434bdd2",
+      "canonical_graph_sha256": "1730065f3f562b2f9dc755a7c28bc62a6a55d8a0de4b19366dc1146563866ae9",
+      "protein_sequence_sha256": [
+        "af1da04ff0aec04b89f2c4605eb222fc00ba4b5fdb08b537f284cac275b33a17"
+      ]
+    },
+    "IKBKE": {
+      "environment_id": "bindingdb_patents_1b0883040dbd8506__059055a23d13",
+      "split": "candidate",
+      "compounds": 102,
+      "total_budget": 20,
+      "new_assays": 19,
+      "elite_count": 4,
+      "all_elites_reachable_in": 4,
+      "input_sha256": "2c69ed0b2f15eb87cc0dbbdb50ce5be9fd479f1e5ba7ec5c68d211beb1ec8718",
+      "canonical_graph_sha256": "1149e055bd9f0bbb3f40cbaf0242cc65eca1c735f00df088b3324b009444c97e",
+      "protein_sequence_sha256": [
+        "0485206622621e81abb7366851480e380fd9ea6f6148bec63384662578658e81"
+      ]
+    },
+    "ROCK1": {
+      "environment_id": "bindingdb_patents_183d4d7bc57325a4__b3666fd44a04",
+      "split": "candidate",
+      "compounds": 83,
+      "total_budget": 16,
+      "new_assays": 15,
+      "elite_count": 4,
+      "all_elites_reachable_in": 11,
+      "input_sha256": "15376af66597b835295c2ecc65847a9bb8152726e63b61b1979ef2a9171217ad",
+      "canonical_graph_sha256": "a3f93a6ca64d9bbf7d7b3942335b5c3ca6a75f08bc04a9a4a5186aca82efdeda",
+      "protein_sequence_sha256": [
+        "ea604ed7205f6778d46f9ba20f4fd1de8938ca8feb49d831fe140a59d052c126"
+      ]
+    },
+    "CDK9-cyclinT1": {
+      "environment_id": "bindingdb_patents_1e59e44eda0d7f2d__ccb832f1ee12",
+      "split": "candidate",
+      "compounds": 129,
+      "total_budget": 25,
+      "new_assays": 24,
+      "elite_count": 5,
+      "all_elites_reachable_in": 6,
+      "input_sha256": "551424a851032d6c27bc0c9c5c0c254d60fdcf45f5096727f45856c6088ac814",
+      "canonical_graph_sha256": "9bb81b98a0e99a6d18a1e61a2033ac35cbf7a8e4d52be086a78cb817241959e3",
+      "protein_sequence_sha256": [
+        "2709b182438598d2b9f146586fb2c8549857ef08c97505fddab5a0a8782aaee7",
+        "7cddb9224d8365b7b8cacec7ab8d651735abffb63fbe3ee06b6c0c99ae9ca842"
+      ]
+    },
+    "TLR9": {
+      "environment_id": "bindingdb_patents_11d71f8bd0ce340e__82d6c767705e",
+      "split": "candidate",
+      "compounds": 62,
+      "total_budget": 12,
+      "new_assays": 11,
+      "elite_count": 3,
+      "all_elites_reachable_in": 5,
+      "input_sha256": "130c080a4db0d8d29629b1a47b9f88ab151b3e50e75e9a2951c9ed7ec818eefb",
+      "canonical_graph_sha256": "b6c7dc9d8660c849a5ef811da6e1e31327322ecea1cea1e9115536f86f43fd50",
+      "protein_sequence_sha256": [
+        "b17771e006a986a20bb8aaf49a621d867d7e13dcd905de470b145eae695a1aba"
+      ]
+    },
+    "MCL1": {
+      "environment_id": "bindingdb_patents_4f5aa7917815a279__c6256d504751",
+      "split": "candidate",
+      "compounds": 101,
+      "total_budget": 20,
+      "new_assays": 19,
+      "elite_count": 3,
+      "all_elites_reachable_in": 6,
+      "input_sha256": "74b60621fca3c4320e40e3de08206100db6f0cc6ebee8637853d986ab92f342d",
+      "canonical_graph_sha256": "61b7b3723a8bf1b64f4ef22821c239560cb2ffce429607f3538bd791dd02eb81",
+      "protein_sequence_sha256": [
+        "0b63beb01de62ea4910251f17ee36750f150e89785b412f48844567ec3390baa"
+      ]
+    },
+    "CatS": {
+      "environment_id": "GC4_CatS_f2046a8fb04a__693632996641",
+      "split": "heldout",
+      "compounds": 120,
+      "total_budget": 24,
+      "new_assays": 23,
+      "elite_count": 4,
+      "all_elites_reachable_in": 10,
+      "input_sha256": "5ac255a8b87753d6d10aa37e5fa3230c74cf2ae27ecf3763e05194528c1ebdc8",
+      "canonical_graph_sha256": "8dd5dc761cde6357991100188213ab005324efddc0808374b1807e8a0399f4a2",
+      "protein_sequence_sha256": [
+        "b1da4fae3025a1d16404f821fcf1678ac9e6f749e3511171f9a968f4fd8d1eeb"
+      ]
+    },
+    "TYK2": {
+      "environment_id": "bindingdb_patents_0e51e80e8175dadc__74fbb96d8dd8",
+      "split": "heldout",
+      "compounds": 168,
+      "total_budget": 33,
+      "new_assays": 32,
+      "elite_count": 5,
+      "all_elites_reachable_in": 8,
+      "input_sha256": "983dd7ff2eb1977da3a6270b79cc5307bfa02afe61dd4d0333a4bb36141a178b",
+      "canonical_graph_sha256": "9ced67d29a05fdcc077070f9b253fe69ca96b3862811bb11f5dc1fa46740ad86",
+      "protein_sequence_sha256": [
+        "8c6a00c179ea3215c0b791e48cfe1cf127989faa2b133abbe9fccb48125a1a81"
+      ]
+    },
+    "GSK3B": {
+      "environment_id": "bindingdb_patents_14874d412d1c2b69__24b2fc78b96a",
+      "split": "heldout",
+      "compounds": 152,
+      "total_budget": 30,
+      "new_assays": 29,
+      "elite_count": 3,
+      "all_elites_reachable_in": 7,
+      "input_sha256": "56c98b84e31d7a019dfe641f7aa1d88b02242cacae60d9e859df04cdb897dd1f",
+      "canonical_graph_sha256": "da839160466eb38606969a6a07547a83c1dd020ceb37cec02480d721d5ff9b74",
+      "protein_sequence_sha256": [
+        "2ca842f3e7a01314833c340d495dc171c89dca6271a7cf89edb90e6194b06fa3"
+      ]
+    },
+    "LIPG": {
+      "environment_id": "bindingdb_patents_217cc5616e55117b__01696c87368d",
+      "split": "heldout",
+      "compounds": 104,
+      "total_budget": 20,
+      "new_assays": 19,
+      "elite_count": 5,
+      "all_elites_reachable_in": 11,
+      "input_sha256": "09c458467999ecdfdcacb84e9b4039e9340899357d6ccc709cce8a5dd85303a4",
+      "canonical_graph_sha256": "6bd93eef8ffbc7816ec44868114acd4b0a969ae9f73575a8bb8758c3f2cb492c",
+      "protein_sequence_sha256": [
+        "5b2bf8da09ea43b32e1c7d516419d5557679d75a918e7373e7c44a84c1ee71c1"
+      ]
+    },
+    "NaV1.5": {
+      "environment_id": "bindingdb_patents_5512469076f7e0b1__f541ec327d83",
+      "split": "heldout",
+      "compounds": 157,
+      "total_budget": 31,
+      "new_assays": 30,
+      "elite_count": 4,
+      "all_elites_reachable_in": 12,
+      "input_sha256": "1cee84072c5ece623fd5267bace136160d4671563f0e4728a53ac18d1d598b18",
+      "canonical_graph_sha256": "38ea880fd7d38b36cf9fbe4c7089aa6683168a86a0637c291f8e9f4d02f585e1",
+      "protein_sequence_sha256": [
+        "3b1719ba4947964cb94b865175fff405120a047e44643495f0965aa8178f7f49",
+        "4ae53380337033c7826f7b5631660982682d16497df5d8bb480d0e4ba2e349f8"
+      ]
+    },
+    "KCNK3": {
+      "environment_id": "bindingdb_patents_660837729591dcbd__b575393ab92e",
+      "split": "heldout",
+      "compounds": 182,
+      "total_budget": 36,
+      "new_assays": 35,
+      "elite_count": 5,
+      "all_elites_reachable_in": 9,
+      "input_sha256": "9eeae642a71e55f4da527817a99591b38ca6f9371ffc76b8cddf62eff08139fa",
+      "canonical_graph_sha256": "52a4d9ae2200e01294be526978443546b845ca79653882bf04fabb0743827c9a",
+      "protein_sequence_sha256": [
+        "7960e9cf1aca3a128f8499714b480e1bfa7940bba066f62f5e848bf0671233b0"
+      ]
+    },
+    "PRMT5-MEP50": {
+      "environment_id": "bindingdb_patents_495c736f1aa39a25__d3affc07c7e6",
+      "split": "heldout",
+      "compounds": 181,
+      "total_budget": 36,
+      "new_assays": 35,
+      "elite_count": 7,
+      "all_elites_reachable_in": 11,
+      "input_sha256": "13ca394305000789e680401483f329026fa3b602f97eaedac705212aeb7e01da",
+      "canonical_graph_sha256": "9e6a08b633743642b1ef5ca067207dec1a592e8209092cafccc9350ee74c7ae5",
+      "protein_sequence_sha256": [
+        "c7312a2b1642180ede80cdca826acea6f42a12130d7e3484d469617962d7f2ef",
+        "cf4d5c2f5f2777021e653becdd3df22f9a72e7b521b99821a66eece1879529b0"
+      ]
+    },
+    "IRAK4": {
+      "environment_id": "validation_4ZTL-4S1_41e9662a85ee__c27d9237984a",
+      "split": "heldout",
+      "compounds": 124,
+      "total_budget": 24,
+      "new_assays": 23,
+      "elite_count": 3,
+      "all_elites_reachable_in": 4,
+      "input_sha256": "1b8c03739169b321aea9c9d1a5ea8e8000d81ba86828255ee7178ba2ad1b09b4",
+      "canonical_graph_sha256": "5bf9eb9c7a3c2d0e46460fd7f7330506bfad6ca5a81d3f208a0ff3931e2fe5cb",
+      "protein_sequence_sha256": [
+        "d1e98792da352b2d83ccca532e6144d5e51ae1b39a9c272494a4c18a7d3ec3fd"
+      ]
+    }
+  },
+  "group_order": [
+    "OX2R",
+    "DGAT2",
+    "ROCK1",
+    "IKBKE",
+    "FLAP",
+    "MCL1",
+    "P2X7",
+    "PDE10A"
+  ],
+  "group_seed0": 873460000,
+  "bounds": {
+    "kl": 0.025464125696359793,
+    "clipped_frac": 0.2
+  },
+  "config": {
+    "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+    "group_size": 8,
+    "rank": 8,
+    "seed": 84767241,
+    "train_mlp": true,
+    "train_attn": true,
+    "train_unembed": false,
+    "learning_rate": 3e-05,
+    "adam_beta1": 0.9,
+    "adam_beta2": 0.999,
+    "adam_eps": 1e-08,
+    "weight_decay": 0.0,
+    "grad_clip_norm": 1.0,
+    "clip": 0.2,
+    "loss_divisor": 16384,
+    "backward_token_budget": 131072,
+    "backward_max_records": 24,
+    "effort": 0.05,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": -1,
+    "max_new_tokens": 16384,
+    "max_sequence_tokens": 65536,
+    "contract": "elite_recall",
+    "target_updates": 454,
+    "max_groups": 8,
+    "eval_checkpoints": [],
+    "training_seed_base": 847820000,
+    "operation_timeout_seconds": 3600,
+    "auxiliary_progress_weight": 0.0,
+    "display_name": "Repeat40 async 32, two groups per step from 450, stage 1",
+    "checkpoint_keep_latest": 1
+  },
+  "repetition": {
+    "ngram": 40,
+    "penalty_elites": 0.5,
+    "penalty_token_cap": 2048,
+    "scope": "later copies in the same reasoning block; union of covered tokens",
+    "credit": "min(0, applied) - 0.5 / elite_count * min(1, 2048 / marked_count)",
+    "visible": "unchanged",
+    "prompt": "zero"
+  },
+  "pipeline_depth": 4,
+  "max_active_requests": 32,
+  "backlog_max_policy_lag": 1,
+  "group_weight": 0.5,
+  "initial_prompt_sha256": {
+    "OX2R": "294ed7e6d724ec577d33b5dcbaaf4e133051d6e1f0ee1ae5bac5266eb15f0509",
+    "P2X7": "f36a663681b7a7e89babd819b30bc07f0cf56508422dd274be9119cca4f598e1",
+    "FLAP": "c9b6101f6a51a85c2b284c1a2e8a2007bdfe47051ab7300526f1eb1b90f64e52",
+    "DGAT2": "94b732bfcbbffcf7e5056f4db906aaf2f2db1d65de55c4010603bc05e10adf9e",
+    "PDE10A": "decbd903e390177f5593ccca076ac7c46fc428e9a92e69cbc21df8c2fea6bd8f",
+    "IKBKE": "6e1b1a9b49648df97b7b89a02bebfb7a9077efe7e7b8bc8efa766588ae238273",
+    "ROCK1": "081f1d4939ac62ce32c9a04e23650c3f02362ea694dc4f2e83c0955ac53c9413",
+    "CDK9-cyclinT1": "1a22fa3d9ec9b6a0ca8e23e24b9e96a99765b62374ff2de682d0cfeaf3bb8949",
+    "TLR9": "bfcc5f757a539bccca9b9cd9fc5b5c8ca4c0c5f03b9a5908563902773fa71830",
+    "MCL1": "9a9afac3b6ddd9b679001636096fa866c757baa302dfa45d6144190fed6cc3ae",
+    "CatS": "534c90542716f42b42d99b00c9b57e77ff17bbda0a014032c37004e211ca29ad",
+    "TYK2": "5ec9fd5cd33be76cb5bfe36359d82ab7c4eab3d033db07c7731e1d2c9fb7d8d0",
+    "GSK3B": "d37bd9d701ecd2eae22f8f6d64dfda24629fe1f52e62551dd6c5561cd9deefea",
+    "LIPG": "e1b1f1b6aa5b2b4ce9a254447e7b75fadf4f8f7c03fd9ae33a6cfff8505a1340",
+    "NaV1.5": "0b16057325facd7f35f63ca1808cfada475bf72a1fb8d708418b66c851e7b4cb",
+    "KCNK3": "04079885ebc4492aa4e3b63157dfe128e32f426d631d2be66fcbe5b27c1433a4",
+    "PRMT5-MEP50": "7f784d6868dee94f2267ceb6481ca18e0023bd7baa38107128fadfd07480fff9",
+    "IRAK4": "5acc3288a06cdc5a0bccac72e56eb8bde1763af2d754e522556b9811fe4a254c"
+  }
+}
