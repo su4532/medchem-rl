@@ -1,0 +1,18 @@
+# Research outputs are private. Allow source and reviewed fixtures only.
+runs/**/*
+!runs/**/
+!runs/**/*.py
+!runs/**/configuration.json
+!runs/**/continuation.json
+!runs/**/drift-pin.json
+runs/**/results/
+runs/**/private/
+runs/**/sessions/
+runs/**/evaluation/
+runs/**/__pycache__/
+*.log
+*.jsonl
+*.json.gz
+*.safetensors
+*.pt
+*.npz
